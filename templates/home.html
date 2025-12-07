@@ -1,441 +1,117 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>MakerWorld 3D Models</title>
-<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-<style>
-    :root {
-        --primary-color: #4f46e5;
-        --primary-light: #e0e7ff;
-        --secondary-color: #10b981;
-        --accent-color: #f59e0b;
-        --dark-color: #1f2937;
-        --light-color: #f8fafc;
-        --gray-color: #6b7280;
-        --border-radius: 12px;
-        --box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
-        --box-shadow-hover: 0 15px 35px rgba(0, 0, 0, 0.15);
-    }
-
-    body {
-        background: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%);
-        font-family: 'Inter', sans-serif;
-        color: var(--dark-color);
-        min-height: 100vh;
-    }
-
-    .header-section {
-        padding: 3rem 0 2rem;
-        background: linear-gradient(135deg, var(--primary-color) 0%, #6366f1 100%);
-        border-radius: 0 0 30px 30px;
-        margin-bottom: 2.5rem;
-        color: white;
-        text-align: center;
-        position: relative;
-        overflow: hidden;
-    }
-
-    .header-section::before {
-        content: '';
-        position: absolute;
-        top: 0;
-        left: 0;
-        width: 100%;
-        height: 100%;
-        background-image: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM34 90c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm56-76c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM12 86c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm28-65c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm23-11c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-6 60c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm29 22c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zM32 63c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm57-13c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-9-21c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM60 91c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM35 41c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM12 60c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2z' fill='%23ffffff' fill-opacity='0.05' fill-rule='evenodd'/%3E%3C/svg%3E");
-        opacity: 0.2;
-    }
-
-    .page-title {
-        font-weight: 800;
-        font-size: 2.8rem;
-        margin-bottom: 0.5rem;
-        letter-spacing: -0.5px;
-    }
-
-    .page-subtitle {
-        font-weight: 400;
-        font-size: 1.1rem;
-        opacity: 0.9;
-        max-width: 600px;
-        margin: 0 auto;
-    }
-
-    .model-card {
-        border: none;
-        border-radius: var(--border-radius);
-        overflow: hidden;
-        transition: all 0.35s cubic-bezier(0.175, 0.885, 0.32, 1.275);
-        background: white;
-        height: 100%;
-        box-shadow: var(--box-shadow);
-        position: relative;
-    }
-
-    .model-card::after {
-        content: '';
-        position: absolute;
-        top: 0;
-        left: 0;
-        width: 100%;
-        height: 4px;
-        background: linear-gradient(90deg, var(--primary-color) 0%, var(--secondary-color) 100%);
-        transform: scaleX(0);
-        transform-origin: left;
-        transition: transform 0.4s ease;
-    }
-
-    .model-card:hover {
-        transform: translateY(-10px);
-        box-shadow: var(--box-shadow-hover);
-    }
-
-    .model-card:hover::after {
-        transform: scaleX(1);
-    }
-
-    .model-img-container {
-        height: 200px;
-        overflow: hidden;
-        position: relative;
-    }
-
-    .model-img {
-        height: 100%;
-        width: 100%;
-        object-fit: cover;
-        transition: transform 0.5s ease;
-    }
-
-    .model-card:hover .model-img {
-        transform: scale(1.05);
-    }
-
-    .model-badge {
-        position: absolute;
-        top: 15px;
-        right: 15px;
-        background: rgba(255, 255, 255, 0.95);
-        backdrop-filter: blur(4px);
-        color: var(--dark-color);
-        padding: 5px 12px;
-        border-radius: 20px;
-        font-size: 0.75rem;
-        font-weight: 600;
-        box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
-        z-index: 2;
-        display: flex;
-        align-items: center;
-        gap: 5px;
-    }
-
-    .model-info {
-        padding: 1.5rem;
-        display: flex;
-        flex-direction: column;
-        height: calc(100% - 200px);
-    }
-
-    .model-title {
-        font-weight: 700;
-        font-size: 1.1rem;
-        line-height: 1.4;
-        margin-bottom: 0.75rem;
-        color: var(--dark-color);
-        display: -webkit-box;
-        -webkit-line-clamp: 2;
-        -webkit-box-orient: vertical;
-        overflow: hidden;
-    }
-
-    .category-badge {
-        background: var(--primary-light);
-        color: var(--primary-color);
-        padding: 4px 10px;
-        border-radius: 20px;
-        font-size: 0.7rem;
-        font-weight: 600;
-        margin-right: 6px;
-        margin-bottom: 8px;
-        display: inline-block;
-        transition: all 0.2s;
-    }
-
-    .category-badge:hover {
-        background: var(--primary-color);
-        color: white;
-        transform: translateY(-2px);
-    }
-
-    .instance-badge {
-        background: #d1fae5;
-        color: #065f46;
-        padding: 4px 10px;
-        border-radius: 20px;
-        font-size: 0.7rem;
-        font-weight: 600;
-        margin-right: 6px;
-        margin-bottom: 8px;
-        display: inline-flex;
-        align-items: center;
-        gap: 4px;
-    }
-
-    .stats-container {
-        display: flex;
-        gap: 1rem;
-        margin-top: auto;
-        padding-top: 1rem;
-        border-top: 1px solid #f1f5f9;
-    }
-
-    .stat-item {
-        display: flex;
-        align-items: center;
-        gap: 5px;
-        font-size: 0.85rem;
-        color: var(--gray-color);
-    }
-
-    .stat-item i {
-        font-size: 0.9rem;
-    }
-
-    .downloads {
-        color: var(--primary-color);
-    }
-
-    .likes {
-        color: #ef4444;
-    }
-
-    .summary-preview {
-        font-size: 0.85rem;
-        color: var(--gray-color);
-        line-height: 1.5;
-        margin-top: 0.75rem;
-        display: -webkit-box;
-        -webkit-line-clamp: 3;
-        -webkit-box-orient: vertical;
-        overflow: hidden;
-        flex-grow: 1;
-    }
-
-    .pagination-container {
-        margin-top: 3rem;
-        margin-bottom: 2rem;
-    }
-
-    .page-link {
-        border: none;
-        color: var(--gray-color);
-        padding: 8px 16px;
-        margin: 0 4px;
-        border-radius: 8px;
-        font-weight: 500;
-        transition: all 0.2s;
-    }
-
-    .page-link:hover {
-        background-color: var(--primary-light);
-        color: var(--primary-color);
-    }
-
-    .page-item.active .page-link {
-        background-color: var(--primary-color);
-        color: white;
-    }
-
-    .footer {
-        text-align: center;
-        padding: 2rem 0;
-        color: var(--gray-color);
-        font-size: 0.9rem;
-        border-top: 1px solid #e5e7eb;
-        margin-top: 2rem;
-    }
-
-    .models-count {
-        display: inline-block;
-        background: rgba(255, 255, 255, 0.2);
-        padding: 5px 15px;
-        border-radius: 20px;
-        margin-top: 1rem;
-        font-size: 0.9rem;
-    }
-
-    @media (max-width: 768px) {
-        .page-title {
-            font-size: 2rem;
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MakerWorld Models</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background: #f0f0f0;
         }
-
-        .header-section {
-            padding: 2rem 0 1.5rem;
-            margin-bottom: 1.5rem;
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
         }
-
-        .model-img-container {
-            height: 180px;
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
         }
-    }
-</style>
+        .header h1 {
+            color: #333;
+        }
+        .nav-links {
+            margin: 20px 0;
+            text-align: center;
+        }
+        .nav-links a {
+            margin: 0 10px;
+            padding: 10px 20px;
+            background: #667eea;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+        .models-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        .model-card {
+            background: white;
+            border-radius: 5px;
+            padding: 15px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        .model-card img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 3px;
+        }
+        .model-title {
+            font-weight: bold;
+            margin: 10px 0;
+            font-size: 1.1rem;
+        }
+        .model-stats {
+            color: #666;
+            font-size: 0.9rem;
+            margin: 10px 0;
+        }
+        .pagination {
+            margin-top: 30px;
+            text-align: center;
+        }
+        .pagination a {
+            margin: 0 5px;
+            padding: 5px 10px;
+            background: #667eea;
+            color: white;
+            text-decoration: none;
+            border-radius: 3px;
+        }
+    </style>
 </head>
 <body>
-    <!-- Header Section -->
-    <div class="header-section">
-        <div class="container">
-            <h1 class="page-title">MakerWorld 3D Models</h1>
-            <p class="page-subtitle">Discover and explore thousands of 3D printable models shared by the community</p>
-            <div class="models-count">
-                <i class="fas fa-cube me-1"></i> {{ data|length }} models displayed
+    <div class="container">
+        <div class="header">
+            <h1>MakerWorld Models Database</h1>
+            <div class="nav-links">
+                <a href="/">All Models</a>
+                <a href="/analysis">Analysis Tool</a>
             </div>
         </div>
-    </div>
 
-    <!-- Main Content -->
-    <div class="container">
-        <!-- Models Grid -->
-        <div class="row g-4">
+        <div class="models-grid">
             {% for item in data %}
-            <div class="col-sm-6 col-md-4 col-lg-3 d-flex">
-                <a href="/model/{{ item.slug }}" class="text-decoration-none w-100">
-                    <div class="card model-card">
-                        <!-- Image Container -->
-                        <!-- Image Container -->
-                        <div class="model-img-container">
-                            {% if item.cover %}
-                            <img
-                                src="{{ item.cover }}"
-                                class="model-img"
-                                loading="lazy"
-                                decoding="async"
-                                width="400"
-                                height="200"
-                                alt="{{ item.title }}">
-                            {% else %}
-                            <div class="model-img bg-light d-flex align-items-center justify-content-center">
-                                <i class="fas fa-cube fa-3x text-secondary"></i>
-                            </div>
-                            {% endif %}
-
-                            <!-- Instance Count Badge -->
-                            {% if item.instances_count > 0 %}
-                            <div class="model-badge">
-                                <i class="fas fa-layer-group"></i> {{ item.instances_count }}
-                            </div>
-                            {% endif %}
-                        </div>
-
-
-                        <!-- Card Content -->
-                        <div class="model-info">
-                            <!-- Title -->
-                            <h5 class="model-title">{{ item.title }}</h5>
-
-                            <!-- Categories -->
-                            <div class="mb-2">
-                                {% for category in item.categories %}
-                                    <span class="category-badge">{{ category }}</span>
-                                {% endfor %}
-                            </div>
-
-                            <!-- Summary Preview -->
-                            {% if item.first_instance_summary %}
-                            <div class="summary-preview">
-                                {{ item.first_instance_summary }}
-                            </div>
-                            {% endif %}
-
-                            <!-- Stats -->
-                            <div class="stats-container">
-                                <div class="stat-item downloads">
-                                    <i class="fas fa-download"></i>
-                                    <span>{{ item.download_count }}</span>
-                                </div>
-                                <div class="stat-item likes">
-                                    <i class="fas fa-heart"></i>
-                                    <span>{{ item.like_count }}</span>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </a>
+            <div class="model-card">
+                {% if item.cover %}
+                <img src="{{ item.cover }}" alt="{{ item.title }}">
+                {% endif %}
+                <div class="model-title">{{ item.title }}</div>
+                <div class="model-stats">
+                    📥 {{ item.download_count }} downloads
+                </div>
+                <a href="/model/{{ item.slug }}">View Details</a>
             </div>
             {% endfor %}
         </div>
 
-        <!-- Pagination -->
         {% if total_pages > 1 %}
-        <div class="pagination-container">
-            <nav>
-                <ul class="pagination justify-content-center">
-                    {% if page > 1 %}
-                    <li class="page-item">
-                        <a class="page-link" href="/?page={{ page - 1 }}">
-                            <i class="fas fa-chevron-left me-1"></i> Previous
-                        </a>
-                    </li>
-                    {% endif %}
+        <div class="pagination">
+            {% if page > 1 %}
+            <a href="?page={{ page-1 }}">Previous</a>
+            {% endif %}
 
-                    {% for p in range(1, total_pages + 1) %}
-                        {% if p >= page-2 and p <= page+2 %}
-                        <li class="page-item {% if p == page %}active{% endif %}">
-                            <a class="page-link" href="/?page={{ p }}">{{ p }}</a>
-                        </li>
-                        {% endif %}
-                    {% endfor %}
+            <span>Page {{ page }} of {{ total_pages }}</span>
 
-                    {% if page < total_pages %}
-                    <li class="page-item">
-                        <a class="page-link" href="/?page={{ page + 1 }}">
-                            Next <i class="fas fa-chevron-right ms-1"></i>
-                        </a>
-                    </li>
-                    {% endif %}
-                </ul>
-            </nav>
+            {% if page < total_pages %}
+            <a href="?page={{ page+1 }}">Next</a>
+            {% endif %}
         </div>
         {% endif %}
-
-        <!-- Footer -->
-        <div class="footer">
-            <p>© 2023 MakerWorld 3D Models. All rights reserved.</p>
-            <p class="text-muted small">Powered by the 3D printing community</p>
-        </div>
     </div>
-
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
-    <script>
-        // Add subtle animation to cards on page load
-        document.addEventListener('DOMContentLoaded', function() {
-            const cards = document.querySelectorAll('.model-card');
-            cards.forEach((card, index) => {
-                card.style.opacity = '0';
-                card.style.transform = 'translateY(20px)';
-
-                setTimeout(() => {
-                    card.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
-                    card.style.opacity = '1';
-                    card.style.transform = 'translateY(0)';
-                }, index * 50);
-            });
-
-            // Add hover effect for category badges
-            const categoryBadges = document.querySelectorAll('.category-badge');
-            categoryBadges.forEach(badge => {
-                badge.addEventListener('mouseenter', function() {
-                    this.style.transform = 'translateY(-2px)';
-                });
-
-                badge.addEventListener('mouseleave', function() {
-                    this.style.transform = 'translateY(0)';
-                });
-            });
-        });
-    </script>
 </body>
 </html>

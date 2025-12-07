@@ -1,0 +1,858 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D Model Analysis - Find Popular Models</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f5f5f5;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 30px 0;
+            margin-bottom: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .header-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            margin-bottom: 20px;
+        }
+
+        .filters-container {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+        }
+
+        .filters-title {
+            font-size: 1.3rem;
+            color: #333;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .filters-title i {
+            color: #667eea;
+        }
+
+        .filter-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-bottom: 20px;
+        }
+
+        .filter-group {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .filter-group label {
+            font-weight: 600;
+            margin-bottom: 8px;
+            color: #555;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .filter-group label i {
+            color: #667eea;
+            font-size: 0.9em;
+        }
+
+        .filter-group input,
+        .filter-group select {
+            padding: 10px 15px;
+            border: 2px solid #e0e0e0;
+            border-radius: 5px;
+            font-size: 1rem;
+            transition: border-color 0.3s;
+        }
+
+        .filter-group input:focus,
+        .filter-group select:focus {
+            outline: none;
+            border-color: #667eea;
+        }
+
+        .filter-actions {
+            display: flex;
+            gap: 15px;
+            justify-content: flex-end;
+            margin-top: 20px;
+            padding-top: 20px;
+            border-top: 1px solid #eee;
+        }
+
+        .btn {
+            padding: 12px 25px;
+            border: none;
+            border-radius: 5px;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+        }
+
+        .btn-secondary {
+            background: #f0f0f0;
+            color: #666;
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+        }
+
+        .results-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+            padding: 0 10px;
+        }
+
+        .results-count {
+            font-size: 1.1rem;
+            color: #666;
+            background: white;
+            padding: 10px 20px;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+
+        .models-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            gap: 25px;
+            margin-bottom: 40px;
+        }
+
+        .model-card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+            transition: all 0.3s;
+        }
+
+        .model-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+        }
+
+        /* ULTRA FAST IMAGE LOADING STYLES */
+        .image-container {
+            position: relative;
+            width: 100%;
+            height: 200px;
+            overflow: hidden;
+            background: #f0f0f0;
+        }
+
+        .model-image {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-bottom: 1px solid #eee;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+            will-change: opacity;
+            filter: blur(10px);
+            transform: scale(1.1);
+        }
+
+        .model-image.loaded {
+            opacity: 1;
+            filter: blur(0);
+            transform: scale(1);
+        }
+
+        .model-content {
+            padding: 20px;
+        }
+
+        .model-title {
+            font-size: 1.2rem;
+            font-weight: 600;
+            margin-bottom: 10px;
+            color: #333;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+        }
+
+        .designer-info {
+            background: #f8f9fa;
+            padding: 10px 15px;
+            border-radius: 5px;
+            margin-bottom: 15px;
+            font-size: 0.9rem;
+        }
+
+        .designer-name {
+            font-weight: 600;
+            color: #667eea;
+        }
+
+        .designer-level {
+            background: #eef2ff;
+            color: #667eea;
+            padding: 2px 8px;
+            border-radius: 10px;
+            font-size: 0.8rem;
+            margin-left: 10px;
+        }
+
+        .model-metrics {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+            margin: 15px 0;
+            padding: 15px;
+            background: #f8f9fa;
+            border-radius: 5px;
+        }
+
+        .metric {
+            text-align: center;
+        }
+
+        .metric-value {
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: #667eea;
+            display: block;
+        }
+
+        .metric-label {
+            font-size: 0.8rem;
+            color: #666;
+            margin-top: 3px;
+        }
+
+        .model-info {
+            margin: 15px 0;
+            font-size: 0.9rem;
+        }
+
+        .info-row {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 5px;
+            padding: 3px 0;
+            border-bottom: 1px solid #f0f0f0;
+        }
+
+        .info-label {
+            font-weight: 600;
+            color: #666;
+        }
+
+        .info-value {
+            color: #333;
+        }
+
+        .model-tags {
+            margin-top: 15px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+        }
+
+        .tag {
+            background: #eef2ff;
+            color: #667eea;
+            padding: 4px 10px;
+            border-radius: 15px;
+            font-size: 0.8rem;
+            font-weight: 500;
+        }
+
+        .model-actions {
+            margin-top: 20px;
+            display: flex;
+            gap: 10px;
+        }
+
+        .btn-view {
+            flex: 1;
+            background: #667eea;
+            color: white;
+            padding: 8px 15px;
+            border-radius: 5px;
+            text-decoration: none;
+            text-align: center;
+            font-size: 0.9rem;
+            transition: background 0.3s;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 5px;
+        }
+
+        .btn-view:hover {
+            background: #5a6fd8;
+        }
+
+        .pagination {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+            margin-top: 40px;
+            padding: 20px;
+        }
+
+        .page-link {
+            padding: 8px 15px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            text-decoration: none;
+            color: #667eea;
+            transition: all 0.3s;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .page-link:hover {
+            background: #f0f0f0;
+        }
+
+        .page-link.active {
+            background: #667eea;
+            color: white;
+            border-color: #667eea;
+        }
+
+        .page-info {
+            color: #666;
+            font-size: 0.9rem;
+            background: white;
+            padding: 8px 15px;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+
+        .no-results {
+            text-align: center;
+            padding: 60px 20px;
+            color: #666;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+
+        .no-results i {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            opacity: 0.3;
+        }
+
+        .export-btn {
+            background: #10b981;
+            color: white;
+        }
+
+        .stats-summary {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin-bottom: 25px;
+        }
+
+        .stat-card {
+            background: white;
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+            text-align: center;
+        }
+
+        .stat-value {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #667eea;
+            margin-bottom: 5px;
+        }
+
+        .stat-label {
+            font-size: 0.9rem;
+            color: #666;
+        }
+
+        @media (max-width: 768px) {
+            .filter-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .models-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .results-header {
+                flex-direction: column;
+                gap: 15px;
+                align-items: stretch;
+            }
+
+            .model-metrics {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .stats-summary {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- Preload critical resources -->
+    <link rel="preload" as="style" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>3D Model Analysis Tool</h1>
+            <p class="subtitle">Find popular models with low competition on MakerWorld</p>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="filters-container">
+            <h2 class="filters-title">
+                <i class="fas fa-filter"></i> Filter Models
+            </h2>
+            <form method="GET" action="/analysis">
+                <div class="filter-grid">
+                    <div class="filter-group">
+                        <label for="min_downloads"><i class="fas fa-download"></i> Minimum Downloads</label>
+                        <input type="number" id="min_downloads" name="min_downloads"
+                               value="{{ filters.min_downloads }}"
+                               placeholder="e.g., 400" min="0">
+                    </div>
+
+                    <div class="filter-group">
+                        <label for="min_likes"><i class="fas fa-thumbs-up"></i> Minimum Likes</label>
+                        <input type="number" id="min_likes" name="min_likes"
+                               value="{{ filters.min_likes }}"
+                               placeholder="e.g., 50" min="0">
+                    </div>
+
+
+                    <div class="filter-group">
+                        <label for="max_age_days"><i class="fas fa-calendar-day"></i> Maximum Age (days)</label>
+                        <input type="number" id="max_age_days" name="max_age_days"
+                               value="{{ filters.max_age_days }}"
+                               placeholder="e.g., 30" min="1">
+                    </div>
+
+                    <div class="filter-group">
+                        <label for="released_last_months"><i class="fas fa-calendar-alt"></i> Released in Last</label>
+                        <select id="released_last_months" name="released_last_months">
+                            <option value="1" {% if filters.released_last_months == "1" %}selected{% endif %}>1 month</option>
+                            <option value="3" {% if filters.released_last_months == "3" %}selected{% endif %}>3 months</option>
+                            <option value="6" {% if filters.released_last_months == "6" %}selected{% endif %}>6 months</option>
+                            <option value="12" {% if filters.released_last_months == "12" %}selected{% endif %}>12 months</option>
+                            <option value="24" {% if filters.released_last_months == "24" %}selected{% endif %}>24 months</option>
+                        </select>
+                    </div>
+
+                    <div class="filter-group">
+                        <label for="category"><i class="fas fa-folder"></i> Category</label>
+                        <select id="category" name="category">
+                            <option value="">All Categories</option>
+                            {% for category in all_categories %}
+                            <option value="{{ category }}" {% if filters.category == category %}selected{% endif %}>{{ category }}</option>
+                            {% endfor %}
+                        </select>
+                    </div>
+
+                    <div class="filter-group">
+                        <label for="tag"><i class="fas fa-tag"></i> Tag</label>
+                        <select id="tag" name="tag">
+                            <option value="">All Tags</option>
+                            {% for tag in all_tags %}
+                            <option value="{{ tag }}" {% if filters.tag == tag %}selected{% endif %}>{{ tag }}</option>
+                            {% endfor %}
+                        </select>
+                    </div>
+                </div>
+
+                <div class="filter-actions">
+                    <button type="reset" class="btn btn-secondary" onclick="window.location.href='/analysis'">
+                        <i class="fas fa-redo"></i> Reset Filters
+                    </button>
+                    <button type="submit" class="btn btn-primary">
+                        <i class="fas fa-search"></i> Apply Filters
+                    </button>
+                </div>
+            </form>
+        </div>
+
+        {% if data %}
+        <!-- Stats Summary -->
+        <div class="stats-summary">
+            <div class="stat-card">
+                <div class="stat-value">{{ data|length }}</div>
+                <div class="stat-label">Models Found</div>
+            </div>
+            {% if data|length > 0 %}
+            <div class="stat-card">
+                <div class="stat-value">{{ (data|map(attribute='download_count')|sum / data|length)|int }}</div>
+                <div class="stat-label">Avg Total Downloads</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-value">{{ (data|map(attribute='like_count')|sum / data|length)|int }}</div>
+                <div class="stat-label">Avg Likes</div>
+            </div>
+            {% endif %}
+        </div>
+
+        <div class="results-header">
+            <div class="results-count">
+                <i class="fas fa-cube"></i> Showing {{ data|length }} models
+                {% if filters.min_downloads != "0" %}
+                 with {{ filters.min_downloads }}+ downloads
+                {% endif %}
+                {% if filters.min_likes != "0" %}
+                 and {{ filters.min_likes }}+ likes
+                {% endif %}
+            </div>
+            <button class="btn btn-primary export-btn" onclick="exportToCSV()">
+                <i class="fas fa-download"></i> Export CSV
+            </button>
+        </div>
+
+        <div class="models-grid">
+            {% for model in data %}
+            <div class="model-card">
+                <!-- ULTRA FAST IMAGE LOADING WITH LQIP -->
+                <div class="image-container">
+                    {% if model.cover %}
+                    <!-- First, load a tiny low-quality image (blurred) -->
+                    <img
+                        src="{{ model.cover }}?w=50&q=10&blur=10"
+                        data-src="{{ model.cover }}"
+                        alt="{{ model.title }}"
+                        class="model-image"
+                        loading="lazy"
+                        decoding="async"
+                        width="350"
+                        height="200"
+                        onload="imageLoader.onLoad(this)">
+                    {% else %}
+                    <div style="width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; background: #f0f0f0;">
+                        <i class="fas fa-cube" style="font-size: 3rem; color: #ccc;"></i>
+                    </div>
+                    {% endif %}
+                </div>
+
+                <div class="model-content">
+                    <h3 class="model-title">{{ model.title }}</h3>
+
+                    <!-- Designer Info -->
+                    {% if model.designer_name %}
+                    <div class="designer-info">
+                        <span class="designer-name">{{ model.designer_name }}</span>
+                        {% if model.designer_level %}
+                        <span class="designer-level">Level {{ model.designer_level }}</span>
+                        {% endif %}
+                    </div>
+                    {% endif %}
+
+                    <!-- Metrics -->
+                    <div class="model-metrics">
+                        <div class="metric">
+                            <span class="metric-value">{{ model.download_count }}</span>
+                            <span class="metric-label">Downloads</span>
+                        </div>
+                        <div class="metric">
+                            <span class="metric-value">{{ model.like_count }}</span>
+                            <span class="metric-label">Likes</span>
+                        </div>
+                        <div class="metric">
+                            <span class="metric-value">{{ model.comment_count }}</span>
+                            <span class="metric-label">Comments</span>
+                        </div>
+                        <div class="metric">
+                            <span class="metric-value">{{ model.collection_count }}</span>
+                            <span class="metric-label">Collections</span>
+                        </div>
+                    </div>
+
+                    <!-- Model Info -->
+                    <div class="model-info">
+                        <div class="info-row">
+                            <span class="info-label">Model ID:</span>
+                            <span class="info-value">{{ model.model_id }}</span>
+                        </div>
+                        <div class="info-row">
+                            <span class="info-label">Release Date:</span>
+                            <span class="info-value">{{ model.release_date }}</span>
+                        </div>
+                        {% if model.categories %}
+                        <div class="info-row">
+                            <span class="info-label">Categories:</span>
+                            <span class="info-value">{{ model.categories|join(', ') }}</span>
+                        </div>
+                        {% endif %}
+                    </div>
+
+                    <!-- Tags -->
+                    {% if model.tags %}
+                    <div class="model-tags">
+                        {% for tag in model.tags[:8] %}
+                        <span class="tag">{{ tag }}</span>
+                        {% endfor %}
+                        {% if model.tags|length > 8 %}
+                        <span class="tag">+{{ model.tags|length - 8 }}</span>
+                        {% endif %}
+                    </div>
+                    {% endif %}
+
+                    <!-- Actions -->
+                    <div class="model-actions">
+                        <a href="/model/{{ model.slug }}" class="btn-view" target="_blank">
+                            <i class="fas fa-eye"></i> Details
+                        </a>
+                        <a href="{{ model.model_url }}" class="btn-view" target="_blank">
+                            <i class="fas fa-external-link-alt"></i> MakerWorld
+                        </a>
+                    </div>
+                </div>
+            </div>
+            {% endfor %}
+        </div>
+
+        {% if total_pages > 1 %}
+        <div class="pagination">
+            {% if page > 1 %}
+            <a href="{{ url_for('analysis', **dict(request.args, page=page-1)) }}" class="page-link">
+                <i class="fas fa-chevron-left"></i> Previous
+            </a>
+            {% endif %}
+
+            <span class="page-info">Page {{ page }} of {{ total_pages }}</span>
+
+            {% if page < total_pages %}
+            <a href="{{ url_for('analysis', **dict(request.args, page=page+1)) }}" class="page-link">
+                Next <i class="fas fa-chevron-right"></i>
+            </a>
+            {% endif %}
+        </div>
+        {% endif %}
+
+        {% else %}
+        <div class="no-results">
+            <i class="fas fa-search"></i>
+            <h3>No models found matching your criteria</h3>
+            <p>Try adjusting your filters to find popular models</p>
+            <div style="margin-top: 20px;">
+                <a href="/analysis" class="btn btn-primary">
+                    <i class="fas fa-redo"></i> Reset Filters
+                </a>
+            </div>
+        </div>
+        {% endif %}
+    </div>
+
+    <script>
+        // Advanced Image Loader with Priority
+        const imageLoader = {
+            // Store loading state
+            loadingImages: new Set(),
+
+            // Preload images that are likely to be viewed soon
+            preloadNearViewport: function() {
+                const images = document.querySelectorAll('.model-image[data-src]');
+                const viewportHeight = window.innerHeight;
+
+                images.forEach(img => {
+                    const rect = img.getBoundingClientRect();
+                    // If image is within 2 viewports (above or below), preload it
+                    if (rect.top < viewportHeight * 2 && rect.bottom > -viewportHeight) {
+                        this.loadImage(img);
+                    }
+                });
+            },
+
+            // Load single image
+            loadImage: function(img) {
+                if (!img.dataset.src || this.loadingImages.has(img)) return;
+
+                this.loadingImages.add(img);
+                const highResSrc = img.dataset.src;
+
+                // Create new image for preloading
+                const highResImage = new Image();
+                highResImage.onload = () => {
+                    // Crossfade from low quality to high quality
+                    img.src = highResSrc;
+                    img.classList.add('loaded');
+                    this.loadingImages.delete(img);
+                };
+
+                highResImage.src = highResSrc;
+            },
+
+            // Handle initial load
+            onLoad: function(img) {
+                // Check if this is the low-quality image
+                if (img.src.includes('w=50') || img.src.includes('q=10')) {
+                    // Low-quality image loaded, now load high-quality
+                    setTimeout(() => {
+                        this.loadImage(img);
+                    }, 100);
+                }
+            },
+
+            // Initialize lazy loading
+            initLazyLoad: function() {
+                if ('IntersectionObserver' in window) {
+                    const observer = new IntersectionObserver((entries) => {
+                        entries.forEach(entry => {
+                            if (entry.isIntersecting) {
+                                const img = entry.target;
+                                this.loadImage(img);
+                                observer.unobserve(img);
+                            }
+                        });
+                    }, {
+                        rootMargin: '100px 0px', // Start loading 100px before entering viewport
+                        threshold: 0.01
+                    });
+
+                    document.querySelectorAll('.model-image[data-src]').forEach(img => {
+                        observer.observe(img);
+                    });
+                } else {
+                    // Fallback: load all images
+                    document.querySelectorAll('.model-image[data-src]').forEach(img => {
+                        this.loadImage(img);
+                    });
+                }
+
+                // Preload images near viewport after initial load
+                setTimeout(() => {
+                    this.preloadNearViewport();
+                }, 500);
+
+                // Preload images on scroll
+                let scrollTimer;
+                window.addEventListener('scroll', () => {
+                    clearTimeout(scrollTimer);
+                    scrollTimer = setTimeout(() => {
+                        this.preloadNearViewport();
+                    }, 100);
+                });
+            }
+        };
+
+        function exportToCSV() {
+            const models = {{ data|tojson }};
+            let csvContent = "data:text/csv;charset=utf-8,";
+
+            // Add headers
+            csvContent += "Title,Model URL,Model ID,Designer,Release Date,Downloads,Likes,Comments,Collections,Print Count,Categories,Tags\n";
+
+            // Add data rows
+            models.forEach(model => {
+                const row = [
+                    `"${model.title.replace(/"/g, '""')}"`,
+                    model.model_url,
+                    model.model_id,
+                    `"${model.designer_name.replace(/"/g, '""')}"`,
+                    model.release_date,
+                    model.download_count,
+                    model.like_count,
+                    model.comment_count,
+                    model.collection_count,
+                    model.print_count,
+                    `"${model.categories.join(', ').replace(/"/g, '""')}"`,
+                    `"${model.tags.join(', ').replace(/"/g, '""')}"`
+                ].join(',');
+                csvContent += row + "\n";
+            });
+
+            // Create download link
+            const encodedUri = encodeURI(csvContent);
+            const link = document.createElement("a");
+            link.setAttribute("href", encodedUri);
+            link.setAttribute("download", "makerworld_analysis.csv");
+            document.body.appendChild(link);
+            link.click();
+            document.body.removeChild(link);
+        }
+
+        // Initialize image loading when DOM is ready
+        document.addEventListener('DOMContentLoaded', function() {
+            // Initialize image loader
+            imageLoader.initLazyLoad();
+
+            // Preload next page images when user is near bottom
+            const checkNextPagePreload = () => {
+                const scrollPosition = window.innerHeight + window.scrollY;
+                const bodyHeight = document.body.offsetHeight;
+
+                // If user is within 500px of bottom, preload next page
+                if (bodyHeight - scrollPosition < 500) {
+                    const nextPageLink = document.querySelector('.page-link[href*="page="]');
+                    if (nextPageLink) {
+                        // Could preload next page here with fetch API
+                        console.log('User near bottom, could preload next page');
+                    }
+                }
+            };
+
+            window.addEventListener('scroll', checkNextPagePreload);
+        });
+    </script>
+</body>
+</html>

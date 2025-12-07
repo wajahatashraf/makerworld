@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>MakerWorld Models</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body { background: #f8f9fa; }
+        .card { border-radius: 14px; }
+        .gallery-img {
+            height: 180px;
+            width: 100%;
+            object-fit: cover;
+            border-radius: 10px;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container py-5">
+    <h2 class="text-center mb-5">MakerWorld Model Gallery</h2>
+
+    <div class="row">
+        {% for item in data %}
+        <div class="col-md-6 mb-4">
+            <div class="card shadow p-3">
+                <h3>{{ item.title }}</h3>
+
+                {% if item.cover %}
+                <img src="{{ item.cover }}" class="img-fluid rounded mb-3">
+                {% endif %}
+
+                <div class="mb-3">
+                    {{ item.summary | safe }}
+                </div>
+
+                <div class="row">
+                    {% for pic in item.pictures %}
+                    <div class="col-6 col-md-4">
+                        <img src="{{ pic.url }}" class="gallery-img">
+                    </div>
+                    {% endfor %}
+                </div>
+
+            </div>
+        </div>
+        {% endfor %}
+    </div>
+
+    <!-- Pagination -->
+    <nav>
+        <ul class="pagination justify-content-center">
+
+            {% if page > 1 %}
+            <li class="page-item">
+                <a class="page-link" href="/?page={{ page - 1 }}">Previous</a>
+            </li>
+            {% endif %}
+
+            {% for p in range(1, total_pages + 1) %}
+            <li class="page-item {% if p == page %}active{% endif %}">
+                <a class="page-link" href="/?page={{ p }}">{{ p }}</a>
+            </li>
+            {% endfor %}
+
+            {% if page < total_pages %}
+            <li class="page-item">
+                <a class="page-link" href="/?page={{ page + 1 }}">Next</a>
+            </li>
+            {% endif %}
+
+        </ul>
+    </nav>
+
+</div>
+
+</body>
+</html>

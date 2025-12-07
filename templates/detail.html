@@ -1,0 +1,958 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>{{ title }} | MakerWorld</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+    :root {
+        --primary: #4361ee;
+        --secondary: #3a0ca3;
+        --accent: #7209b7;
+        --light: #f8f9fa;
+        --dark: #212529;
+        --gray: #6c757d;
+        --success: #4cc9f0;
+        --warning: #f72585;
+        --border-radius: 12px;
+        --shadow: 0 8px 30px rgba(0,0,0,0.08);
+        --shadow-hover: 0 15px 40px rgba(0,0,0,0.12);
+        --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    body {
+        font-family: 'Inter', sans-serif;
+        background: #f8f9fa;
+        color: var(--dark);
+        line-height: 1.6;
+        min-height: 100vh;
+    }
+
+    .container-main {
+        max-width: 1400px;
+        margin: 0 auto;
+        padding: 0 1rem;
+    }
+
+    /* Header */
+    .model-header {
+        background: white;
+        border-radius: var(--border-radius);
+        padding: 2rem;
+        margin: 1rem 0 2rem;
+        box-shadow: var(--shadow);
+        border-left: 4px solid var(--primary);
+    }
+
+    .model-title {
+        font-weight: 700;
+        margin-bottom: 1rem;
+        font-size: 2rem;
+        color: var(--dark);
+    }
+
+    /* Tags */
+    .tag {
+        display: inline-block;
+        background: rgba(67, 97, 238, 0.1);
+        color: var(--primary);
+        padding: 6px 14px;
+        border-radius: 20px;
+        font-size: 0.85rem;
+        font-weight: 500;
+        margin: 0 8px 8px 0;
+        border: 1px solid rgba(67, 97, 238, 0.2);
+    }
+
+    /* Cards */
+    .card-modern {
+        background: white;
+        border-radius: var(--border-radius);
+        border: 1px solid rgba(0,0,0,0.08);
+        box-shadow: var(--shadow);
+        margin-bottom: 1.5rem;
+        overflow: hidden;
+    }
+
+    .card-header-modern {
+        background: #f8f9fa;
+        border-bottom: 1px solid rgba(0,0,0,0.08);
+        padding: 1rem 1.5rem;
+        font-weight: 600;
+        color: var(--dark);
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    /* Carousel */
+    .carousel-container {
+        border-radius: var(--border-radius);
+        overflow: hidden;
+        box-shadow: var(--shadow);
+        margin-bottom: 2rem;
+        position: relative;
+    }
+
+    .carousel-img {
+        width: 100%;
+        height: 500px;
+        object-fit: cover;
+    }
+
+    /* Summary Section */
+    .summary-wrapper {
+        position: relative;
+    }
+
+    .summary-content {
+        max-height: 200px;
+        overflow: hidden;
+        transition: max-height 0.5s ease;
+        position: relative;
+    }
+
+    .summary-content.expanded {
+        max-height: none;
+    }
+
+    .summary-fade {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        height: 60px;
+        background: linear-gradient(to bottom, transparent, white);
+        pointer-events: none;
+        transition: opacity 0.3s ease;
+    }
+
+    .summary-content.expanded .summary-fade {
+        opacity: 0;
+    }
+
+    /* Instance Cards */
+    .instance-item {
+        margin-bottom: 1rem;
+        border: 1px solid #dee2e6;
+        border-radius: 8px;
+        overflow: hidden;
+        background: white;
+    }
+
+    .instance-header {
+        padding: 1rem 1.5rem;
+        background: #f8f9fa;
+        cursor: pointer;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        border-bottom: 1px solid #dee2e6;
+        user-select: none;
+    }
+
+    .instance-header:hover {
+        background: #f0f2f5;
+    }
+
+    .instance-title {
+        font-weight: 600;
+        margin: 0;
+        font-size: 1.1rem;
+        flex: 1;
+    }
+
+    .instance-toggle {
+        transition: transform 0.3s ease;
+        margin-left: 1rem;
+    }
+
+    .instance-toggle i {
+        font-size: 0.9rem;
+    }
+
+    .instance-body {
+        padding: 0;
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.5s ease;
+    }
+
+    .instance-body.expanded {
+        max-height: 5000px;
+        padding: 1.5rem;
+    }
+
+    /* Plates Grid */
+    .plates-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+        gap: 1rem;
+        margin-top: 1rem;
+    }
+
+    .plate-card {
+        background: white;
+        border: 1px solid #e9ecef;
+        border-radius: 8px;
+        padding: 1rem;
+        transition: all 0.3s ease;
+    }
+
+    .plate-card:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        border-color: var(--primary);
+    }
+
+    .plate-thumbnail {
+        width: 100%;
+        height: 150px;
+        object-fit: contain;
+        background: #f8f9fa;
+        border-radius: 6px;
+        margin-bottom: 0.75rem;
+        cursor: pointer;
+        transition: transform 0.3s ease;
+    }
+
+    .plate-thumbnail:hover {
+        transform: scale(1.02);
+    }
+
+    /* Gallery */
+    .gallery-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+        gap: 1rem;
+        margin: 1rem 0;
+    }
+
+    .gallery-item {
+        position: relative;
+        border-radius: 8px;
+        overflow: hidden;
+        cursor: pointer;
+        aspect-ratio: 1;
+        background: #f8f9fa;
+    }
+
+    .gallery-item img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform 0.3s ease;
+    }
+
+    .gallery-item:hover img {
+        transform: scale(1.05);
+    }
+
+    /* Buttons */
+    .btn-modern {
+        background: var(--primary);
+        color: white;
+        border: none;
+        padding: 8px 20px;
+        border-radius: 6px;
+        font-weight: 500;
+        transition: all 0.3s ease;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .btn-modern:hover {
+        background: var(--secondary);
+        transform: translateY(-2px);
+        box-shadow: 0 4px 12px rgba(67, 97, 238, 0.2);
+        color: white;
+    }
+
+    .btn-outline-modern {
+        border: 1px solid var(--primary);
+        color: var(--primary);
+        background: transparent;
+        padding: 7px 18px;
+        border-radius: 6px;
+        font-weight: 500;
+        transition: all 0.3s ease;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .btn-outline-modern:hover {
+        background: var(--primary);
+        color: white;
+    }
+
+    /* Stats Badges */
+    .stat-badge {
+        display: inline-flex;
+        align-items: center;
+        background: white;
+        padding: 6px 12px;
+        border-radius: 20px;
+        font-size: 0.85rem;
+        margin-right: 8px;
+        margin-bottom: 8px;
+        border: 1px solid #dee2e6;
+    }
+
+    /* Material Chips */
+    .material-chip {
+        display: inline-flex;
+        align-items: center;
+        padding: 4px 10px;
+        border-radius: 16px;
+        margin: 4px;
+        font-size: 0.8rem;
+        background: rgba(67, 97, 238, 0.1);
+        color: var(--dark);
+    }
+
+    .color-dot {
+        width: 10px;
+        height: 10px;
+        border-radius: 50%;
+        margin-right: 6px;
+    }
+
+    /* Compatibility */
+    .compatibility-chip {
+        display: inline-block;
+        background: rgba(76, 201, 240, 0.1);
+        border: 1px solid rgba(76, 201, 240, 0.3);
+        color: #4895ef;
+        padding: 4px 10px;
+        border-radius: 16px;
+        font-size: 0.8rem;
+        margin: 0 6px 6px 0;
+    }
+
+    /* Creator Card */
+    .creator-card {
+        display: flex;
+        align-items: center;
+        padding: 1rem;
+        background: white;
+        border-radius: 8px;
+        border: 1px solid #dee2e6;
+        margin-bottom: 1rem;
+    }
+
+    .creator-avatar {
+        width: 50px;
+        height: 50px;
+        border-radius: 50%;
+        object-fit: cover;
+        margin-right: 1rem;
+        border: 2px solid var(--primary);
+    }
+
+    /* Back Button */
+    .back-btn {
+        display: inline-flex;
+        align-items: center;
+        color: #6c757d;
+        text-decoration: none;
+        font-weight: 500;
+        margin: 1rem 0;
+        padding: 0.5rem 0;
+        transition: all 0.3s ease;
+    }
+
+    .back-btn:hover {
+        color: var(--primary);
+        transform: translateX(-5px);
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+        .model-title {
+            font-size: 1.5rem;
+        }
+
+        .carousel-img {
+            height: 300px;
+        }
+
+        .plates-grid {
+            grid-template-columns: 1fr;
+        }
+
+        .gallery-grid {
+            grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+        }
+
+        .container-main {
+            padding: 0 0.5rem;
+        }
+    }
+
+    /* Print Time */
+    .time-badge {
+        background: linear-gradient(135deg, #4cc9f0 0%, #4895ef 100%);
+        color: white;
+        padding: 4px 10px;
+        border-radius: 20px;
+        font-size: 0.8rem;
+        font-weight: 600;
+        white-space: nowrap;
+    }
+
+    /* Image loading */
+    img[loading="lazy"] {
+        opacity: 0;
+        transition: opacity 0.3s ease;
+    }
+
+    img[loading="lazy"].loaded {
+        opacity: 1;
+    }
+</style>
+</head>
+<body>
+<div class="container-main">
+    <!-- Back Button -->
+    <a href="/" class="back-btn">
+        <i class="fas fa-arrow-left me-2"></i> Back to Models
+    </a>
+
+    <!-- Model Header -->
+    <div class="model-header">
+        <h1 class="model-title">{{ title }}</h1>
+
+        <!-- Categories -->
+        {% if categories %}
+        <div>
+            {% for category in categories %}
+            <span class="tag">
+                {% if category.picUrl %}
+                <img src="{{ category.picUrl }}" alt="{{ category.name }}" style="height: 14px; margin-right: 5px; vertical-align: middle;">
+                {% endif %}
+                {{ category.name }}
+            </span>
+            {% endfor %}
+        </div>
+        {% endif %}
+    </div>
+
+    <div class="row">
+        <!-- Main Content -->
+        <div class="col-lg-8">
+            <!-- Image Carousel -->
+            {% if pictures %}
+            <div class="carousel-container">
+                <div id="carouselMain" class="carousel slide" data-bs-ride="carousel">
+                    <div class="carousel-inner">
+                        {% for pic in pictures %}
+                        <div class="carousel-item {% if loop.first %}active{% endif %}">
+                            <img src="{{ pic.url }}"
+                                 class="carousel-img"
+                                 alt="Model Image {{ loop.index }}"
+                                 loading="lazy"
+                                 onload="this.classList.add('loaded')">
+                        </div>
+                        {% endfor %}
+                    </div>
+                    {% if pictures|length > 1 %}
+                    <button class="carousel-control-prev" type="button" data-bs-target="#carouselMain" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon"></span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#carouselMain" data-bs-slide="next">
+                        <span class="carousel-control-next-icon"></span>
+                    </button>
+                    {% endif %}
+                </div>
+            </div>
+            {% endif %}
+
+            <!-- Summary -->
+            {% if summary %}
+            <div class="card-modern">
+                <div class="card-header-modern">
+                    <span><i class="fas fa-file-alt me-2"></i>Description</span>
+                    <button class="btn btn-sm btn-outline-modern" id="summaryToggleBtn">
+                        <span id="summaryToggleText">Show More</span>
+                        <i class="fas fa-chevron-down ms-2" id="summaryToggleIcon"></i>
+                    </button>
+                </div>
+                <div class="card-body p-4">
+                    <div class="summary-wrapper">
+                        <div class="summary-content" id="summaryContent">
+                            {{ summary | safe }}
+                        </div>
+                        <div class="summary-fade" id="summaryFade"></div>
+                    </div>
+                </div>
+            </div>
+            {% endif %}
+
+            <!-- Print Profiles -->
+            {% if instances %}
+            <div class="card-modern">
+                <div class="card-header-modern">
+                    <i class="fas fa-print me-2"></i>Print Profiles ({{ instances|length }})
+                </div>
+                <div class="card-body p-0">
+                    {% for instance in instances %}
+                    <div class="instance-item" id="instance-{{ loop.index }}">
+                        <div class="instance-header" data-instance-index="{{ loop.index }}">
+                            <div class="d-flex align-items-center justify-content-between w-100">
+                                <div>
+                                    <h3 class="instance-title mb-1">{{ instance.title }}</h3>
+                                    <div class="d-flex flex-wrap">
+                                        <span class="stat-badge">
+                                            <i class="fas fa-weight-hanging me-1"></i>{{ instance.weight }}g
+                                        </span>
+                                        <span class="stat-badge">
+                                            <i class="fas fa-download me-1"></i>{{ instance.downloadCount }}
+                                        </span>
+                                        {% if instance.hasZipStl %}
+                                        <span class="stat-badge">
+                                            <i class="fas fa-file-archive me-1"></i>STL
+                                        </span>
+                                        {% endif %}
+                                        {% if instance.needAms %}
+                                        <span class="stat-badge" style="background: #fff3cd; border-color: #ffc107;">
+                                            <i class="fas fa-palette me-1"></i>AMS
+                                        </span>
+                                        {% endif %}
+                                    </div>
+                                </div>
+                                <div class="instance-toggle">
+                                    <i class="fas fa-chevron-down"></i>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="instance-body" id="instanceBody-{{ loop.index }}">
+                            <!-- Creator -->
+                            {% if instance.instanceCreator %}
+                            <div class="creator-card">
+                                <img src="{{ instance.instanceCreator.avatar }}"
+                                     alt="{{ instance.instanceCreator.name }}"
+                                     class="creator-avatar"
+                                     loading="lazy"
+                                     onload="this.classList.add('loaded')">
+                                <div>
+                                    <h5 class="mb-1">{{ instance.instanceCreator.name }}</h5>
+                                    <p class="text-muted mb-1" style="font-size: 0.9rem;">
+                                        <i class="fas fa-star me-1"></i>Level {{ instance.instanceCreator.level }}
+                                        • {{ instance.instanceCreator.fanCount }} followers
+                                    </p>
+                                    {% if instance.createTime %}
+                                    <small class="text-muted">{{ instance.createTime[:10] }}</small>
+                                    {% endif %}
+                                </div>
+                            </div>
+                            {% endif %}
+
+                            <!-- Compatibility -->
+                            {% if instance.compatibility or instance.otherCompatibility %}
+                            <div class="mb-3">
+                                <h6 class="mb-2"><i class="fas fa-microchip me-2"></i>Compatibility</h6>
+                                <div>
+                                    {% if instance.compatibility and instance.compatibility.devProductName %}
+                                    <span class="compatibility-chip">
+                                        {{ instance.compatibility.devProductName }}
+                                        {% if instance.compatibility.nozzleDiameter %}
+                                        • {{ instance.compatibility.nozzleDiameter }}mm
+                                        {% endif %}
+                                    </span>
+                                    {% endif %}
+                                    {% if instance.otherCompatibility %}
+                                        {% for compat in instance.otherCompatibility %}
+                                        <span class="compatibility-chip">
+                                            {{ compat.devProductName }}
+                                            {% if compat.nozzleDiameter %}
+                                            • {{ compat.nozzleDiameter }}mm
+                                            {% endif %}
+                                        </span>
+                                        {% endfor %}
+                                    {% endif %}
+                                </div>
+                            </div>
+                            {% endif %}
+
+                            <!-- Materials -->
+                            {% if instance.instanceFilaments %}
+                            <div class="mb-3">
+                                <h6 class="mb-2"><i class="fas fa-palette me-2"></i>Materials Used</h6>
+                                <div>
+                                    {% for filament in instance.instanceFilaments %}
+                                    <div class="material-chip">
+                                        <span class="color-dot" style="background-color: {{ filament.color }};"></span>
+                                        {{ filament.type }}
+                                        <span class="ms-2">{{ filament.usedG }}g</span>
+                                    </div>
+                                    {% endfor %}
+                                </div>
+                            </div>
+                            {% endif %}
+
+                            <!-- Instance Summary -->
+                            {% if instance.summary %}
+                            <div class="mb-3">
+                                <h6 class="mb-2"><i class="fas fa-info-circle me-2"></i>Profile Details</h6>
+                                <div class="bg-light p-3 rounded">
+                                    {{ instance.summary | safe }}
+                                </div>
+                            </div>
+                            {% endif %}
+
+                            <!-- Print Results -->
+                            {% if instance.pictures %}
+                            <div class="mb-3">
+                                <h6 class="mb-2"><i class="fas fa-images me-2"></i>Print Results</h6>
+                                <div class="gallery-grid">
+                                    {% for pic in instance.pictures %}
+                                    <div class="gallery-item" data-image-url="{{ pic.url }}">
+                                        <img src="{{ pic.url }}"
+                                             alt="Print {{ loop.index }}"
+                                             loading="lazy"
+                                             onload="this.classList.add('loaded')">
+                                        {% if pic.isRealLifePhoto == 1 %}
+                                        <span class="badge bg-success position-absolute top-0 end-0 m-1" style="font-size: 0.7rem;">
+                                            <i class="fas fa-camera me-1"></i>Real
+                                        </span>
+                                        {% endif %}
+                                    </div>
+                                    {% endfor %}
+                                </div>
+                            </div>
+                            {% endif %}
+
+                            <!-- Plates -->
+                            {% if instance.plates %}
+                            <div>
+                                <h6 class="mb-2"><i class="fas fa-layer-group me-2"></i>Print Plates ({{ instance.plates|length }})</h6>
+                                <div class="plates-grid">
+                                    {% for plate in instance.plates %}
+                                    <div class="plate-card">
+                                        <div class="d-flex justify-content-between align-items-start mb-2">
+                                            <div>
+                                                <strong>Plate {{ plate.index }}</strong>
+                                                <div class="text-muted" style="font-size: 0.85rem; margin-top: 2px;">{{ plate.name }}</div>
+                                            </div>
+                                            {% if plate.prediction %}
+                                            <span class="time-badge">
+                                                {% set hours = (plate.prediction // 3600)|int %}
+                                                {% set minutes = ((plate.prediction % 3600) // 60)|int %}
+                                                {{ hours }}h {{ minutes }}m
+                                            </span>
+                                            {% endif %}
+                                        </div>
+
+                                        {% if plate.thumbnail %}
+                                        <img src="{{ plate.thumbnail }}"
+                                             class="plate-thumbnail"
+                                             alt="Plate {{ plate.index }}"
+                                             loading="lazy"
+                                             onload="this.classList.add('loaded')"
+                                             data-image-url="{{ plate.thumbnail }}">
+                                        {% endif %}
+
+                                        <div class="d-flex justify-content-between align-items-center mt-2">
+                                            <div>
+                                                <span class="badge bg-light text-dark" style="font-size: 0.8rem;">
+                                                    <i class="fas fa-weight-hanging me-1"></i>{{ plate.weight }}g
+                                                </span>
+                                            </div>
+                                            {% if plate.filaments %}
+                                            <div>
+                                                {% for filament in plate.filaments %}
+                                                <span class="badge" style="background-color: {{ filament.color }}; color: white; font-size: 0.75rem;">
+                                                    {{ filament.type }}
+                                                </span>
+                                                {% endfor %}
+                                            </div>
+                                            {% endif %}
+                                        </div>
+
+                                        {% if plate.warning %}
+                                        <div class="alert alert-warning p-2 mt-2 mb-0" style="font-size: 0.8rem;">
+                                            <i class="fas fa-exclamation-triangle me-1"></i> {{ plate.warning }}
+                                        </div>
+                                        {% endif %}
+                                    </div>
+                                    {% endfor %}
+                                </div>
+                            </div>
+                            {% endif %}
+                        </div>
+                    </div>
+                    {% endfor %}
+                </div>
+            </div>
+            {% endif %}
+        </div>
+
+        <!-- Sidebar -->
+        <div class="col-lg-4">
+            <!-- Stats Card -->
+            <div class="card-modern stats-card shadow-sm">
+    <div class="card-header-modern d-flex align-items-center">
+        <div class="stats-icon-wrapper me-3">
+            <i class="fas fa-chart-pie fa-lg text-primary"></i>
+        </div>
+        <div>
+            <h5 class="mb-0">Model Statistics</h5>
+            <small class="text-muted">Performance Overview</small>
+        </div>
+    </div>
+
+    <div class="card-body p-4">
+        <div class="row g-3 text-center">
+            {% set stat_list = [
+                {'icon': 'fa-print', 'color': 'primary', 'label': 'Print Profiles', 'value': instances|length},
+                {'icon': 'fa-download', 'color': 'success', 'label': 'Downloads', 'value': download_count},
+                {'icon': 'fa-thumbs-up', 'color': 'info', 'label': 'Likes', 'value': like_count},
+                {'icon': 'fa-comment', 'color': 'warning', 'label': 'Comments', 'value': comment_count},
+                {'icon': 'fa-layer-group', 'color': 'secondary', 'label': 'Collections', 'value': collection_count}
+            ] %}
+
+            {% for stat in stat_list %}
+            <div class="col-6 col-md-4 col-lg">
+                <div class="stat-box p-3 rounded d-flex flex-column align-items-center justify-content-center h-100">
+                    <div class="stat-icon mb-2">
+                        <i class="fas {{ stat.icon }} fa-2x text-{{ stat.color }}"></i>
+                    </div>
+                    <div class="stat-number fw-bold fs-4">{{ stat.value }}</div>
+                    <div class="stat-label text-muted small text-center w-100">{{ stat.label }}</div>
+                </div>
+            </div>
+            {% endfor %}
+        </div>
+
+        <!-- Average Downloads -->
+        <div class="mt-4 pt-3 border-top">
+            <div class="row align-items-center">
+                <div class="col">
+                    <div class="text-muted small">Avg. Downloads per Profile</div>
+                    <div class="fw-bold fs-5">
+                        {% if instances|length > 0 %}
+                            {{ (download_count / instances|length)|round|int }}
+                        {% else %}
+                            0
+                        {% endif %}
+                    </div>
+                </div>
+                <div class="col-auto">
+                    <i class="fas fa-chart-bar text-primary fs-4"></i>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+            <!-- Gallery -->
+            {% if pictures %}
+            <div class="card-modern mt-3">
+                <div class="card-header-modern">
+                    <i class="fas fa-images me-2"></i>Gallery
+                </div>
+                <div class="card-body">
+                    <div class="gallery-grid">
+                        {% for pic in pictures[:9] %}
+                        <div class="gallery-item" data-image-url="{{ pic.url }}">
+                            <img src="{{ pic.thumbnail_url or pic.url }}"
+                                 alt="Gallery {{ loop.index }}"
+                                 loading="lazy"
+                                 onload="this.classList.add('loaded')">
+                        </div>
+                        {% endfor %}
+                    </div>
+                    {% if pictures|length > 9 %}
+                    <div class="text-center mt-3">
+                        <button class="btn btn-outline-modern w-100" id="viewAllImagesBtn">
+                            View All {{ pictures|length }} Images
+                        </button>
+                    </div>
+                    {% endif %}
+                </div>
+            </div>
+            {% endif %}
+    </div>
+</div>
+
+<!-- Lightbox Modal -->
+<div class="modal fade" id="lightboxModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-xl">
+        <div class="modal-content bg-dark">
+            <div class="modal-body p-0 position-relative">
+                <button type="button" class="btn-close btn-close-white position-absolute top-0 end-0 m-3 z-3"
+                        data-bs-dismiss="modal" aria-label="Close"></button>
+                <div class="d-flex justify-content-center align-items-center" style="min-height: 80vh;">
+                    <img id="lightboxImage" class="img-fluid" style="max-height: 80vh; object-fit: contain;">
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- All Images Modal -->
+<div class="modal fade" id="allImagesModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-xl">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">All Images ({{ pictures|length }})</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+                <div class="row g-3" id="allImagesGrid">
+                    <!-- Images will be loaded here dynamically -->
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+// Initialize Bootstrap modals
+const lightboxModal = new bootstrap.Modal(document.getElementById('lightboxModal'));
+const allImagesModal = new bootstrap.Modal(document.getElementById('allImagesModal'));
+const lightboxImage = document.getElementById('lightboxImage');
+
+// Summary toggle
+document.addEventListener('click', function(event) {
+    if(event.target.closest('#summaryToggleBtn')) {
+        const content = document.getElementById('summaryContent');
+        const fade = document.getElementById('summaryFade');
+        const toggleText = document.getElementById('summaryToggleText');
+        const toggleIcon = document.getElementById('summaryToggleIcon');
+
+        content.classList.toggle('expanded');
+
+        if(content.classList.contains('expanded')) {
+            toggleText.textContent = 'Show Less';
+            toggleIcon.classList.remove('fa-chevron-down');
+            toggleIcon.classList.add('fa-chevron-up');
+            fade.style.opacity = '0';
+        } else {
+            toggleText.textContent = 'Show More';
+            toggleIcon.classList.remove('fa-chevron-up');
+            toggleIcon.classList.add('fa-chevron-down');
+            fade.style.opacity = '1';
+        }
+    }
+});
+
+// Instance dropdown toggle
+document.addEventListener('click', function(event) {
+    const header = event.target.closest('.instance-header');
+    if(header) {
+        const index = header.dataset.instanceIndex;
+        const body = document.getElementById('instanceBody-' + index);
+        const icon = header.querySelector('.instance-toggle i');
+
+        if(body) {
+            body.classList.toggle('expanded');
+            if(body.classList.contains('expanded')) {
+                icon.classList.remove('fa-chevron-down');
+                icon.classList.add('fa-chevron-up');
+            } else {
+                icon.classList.remove('fa-chevron-up');
+                icon.classList.add('fa-chevron-down');
+            }
+        }
+    }
+});
+
+// Lightbox for gallery and plate images
+document.addEventListener('click', function(event) {
+    const galleryItem = event.target.closest('.gallery-item');
+    const plateThumb = event.target.closest('.plate-thumbnail');
+    let imgUrl = null;
+
+    if(galleryItem) imgUrl = galleryItem.dataset.imageUrl || galleryItem.querySelector('img').src;
+    if(plateThumb) imgUrl = plateThumb.dataset.imageUrl || plateThumb.src;
+
+    if(imgUrl) {
+        lightboxImage.src = imgUrl;
+        lightboxModal.show();
+    }
+});
+
+// View All Images
+document.addEventListener('DOMContentLoaded', function() {
+    const viewAllBtn = document.getElementById('viewAllImagesBtn');
+    const allImagesGrid = document.getElementById('allImagesGrid');
+
+    if(viewAllBtn && allImagesGrid) {
+        viewAllBtn.addEventListener('click', function() {
+            allImagesGrid.innerHTML = '';
+
+            const images = document.querySelectorAll('.gallery-grid .gallery-item img');
+            images.forEach((img, i) => {
+                const col = document.createElement('div');
+                col.className = 'col-6 col-md-4 col-lg-3';
+                col.innerHTML = `<div class="gallery-item" data-image-url="${img.src}" style="cursor:pointer;">
+                                    <img src="${img.src}" class="w-100 h-100" style="object-fit:cover; aspect-ratio:1;">
+                                 </div>`;
+                allImagesGrid.appendChild(col);
+            });
+
+            // Attach click event
+            allImagesGrid.querySelectorAll('.gallery-item').forEach(item => {
+                item.addEventListener('click', function() {
+                    const url = this.dataset.imageUrl || this.querySelector('img').src;
+                    lightboxImage.src = url;
+                    lightboxModal.show();
+                });
+            });
+
+            allImagesModal.show();
+        });
+    }
+});
+
+// Share Model
+function shareModel() {
+    if(navigator.share) {
+        navigator.share({
+            title: document.title,
+            text: 'Check out this 3D model on MakerWorld',
+            url: window.location.href
+        });
+    } else {
+        navigator.clipboard.writeText(window.location.href).then(() => alert('Link copied to clipboard!'));
+    }
+}
+
+// Download Model
+function downloadModel() {
+    alert('Download functionality would be implemented here.');
+}
+
+// Carousel
+document.addEventListener('DOMContentLoaded', function() {
+    const carousel = document.querySelector('#carouselMain');
+    if(carousel) new bootstrap.Carousel(carousel, { interval: 5000, wrap: true });
+});
+
+// Lazy loading images
+document.addEventListener('DOMContentLoaded', function() {
+    const lazyImages = document.querySelectorAll('img[loading="lazy"]');
+    if('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver(entries => {
+            entries.forEach(entry => {
+                if(entry.isIntersecting) {
+                    entry.target.classList.add('loaded');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { rootMargin: '50px 0px', threshold: 0.1 });
+        lazyImages.forEach(img => observer.observe(img));
+    } else lazyImages.forEach(img => img.classList.add('loaded'));
+});
+</script>
+</body>
+</html>

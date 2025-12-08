@@ -1,0 +1,514 @@
+{
+  "id": 2078044,
+  "designType": 0,
+  "title": "Liahona V2",
+  "slug": "liahona-v2",
+  "titleTranslated": "",
+  "coverUrl": "https://makerworld.bblmw.com/makerworld/model/US4d372386abfa/design/2025-12-04_5385f0ac4d0728.jpg",
+  "summary": "<p>This is a Liahona inspired fidget-spinner with a message written on the inside (&#34;I will go and do&#34; in English and Hebrew on bottom and top, respectively) and an arrow to point the way.</p><p>&nbsp;</p><p>Use <a target=\"_blank\" rel=\"noopener noreferrer ugc\" href=\"https://www.amazon.com/Bearings-Precision-Spinner-Bearing-Miniature/dp/B0F1TH69G2/ref=pd_sim_hxwPM1_sspa_dk_detail_d_sccl_3_3/130-3155575-1297120?pd_rd_w=Q3FgM&amp;content-id=amzn1.sym.3a852a98-d65f-4301-9bd0-9b589b14d1ef&amp;pf_rd_p=3a852a98-d65f-4301-9bd0-9b589b14d1ef&amp;pf_rd_r=PTN04JPW8KCEJSHDM5D0&amp;pd_rd_wg=ySa07&amp;pd_rd_r=c43c1403-418a-4017-97ea-3b28a4f1ce62&amp;pd_rd_i=B0F1TH69G2&amp;th=1\">608 bearings</a> (22 x 8 x 7mm).</p><p>&nbsp;</p><p>To assemble, simply press the bearing on the bottom or top piece and then press the remaining side on the bearing. I recommend super gluing the bearing to both the top and bottom pieces to prevent the fidget from coming apart.  If the spinner is not installed flush with each side, some adjustment may be required.</p><p>&nbsp;</p><p>The Liahona was a compass that the Lord provided the people in the Book of Mormon (1 Nephi 16) to guide them through the wilderness south of Jerusalem.  To learn more, visit churchofjesuschrist.org → Library tab → Book of Mormon.</p>",
+  "summaryTranslated": "",
+  "likeCount": 5,
+  "collectionCount": 14,
+  "shareCount": 0,
+  "printCount": 3,
+  "commentCount": 0,
+  "downloadCount": 5,
+  "rawModelFileDownloadCount": 0,
+  "readCount": 0,
+  "tags": [
+    "Fidget",
+    "fidget",
+    "Toy",
+    "toy",
+    "sensory",
+    "lds",
+    "lds church"
+  ],
+  "tagsTranslated": [
+    "Fidget",
+    "fidget",
+    "Toy",
+    "toy",
+    "sensory",
+    "lds",
+    "lds church"
+  ],
+  "designCreator": {
+    "uid": 860632662,
+    "name": "Ramen-san",
+    "avatar": "https://public-cdn.bblmw.com/avatar/d75a48a0-b853-11f0-9d36-1be912a594ec.jpg",
+    "fanCount": 1,
+    "followCount": 0,
+    "isFollowed": false,
+    "isBlacklist": false,
+    "certificated": false,
+    "handle": "ramensan",
+    "level": 10,
+    "gradeType": 1,
+    "canBeSubscribed": false,
+    "availableCreatorMembershipLevelCnt": 0,
+    "gotoPersonalHomepage": true,
+    "socialPreferenceMainSwitch": 1,
+    "blockUserChat": 1,
+    "blockUserCommentOrRatingOnModelOrProfile": 0,
+    "blockUserCommentOnPost": 0,
+    "blockUserMentionMe": 0
+  },
+  "designCreatorCustomization": {
+    "designHeader": "",
+    "designHeaderTranslated": "",
+    "designFooter": "",
+    "designFooterTranslated": ""
+  },
+  "categories": [
+    {
+      "id": 805,
+      "name": "Other Toys & Games",
+      "slug": "",
+      "picUrl": "",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    },
+    {
+      "id": 800,
+      "name": "Toys & Games",
+      "slug": "",
+      "picUrl": "https://public-cdn.bambulab.com/category/toygames.svg",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    }
+  ],
+  "modelId": "US4d372386abfa",
+  "hasLike": false,
+  "hasDislike": false,
+  "hasCollect": false,
+  "instances": [
+    {
+      "id": 2245202,
+      "profileId": 504542122,
+      "profile2dId": "",
+      "status": 1,
+      "title": "0.2mm layer, 2 walls, 15% infill",
+      "titleTranslated": "",
+      "summary": "",
+      "summaryTranslated": "",
+      "createTime": "2025-12-05T01:57:23Z",
+      "updateTime": "2025-12-08T02:17:37Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "2025-12-04_5385f0ac4d0728.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US4d372386abfa/504542122/instance/2025-12-04_5385f0ac4d0728.jpg",
+              "isRealLifePhoto": 1
+            },
+            {
+              "name": "liahona v2.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US4d372386abfa/504542122/instance/2025-12-04_7044783403d79.jpg",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "BL-P001",
+            "devProductName": "X1 Carbon",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C12",
+              "devProductName": "P1S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N1",
+              "devProductName": "A1 mini",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N2S",
+              "devProductName": "A1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US4d372386abfa/504542122/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 3660,
+              "weight": 20,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#FFF144",
+                  "usedM": "6.67",
+                  "usedG": "20"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 3660,
+      "weight": 20,
+      "instanceCreator": {
+        "uid": 860632662,
+        "name": "Ramen-san",
+        "avatar": "https://public-cdn.bblmw.com/avatar/d75a48a0-b853-11f0-9d36-1be912a594ec.jpg",
+        "fanCount": 1,
+        "followCount": 0,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "ramensan",
+        "level": 10,
+        "gradeType": 1,
+        "canBeSubscribed": false,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/US4d372386abfa/504542122/instance/2025-12-04_5385f0ac4d0728.jpg",
+      "materialCnt": 1,
+      "isDefault": false,
+      "materialColorCnt": 1,
+      "needAms": false,
+      "instanceFilaments": [
+        {
+          "type": "PLA",
+          "color": "#FFF144",
+          "usedM": "6.67",
+          "usedG": "20"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-05T01:57:23Z",
+      "downloadCount": 5,
+      "printCount": 3,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "2025-12-04_5385f0ac4d0728.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US4d372386abfa/504542122/instance/2025-12-04_5385f0ac4d0728.jpg",
+          "isRealLifePhoto": 1
+        },
+        {
+          "name": "liahona v2.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US4d372386abfa/504542122/instance/2025-12-04_7044783403d79.jpg",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    }
+  ],
+  "license": "BY-NC",
+  "allowReCreation": true,
+  "nsfw": false,
+  "originals": [],
+  "createTime": "2025-12-05T01:57:23Z",
+  "updateTime": "2025-12-08T02:17:37Z",
+  "modelSource": 1,
+  "designExtension": {
+    "design_setting": {
+      "allowOthersProfile": false,
+      "submitAsPrivate": false,
+      "designUpdateMsg": {
+        "noticeInstanceAuthor": false,
+        "noticeDownloadUser": false,
+        "content": "",
+        "images": null
+      },
+      "makerLab": "",
+      "makerLabVersion": ""
+    },
+    "design_pictures": [
+      {
+        "name": "cover",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US4d372386abfa/design/2025-12-04_5385f0ac4d0728.jpg",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "liahona v2.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US4d372386abfa/design/2025-12-04_a4e2768b388048.jpg",
+        "isRealLifePhoto": 1
+      }
+    ],
+    "design_bom": [],
+    "design_guide": [],
+    "design_other": [],
+    "model_files": [
+      {
+        "thumbnailName": "Liahona V2.jpeg",
+        "thumbnailSize": 0,
+        "thumbnailUrl": "",
+        "modelName": "Liahona V2.STEP",
+        "modelSize": 5851279,
+        "modelUrl": "",
+        "modelType": "step",
+        "modelUpdateTime": "2025-12-05T01:21:10.072Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "6476725f-4be5-4317-a0b6-658b38193b23",
+        "children": null
+      }
+    ],
+    "instances_order": [],
+    "boms_needed": false,
+    "boms": [],
+    "boms_of_filaments": [],
+    "boms_of_materials": [],
+    "boms_v2": null,
+    "boms_of_filaments_v2": null,
+    "boms_of_materials_v2": null,
+    "boms_of_other_parts": "",
+    "boms_of_other_part_list": [],
+    "boms_links": [],
+    "preset": {
+      "type": "",
+      "filamentConfig": [],
+      "printerConfig": [],
+      "processConfig": [],
+      "printerSettings": [],
+      "file": {
+        "name": "",
+        "size": 0,
+        "url": ""
+      }
+    },
+    "bomsRegion": {
+      "name": "",
+      "icon": "",
+      "link": "",
+      "countries": null
+    }
+  },
+  "status": 1,
+  "defaultInstanceId": 2245202,
+  "isStaffPicked": false,
+  "pickReason": "",
+  "isPrintable": true,
+  "isOfficial": false,
+  "isPointRedeemable": false,
+  "pointRedeemDetail": {
+    "price": 0,
+    "sku": "",
+    "status": 0
+  },
+  "isAlreadyRedeemed": false,
+  "isExclusive": false,
+  "designCustomizeCount": 0,
+  "customizedByMakerLab": false,
+  "contest": {
+    "contestId": 0,
+    "rank": 0,
+    "status": 0,
+    "contestName": "",
+    "contestStatus": 0,
+    "comment": ""
+  },
+  "categoryByMakerLab": "",
+  "boostInfo": {
+    "total": 3,
+    "boostDesignCnt": 0,
+    "boostDesignUserCnt": 0,
+    "canBoost": false,
+    "availableTotal": 0
+  },
+  "preset": {
+    "type": "",
+    "filamentConfig": [],
+    "printerConfig": [],
+    "processConfig": [],
+    "printerSettings": [],
+    "file": {
+      "name": "",
+      "size": 0,
+      "url": ""
+    }
+  },
+  "coverLandscape": "",
+  "coverPortrait": "https://makerworld.bblmw.com/makerworld/model/US4d372386abfa/design/2025-12-04_b2fbb693083cb.jpg",
+  "steps": [],
+  "cyberBrick": {
+    "cyberBrickNeeded": false,
+    "mainControlConfig": {
+      "name": "",
+      "size": 0,
+      "url": "",
+      "uniKey": "",
+      "configName": "",
+      "note": "",
+      "encodeKey": "",
+      "encodeHash": "",
+      "fileCover": "",
+      "fileCoverTitle": "",
+      "checkSumFile": "",
+      "checkSum0": ""
+    },
+    "controlConfig": null,
+    "motionConfig": null,
+    "microPython": null,
+    "microPythonType": "",
+    "isOfficialController": false,
+    "controllerCover": {
+      "isRealLifePhoto": 0
+    },
+    "switchCovers": null,
+    "cyberBrickFramework": "",
+    "firmwareVersion": "",
+    "creationProtection": "",
+    "originMicroPython": null
+  },
+  "cyberBrickNeeded": false,
+  "isFeaturedBoms": false,
+  "isFeaturedCyberBrick": false,
+  "paidSetting": {
+    "isPaid": false,
+    "crowdfunding": 0
+  },
+  "hasBacked": false,
+  "isAIGC": false,
+  "crowdfundingInfo": {
+    "projectId": 0,
+    "rewardItemId": 0,
+    "title": "",
+    "subtitle": "",
+    "image": "",
+    "slug": ""
+  },
+  "abTestVariations": {
+    "bomPositionAndPrice": 0
+  },
+  "relateDesignDetail": null,
+  "relateDesignInfo": null,
+  "licenseDescriptionInfo": {
+    "title": "",
+    "content": ""
+  },
+  "tagsOriginal": [
+    "Fidget",
+    "fidget",
+    "Toy",
+    "toy",
+    "sensory",
+    "lds",
+    "lds church"
+  ]
+}

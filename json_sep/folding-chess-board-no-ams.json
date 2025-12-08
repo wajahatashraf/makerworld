@@ -1,0 +1,952 @@
+{
+  "id": 2081727,
+  "designType": 0,
+  "title": "Folding Chess Board. NO AMS.",
+  "slug": "folding-chess-board-no-ams",
+  "titleTranslated": "",
+  "coverUrl": "https://makerworld.bblmw.com/makerworld/model/US5fd01a74e265d4/design/2025-12-05_609c072099f4f.jpg",
+  "summary": "<p>Folding Chess board. Total dimensions after assembly are 240 x 240 x 48mm unfolded or 140 x 240 x 88mm folded. Individual squares of the board are 35x35mm.</p><p>&nbsp;</p><p>Pieces can be stored inside.</p><p>&nbsp;</p><p>Part Quantities/Color:</p><p>2xChessboardPart1: (Dark color)</p><p>2xChessboardPart2: (Dark color)</p><p>32xLightSquare (Light color)</p><p>2xHinges, 8xDowels (Suggested Dark color)</p><p>&nbsp;</p><p>Hinge Remixed from:</p><p>https://www.thingiverse.com/thing:2187167/files</p><p>&nbsp;</p>",
+  "summaryTranslated": "",
+  "likeCount": 19,
+  "collectionCount": 45,
+  "shareCount": 0,
+  "printCount": 2,
+  "commentCount": 0,
+  "downloadCount": 7,
+  "rawModelFileDownloadCount": 1,
+  "readCount": 0,
+  "tags": [
+    "chess",
+    "chess accessory",
+    "board game",
+    "board",
+    "tabletop",
+    "Game",
+    "games",
+    "toys",
+    "toy",
+    "chess board",
+    "NO AMS",
+    "NOAMS",
+    "checkers"
+  ],
+  "tagsTranslated": [
+    "chess",
+    "chess accessory",
+    "board game",
+    "board",
+    "tabletop",
+    "Game",
+    "games",
+    "toys",
+    "toy",
+    "chess board",
+    "NO AMS",
+    "NOAMS",
+    "checkers"
+  ],
+  "designCreator": {
+    "uid": 3807380384,
+    "name": "Sampter",
+    "avatar": "https://public-cdn.bblmw.com/avatar/3807380384/2025-12-05_19c8dc2f4f95c.jpeg",
+    "fanCount": 1,
+    "followCount": 0,
+    "isFollowed": false,
+    "isBlacklist": false,
+    "certificated": false,
+    "handle": "Sampter",
+    "level": 5,
+    "gradeType": 0,
+    "canBeSubscribed": false,
+    "availableCreatorMembershipLevelCnt": 0,
+    "gotoPersonalHomepage": true,
+    "socialPreferenceMainSwitch": 1,
+    "blockUserChat": 1,
+    "blockUserCommentOrRatingOnModelOrProfile": 0,
+    "blockUserCommentOnPost": 0,
+    "blockUserMentionMe": 0
+  },
+  "designCreatorCustomization": {
+    "designHeader": "",
+    "designHeaderTranslated": "",
+    "designFooter": "",
+    "designFooterTranslated": ""
+  },
+  "categories": [
+    {
+      "id": 802,
+      "name": "Board Games",
+      "slug": "",
+      "picUrl": "",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    },
+    {
+      "id": 800,
+      "name": "Toys & Games",
+      "slug": "",
+      "picUrl": "https://public-cdn.bambulab.com/category/toygames.svg",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    }
+  ],
+  "modelId": "US5fd01a74e265d4",
+  "hasLike": false,
+  "hasDislike": false,
+  "hasCollect": false,
+  "instances": [
+    {
+      "id": 2249567,
+      "profileId": 506056547,
+      "profile2dId": "",
+      "status": 1,
+      "title": "0.2mm layer, 2 walls, 15% infill",
+      "titleTranslated": "",
+      "summary": "",
+      "summaryTranslated": "",
+      "createTime": "2025-12-06T03:00:10Z",
+      "updateTime": "2025-12-07T15:10:39Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "Slicer.png",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US5fd01a74e265d4/506056547/instance/2025-12-05_92ff5567acc2a8.png",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "C12",
+            "devProductName": "P1S",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N2S",
+              "devProductName": "A1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N1",
+              "devProductName": "A1 mini",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US5fd01a74e265d4/506056547/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 7256,
+              "weight": 73,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#00AE42",
+                  "usedM": "23.80",
+                  "usedG": "73"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 7256,
+      "weight": 73,
+      "instanceCreator": {
+        "uid": 3807380384,
+        "name": "Sampter",
+        "avatar": "https://public-cdn.bblmw.com/avatar/3807380384/2025-12-05_19c8dc2f4f95c.jpeg",
+        "fanCount": 1,
+        "followCount": 0,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "Sampter",
+        "level": 5,
+        "gradeType": 0,
+        "canBeSubscribed": false,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/US5fd01a74e265d4/506056547/instance/2025-12-05_92ff5567acc2a8.png",
+      "materialCnt": 1,
+      "isDefault": false,
+      "materialColorCnt": 1,
+      "needAms": false,
+      "instanceFilaments": [
+        {
+          "type": "PLA",
+          "color": "#00AE42",
+          "usedM": "23.80",
+          "usedG": "73"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-06T03:00:11Z",
+      "downloadCount": 4,
+      "printCount": 0,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "Slicer.png",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US5fd01a74e265d4/506056547/instance/2025-12-05_92ff5567acc2a8.png",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    },
+    {
+      "id": 2252134,
+      "profileId": 506843606,
+      "profile2dId": "",
+      "status": 1,
+      "title": "All main parts. 0.2mm layer, 2 walls, 15% infill",
+      "titleTranslated": "",
+      "summary": "<p>Plates 1 and 2 will need to be printed twice for both halves of the board. Plates 3 and 4 only need to be printed once.</p><p>&nbsp;</p><p>Tree supports used. .2mm height 15% infill. </p>",
+      "summaryTranslated": "",
+      "createTime": "2025-12-06T16:46:30Z",
+      "updateTime": "2025-12-07T10:36:53Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "main.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US5fd01a74e265d4/506843606/instance/2025-12-06_52b2e6f02c22c.jpg",
+              "isRealLifePhoto": 1
+            },
+            {
+              "name": "IMG_7758.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US5fd01a74e265d4/506843606/instance/2025-12-06_c2fd07d4108768.jpg",
+              "isRealLifePhoto": -1
+            },
+            {
+              "name": "IMG_7759.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US5fd01a74e265d4/506843606/instance/2025-12-06_050ba17b629868.jpg",
+              "isRealLifePhoto": -1
+            },
+            {
+              "name": "IMG_7760.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US5fd01a74e265d4/506843606/instance/2025-12-06_11f82bac1dddf.jpg",
+              "isRealLifePhoto": -1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "C12",
+            "devProductName": "P1S",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N2S",
+              "devProductName": "A1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "Board 1",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US5fd01a74e265d4/506843606/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 7254,
+              "weight": 73,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#000000",
+                  "usedM": "23.80",
+                  "usedG": "73"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 2,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_2.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US5fd01a74e265d4/506843606/instance/plate_2.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 7430,
+              "weight": 74,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#000000",
+                  "usedM": "24.13",
+                  "usedG": "74"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 3,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_3.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US5fd01a74e265d4/506843606/instance/plate_3.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 3442,
+              "weight": 27,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#000000",
+                  "usedM": "8.72",
+                  "usedG": "27"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 4,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_4.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US5fd01a74e265d4/506843606/instance/plate_4.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 9791,
+              "weight": 99,
+              "filaments": [
+                {
+                  "id": "2",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "32.35",
+                  "usedG": "99"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 27917,
+      "weight": 273,
+      "instanceCreator": {
+        "uid": 3807380384,
+        "name": "Sampter",
+        "avatar": "https://public-cdn.bblmw.com/avatar/3807380384/2025-12-05_19c8dc2f4f95c.jpeg",
+        "fanCount": 1,
+        "followCount": 0,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "Sampter",
+        "level": 5,
+        "gradeType": 0,
+        "canBeSubscribed": false,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/US5fd01a74e265d4/506843606/instance/2025-12-06_52b2e6f02c22c.jpg",
+      "materialCnt": 2,
+      "isDefault": false,
+      "materialColorCnt": 2,
+      "needAms": false,
+      "instanceFilaments": [
+        {
+          "type": "PLA",
+          "color": "#000000",
+          "usedM": "56.65",
+          "usedG": "174"
+        },
+        {
+          "type": "PLA",
+          "color": "#FFFFFF",
+          "usedM": "32.35",
+          "usedG": "99"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-06T16:46:30Z",
+      "downloadCount": 2,
+      "printCount": 2,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "main.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US5fd01a74e265d4/506843606/instance/2025-12-06_52b2e6f02c22c.jpg",
+          "isRealLifePhoto": 1
+        },
+        {
+          "name": "IMG_7758.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US5fd01a74e265d4/506843606/instance/2025-12-06_c2fd07d4108768.jpg",
+          "isRealLifePhoto": -1
+        },
+        {
+          "name": "IMG_7759.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US5fd01a74e265d4/506843606/instance/2025-12-06_050ba17b629868.jpg",
+          "isRealLifePhoto": -1
+        },
+        {
+          "name": "IMG_7760.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US5fd01a74e265d4/506843606/instance/2025-12-06_11f82bac1dddf.jpg",
+          "isRealLifePhoto": -1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    }
+  ],
+  "license": "BY-NC-SA",
+  "allowReCreation": true,
+  "nsfw": false,
+  "originals": [],
+  "createTime": "2025-12-06T02:38:24Z",
+  "updateTime": "2025-12-08T11:11:40Z",
+  "modelSource": 1,
+  "designExtension": {
+    "design_setting": {
+      "allowOthersProfile": false,
+      "submitAsPrivate": false,
+      "designUpdateMsg": {
+        "noticeInstanceAuthor": false,
+        "noticeDownloadUser": false,
+        "content": "",
+        "images": null
+      },
+      "makerLab": "",
+      "makerLabVersion": ""
+    },
+    "design_pictures": [
+      {
+        "name": "cover",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US5fd01a74e265d4/design/2025-12-05_609c072099f4f.jpg",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "IMG_7758.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US5fd01a74e265d4/design/2025-12-05_9a89d287a1e19.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "IMG_7759.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US5fd01a74e265d4/design/2025-12-05_6b84323e923d8.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "IMG_7760.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US5fd01a74e265d4/design/2025-12-05_6663792eddc21.jpg",
+        "isRealLifePhoto": 1
+      }
+    ],
+    "design_bom": [],
+    "design_guide": [],
+    "design_other": [],
+    "model_files": [
+      {
+        "thumbnailName": "Chessboard1.jpeg",
+        "thumbnailSize": 18909,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US5fd01a74e265d4/msfile/2025-12-05_391fb9805c653.stl.jpeg?at=1765192808&exp=1765196408&key=c122a55bc22eb417d0df8155609b200e&uid=0",
+        "modelName": "ChessboardPart1.stl",
+        "modelSize": 117684,
+        "modelUrl": "",
+        "modelType": "stl",
+        "modelUpdateTime": "2025-12-06T02:09:59.927Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "2 copies needed. Diagonal board quadrants. Dark color.",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "f9da4a2d-f239-47ff-b4a7-1a95db14bc47",
+        "children": null
+      },
+      {
+        "thumbnailName": "Chessboard2.jpeg",
+        "thumbnailSize": 18711,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US5fd01a74e265d4/msfile/2025-12-05_c89a7d4a4eb47.stl.jpeg?at=1765192808&exp=1765196408&key=c122a55bc22eb417d0df8155609b200e&uid=0",
+        "modelName": "ChessboardPart2.stl",
+        "modelSize": 119684,
+        "modelUrl": "",
+        "modelType": "stl",
+        "modelUpdateTime": "2025-12-06T02:09:59.928Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "2 copies needed. Diagonal board quadrants. Dark color.",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "eb56f7ae-5f78-45ca-98be-09d77db13b48",
+        "children": null
+      },
+      {
+        "thumbnailName": "WhiteSquare.jpeg",
+        "thumbnailSize": 11034,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US5fd01a74e265d4/msfile/2025-12-05_9049b6cb0ddd6.stl.jpeg?at=1765192808&exp=1765196408&key=c122a55bc22eb417d0df8155609b200e&uid=0",
+        "modelName": "LightSquare.stl",
+        "modelSize": 3884,
+        "modelUrl": "",
+        "modelType": "stl",
+        "modelUpdateTime": "2025-12-06T02:09:59.930Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "32 copies needed. Light color.",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "2909dc4f-aab5-4f2b-a6d5-b5834e398206",
+        "children": null
+      },
+      {
+        "thumbnailName": "HingeAndDowels.jpeg",
+        "thumbnailSize": 13244,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US5fd01a74e265d4/msfile/2025-12-05_a756b8495aabd.stl.jpeg?at=1765192808&exp=1765196408&key=c122a55bc22eb417d0df8155609b200e&uid=0",
+        "modelName": "HingeAndDowels.stl",
+        "modelSize": 129884,
+        "modelUrl": "",
+        "modelType": "stl",
+        "modelUpdateTime": "2025-12-06T02:19:26.346Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "2 copies needed",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "a1d3b2fe-9abf-469f-9017-73a3cfe551d1",
+        "children": null
+      }
+    ],
+    "instances_order": [],
+    "boms_needed": false,
+    "boms": [],
+    "boms_of_filaments": [],
+    "boms_of_materials": [],
+    "boms_v2": null,
+    "boms_of_filaments_v2": null,
+    "boms_of_materials_v2": null,
+    "boms_of_other_parts": "",
+    "boms_of_other_part_list": [],
+    "boms_links": [],
+    "preset": {
+      "type": "",
+      "filamentConfig": [],
+      "printerConfig": [],
+      "processConfig": [],
+      "printerSettings": [],
+      "file": {
+        "name": "",
+        "size": 0,
+        "url": ""
+      }
+    },
+    "bomsRegion": {
+      "name": "",
+      "icon": "",
+      "link": "",
+      "countries": null
+    }
+  },
+  "status": 1,
+  "defaultInstanceId": 2249567,
+  "isStaffPicked": false,
+  "pickReason": "",
+  "isPrintable": true,
+  "isOfficial": false,
+  "isPointRedeemable": false,
+  "pointRedeemDetail": {
+    "price": 0,
+    "sku": "",
+    "status": 0
+  },
+  "isAlreadyRedeemed": false,
+  "isExclusive": false,
+  "designCustomizeCount": 0,
+  "customizedByMakerLab": false,
+  "contest": {
+    "contestId": 0,
+    "rank": 0,
+    "status": 0,
+    "contestName": "",
+    "contestStatus": 0,
+    "comment": ""
+  },
+  "categoryByMakerLab": "",
+  "boostInfo": {
+    "total": 0,
+    "boostDesignCnt": 0,
+    "boostDesignUserCnt": 0,
+    "canBoost": false,
+    "availableTotal": 0
+  },
+  "preset": {
+    "type": "",
+    "filamentConfig": [],
+    "printerConfig": [],
+    "processConfig": [],
+    "printerSettings": [],
+    "file": {
+      "name": "",
+      "size": 0,
+      "url": ""
+    }
+  },
+  "coverLandscape": "",
+  "coverPortrait": "https://makerworld.bblmw.com/makerworld/model/US5fd01a74e265d4/design/2025-12-05_7fbeb7c5976968.jpg",
+  "steps": [],
+  "cyberBrick": {
+    "cyberBrickNeeded": false,
+    "mainControlConfig": {
+      "name": "",
+      "size": 0,
+      "url": "",
+      "uniKey": "",
+      "configName": "",
+      "note": "",
+      "encodeKey": "",
+      "encodeHash": "",
+      "fileCover": "",
+      "fileCoverTitle": "",
+      "checkSumFile": "",
+      "checkSum0": ""
+    },
+    "controlConfig": null,
+    "motionConfig": null,
+    "microPython": null,
+    "microPythonType": "",
+    "isOfficialController": false,
+    "controllerCover": {
+      "isRealLifePhoto": 0
+    },
+    "switchCovers": null,
+    "cyberBrickFramework": "",
+    "firmwareVersion": "",
+    "creationProtection": "",
+    "originMicroPython": null
+  },
+  "cyberBrickNeeded": false,
+  "isFeaturedBoms": false,
+  "isFeaturedCyberBrick": false,
+  "paidSetting": {
+    "isPaid": false,
+    "crowdfunding": 0
+  },
+  "hasBacked": false,
+  "isAIGC": false,
+  "crowdfundingInfo": {
+    "projectId": 0,
+    "rewardItemId": 0,
+    "title": "",
+    "subtitle": "",
+    "image": "",
+    "slug": ""
+  },
+  "abTestVariations": {
+    "bomPositionAndPrice": 0
+  },
+  "relateDesignDetail": null,
+  "relateDesignInfo": null,
+  "licenseDescriptionInfo": {
+    "title": "",
+    "content": ""
+  },
+  "tagsOriginal": [
+    "chess",
+    "chess accessory",
+    "board game",
+    "board",
+    "tabletop",
+    "Game",
+    "games",
+    "toys",
+    "toy",
+    "chess board",
+    "NO AMS",
+    "NOAMS",
+    "checkers"
+  ]
+}

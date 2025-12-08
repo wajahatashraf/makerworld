@@ -1,0 +1,549 @@
+{
+  "id": 2077974,
+  "designType": 0,
+  "title": "CrayMore - The ultimate Marine Crayon Holder",
+  "slug": "craymore-the-ultimate-marine-crayon-holder",
+  "titleTranslated": "",
+  "coverUrl": "https://makerworld.bblmw.com/makerworld/model/US70786cf1ab4755/design/2025-12-05_d386fa1467e1a8.jpg",
+  "summary": "<p>The ultimate Crayon Holder for your Marine friend!   Simply assemble, throw in 2 large size Crayola Crayons, and gift to your mate!</p><p>&nbsp;</p><p>Please don&#39;t forget to boost me! :) &lt;3 </p><boostme><boosttitle>Boost Me</boosttitle><boostcontent>A lot of filament was used in testing this one hehe.</boostcontent></boostme>",
+  "summaryTranslated": "",
+  "likeCount": 98,
+  "collectionCount": 201,
+  "shareCount": 0,
+  "printCount": 9,
+  "commentCount": 4,
+  "downloadCount": 55,
+  "rawModelFileDownloadCount": 0,
+  "readCount": 0,
+  "tags": [
+    "marine",
+    "claymore",
+    "crayon",
+    "crayola",
+    "army",
+    "military",
+    "desktop toy",
+    "funny",
+    "novelty"
+  ],
+  "tagsTranslated": [
+    "marine",
+    "claymore",
+    "crayon",
+    "crayola",
+    "army",
+    "military",
+    "desktop toy",
+    "funny",
+    "novelty"
+  ],
+  "designCreator": {
+    "uid": 1665120600,
+    "name": "Anthony Musgrove",
+    "avatar": "https://public-cdn.bblmw.com/avatar/2ace31c0-c751-11f0-8295-5959a2e53d5c.jpg",
+    "fanCount": 2,
+    "followCount": 0,
+    "isFollowed": false,
+    "isBlacklist": false,
+    "certificated": false,
+    "handle": "labworx",
+    "level": 7,
+    "gradeType": 1,
+    "canBeSubscribed": false,
+    "availableCreatorMembershipLevelCnt": 0,
+    "gotoPersonalHomepage": true,
+    "socialPreferenceMainSwitch": 1,
+    "blockUserChat": 1,
+    "blockUserCommentOrRatingOnModelOrProfile": 0,
+    "blockUserCommentOnPost": 0,
+    "blockUserMentionMe": 0
+  },
+  "designCreatorCustomization": {
+    "designHeader": "",
+    "designHeaderTranslated": "",
+    "designFooter": "",
+    "designFooterTranslated": ""
+  },
+  "categories": [
+    {
+      "id": 404,
+      "name": "Office",
+      "slug": "",
+      "picUrl": "",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    },
+    {
+      "id": 400,
+      "name": "Household",
+      "slug": "",
+      "picUrl": "https://public-cdn.bambulab.com/category/household.svg",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    }
+  ],
+  "modelId": "US70786cf1ab4755",
+  "hasLike": false,
+  "hasDislike": false,
+  "hasCollect": false,
+  "instances": [
+    {
+      "id": 2245134,
+      "profileId": 504508682,
+      "profile2dId": "",
+      "status": 1,
+      "title": "0.2mm layer, 2 walls, 15% infill",
+      "titleTranslated": "",
+      "summary": "",
+      "summaryTranslated": "",
+      "createTime": "2025-12-05T01:20:00Z",
+      "updateTime": "2025-12-08T06:03:04Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "2025-12-05_d386fa1467e1a8.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US70786cf1ab4755/504508682/instance/2025-12-05_d386fa1467e1a8.jpg",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "C12",
+            "devProductName": "P1S",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N2S",
+              "devProductName": "A1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US70786cf1ab4755/504508682/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 52229,
+              "weight": 325,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "10.23",
+                  "usedG": "33"
+                },
+                {
+                  "id": "2",
+                  "type": "PLA",
+                  "color": "#057748",
+                  "usedM": "71.63",
+                  "usedG": "228"
+                },
+                {
+                  "id": "3",
+                  "type": "PLA",
+                  "color": "#D4B1DD",
+                  "usedM": "19.88",
+                  "usedG": "64"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 52229,
+      "weight": 325,
+      "instanceCreator": {
+        "uid": 1665120600,
+        "name": "Anthony Musgrove",
+        "avatar": "https://public-cdn.bblmw.com/avatar/2ace31c0-c751-11f0-8295-5959a2e53d5c.jpg",
+        "fanCount": 2,
+        "followCount": 0,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "labworx",
+        "level": 7,
+        "gradeType": 1,
+        "canBeSubscribed": false,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/US70786cf1ab4755/504508682/instance/2025-12-05_d386fa1467e1a8.jpg",
+      "materialCnt": 3,
+      "isDefault": false,
+      "materialColorCnt": 3,
+      "needAms": true,
+      "instanceFilaments": [
+        {
+          "type": "PLA",
+          "color": "#FFFFFF",
+          "usedM": "10.23",
+          "usedG": "33"
+        },
+        {
+          "type": "PLA",
+          "color": "#057748",
+          "usedM": "71.63",
+          "usedG": "228"
+        },
+        {
+          "type": "PLA",
+          "color": "#D4B1DD",
+          "usedM": "19.88",
+          "usedG": "64"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-05T01:19:59Z",
+      "downloadCount": 55,
+      "printCount": 9,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "2025-12-05_d386fa1467e1a8.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US70786cf1ab4755/504508682/instance/2025-12-05_d386fa1467e1a8.jpg",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    }
+  ],
+  "license": "Standard Digital File License",
+  "allowReCreation": false,
+  "nsfw": false,
+  "originals": [],
+  "createTime": "2025-12-05T01:19:58Z",
+  "updateTime": "2025-12-08T08:09:06Z",
+  "modelSource": 1,
+  "designExtension": {
+    "design_setting": {
+      "allowOthersProfile": false,
+      "submitAsPrivate": false,
+      "designUpdateMsg": {
+        "noticeInstanceAuthor": false,
+        "noticeDownloadUser": false,
+        "content": "",
+        "images": null
+      },
+      "makerLab": "",
+      "makerLabVersion": ""
+    },
+    "design_pictures": [
+      {
+        "name": "cover",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US70786cf1ab4755/design/2025-12-05_d386fa1467e1a8.jpg",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "01a5e897-acf7-4cc7-b207-71f7add061cd.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US70786cf1ab4755/design/2025-12-05_4239873fe633.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "7.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US70786cf1ab4755/design/2025-12-05_bd12d3e2cef17.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "10.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US70786cf1ab4755/design/2025-12-05_10d4c9dfffc57.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "18.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US70786cf1ab4755/design/2025-12-05_1818f96bbd6b6.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "20.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US70786cf1ab4755/design/2025-12-05_fb4b49e70efa6.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "21.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US70786cf1ab4755/design/2025-12-05_c1bda645dcceb8.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "all_parts.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US70786cf1ab4755/design/2025-12-05_244aa63d78a9a8.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "prefinishrender01.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US70786cf1ab4755/design/2025-12-05_ac15450196f18.jpg",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "01a5e897-acf7-4cc7-b207-71f7add061cd_(1).jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US70786cf1ab4755/design/2025-12-06_e5ad77f101af7.jpg",
+        "isRealLifePhoto": 0
+      }
+    ],
+    "design_bom": [],
+    "design_guide": [
+      {
+        "name": "The Labworx Craymore Quick Assembly Guide.pdf",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US70786cf1ab4755/design/2025-12-05_e2443db9cbda18.pdf",
+        "isRealLifePhoto": 0
+      }
+    ],
+    "design_other": [],
+    "model_files": [],
+    "instances_order": [],
+    "boms_needed": false,
+    "boms": [],
+    "boms_of_filaments": [],
+    "boms_of_materials": [],
+    "boms_v2": null,
+    "boms_of_filaments_v2": null,
+    "boms_of_materials_v2": null,
+    "boms_of_other_parts": "",
+    "boms_of_other_part_list": [],
+    "boms_links": [],
+    "preset": {
+      "type": "",
+      "filamentConfig": [],
+      "printerConfig": [],
+      "processConfig": [],
+      "printerSettings": [],
+      "file": {
+        "name": "",
+        "size": 0,
+        "url": ""
+      }
+    },
+    "bomsRegion": {
+      "name": "",
+      "icon": "",
+      "link": "",
+      "countries": null
+    }
+  },
+  "status": 1,
+  "defaultInstanceId": 2245134,
+  "isStaffPicked": false,
+  "pickReason": "",
+  "isPrintable": true,
+  "isOfficial": false,
+  "isPointRedeemable": false,
+  "pointRedeemDetail": {
+    "price": 0,
+    "sku": "",
+    "status": 0
+  },
+  "isAlreadyRedeemed": false,
+  "isExclusive": false,
+  "designCustomizeCount": 0,
+  "customizedByMakerLab": false,
+  "contest": {
+    "contestId": 0,
+    "rank": 0,
+    "status": 0,
+    "contestName": "",
+    "contestStatus": 0,
+    "comment": ""
+  },
+  "categoryByMakerLab": "",
+  "boostInfo": {
+    "total": 5,
+    "boostDesignCnt": 0,
+    "boostDesignUserCnt": 0,
+    "canBoost": false,
+    "availableTotal": 0
+  },
+  "preset": {
+    "type": "",
+    "filamentConfig": [],
+    "printerConfig": [],
+    "processConfig": [],
+    "printerSettings": [],
+    "file": {
+      "name": "",
+      "size": 0,
+      "url": ""
+    }
+  },
+  "coverLandscape": "",
+  "coverPortrait": "https://makerworld.bblmw.com/makerworld/model/US70786cf1ab4755/design/2025-12-05_0e4c0a4d8f0fa.jpg",
+  "steps": [],
+  "cyberBrick": {
+    "cyberBrickNeeded": false,
+    "mainControlConfig": {
+      "name": "",
+      "size": 0,
+      "url": "",
+      "uniKey": "",
+      "configName": "",
+      "note": "",
+      "encodeKey": "",
+      "encodeHash": "",
+      "fileCover": "",
+      "fileCoverTitle": "",
+      "checkSumFile": "",
+      "checkSum0": ""
+    },
+    "controlConfig": null,
+    "motionConfig": null,
+    "microPython": null,
+    "microPythonType": "",
+    "isOfficialController": false,
+    "controllerCover": {
+      "isRealLifePhoto": 0
+    },
+    "switchCovers": null,
+    "cyberBrickFramework": "",
+    "firmwareVersion": "",
+    "creationProtection": "",
+    "originMicroPython": null
+  },
+  "cyberBrickNeeded": false,
+  "isFeaturedBoms": false,
+  "isFeaturedCyberBrick": false,
+  "paidSetting": {
+    "isPaid": false,
+    "crowdfunding": 0
+  },
+  "hasBacked": false,
+  "isAIGC": false,
+  "crowdfundingInfo": {
+    "projectId": 0,
+    "rewardItemId": 0,
+    "title": "",
+    "subtitle": "",
+    "image": "",
+    "slug": ""
+  },
+  "abTestVariations": {
+    "bomPositionAndPrice": 0
+  },
+  "relateDesignDetail": null,
+  "relateDesignInfo": null,
+  "licenseDescriptionInfo": {
+    "title": "This user content is licensed under a Standard Digital File License.",
+    "content": "You shall not share, sub-license, sell, rent, host, transfer, or distribute in any way the digital or 3D printed versions of this object, nor any other derivative work of this object in its digital or physical format (including - but not limited to - remixes of this object, and hosting on other digital platforms). The objects may not be used without permission in any way whatsoever in which you charge money, or collect fees."
+  },
+  "tagsOriginal": [
+    "marine",
+    "claymore",
+    "crayon",
+    "crayola",
+    "army",
+    "military",
+    "desktop toy",
+    "funny",
+    "novelty"
+  ]
+}

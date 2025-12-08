@@ -1,0 +1,474 @@
+{
+  "id": 2076841,
+  "designType": 0,
+  "title": "Christmas tree",
+  "slug": "christmas-tree",
+  "titleTranslated": "",
+  "coverUrl": "https://makerworld.bblmw.com/makerworld/model/US6f4967c12df69b/design/2025-12-04_4e9bf8459cc388.png",
+  "summary": "<p>This elegant <strong>3D-printed Christmas tree decoration</strong> is a modern accessory that brings a festive atmosphere to your home. Thanks to precise 3D printing, it features delicate details and clean lines that create a unique and refined look. The decoration is lightweight, sturdy, and durable—perfect for placing on a shelf, table, or as part of your own Christmas arrangement.</p><p>The tree can be made in various colors and sizes, making it easy to fit into any interior style, from minimalist to traditional. It’s an ideal choice as an original Christmas ornament, a thoughtful gift, or a stylish design piece.</p>",
+  "summaryTranslated": "",
+  "likeCount": 7,
+  "collectionCount": 16,
+  "shareCount": 0,
+  "printCount": 3,
+  "commentCount": 0,
+  "downloadCount": 10,
+  "rawModelFileDownloadCount": 0,
+  "readCount": 0,
+  "tags": [
+    "decor",
+    "Christmas",
+    "tree",
+    "christmas tree",
+    "christmas",
+    "decoration",
+    "house",
+    "xmas"
+  ],
+  "tagsTranslated": [
+    "decor",
+    "Christmas",
+    "tree",
+    "christmas tree",
+    "christmas",
+    "decoration",
+    "house",
+    "xmas"
+  ],
+  "designCreator": {
+    "uid": 1403451798,
+    "name": "Doxico",
+    "avatar": "https://public-cdn.bblmw.com/avatar/1403451798/2024-03-13_2a1ea725405378.webp",
+    "fanCount": 732,
+    "followCount": 25,
+    "isFollowed": false,
+    "isBlacklist": false,
+    "certificated": false,
+    "handle": "Doxico",
+    "level": 30,
+    "gradeType": 4,
+    "canBeSubscribed": false,
+    "availableCreatorMembershipLevelCnt": 0,
+    "gotoPersonalHomepage": true,
+    "socialPreferenceMainSwitch": 1,
+    "blockUserChat": 1,
+    "blockUserCommentOrRatingOnModelOrProfile": 0,
+    "blockUserCommentOnPost": 0,
+    "blockUserMentionMe": 0
+  },
+  "designCreatorCustomization": {
+    "designHeader": "",
+    "designHeaderTranslated": "",
+    "designFooter": "",
+    "designFooterTranslated": ""
+  },
+  "categories": [
+    {
+      "id": 401,
+      "name": "Decor",
+      "slug": "",
+      "picUrl": "",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    },
+    {
+      "id": 400,
+      "name": "Household",
+      "slug": "",
+      "picUrl": "https://public-cdn.bambulab.com/category/household.svg",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    }
+  ],
+  "modelId": "US6f4967c12df69b",
+  "hasLike": false,
+  "hasDislike": false,
+  "hasCollect": false,
+  "instances": [
+    {
+      "id": 2243750,
+      "profileId": 504051511,
+      "profile2dId": "",
+      "status": 1,
+      "title": "0.2mm layer, 2 walls, 15% infill",
+      "titleTranslated": "",
+      "summary": "",
+      "summaryTranslated": "",
+      "createTime": "2025-12-04T18:42:13Z",
+      "updateTime": "2025-12-08T09:58:20Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "2025-12-04_4e9bf8459cc388.png",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US6f4967c12df69b/504051511/instance/2025-12-04_4e9bf8459cc388.png",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "BL-P001",
+            "devProductName": "X1 Carbon",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C12",
+              "devProductName": "P1S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N1",
+              "devProductName": "A1 mini",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N2S",
+              "devProductName": "A1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US6f4967c12df69b/504051511/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 6287,
+              "weight": 65,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "21.40",
+                  "usedG": "65"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 6287,
+      "weight": 65,
+      "instanceCreator": {
+        "uid": 1403451798,
+        "name": "Doxico",
+        "avatar": "https://public-cdn.bblmw.com/avatar/1403451798/2024-03-13_2a1ea725405378.webp",
+        "fanCount": 732,
+        "followCount": 25,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "Doxico",
+        "level": 30,
+        "gradeType": 4,
+        "canBeSubscribed": false,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/US6f4967c12df69b/504051511/instance/2025-12-04_4e9bf8459cc388.png",
+      "materialCnt": 1,
+      "isDefault": false,
+      "materialColorCnt": 1,
+      "needAms": false,
+      "instanceFilaments": [
+        {
+          "type": "PLA",
+          "color": "#FFFFFF",
+          "usedM": "21.40",
+          "usedG": "65"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-04T18:42:13Z",
+      "downloadCount": 10,
+      "printCount": 3,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "2025-12-04_4e9bf8459cc388.png",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US6f4967c12df69b/504051511/instance/2025-12-04_4e9bf8459cc388.png",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    }
+  ],
+  "license": "Standard Digital File License",
+  "allowReCreation": false,
+  "nsfw": false,
+  "originals": [],
+  "createTime": "2025-12-04T18:42:12Z",
+  "updateTime": "2025-12-08T09:58:20Z",
+  "modelSource": 1,
+  "designExtension": {
+    "design_setting": {
+      "allowOthersProfile": false,
+      "submitAsPrivate": false,
+      "designUpdateMsg": {
+        "noticeInstanceAuthor": false,
+        "noticeDownloadUser": false,
+        "content": "",
+        "images": null
+      },
+      "makerLab": "",
+      "makerLabVersion": ""
+    },
+    "design_pictures": [
+      {
+        "name": "cover",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US6f4967c12df69b/design/2025-12-04_4e9bf8459cc388.png",
+        "isRealLifePhoto": 0
+      }
+    ],
+    "design_bom": [],
+    "design_guide": [],
+    "design_other": [],
+    "model_files": [],
+    "instances_order": [],
+    "boms_needed": false,
+    "boms": [],
+    "boms_of_filaments": [],
+    "boms_of_materials": [],
+    "boms_v2": null,
+    "boms_of_filaments_v2": null,
+    "boms_of_materials_v2": null,
+    "boms_of_other_parts": "",
+    "boms_of_other_part_list": [],
+    "boms_links": [],
+    "preset": {
+      "type": "",
+      "filamentConfig": [],
+      "printerConfig": [],
+      "processConfig": [],
+      "printerSettings": [],
+      "file": {
+        "name": "",
+        "size": 0,
+        "url": ""
+      }
+    },
+    "bomsRegion": {
+      "name": "",
+      "icon": "",
+      "link": "",
+      "countries": null
+    }
+  },
+  "status": 1,
+  "defaultInstanceId": 2243750,
+  "isStaffPicked": false,
+  "pickReason": "",
+  "isPrintable": true,
+  "isOfficial": false,
+  "isPointRedeemable": false,
+  "pointRedeemDetail": {
+    "price": 0,
+    "sku": "",
+    "status": 0
+  },
+  "isAlreadyRedeemed": false,
+  "isExclusive": true,
+  "designCustomizeCount": 0,
+  "customizedByMakerLab": false,
+  "contest": {
+    "contestId": 0,
+    "rank": 0,
+    "status": 0,
+    "contestName": "",
+    "contestStatus": 0,
+    "comment": ""
+  },
+  "categoryByMakerLab": "",
+  "boostInfo": {
+    "total": 0,
+    "boostDesignCnt": 0,
+    "boostDesignUserCnt": 0,
+    "canBoost": false,
+    "availableTotal": 0
+  },
+  "preset": {
+    "type": "",
+    "filamentConfig": [],
+    "printerConfig": [],
+    "processConfig": [],
+    "printerSettings": [],
+    "file": {
+      "name": "",
+      "size": 0,
+      "url": ""
+    }
+  },
+  "coverLandscape": "",
+  "coverPortrait": "",
+  "steps": [],
+  "cyberBrick": {
+    "cyberBrickNeeded": false,
+    "mainControlConfig": {
+      "name": "",
+      "size": 0,
+      "url": "",
+      "uniKey": "",
+      "configName": "",
+      "note": "",
+      "encodeKey": "",
+      "encodeHash": "",
+      "fileCover": "",
+      "fileCoverTitle": "",
+      "checkSumFile": "",
+      "checkSum0": ""
+    },
+    "controlConfig": null,
+    "motionConfig": null,
+    "microPython": null,
+    "microPythonType": "",
+    "isOfficialController": false,
+    "controllerCover": {
+      "isRealLifePhoto": 0
+    },
+    "switchCovers": null,
+    "cyberBrickFramework": "",
+    "firmwareVersion": "",
+    "creationProtection": "",
+    "originMicroPython": null
+  },
+  "cyberBrickNeeded": false,
+  "isFeaturedBoms": false,
+  "isFeaturedCyberBrick": false,
+  "paidSetting": {
+    "isPaid": false,
+    "crowdfunding": 0
+  },
+  "hasBacked": false,
+  "isAIGC": false,
+  "crowdfundingInfo": {
+    "projectId": 0,
+    "rewardItemId": 0,
+    "title": "",
+    "subtitle": "",
+    "image": "",
+    "slug": ""
+  },
+  "abTestVariations": {
+    "bomPositionAndPrice": 0
+  },
+  "relateDesignDetail": null,
+  "relateDesignInfo": null,
+  "licenseDescriptionInfo": {
+    "title": "This user content is licensed under a Standard Digital File License.",
+    "content": "You shall not share, sub-license, sell, rent, host, transfer, or distribute in any way the digital or 3D printed versions of this object, nor any other derivative work of this object in its digital or physical format (including - but not limited to - remixes of this object, and hosting on other digital platforms). The objects may not be used without permission in any way whatsoever in which you charge money, or collect fees."
+  },
+  "tagsOriginal": [
+    "decor",
+    "Christmas",
+    "tree",
+    "christmas tree",
+    "christmas",
+    "decoration",
+    "house",
+    "xmas"
+  ]
+}

@@ -1,0 +1,539 @@
+{
+  "id": 2081050,
+  "designType": 0,
+  "title": "Gridfinity Wire Spool Holder 22mm x 62mm",
+  "slug": "gridfinity-wire-spool-holder-22mm-x-62mm",
+  "titleTranslated": "",
+  "coverUrl": "https://makerworld.bblmw.com/makerworld/model/UScb5ac1c1b5767/design/2025-12-06_a46b5f15cacd2.jpeg",
+  "summary": "<p>Typical Aliexpress silicon wire spool holder. These fit the 60-62mm spools with a width of 22mm perfectly. Most I can find online are 20mm wide so I decided to make my own that would fit my spools. Has a gridfinity base - 4x2. <span style=\"background-color: rgb(36,36,36); color: rgb(214,214,214); font-size: 16px\">I&#39;ve also created a version for spools with a 24mm width found here: </span><a target=\"_blank\" rel=\"noopener noreferrer ugc\" href=\"https://makerworld.com/en/models/2082944-gridfinity-wire-spool-holder-24mm-x-62mm#profileId-2251028\"><span style=\"background-color: rgb(36,36,36); color: rgb(214,214,214); font-size: 16px\">24MM Spool Holder</span></a></p><p>&nbsp;</p><boostme><boosttitle>Boost Me</boosttitle><boostcontent>Free for you, helps me save for my next printer! </boostcontent></boostme>",
+  "summaryTranslated": "",
+  "likeCount": 27,
+  "collectionCount": 50,
+  "shareCount": 0,
+  "printCount": 4,
+  "commentCount": 0,
+  "downloadCount": 16,
+  "rawModelFileDownloadCount": 3,
+  "readCount": 0,
+  "tags": [
+    "GRIDFINITY",
+    "Gridfinity",
+    "wire",
+    "spool",
+    "wirespool",
+    "holder",
+    "wirespoolholder",
+    "spoolholder"
+  ],
+  "tagsTranslated": [
+    "GRIDFINITY",
+    "Gridfinity",
+    "wire",
+    "spool",
+    "wirespool",
+    "holder",
+    "wirespoolholder",
+    "spoolholder"
+  ],
+  "designCreator": {
+    "uid": 3545160029,
+    "name": "xxNotorious",
+    "avatar": "https://public-cdn.bblmw.com/avatar/25048670-c56f-11ef-ac8a-631f4c2faa1b.jpg",
+    "fanCount": 19,
+    "followCount": 2,
+    "isFollowed": false,
+    "isBlacklist": false,
+    "certificated": false,
+    "handle": "xxNotorious",
+    "level": 17,
+    "gradeType": 2,
+    "canBeSubscribed": false,
+    "availableCreatorMembershipLevelCnt": 0,
+    "gotoPersonalHomepage": true,
+    "socialPreferenceMainSwitch": 1,
+    "blockUserChat": 1,
+    "blockUserCommentOrRatingOnModelOrProfile": 0,
+    "blockUserCommentOnPost": 0,
+    "blockUserMentionMe": 0
+  },
+  "designCreatorCustomization": {
+    "designHeader": "",
+    "designHeaderTranslated": "",
+    "designFooter": "",
+    "designFooterTranslated": ""
+  },
+  "categories": [
+    {
+      "id": 701,
+      "name": "Organizers",
+      "slug": "",
+      "picUrl": "",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    },
+    {
+      "id": 700,
+      "name": "Tools",
+      "slug": "",
+      "picUrl": "https://public-cdn.bambulab.com/category/tools.svg",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    }
+  ],
+  "modelId": "UScb5ac1c1b5767",
+  "hasLike": false,
+  "hasDislike": false,
+  "hasCollect": false,
+  "instances": [
+    {
+      "id": 2248692,
+      "profileId": 506481817,
+      "profile2dId": "",
+      "status": 1,
+      "title": "0.2mm layer, 2 walls, 10% infill",
+      "titleTranslated": "",
+      "summary": "<p>10% Gyroid infill, all other settings are default.</p>",
+      "summaryTranslated": "",
+      "createTime": "2025-12-05T21:33:28Z",
+      "updateTime": "2025-12-07T17:38:10Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "IMG_3341.jpeg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/UScb5ac1c1b5767/506481817/instance/2025-12-06_273970bebb9f4.jpeg",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "C12",
+            "devProductName": "P1S",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N2S",
+              "devProductName": "A1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N1",
+              "devProductName": "A1 mini",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/UScb5ac1c1b5767/506481817/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 11081,
+              "weight": 122,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#000000",
+                  "usedM": "40.29",
+                  "usedG": "122"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 11081,
+      "weight": 122,
+      "instanceCreator": {
+        "uid": 3545160029,
+        "name": "xxNotorious",
+        "avatar": "https://public-cdn.bblmw.com/avatar/25048670-c56f-11ef-ac8a-631f4c2faa1b.jpg",
+        "fanCount": 19,
+        "followCount": 2,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "xxNotorious",
+        "level": 17,
+        "gradeType": 2,
+        "canBeSubscribed": false,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/UScb5ac1c1b5767/506481817/instance/2025-12-06_273970bebb9f4.jpeg",
+      "materialCnt": 1,
+      "isDefault": false,
+      "materialColorCnt": 1,
+      "needAms": false,
+      "instanceFilaments": [
+        {
+          "type": "PLA",
+          "color": "#000000",
+          "usedM": "40.29",
+          "usedG": "122"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-06T12:01:27Z",
+      "downloadCount": 13,
+      "printCount": 4,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "IMG_3341.jpeg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/UScb5ac1c1b5767/506481817/instance/2025-12-06_273970bebb9f4.jpeg",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    }
+  ],
+  "license": "BY-NC-SA",
+  "allowReCreation": true,
+  "nsfw": false,
+  "originals": [],
+  "createTime": "2025-12-05T21:33:27Z",
+  "updateTime": "2025-12-08T10:53:19Z",
+  "modelSource": 1,
+  "designExtension": {
+    "design_setting": {
+      "allowOthersProfile": false,
+      "submitAsPrivate": false,
+      "designUpdateMsg": {
+        "noticeInstanceAuthor": false,
+        "noticeDownloadUser": false,
+        "content": "",
+        "images": null
+      },
+      "makerLab": "",
+      "makerLabVersion": ""
+    },
+    "design_pictures": [
+      {
+        "name": "cover",
+        "url": "https://makerworld.bblmw.com/makerworld/model/UScb5ac1c1b5767/design/2025-12-06_a46b5f15cacd2.jpeg",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "IMG_3342.jpeg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/UScb5ac1c1b5767/design/2025-12-06_29c16a37478e88.jpeg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "IMG_3343.jpeg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/UScb5ac1c1b5767/design/2025-12-06_fcacaeb10f4c9.jpeg",
+        "isRealLifePhoto": 1
+      }
+    ],
+    "design_bom": [],
+    "design_guide": [],
+    "design_other": [],
+    "model_files": [
+      {
+        "thumbnailName": "Gridfinity 6 roll 22mm wide 4x2 bin.jpeg",
+        "thumbnailSize": 22534,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/UScb5ac1c1b5767/msfile/2025-12-06_d8bf4753cfc478.stl.jpeg?at=1765192788&exp=1765196388&key=0c1bb8d4304e9d400c0418f0a6ee5617&uid=0",
+        "modelName": "Gridfinity 6 roll 22mm wide 4x2 bin.stl",
+        "modelSize": 326984,
+        "modelUrl": "",
+        "modelType": "stl",
+        "modelUpdateTime": "2025-12-06T11:55:41.397Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "a05917e1-7609-450c-8476-5dca96b72e9f",
+        "children": null
+      },
+      {
+        "thumbnailName": "Gridfinity 6 roll 22mm wide 4x2 bin.jpeg",
+        "thumbnailSize": 0,
+        "thumbnailUrl": "",
+        "modelName": "Gridfinity 6 roll 22mm wide 4x2 bin.3mf",
+        "modelSize": 111799,
+        "modelUrl": "",
+        "modelType": "3mf",
+        "modelUpdateTime": "2025-12-06T11:55:53.053Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "226c173d-0750-44dc-b66e-b98dfcccb1a1",
+        "children": null
+      }
+    ],
+    "instances_order": [],
+    "boms_needed": false,
+    "boms": [],
+    "boms_of_filaments": [],
+    "boms_of_materials": [],
+    "boms_v2": null,
+    "boms_of_filaments_v2": null,
+    "boms_of_materials_v2": null,
+    "boms_of_other_parts": "",
+    "boms_of_other_part_list": [],
+    "boms_links": [],
+    "preset": {
+      "type": "",
+      "filamentConfig": [],
+      "printerConfig": [],
+      "processConfig": [],
+      "printerSettings": [],
+      "file": {
+        "name": "",
+        "size": 0,
+        "url": ""
+      }
+    },
+    "bomsRegion": {
+      "name": "",
+      "icon": "",
+      "link": "",
+      "countries": null
+    }
+  },
+  "status": 1,
+  "defaultInstanceId": 2248692,
+  "isStaffPicked": false,
+  "pickReason": "",
+  "isPrintable": true,
+  "isOfficial": false,
+  "isPointRedeemable": false,
+  "pointRedeemDetail": {
+    "price": 0,
+    "sku": "",
+    "status": 0
+  },
+  "isAlreadyRedeemed": false,
+  "isExclusive": false,
+  "designCustomizeCount": 0,
+  "customizedByMakerLab": false,
+  "contest": {
+    "contestId": 0,
+    "rank": 0,
+    "status": 0,
+    "contestName": "",
+    "contestStatus": 0,
+    "comment": ""
+  },
+  "categoryByMakerLab": "",
+  "boostInfo": {
+    "total": 0,
+    "boostDesignCnt": 0,
+    "boostDesignUserCnt": 0,
+    "canBoost": false,
+    "availableTotal": 0
+  },
+  "preset": {
+    "type": "",
+    "filamentConfig": [],
+    "printerConfig": [],
+    "processConfig": [],
+    "printerSettings": [],
+    "file": {
+      "name": "",
+      "size": 0,
+      "url": ""
+    }
+  },
+  "coverLandscape": "",
+  "coverPortrait": "",
+  "steps": [],
+  "cyberBrick": {
+    "cyberBrickNeeded": false,
+    "mainControlConfig": {
+      "name": "",
+      "size": 0,
+      "url": "",
+      "uniKey": "",
+      "configName": "",
+      "note": "",
+      "encodeKey": "",
+      "encodeHash": "",
+      "fileCover": "",
+      "fileCoverTitle": "",
+      "checkSumFile": "",
+      "checkSum0": ""
+    },
+    "controlConfig": null,
+    "motionConfig": null,
+    "microPython": null,
+    "microPythonType": "",
+    "isOfficialController": false,
+    "controllerCover": {
+      "isRealLifePhoto": 0
+    },
+    "switchCovers": null,
+    "cyberBrickFramework": "",
+    "firmwareVersion": "",
+    "creationProtection": "",
+    "originMicroPython": null
+  },
+  "cyberBrickNeeded": false,
+  "isFeaturedBoms": false,
+  "isFeaturedCyberBrick": false,
+  "paidSetting": {
+    "isPaid": false,
+    "crowdfunding": 0
+  },
+  "hasBacked": false,
+  "isAIGC": false,
+  "crowdfundingInfo": {
+    "projectId": 0,
+    "rewardItemId": 0,
+    "title": "",
+    "subtitle": "",
+    "image": "",
+    "slug": ""
+  },
+  "abTestVariations": {
+    "bomPositionAndPrice": 0
+  },
+  "relateDesignDetail": null,
+  "relateDesignInfo": null,
+  "licenseDescriptionInfo": {
+    "title": "",
+    "content": ""
+  },
+  "tagsOriginal": [
+    "GRIDFINITY",
+    "Gridfinity",
+    "wire",
+    "spool",
+    "wirespool",
+    "holder",
+    "wirespoolholder",
+    "spoolholder"
+  ]
+}

@@ -1,0 +1,515 @@
+{
+  "id": 2082355,
+  "designType": 0,
+  "title": "Text box, Thai language can be used",
+  "slug": "text-box-thai-language-can-be-used",
+  "titleTranslated": "Text box, Thai language can be used",
+  "coverUrl": "https://makerworld.bblmw.com/makerworld/model/US678fe364d7a0b5/design/2025-12-06_cf0bcbb2636408.gif",
+  "summary": "<figure class=\"image\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002082355/design/2025-12-06_9a0321651d459.png\"></figure><p>ต้องแยก 2 ส่วนออกจากกันก่อน</p><figure class=\"image\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002082355/design/2025-12-06_621110386ba488.png\"></figure><p>แล้วเลือกส่วนที่เป็นฝา</p><figure class=\"image\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002082355/design/2025-12-06_f9c055a2d32bd8.png\"></figure><p>แล้วเลือกเครื่องมือนี้</p><figure class=\"image\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002082355/design/2025-12-06_20b5c556886708.png\"></figure><p>เพื่อทำการพลิกด้านตัวหนังสือให้ติดกับพื้น</p>",
+  "summaryTranslated": "<figure class=\"image\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002082355/design/2025-12-06_9a0321651d459.png\"></figure><p>You need to separate the 2 parts first</p><figure class=\"image\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002082355/design/2025-12-06_621110386ba488.png\"></figure><p>Then select the part that is the lid</p><figure class=\"image\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002082355/design/2025-12-06_f9c055a2d32bd8.png\"></figure><p>Then select this tool</p><figure class=\"image\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002082355/design/2025-12-06_20b5c556886708.png\"></figure><p>to flip the text so it's attached to the surface</p>",
+  "likeCount": 1,
+  "collectionCount": 4,
+  "shareCount": 0,
+  "printCount": 2,
+  "commentCount": 0,
+  "downloadCount": 18,
+  "rawModelFileDownloadCount": 12,
+  "readCount": 0,
+  "tags": [
+    "BAMBU",
+    "A1",
+    "thai"
+  ],
+  "tagsTranslated": [
+    "BAMBU",
+    "A1",
+    "thai"
+  ],
+  "designCreator": {
+    "uid": 833552099,
+    "name": "DTSUPER",
+    "avatar": "https://public-cdn.bblmw.com/avatar/833552099/2024-11-27_a6d3f0f767426.jpg",
+    "fanCount": 8,
+    "followCount": 1,
+    "isFollowed": false,
+    "isBlacklist": false,
+    "certificated": false,
+    "handle": "DTsuper",
+    "level": 15,
+    "gradeType": 2,
+    "canBeSubscribed": false,
+    "availableCreatorMembershipLevelCnt": 0,
+    "gotoPersonalHomepage": true,
+    "socialPreferenceMainSwitch": 1,
+    "blockUserChat": 1,
+    "blockUserCommentOrRatingOnModelOrProfile": 0,
+    "blockUserCommentOnPost": 0,
+    "blockUserMentionMe": 0
+  },
+  "designCreatorCustomization": {
+    "designHeader": "",
+    "designHeaderTranslated": "",
+    "designFooter": "",
+    "designFooterTranslated": ""
+  },
+  "categories": [
+    {
+      "id": 102,
+      "name": "Signs & Logos",
+      "slug": "",
+      "picUrl": "",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    },
+    {
+      "id": 100,
+      "name": "Art",
+      "slug": "",
+      "picUrl": "https://public-cdn.bambulab.com/category/art.svg",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    }
+  ],
+  "modelId": "US678fe364d7a0b5",
+  "hasLike": false,
+  "hasDislike": false,
+  "hasCollect": false,
+  "instances": [
+    {
+      "id": 2250346,
+      "profileId": 506315373,
+      "profile2dId": "",
+      "status": 1,
+      "title": "0.2mm layer, 3 walls, 15% infill",
+      "titleTranslated": "",
+      "summary": "<p>0.2mm layer, 3 walls, 15% infill</p>",
+      "summaryTranslated": "",
+      "createTime": "2025-12-06T09:09:27Z",
+      "updateTime": "2025-12-08T03:56:40Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "2025-12-06_05f9cbab970c3.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US678fe364d7a0b5/506315373/instance/2025-12-06_05f9cbab970c3.jpg",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "N2S",
+            "devProductName": "A1",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N1",
+              "devProductName": "A1 mini",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C12",
+              "devProductName": "P1S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "Plate 1",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US678fe364d7a0b5/506315373/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 4211,
+              "weight": 26,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PETG",
+                  "color": "#FFFFFFFF",
+                  "usedM": "7.92",
+                  "usedG": "25"
+                },
+                {
+                  "id": "2",
+                  "type": "PETG",
+                  "color": "#00FF3BFF",
+                  "usedM": "0.12",
+                  "usedG": "1"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "Parametric Model Maker",
+          "makerLabVersion": "v1.0"
+        }
+      },
+      "prediction": 4211,
+      "weight": 26,
+      "instanceCreator": {
+        "uid": 833552099,
+        "name": "DTSUPER",
+        "avatar": "https://public-cdn.bblmw.com/avatar/833552099/2024-11-27_a6d3f0f767426.jpg",
+        "fanCount": 8,
+        "followCount": 1,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "DTsuper",
+        "level": 15,
+        "gradeType": 2,
+        "canBeSubscribed": false,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/US678fe364d7a0b5/506315373/instance/2025-12-06_05f9cbab970c3.jpg",
+      "materialCnt": 2,
+      "isDefault": false,
+      "materialColorCnt": 2,
+      "needAms": true,
+      "instanceFilaments": [
+        {
+          "type": "PETG",
+          "color": "#FFFFFFFF",
+          "usedM": "7.92",
+          "usedG": "25"
+        },
+        {
+          "type": "PETG",
+          "color": "#00FF3BFF",
+          "usedM": "0.12",
+          "usedG": "1"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-06T09:09:26Z",
+      "downloadCount": 6,
+      "printCount": 0,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "2025-12-06_05f9cbab970c3.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US678fe364d7a0b5/506315373/instance/2025-12-06_05f9cbab970c3.jpg",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    }
+  ],
+  "license": "Standard Digital File License",
+  "allowReCreation": false,
+  "nsfw": false,
+  "originals": [],
+  "createTime": "2025-12-06T09:09:26Z",
+  "updateTime": "2025-12-08T06:26:01Z",
+  "modelSource": 1,
+  "designExtension": {
+    "design_setting": {
+      "allowOthersProfile": false,
+      "submitAsPrivate": false,
+      "designUpdateMsg": {
+        "noticeInstanceAuthor": false,
+        "noticeDownloadUser": false,
+        "content": "",
+        "images": null
+      },
+      "makerLab": "",
+      "makerLabVersion": ""
+    },
+    "design_pictures": [
+      {
+        "name": "cover",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US678fe364d7a0b5/design/2025-12-06_cf0bcbb2636408.gif",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "040cd874-0f37-4b52-a80c-37a3594f0c55.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US678fe364d7a0b5/design/2025-12-06_97000f73f53338.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "8d10ce5b-d43c-417d-8b32-2b02965a7635.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US678fe364d7a0b5/design/2025-12-06_851db4603eed48.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "Screenshot 2025-12-06 150205.png",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US678fe364d7a0b5/design/2025-12-06_18ae0a4677c7e.png",
+        "isRealLifePhoto": 0
+      }
+    ],
+    "design_bom": [],
+    "design_guide": [],
+    "design_other": [],
+    "model_files": [
+      {
+        "thumbnailName": "Texbox.jpeg",
+        "thumbnailSize": 15264,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US678fe364d7a0b5/msfile/2025-12-06_cfb59eadca2c08.scad.jpeg?at=1765189862&exp=1765193462&key=04c53ae6795b8e8e2cc80ac46840fdaa&uid=0",
+        "modelName": "Textbox.scad",
+        "modelSize": 2984,
+        "modelUrl": "",
+        "modelType": "scad",
+        "modelUpdateTime": "2025-12-06T09:00:59.860Z",
+        "modelFileName": "",
+        "scadStatus": 2,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": true,
+        "unikey": "159f7db9-2a84-4214-a5f1-14d8792b4171",
+        "children": null
+      }
+    ],
+    "instances_order": [],
+    "boms_needed": false,
+    "boms": [],
+    "boms_of_filaments": [],
+    "boms_of_materials": [],
+    "boms_v2": null,
+    "boms_of_filaments_v2": null,
+    "boms_of_materials_v2": null,
+    "boms_of_other_parts": "",
+    "boms_of_other_part_list": [],
+    "boms_links": [],
+    "preset": {
+      "type": "",
+      "filamentConfig": [],
+      "printerConfig": [],
+      "processConfig": [],
+      "printerSettings": [],
+      "file": {
+        "name": "",
+        "size": 0,
+        "url": ""
+      }
+    },
+    "bomsRegion": {
+      "name": "",
+      "icon": "",
+      "link": "",
+      "countries": null
+    }
+  },
+  "status": 1,
+  "defaultInstanceId": 2250346,
+  "isStaffPicked": false,
+  "pickReason": "",
+  "isPrintable": true,
+  "isOfficial": false,
+  "isPointRedeemable": false,
+  "pointRedeemDetail": {
+    "price": 0,
+    "sku": "",
+    "status": 0
+  },
+  "isAlreadyRedeemed": false,
+  "isExclusive": false,
+  "designCustomizeCount": 53,
+  "customizedByMakerLab": true,
+  "contest": {
+    "contestId": 0,
+    "rank": 0,
+    "status": 0,
+    "contestName": "",
+    "contestStatus": 0,
+    "comment": ""
+  },
+  "categoryByMakerLab": "Parametric Model Maker",
+  "boostInfo": {
+    "total": 1,
+    "boostDesignCnt": 0,
+    "boostDesignUserCnt": 0,
+    "canBoost": false,
+    "availableTotal": 0
+  },
+  "preset": {
+    "type": "",
+    "filamentConfig": [],
+    "printerConfig": [],
+    "processConfig": [],
+    "printerSettings": [],
+    "file": {
+      "name": "",
+      "size": 0,
+      "url": ""
+    }
+  },
+  "coverLandscape": "",
+  "coverPortrait": "https://makerworld.bblmw.com/makerworld/model/US678fe364d7a0b5/design/2025-12-06_2b034a30c19be8.jpg",
+  "steps": [],
+  "cyberBrick": {
+    "cyberBrickNeeded": false,
+    "mainControlConfig": {
+      "name": "",
+      "size": 0,
+      "url": "",
+      "uniKey": "",
+      "configName": "",
+      "note": "",
+      "encodeKey": "",
+      "encodeHash": "",
+      "fileCover": "",
+      "fileCoverTitle": "",
+      "checkSumFile": "",
+      "checkSum0": ""
+    },
+    "controlConfig": null,
+    "motionConfig": null,
+    "microPython": null,
+    "microPythonType": "",
+    "isOfficialController": false,
+    "controllerCover": {
+      "isRealLifePhoto": 0
+    },
+    "switchCovers": null,
+    "cyberBrickFramework": "",
+    "firmwareVersion": "",
+    "creationProtection": "",
+    "originMicroPython": null
+  },
+  "cyberBrickNeeded": false,
+  "isFeaturedBoms": false,
+  "isFeaturedCyberBrick": false,
+  "paidSetting": {
+    "isPaid": false,
+    "crowdfunding": 0
+  },
+  "hasBacked": false,
+  "isAIGC": false,
+  "crowdfundingInfo": {
+    "projectId": 0,
+    "rewardItemId": 0,
+    "title": "",
+    "subtitle": "",
+    "image": "",
+    "slug": ""
+  },
+  "abTestVariations": {
+    "bomPositionAndPrice": 0
+  },
+  "relateDesignDetail": null,
+  "relateDesignInfo": null,
+  "licenseDescriptionInfo": {
+    "title": "This user content is licensed under a Standard Digital File License.",
+    "content": "You shall not share, sub-license, sell, rent, host, transfer, or distribute in any way the digital or 3D printed versions of this object, nor any other derivative work of this object in its digital or physical format (including - but not limited to - remixes of this object, and hosting on other digital platforms). The objects may not be used without permission in any way whatsoever in which you charge money, or collect fees."
+  },
+  "tagsOriginal": [
+    "BAMBU",
+    "A1",
+    "thai"
+  ]
+}

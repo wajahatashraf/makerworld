@@ -1,0 +1,730 @@
+{
+  "id": 2070448,
+  "designType": 0,
+  "title": "Flow Daddy",
+  "slug": "flow-daddy",
+  "titleTranslated": "",
+  "coverUrl": "https://makerworld.bblmw.com/makerworld/model/USad52113fa88dc0/design/2025-12-02_c186756145fc48.png",
+  "summary": "<p>I came up with this calibration tool design after many failed attempts at getting my top surface looking right. The Flow Daddy measures input vs output of filament and gives you a flow ratio read out. Only takes about 2 minutes to preform calibration test. Letters start at the 8mm height. Still very readable with out different colored letters. Short instructional video posted on YT. Drop a sub on YT if you found this tool to help. Thanks!</p><p>&nbsp;</p><p>So far I know that each bump on an A1 is 10mm, so you will need to hit the extrude button 10x to get the A1 to extrude 100mm (test requires 100mm)</p><p>&nbsp;</p><p>A user on H2S reported that it does not go down 10mm per bump, (I&#39;m guessing 5mm per bump since he said it went half way down). If anyone knows this answer please post in comments.</p><p>&nbsp;</p><p>QIDI Max3 has option for 100MM extrusion</p><p>&nbsp;</p><p>I will continue to post updates here as we find more information.</p>",
+  "summaryTranslated": "",
+  "likeCount": 104,
+  "collectionCount": 262,
+  "shareCount": 0,
+  "printCount": 83,
+  "commentCount": 31,
+  "downloadCount": 251,
+  "rawModelFileDownloadCount": 127,
+  "readCount": 0,
+  "tags": [
+    "calibration",
+    "flow"
+  ],
+  "tagsTranslated": [
+    "calibration",
+    "flow"
+  ],
+  "designCreator": {
+    "uid": 2575137134,
+    "name": "IdeaWhale",
+    "avatar": "https://public-cdn.bblmw.com/avatar/2575137134/2025-11-26_55a888fdcd86b.png",
+    "fanCount": 30,
+    "followCount": 0,
+    "isFollowed": false,
+    "isBlacklist": false,
+    "certificated": false,
+    "handle": "ideawhale",
+    "level": 2,
+    "gradeType": 0,
+    "canBeSubscribed": false,
+    "availableCreatorMembershipLevelCnt": 0,
+    "gotoPersonalHomepage": true,
+    "socialPreferenceMainSwitch": 1,
+    "blockUserChat": 1,
+    "blockUserCommentOrRatingOnModelOrProfile": 0,
+    "blockUserCommentOnPost": 0,
+    "blockUserMentionMe": 0
+  },
+  "designCreatorCustomization": {
+    "designHeader": "",
+    "designHeaderTranslated": "",
+    "designFooter": "",
+    "designFooterTranslated": ""
+  },
+  "categories": [
+    {
+      "id": 901,
+      "name": "3D Printer Accessories",
+      "slug": "",
+      "picUrl": "",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    },
+    {
+      "id": 900,
+      "name": "3D Printer",
+      "slug": "",
+      "picUrl": "https://public-cdn.bambulab.com/category/3Dprinters.svg",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    }
+  ],
+  "modelId": "USad52113fa88dc0",
+  "hasLike": false,
+  "hasDislike": false,
+  "hasCollect": false,
+  "instances": [
+    {
+      "id": 2241228,
+      "profileId": 506267510,
+      "profile2dId": "",
+      "status": 1,
+      "title": "Single & Dual Color, No How-To Text Options, No AMS Needed",
+      "titleTranslated": "",
+      "summary": "<p>There are 6 plates provided:</p><ol><li>Single Color</li><li>Single Color without How-To Text</li><li>Dual Color (AMS)</li><li>Dual Color (Manual Filament Change)</li><li>Dual Color without How-To Text (AMS)</li><li>Dual Color without How-To Text (Manual Filament Change)</li></ol><p>Print with your favorite settings. By default:</p><ul><li>0.2mm layer</li><li>2 walls</li><li>15% infill</li><li>Arachne mode</li></ul>",
+      "summaryTranslated": "",
+      "createTime": "2025-12-04T05:28:36Z",
+      "updateTime": "2025-12-08T11:14:53Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "PXL_20251204_051752556.PORTRAIT~2.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/USad52113fa88dc0/506267510/instance/2025-12-03_2369c3881525f.jpg",
+              "isRealLifePhoto": 1
+            },
+            {
+              "name": "bambu-studio_0cevqsppMT.png",
+              "url": "https://makerworld.bblmw.com/makerworld/model/USad52113fa88dc0/506267510/instance/2025-12-05_9a38d84d591088.png",
+              "isRealLifePhoto": -1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "N2S",
+            "devProductName": "A1",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N1",
+              "devProductName": "A1 mini",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C12",
+              "devProductName": "P1S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "Single Color",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USad52113fa88dc0/506267510/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 4337,
+              "weight": 35,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#000000",
+                  "usedM": "11.72",
+                  "usedG": "35"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 2,
+              "name": "Dual Color (AMS)",
+              "thumbnail": {
+                "name": "plate_2.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USad52113fa88dc0/506267510/instance/plate_2.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 4651,
+              "weight": 38,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#000000",
+                  "usedM": "11.26",
+                  "usedG": "34"
+                },
+                {
+                  "id": "2",
+                  "type": "PLA",
+                  "color": "#FF6A13",
+                  "usedM": "1.16",
+                  "usedG": "4"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 3,
+              "name": "Single Color (No How-To)",
+              "thumbnail": {
+                "name": "plate_3.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USad52113fa88dc0/506267510/instance/plate_3.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 4089,
+              "weight": 35,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#000000",
+                  "usedM": "11.47",
+                  "usedG": "35"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 4,
+              "name": "Dual Color (No How-To, AMS)",
+              "thumbnail": {
+                "name": "plate_4.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USad52113fa88dc0/506267510/instance/plate_4.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 4407,
+              "weight": 37,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#000000",
+                  "usedM": "11.26",
+                  "usedG": "34"
+                },
+                {
+                  "id": "2",
+                  "type": "PLA",
+                  "color": "#FF6A13",
+                  "usedM": "0.91",
+                  "usedG": "3"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 5,
+              "name": "Dual Color (Manual Change)",
+              "thumbnail": {
+                "name": "plate_5.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USad52113fa88dc0/506267510/instance/plate_5.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 4654,
+              "weight": 38,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#000000",
+                  "usedM": "11.26",
+                  "usedG": "34"
+                },
+                {
+                  "id": "2",
+                  "type": "PLA",
+                  "color": "#FF6A13",
+                  "usedM": "1.16",
+                  "usedG": "4"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 6,
+              "name": "Dual Color (No How-To, Manual Change)",
+              "thumbnail": {
+                "name": "plate_6.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USad52113fa88dc0/506267510/instance/plate_6.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 4408,
+              "weight": 37,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#000000",
+                  "usedM": "11.26",
+                  "usedG": "34"
+                },
+                {
+                  "id": "2",
+                  "type": "PLA",
+                  "color": "#FF6A13",
+                  "usedM": "0.91",
+                  "usedG": "3"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 26546,
+      "weight": 220,
+      "instanceCreator": {
+        "uid": 2776364838,
+        "name": "waylaidwanderer",
+        "avatar": "https://public-cdn.bblmw.com/avatar/2776364838/2025-12-06_26b4ea491e1328.jpg",
+        "fanCount": 0,
+        "followCount": 0,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "waylaidwanderer",
+        "level": 9,
+        "gradeType": 1,
+        "canBeSubscribed": false,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/USad52113fa88dc0/506267510/instance/2025-12-03_2369c3881525f.jpg",
+      "materialCnt": 2,
+      "isDefault": false,
+      "materialColorCnt": 2,
+      "needAms": true,
+      "instanceFilaments": [
+        {
+          "type": "PLA",
+          "color": "#000000",
+          "usedM": "68.23",
+          "usedG": "206"
+        },
+        {
+          "type": "PLA",
+          "color": "#FF6A13",
+          "usedM": "4.14",
+          "usedG": "14"
+        }
+      ],
+      "ratingScoreTotal": 15,
+      "ratingCount": 3,
+      "score": 0.690480574479838,
+      "publishTime": "2025-12-06T08:12:17Z",
+      "downloadCount": 132,
+      "printCount": 67,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "PXL_20251204_051752556.PORTRAIT~2.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/USad52113fa88dc0/506267510/instance/2025-12-03_2369c3881525f.jpg",
+          "isRealLifePhoto": 1
+        },
+        {
+          "name": "bambu-studio_0cevqsppMT.png",
+          "url": "https://makerworld.bblmw.com/makerworld/model/USad52113fa88dc0/506267510/instance/2025-12-05_9a38d84d591088.png",
+          "isRealLifePhoto": -1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    }
+  ],
+  "license": "Standard Digital File License",
+  "allowReCreation": false,
+  "nsfw": false,
+  "originals": [],
+  "createTime": "2025-12-03T00:40:13Z",
+  "updateTime": "2025-12-08T11:14:53Z",
+  "modelSource": 1,
+  "designExtension": {
+    "design_setting": {
+      "allowOthersProfile": false,
+      "submitAsPrivate": false,
+      "designUpdateMsg": {
+        "noticeInstanceAuthor": false,
+        "noticeDownloadUser": false,
+        "content": "",
+        "images": null
+      },
+      "makerLab": "",
+      "makerLabVersion": ""
+    },
+    "design_pictures": [
+      {
+        "name": "cover",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USad52113fa88dc0/design/2025-12-02_c186756145fc48.png",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "This (1).png",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USad52113fa88dc0/design/2025-12-02_bf0a4a5e4effe8.png",
+        "isRealLifePhoto": -1
+      },
+      {
+        "name": "Untitled design (2).png",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USad52113fa88dc0/design/2025-12-02_f6bd5e7fd0c1e.png",
+        "isRealLifePhoto": 1
+      }
+    ],
+    "design_bom": [],
+    "design_guide": [],
+    "design_other": [],
+    "model_files": [
+      {
+        "thumbnailName": "#0 Flow Daddy.jpeg",
+        "thumbnailSize": 0,
+        "thumbnailUrl": "",
+        "modelName": "Flow Daddy.step",
+        "modelSize": 3313698,
+        "modelUrl": "",
+        "modelType": "step",
+        "modelUpdateTime": "2025-12-03T00:03:12.472Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "b7bd2258-1ce5-4fca-a878-2a4f1c3ef348",
+        "children": null
+      },
+      {
+        "thumbnailName": "#0 Flow Daddy.jpeg",
+        "thumbnailSize": 70119,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USad52113fa88dc0/msfile/2025-12-02_ca5b14c8790368.stl.jpeg?at=1765192851&exp=1765196451&key=2db1fee47cca42fab2d2b2507cfb4d9d&uid=0",
+        "modelName": "#0 Flow Daddy.stl",
+        "modelSize": 1387184,
+        "modelUrl": "",
+        "modelType": "stl",
+        "modelUpdateTime": "2025-12-03T01:15:55.390Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "61d53b07-e5fa-485b-ac55-354d00cc6f0d",
+        "children": null
+      }
+    ],
+    "instances_order": [],
+    "boms_needed": false,
+    "boms": [],
+    "boms_of_filaments": [],
+    "boms_of_materials": [],
+    "boms_v2": null,
+    "boms_of_filaments_v2": null,
+    "boms_of_materials_v2": null,
+    "boms_of_other_parts": "",
+    "boms_of_other_part_list": [],
+    "boms_links": [],
+    "preset": {
+      "type": "",
+      "filamentConfig": [],
+      "printerConfig": [],
+      "processConfig": [],
+      "printerSettings": [],
+      "file": {
+        "name": "",
+        "size": 0,
+        "url": ""
+      }
+    },
+    "bomsRegion": {
+      "name": "",
+      "icon": "",
+      "link": "",
+      "countries": null
+    }
+  },
+  "status": 1,
+  "defaultInstanceId": 2241228,
+  "isStaffPicked": false,
+  "pickReason": "",
+  "isPrintable": true,
+  "isOfficial": false,
+  "isPointRedeemable": false,
+  "pointRedeemDetail": {
+    "price": 0,
+    "sku": "",
+    "status": 0
+  },
+  "isAlreadyRedeemed": false,
+  "isExclusive": false,
+  "designCustomizeCount": 0,
+  "customizedByMakerLab": false,
+  "contest": {
+    "contestId": 0,
+    "rank": 0,
+    "status": 0,
+    "contestName": "",
+    "contestStatus": 0,
+    "comment": ""
+  },
+  "categoryByMakerLab": "",
+  "boostInfo": {
+    "total": 9,
+    "boostDesignCnt": 0,
+    "boostDesignUserCnt": 0,
+    "canBoost": false,
+    "availableTotal": 0
+  },
+  "preset": {
+    "type": "",
+    "filamentConfig": [],
+    "printerConfig": [],
+    "processConfig": [],
+    "printerSettings": [],
+    "file": {
+      "name": "",
+      "size": 0,
+      "url": ""
+    }
+  },
+  "coverLandscape": "",
+  "coverPortrait": "https://makerworld.bblmw.com/makerworld/model/USad52113fa88dc0/design/2025-12-02_6f5022dcf2866.png",
+  "steps": [],
+  "cyberBrick": {
+    "cyberBrickNeeded": false,
+    "mainControlConfig": {
+      "name": "",
+      "size": 0,
+      "url": "",
+      "uniKey": "",
+      "configName": "",
+      "note": "",
+      "encodeKey": "",
+      "encodeHash": "",
+      "fileCover": "",
+      "fileCoverTitle": "",
+      "checkSumFile": "",
+      "checkSum0": ""
+    },
+    "controlConfig": null,
+    "motionConfig": null,
+    "microPython": null,
+    "microPythonType": "",
+    "isOfficialController": false,
+    "controllerCover": {
+      "isRealLifePhoto": 0
+    },
+    "switchCovers": null,
+    "cyberBrickFramework": "",
+    "firmwareVersion": "",
+    "creationProtection": "",
+    "originMicroPython": null
+  },
+  "cyberBrickNeeded": false,
+  "isFeaturedBoms": false,
+  "isFeaturedCyberBrick": false,
+  "paidSetting": {
+    "isPaid": false,
+    "crowdfunding": 0
+  },
+  "hasBacked": false,
+  "isAIGC": false,
+  "crowdfundingInfo": {
+    "projectId": 0,
+    "rewardItemId": 0,
+    "title": "",
+    "subtitle": "",
+    "image": "",
+    "slug": ""
+  },
+  "abTestVariations": {
+    "bomPositionAndPrice": 0
+  },
+  "relateDesignDetail": null,
+  "relateDesignInfo": null,
+  "licenseDescriptionInfo": {
+    "title": "This user content is licensed under a Standard Digital File License.",
+    "content": "You shall not share, sub-license, sell, rent, host, transfer, or distribute in any way the digital or 3D printed versions of this object, nor any other derivative work of this object in its digital or physical format (including - but not limited to - remixes of this object, and hosting on other digital platforms). The objects may not be used without permission in any way whatsoever in which you charge money, or collect fees."
+  },
+  "tagsOriginal": [
+    "calibration",
+    "flow"
+  ]
+}

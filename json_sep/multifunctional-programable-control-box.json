@@ -1,0 +1,610 @@
+{
+  "id": 2081735,
+  "designType": 0,
+  "title": "Multifunctional Programable Control Box",
+  "slug": "multifunctional-programable-control-box",
+  "titleTranslated": "",
+  "coverUrl": "https://makerworld.bblmw.com/makerworld/model/US4db78c61042656/design/2025-12-06_165b64b704f1a8.jpg",
+  "summary": "<p>This control box is a programable solution to fit any situation. To build your own you will need the following materials:</p><ul><li>1x Arduino Uno</li><li>1x 3010 fan</li><li>4x M3x14 screws</li><li>5x Red LEDs</li><li>1x Large Power Switch (see photos and file for sizing)</li><li>1x TRS Jack</li><li>1x 50pcs assorted wires</li><li>5x Limit switches</li></ul><boostme><boosttitle>Boost Me</boosttitle></boostme>",
+  "summaryTranslated": "",
+  "likeCount": 10,
+  "collectionCount": 33,
+  "shareCount": 0,
+  "printCount": 0,
+  "commentCount": 0,
+  "downloadCount": 1,
+  "rawModelFileDownloadCount": 0,
+  "readCount": 0,
+  "tags": [
+    "control",
+    "box",
+    "arduino",
+    "easy",
+    "diy",
+    "project",
+    "control box",
+    "control base"
+  ],
+  "tagsTranslated": [
+    "control",
+    "box",
+    "arduino",
+    "easy",
+    "diy",
+    "project",
+    "control box",
+    "control base"
+  ],
+  "designCreator": {
+    "uid": 678638902,
+    "name": "Layerline",
+    "avatar": "https://public-cdn.bblmw.com/avatar/678638902/2025-08-04_4c76b4713741e8.jpg",
+    "fanCount": 43,
+    "followCount": 8,
+    "isFollowed": false,
+    "isBlacklist": false,
+    "certificated": false,
+    "handle": "Prototypev1.1",
+    "level": 30,
+    "gradeType": 4,
+    "canBeSubscribed": false,
+    "availableCreatorMembershipLevelCnt": 0,
+    "gotoPersonalHomepage": true,
+    "socialPreferenceMainSwitch": 1,
+    "blockUserChat": 1,
+    "blockUserCommentOrRatingOnModelOrProfile": 0,
+    "blockUserCommentOnPost": 0,
+    "blockUserMentionMe": 0
+  },
+  "designCreatorCustomization": {
+    "designHeader": "<p>Authentic Prototype v1.1 Design</p><p>&nbsp;</p>",
+    "designHeaderTranslated": "",
+    "designFooter": "",
+    "designFooterTranslated": ""
+  },
+  "categories": [
+    {
+      "id": 301,
+      "name": "Electronics",
+      "slug": "",
+      "picUrl": "",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    },
+    {
+      "id": 300,
+      "name": "Hobby & DIY",
+      "slug": "",
+      "picUrl": "https://public-cdn.bambulab.com/category/hobbydiy.svg",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    }
+  ],
+  "modelId": "US4db78c61042656",
+  "hasLike": false,
+  "hasDislike": false,
+  "hasCollect": false,
+  "instances": [
+    {
+      "id": 2249526,
+      "profileId": 506043090,
+      "profile2dId": "",
+      "status": 1,
+      "title": "0.2mm layer, 2 walls, 15% infill",
+      "titleTranslated": "",
+      "summary": "<p>I recomend using fiber filaments for the texture and heat resistance depending on the use case you are planing.</p>",
+      "summaryTranslated": "",
+      "createTime": "2025-12-06T02:42:49Z",
+      "updateTime": "2025-12-06T14:57:41Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "2025-12-06_165b64b704f1a8.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US4db78c61042656/506043090/instance/2025-12-06_165b64b704f1a8.jpg",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "C12",
+            "devProductName": "P1S",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N2S",
+              "devProductName": "A1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N1",
+              "devProductName": "A1 mini",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US4db78c61042656/506043090/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 5947,
+              "weight": 57,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA-CF",
+                  "color": "#4D5054",
+                  "usedM": "19.25",
+                  "usedG": "57"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 2,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_2.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US4db78c61042656/506043090/instance/plate_2.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 12626,
+              "weight": 110,
+              "filaments": [
+                {
+                  "id": "2",
+                  "type": "PLA",
+                  "color": "#FFFF00",
+                  "usedM": "36.64",
+                  "usedG": "110"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 18573,
+      "weight": 167,
+      "instanceCreator": {
+        "uid": 678638902,
+        "name": "Layerline",
+        "avatar": "https://public-cdn.bblmw.com/avatar/678638902/2025-08-04_4c76b4713741e8.jpg",
+        "fanCount": 43,
+        "followCount": 8,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "Prototypev1.1",
+        "level": 30,
+        "gradeType": 4,
+        "canBeSubscribed": false,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/US4db78c61042656/506043090/instance/2025-12-06_165b64b704f1a8.jpg",
+      "materialCnt": 2,
+      "isDefault": false,
+      "materialColorCnt": 2,
+      "needAms": false,
+      "instanceFilaments": [
+        {
+          "type": "PLA-CF",
+          "color": "#4D5054",
+          "usedM": "19.25",
+          "usedG": "57"
+        },
+        {
+          "type": "PLA",
+          "color": "#FFFF00",
+          "usedM": "36.64",
+          "usedG": "110"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-06T02:42:48Z",
+      "downloadCount": 1,
+      "printCount": 0,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "2025-12-06_165b64b704f1a8.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US4db78c61042656/506043090/instance/2025-12-06_165b64b704f1a8.jpg",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    }
+  ],
+  "license": "BY-NC-ND",
+  "allowReCreation": false,
+  "nsfw": false,
+  "originals": [],
+  "createTime": "2025-12-06T02:42:47Z",
+  "updateTime": "2025-12-08T10:22:46Z",
+  "modelSource": 1,
+  "designExtension": {
+    "design_setting": {
+      "allowOthersProfile": false,
+      "submitAsPrivate": false,
+      "designUpdateMsg": {
+        "noticeInstanceAuthor": false,
+        "noticeDownloadUser": false,
+        "content": "",
+        "images": null
+      },
+      "makerLab": "",
+      "makerLabVersion": ""
+    },
+    "design_pictures": [
+      {
+        "name": "cover",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US4db78c61042656/design/2025-12-06_165b64b704f1a8.jpg",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "1000011810.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US4db78c61042656/design/2025-12-06_1e867cba3f2d2.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "1000011809.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US4db78c61042656/design/2025-12-06_1fc388a90efde.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "1000011808.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US4db78c61042656/design/2025-12-06_268f004f95e9f.jpg",
+        "isRealLifePhoto": 1
+      }
+    ],
+    "design_bom": [],
+    "design_guide": [],
+    "design_other": [],
+    "model_files": [
+      {
+        "thumbnailName": "Layerline Industries Control Box.jpeg",
+        "thumbnailSize": 0,
+        "thumbnailUrl": "",
+        "modelName": "Layerline Industries Control Box.3mf",
+        "modelSize": 243360,
+        "modelUrl": "",
+        "modelType": "3mf",
+        "modelUpdateTime": "2025-12-06T02:32:27.972Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "eb9f934d-3ed8-4d8e-98b4-f2542241cef4",
+        "children": null
+      },
+      {
+        "thumbnailName": "Control Box V1 TOP.jpeg",
+        "thumbnailSize": 19819,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US4db78c61042656/msfile/2025-12-06_7a5d4f1d073c3.stl.jpeg?at=1765192891&exp=1765196491&key=7aed5bcf5423c039a53c5efb94cd9cc8&uid=0",
+        "modelName": "Control Box V1 TOP.stl",
+        "modelSize": 575084,
+        "modelUrl": "",
+        "modelType": "stl",
+        "modelUpdateTime": "2025-12-06T02:32:41.258Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "fed494fb-6850-4875-874f-54adf6c04a8c",
+        "children": null
+      },
+      {
+        "thumbnailName": "Control Box V1.jpeg",
+        "thumbnailSize": 26725,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US4db78c61042656/msfile/2025-12-06_80dbdd604e3008.stl.jpeg?at=1765192891&exp=1765196491&key=7aed5bcf5423c039a53c5efb94cd9cc8&uid=0",
+        "modelName": "Control Box V1.stl",
+        "modelSize": 233484,
+        "modelUrl": "",
+        "modelType": "stl",
+        "modelUpdateTime": "2025-12-06T02:32:41.260Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "686c6e95-b918-4470-a5ab-3aff49ea9059",
+        "children": null
+      }
+    ],
+    "instances_order": [],
+    "boms_needed": false,
+    "boms": [],
+    "boms_of_filaments": [],
+    "boms_of_materials": [],
+    "boms_v2": null,
+    "boms_of_filaments_v2": null,
+    "boms_of_materials_v2": null,
+    "boms_of_other_parts": "",
+    "boms_of_other_part_list": [],
+    "boms_links": [],
+    "preset": {
+      "type": "",
+      "filamentConfig": [],
+      "printerConfig": [],
+      "processConfig": [],
+      "printerSettings": [],
+      "file": {
+        "name": "",
+        "size": 0,
+        "url": ""
+      }
+    },
+    "bomsRegion": {
+      "name": "",
+      "icon": "",
+      "link": "",
+      "countries": null
+    }
+  },
+  "status": 1,
+  "defaultInstanceId": 2249526,
+  "isStaffPicked": false,
+  "pickReason": "",
+  "isPrintable": true,
+  "isOfficial": false,
+  "isPointRedeemable": false,
+  "pointRedeemDetail": {
+    "price": 0,
+    "sku": "",
+    "status": 0
+  },
+  "isAlreadyRedeemed": false,
+  "isExclusive": false,
+  "designCustomizeCount": 0,
+  "customizedByMakerLab": false,
+  "contest": {
+    "contestId": 0,
+    "rank": 0,
+    "status": 0,
+    "contestName": "",
+    "contestStatus": 0,
+    "comment": ""
+  },
+  "categoryByMakerLab": "",
+  "boostInfo": {
+    "total": 0,
+    "boostDesignCnt": 0,
+    "boostDesignUserCnt": 0,
+    "canBoost": false,
+    "availableTotal": 0
+  },
+  "preset": {
+    "type": "",
+    "filamentConfig": [],
+    "printerConfig": [],
+    "processConfig": [],
+    "printerSettings": [],
+    "file": {
+      "name": "",
+      "size": 0,
+      "url": ""
+    }
+  },
+  "coverLandscape": "",
+  "coverPortrait": "https://makerworld.bblmw.com/makerworld/model/US4db78c61042656/design/2025-12-06_55c2af479e63d.jpg",
+  "steps": [],
+  "cyberBrick": {
+    "cyberBrickNeeded": false,
+    "mainControlConfig": {
+      "name": "",
+      "size": 0,
+      "url": "",
+      "uniKey": "",
+      "configName": "",
+      "note": "",
+      "encodeKey": "",
+      "encodeHash": "",
+      "fileCover": "",
+      "fileCoverTitle": "",
+      "checkSumFile": "",
+      "checkSum0": ""
+    },
+    "controlConfig": null,
+    "motionConfig": null,
+    "microPython": null,
+    "microPythonType": "",
+    "isOfficialController": false,
+    "controllerCover": {
+      "isRealLifePhoto": 0
+    },
+    "switchCovers": null,
+    "cyberBrickFramework": "",
+    "firmwareVersion": "",
+    "creationProtection": "",
+    "originMicroPython": null
+  },
+  "cyberBrickNeeded": false,
+  "isFeaturedBoms": false,
+  "isFeaturedCyberBrick": false,
+  "paidSetting": {
+    "isPaid": false,
+    "crowdfunding": 0
+  },
+  "hasBacked": false,
+  "isAIGC": false,
+  "crowdfundingInfo": {
+    "projectId": 0,
+    "rewardItemId": 0,
+    "title": "",
+    "subtitle": "",
+    "image": "",
+    "slug": ""
+  },
+  "abTestVariations": {
+    "bomPositionAndPrice": 0
+  },
+  "relateDesignDetail": null,
+  "relateDesignInfo": null,
+  "licenseDescriptionInfo": {
+    "title": "",
+    "content": ""
+  },
+  "tagsOriginal": [
+    "control",
+    "box",
+    "arduino",
+    "easy",
+    "diy",
+    "project",
+    "control box",
+    "control base"
+  ]
+}

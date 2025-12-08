@@ -1,0 +1,541 @@
+{
+  "id": 2066816,
+  "designType": 0,
+  "title": "Deburring Tool Box (Fully printed)",
+  "slug": "deburring-tool-box-fully-printed",
+  "titleTranslated": "",
+  "coverUrl": "https://makerworld.bblmw.com/makerworld/model/US719956aeabf4e7/design/2025-12-02_f7a16acccfd138.jpg",
+  "summary": "<p>There are thousands of deburring tool box. I just want to try one that you can fully printed requires no screws or magnets.</p><p>&nbsp;</p><p>This design requires two pieces of filaments to function as the hinges. </p><p>&nbsp;</p><p>The main hinge needs a piece of filament with length of 103mm to 108mm (the longer the better but don&#39;t exceed).</p><p>Close the lid and insert the filament through the starting hole on the side of the hinge.</p><p>The starting hole may need to be enlarged a little due to the printing condition.</p><p>Use another section of filament to push the hinge filament fully into position and it won&#39;t fall out again.</p><p>&nbsp;</p><p>The lock hinge needs a piece of filament with length of 31mm to 36mm.</p><p>Inserting instruction is the same as above.</p>",
+  "summaryTranslated": "",
+  "likeCount": 186,
+  "collectionCount": 489,
+  "shareCount": 0,
+  "printCount": 120,
+  "commentCount": 3,
+  "downloadCount": 248,
+  "rawModelFileDownloadCount": 38,
+  "readCount": 0,
+  "tags": [
+    "deburring",
+    "deburing box",
+    "toolbox",
+    "Hinge"
+  ],
+  "tagsTranslated": [
+    "deburring",
+    "deburing box",
+    "toolbox",
+    "Hinge"
+  ],
+  "designCreator": {
+    "uid": 3456845391,
+    "name": "Mr_121",
+    "avatar": "https://public-cdn.bblmw.com/default/avatar.png",
+    "fanCount": 108,
+    "followCount": 10,
+    "isFollowed": false,
+    "isBlacklist": false,
+    "certificated": false,
+    "handle": "curler.canvas0w",
+    "level": 16,
+    "gradeType": 2,
+    "canBeSubscribed": false,
+    "availableCreatorMembershipLevelCnt": 0,
+    "gotoPersonalHomepage": true,
+    "socialPreferenceMainSwitch": 1,
+    "blockUserChat": 1,
+    "blockUserCommentOrRatingOnModelOrProfile": 0,
+    "blockUserCommentOnPost": 0,
+    "blockUserMentionMe": 0
+  },
+  "designCreatorCustomization": {
+    "designHeader": "",
+    "designHeaderTranslated": "",
+    "designFooter": "",
+    "designFooterTranslated": ""
+  },
+  "categories": [
+    {
+      "id": 701,
+      "name": "Organizers",
+      "slug": "",
+      "picUrl": "",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    },
+    {
+      "id": 700,
+      "name": "Tools",
+      "slug": "",
+      "picUrl": "https://public-cdn.bambulab.com/category/tools.svg",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    }
+  ],
+  "modelId": "US719956aeabf4e7",
+  "hasLike": false,
+  "hasDislike": false,
+  "hasCollect": false,
+  "instances": [
+    {
+      "id": 2231969,
+      "profileId": 500199499,
+      "profile2dId": "",
+      "status": 1,
+      "title": "0.2mm layer, 2 walls, 15% infill",
+      "titleTranslated": "",
+      "summary": "<p>Can be printed with one colour.</p><p>The profile requires PETG as support interface.</p>",
+      "summaryTranslated": "",
+      "createTime": "2025-12-02T04:41:14Z",
+      "updateTime": "2025-12-08T09:24:26Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "tempImagecTrJ77.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US719956aeabf4e7/500199499/instance/2025-12-02_acebad57f65be.jpg",
+              "isRealLifePhoto": 1
+            },
+            {
+              "name": "2025-12-02_f7a16acccfd138.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US719956aeabf4e7/500199499/instance/2025-12-02_f7a16acccfd138.jpg",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "O1D",
+            "devProductName": "H2D",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N2S",
+              "devProductName": "A1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C12",
+              "devProductName": "P1S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US719956aeabf4e7/500199499/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 7168,
+              "weight": 63,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#161616",
+                  "usedM": "19.76",
+                  "usedG": "60"
+                },
+                {
+                  "id": "2",
+                  "type": "PETG",
+                  "color": "#FFFFFF",
+                  "usedM": "0.10",
+                  "usedG": "1"
+                },
+                {
+                  "id": "3",
+                  "type": "PLA",
+                  "color": "#375172",
+                  "usedM": "0.53",
+                  "usedG": "2"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 7168,
+      "weight": 63,
+      "instanceCreator": {
+        "uid": 3456845391,
+        "name": "Mr_121",
+        "avatar": "https://public-cdn.bblmw.com/default/avatar.png",
+        "fanCount": 108,
+        "followCount": 10,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "curler.canvas0w",
+        "level": 16,
+        "gradeType": 2,
+        "canBeSubscribed": false,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/US719956aeabf4e7/500199499/instance/2025-12-02_acebad57f65be.jpg",
+      "materialCnt": 3,
+      "isDefault": false,
+      "materialColorCnt": 3,
+      "needAms": true,
+      "instanceFilaments": [
+        {
+          "type": "PLA",
+          "color": "#161616",
+          "usedM": "19.76",
+          "usedG": "60"
+        },
+        {
+          "type": "PETG",
+          "color": "#FFFFFF",
+          "usedM": "0.10",
+          "usedG": "1"
+        },
+        {
+          "type": "PLA",
+          "color": "#375172",
+          "usedM": "0.53",
+          "usedG": "2"
+        }
+      ],
+      "ratingScoreTotal": 14,
+      "ratingCount": 3,
+      "score": 0.6502288805659592,
+      "publishTime": "2025-12-02T04:41:13Z",
+      "downloadCount": 212,
+      "printCount": 120,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "tempImagecTrJ77.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US719956aeabf4e7/500199499/instance/2025-12-02_acebad57f65be.jpg",
+          "isRealLifePhoto": 1
+        },
+        {
+          "name": "2025-12-02_f7a16acccfd138.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US719956aeabf4e7/500199499/instance/2025-12-02_f7a16acccfd138.jpg",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    }
+  ],
+  "license": "MakerWorld Exclusive License",
+  "allowReCreation": true,
+  "nsfw": false,
+  "originals": [],
+  "createTime": "2025-12-02T04:41:13Z",
+  "updateTime": "2025-12-08T11:07:11Z",
+  "modelSource": 1,
+  "designExtension": {
+    "design_setting": {
+      "allowOthersProfile": false,
+      "submitAsPrivate": false,
+      "designUpdateMsg": {
+        "noticeInstanceAuthor": false,
+        "noticeDownloadUser": false,
+        "content": "",
+        "images": null
+      },
+      "makerLab": "",
+      "makerLabVersion": ""
+    },
+    "design_pictures": [
+      {
+        "name": "cover",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US719956aeabf4e7/design/2025-12-02_f7a16acccfd138.jpg",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "tempImageBi3zgI.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US719956aeabf4e7/design/2025-12-02_ae4112387378d8.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "tempImageFEPbGr.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US719956aeabf4e7/design/2025-12-02_43d1a94859457.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "tempImagemSyun2.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US719956aeabf4e7/design/2025-12-02_8fa881331d8578.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "Screenshot 2025-12-02 at 2.53.20 pm.png",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US719956aeabf4e7/design/2025-12-02_240b2d6e24aa38.png",
+        "isRealLifePhoto": 0
+      }
+    ],
+    "design_bom": [],
+    "design_guide": [],
+    "design_other": [],
+    "model_files": [
+      {
+        "thumbnailName": "Deburring.jpeg",
+        "thumbnailSize": 0,
+        "thumbnailUrl": "",
+        "modelName": "Deburring.3mf",
+        "modelSize": 787870,
+        "modelUrl": "",
+        "modelType": "3mf",
+        "modelUpdateTime": "2025-12-02T04:00:31.144Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "c39966cb-a7b5-4fb7-a1a7-175718742199",
+        "children": null
+      }
+    ],
+    "instances_order": [],
+    "boms_needed": false,
+    "boms": [],
+    "boms_of_filaments": [],
+    "boms_of_materials": [],
+    "boms_v2": null,
+    "boms_of_filaments_v2": null,
+    "boms_of_materials_v2": null,
+    "boms_of_other_parts": "",
+    "boms_of_other_part_list": [],
+    "boms_links": [],
+    "preset": {
+      "type": "",
+      "filamentConfig": [],
+      "printerConfig": [],
+      "processConfig": [],
+      "printerSettings": [],
+      "file": {
+        "name": "",
+        "size": 0,
+        "url": ""
+      }
+    },
+    "bomsRegion": {
+      "name": "",
+      "icon": "",
+      "link": "",
+      "countries": null
+    }
+  },
+  "status": 1,
+  "defaultInstanceId": 2231969,
+  "isStaffPicked": false,
+  "pickReason": "",
+  "isPrintable": true,
+  "isOfficial": false,
+  "isPointRedeemable": false,
+  "pointRedeemDetail": {
+    "price": 0,
+    "sku": "",
+    "status": 0
+  },
+  "isAlreadyRedeemed": false,
+  "isExclusive": true,
+  "designCustomizeCount": 0,
+  "customizedByMakerLab": false,
+  "contest": {
+    "contestId": 0,
+    "rank": 0,
+    "status": 0,
+    "contestName": "",
+    "contestStatus": 0,
+    "comment": ""
+  },
+  "categoryByMakerLab": "",
+  "boostInfo": {
+    "total": 1,
+    "boostDesignCnt": 0,
+    "boostDesignUserCnt": 0,
+    "canBoost": false,
+    "availableTotal": 0
+  },
+  "preset": {
+    "type": "",
+    "filamentConfig": [],
+    "printerConfig": [],
+    "processConfig": [],
+    "printerSettings": [],
+    "file": {
+      "name": "",
+      "size": 0,
+      "url": ""
+    }
+  },
+  "coverLandscape": "",
+  "coverPortrait": "https://makerworld.bblmw.com/makerworld/model/US719956aeabf4e7/design/2025-12-02_3bcd979be0e52.jpg",
+  "steps": [],
+  "cyberBrick": {
+    "cyberBrickNeeded": false,
+    "mainControlConfig": {
+      "name": "",
+      "size": 0,
+      "url": "",
+      "uniKey": "",
+      "configName": "",
+      "note": "",
+      "encodeKey": "",
+      "encodeHash": "",
+      "fileCover": "",
+      "fileCoverTitle": "",
+      "checkSumFile": "",
+      "checkSum0": ""
+    },
+    "controlConfig": null,
+    "motionConfig": null,
+    "microPython": null,
+    "microPythonType": "",
+    "isOfficialController": false,
+    "controllerCover": {
+      "isRealLifePhoto": 0
+    },
+    "switchCovers": null,
+    "cyberBrickFramework": "",
+    "firmwareVersion": "",
+    "creationProtection": "",
+    "originMicroPython": null
+  },
+  "cyberBrickNeeded": false,
+  "isFeaturedBoms": false,
+  "isFeaturedCyberBrick": false,
+  "paidSetting": {
+    "isPaid": false,
+    "crowdfunding": 0
+  },
+  "hasBacked": false,
+  "isAIGC": false,
+  "crowdfundingInfo": {
+    "projectId": 0,
+    "rewardItemId": 0,
+    "title": "",
+    "subtitle": "",
+    "image": "",
+    "slug": ""
+  },
+  "abTestVariations": {
+    "bomPositionAndPrice": 0
+  },
+  "relateDesignDetail": null,
+  "relateDesignInfo": null,
+  "licenseDescriptionInfo": {
+    "title": "This user content is licensed under the MakerWorld Exclusive License.",
+    "content": "You may create derivative works based on this object, provided that all such derivative works are published exclusively on the MakerWorld platform and include proper attribution to the original creator. You may not share, upload, host, distribute, or publish this object—or any derivative work of this object—on any other digital platform, marketplace, or distribution channel. Commercial use of this object and any derivative works is strictly prohibited. This includes, but is not limited to, selling, renting, sublicensing, or using the object in any context in which you receive monetary compensation or other financial benefits."
+  },
+  "tagsOriginal": [
+    "deburring",
+    "deburing box",
+    "toolbox",
+    "hinge"
+  ]
+}

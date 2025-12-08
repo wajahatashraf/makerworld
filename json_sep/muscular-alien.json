@@ -1,0 +1,598 @@
+{
+  "id": 2064232,
+  "designType": 0,
+  "title": "Muscular Alien",
+  "slug": "muscular-alien",
+  "titleTranslated": "Muscular Alien",
+  "coverUrl": "https://makerworld.bblmw.com/makerworld/model/USe58e0cb59d635d/design/2025-12-01_a2af08e452c658.jpeg",
+  "summary": "<p>Alien Maromba foi o meu primeiro projeto publicado aqui, espero que gostem!</p><p>Para amantes da musculação esse é um excelente colecionável.</p>",
+  "summaryTranslated": "<p>Muscular Alien was my first project published here, I hope you like it!</p><p>For bodybuilding enthusiasts, this is an excellent collectible.</p>",
+  "likeCount": 41,
+  "collectionCount": 60,
+  "shareCount": 0,
+  "printCount": 20,
+  "commentCount": 12,
+  "downloadCount": 48,
+  "rawModelFileDownloadCount": 14,
+  "readCount": 0,
+  "tags": [
+    "alien",
+    "maromba",
+    "muscular alien",
+    "muscular et",
+    "musculoso",
+    "bodybuilder",
+    "colecionavel",
+    "academia",
+    "bodybuilding",
+    "bodybuilding"
+  ],
+  "tagsTranslated": [
+    "alien",
+    "maromba",
+    "muscular alien",
+    "muscular et",
+    "musculoso",
+    "bodybuilder",
+    "colecionavel",
+    "academia",
+    "bodybuilding",
+    "bodybuilding"
+  ],
+  "designCreator": {
+    "uid": 4094435001,
+    "name": "Profandrevieira",
+    "avatar": "https://public-cdn.bblmw.com/avatar/461eeed0-cf24-11f0-860a-bbc49665fea1.jpg",
+    "fanCount": 8,
+    "followCount": 12,
+    "isFollowed": false,
+    "isBlacklist": false,
+    "certificated": false,
+    "handle": "Decks",
+    "level": 19,
+    "gradeType": 3,
+    "canBeSubscribed": false,
+    "availableCreatorMembershipLevelCnt": 0,
+    "gotoPersonalHomepage": true,
+    "socialPreferenceMainSwitch": 1,
+    "blockUserChat": 1,
+    "blockUserCommentOrRatingOnModelOrProfile": 0,
+    "blockUserCommentOnPost": 0,
+    "blockUserMentionMe": 0
+  },
+  "designCreatorCustomization": {
+    "designHeader": "",
+    "designHeaderTranslated": "",
+    "designFooter": "",
+    "designFooterTranslated": ""
+  },
+  "categories": [
+    {
+      "id": 401,
+      "name": "Decor",
+      "slug": "",
+      "picUrl": "",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    },
+    {
+      "id": 400,
+      "name": "Household",
+      "slug": "",
+      "picUrl": "https://public-cdn.bambulab.com/category/household.svg",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    }
+  ],
+  "modelId": "USe58e0cb59d635d",
+  "hasLike": false,
+  "hasDislike": false,
+  "hasCollect": false,
+  "instances": [
+    {
+      "id": 2229003,
+      "profileId": 499207267,
+      "profile2dId": "",
+      "status": 1,
+      "title": "0.16mm layer, 3 walls, 8% infill",
+      "titleTranslated": "",
+      "summary": "",
+      "summaryTranslated": "",
+      "createTime": "2025-12-01T14:13:52Z",
+      "updateTime": "2025-12-08T04:20:03Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "2025-12-01_a2af08e452c658.jpeg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/USe58e0cb59d635d/499207267/instance/2025-12-01_a2af08e452c658.jpeg",
+              "isRealLifePhoto": 1
+            },
+            {
+              "name": "WhatsApp Image 2025-12-01 at 11.07.23 (3).jpeg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/USe58e0cb59d635d/499207267/instance/2025-12-01_0dfa18a3c626d.jpeg",
+              "isRealLifePhoto": -1
+            },
+            {
+              "name": "WhatsApp Image 2025-12-01 at 11.07.23 (2).jpeg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/USe58e0cb59d635d/499207267/instance/2025-12-01_69ba1dd9fa5e.jpeg",
+              "isRealLifePhoto": -1
+            },
+            {
+              "name": "WhatsApp Image 2025-12-01 at 11.07.23 (1).jpeg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/USe58e0cb59d635d/499207267/instance/2025-12-01_25d9d88333df8.jpeg",
+              "isRealLifePhoto": -1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "N2S",
+            "devProductName": "A1",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C12",
+              "devProductName": "P1S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N1",
+              "devProductName": "A1 mini",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USe58e0cb59d635d/499207267/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 17650,
+              "weight": 70,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#B6FF43",
+                  "usedM": "18.96",
+                  "usedG": "57"
+                },
+                {
+                  "id": "2",
+                  "type": "PLA",
+                  "color": "#000000",
+                  "usedM": "4.10",
+                  "usedG": "13"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 17650,
+      "weight": 70,
+      "instanceCreator": {
+        "uid": 4094435001,
+        "name": "Profandrevieira",
+        "avatar": "https://public-cdn.bblmw.com/avatar/461eeed0-cf24-11f0-860a-bbc49665fea1.jpg",
+        "fanCount": 8,
+        "followCount": 12,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "Decks",
+        "level": 19,
+        "gradeType": 3,
+        "canBeSubscribed": false,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/USe58e0cb59d635d/499207267/instance/2025-12-01_a2af08e452c658.jpeg",
+      "materialCnt": 2,
+      "isDefault": false,
+      "materialColorCnt": 2,
+      "needAms": true,
+      "instanceFilaments": [
+        {
+          "type": "PLA",
+          "color": "#B6FF43",
+          "usedM": "18.96",
+          "usedG": "57"
+        },
+        {
+          "type": "PLA",
+          "color": "#000000",
+          "usedM": "4.10",
+          "usedG": "13"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-01T14:13:50Z",
+      "downloadCount": 34,
+      "printCount": 20,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "2025-12-01_a2af08e452c658.jpeg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/USe58e0cb59d635d/499207267/instance/2025-12-01_a2af08e452c658.jpeg",
+          "isRealLifePhoto": 1
+        },
+        {
+          "name": "WhatsApp Image 2025-12-01 at 11.07.23 (3).jpeg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/USe58e0cb59d635d/499207267/instance/2025-12-01_0dfa18a3c626d.jpeg",
+          "isRealLifePhoto": -1
+        },
+        {
+          "name": "WhatsApp Image 2025-12-01 at 11.07.23 (2).jpeg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/USe58e0cb59d635d/499207267/instance/2025-12-01_69ba1dd9fa5e.jpeg",
+          "isRealLifePhoto": -1
+        },
+        {
+          "name": "WhatsApp Image 2025-12-01 at 11.07.23 (1).jpeg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/USe58e0cb59d635d/499207267/instance/2025-12-01_25d9d88333df8.jpeg",
+          "isRealLifePhoto": -1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    }
+  ],
+  "license": "BY-NC",
+  "allowReCreation": true,
+  "nsfw": false,
+  "originals": [],
+  "createTime": "2025-12-01T14:13:49Z",
+  "updateTime": "2025-12-08T06:29:11Z",
+  "modelSource": 1,
+  "designExtension": {
+    "design_setting": {
+      "allowOthersProfile": false,
+      "submitAsPrivate": false,
+      "designUpdateMsg": {
+        "noticeInstanceAuthor": false,
+        "noticeDownloadUser": false,
+        "content": "",
+        "images": null
+      },
+      "makerLab": "",
+      "makerLabVersion": ""
+    },
+    "design_pictures": [
+      {
+        "name": "cover",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USe58e0cb59d635d/design/2025-12-01_a2af08e452c658.jpeg",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "WhatsApp Image 2025-12-01 at 11.07.23 (3).jpeg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USe58e0cb59d635d/design/2025-12-01_f107facf4d489.jpeg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "WhatsApp Image 2025-12-01 at 11.07.23 (2).jpeg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USe58e0cb59d635d/design/2025-12-01_4f15e91438d8b8.jpeg",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "WhatsApp Image 2025-12-01 at 11.07.23 (1).jpeg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USe58e0cb59d635d/design/2025-12-01_77e90993f68aa.jpeg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "WhatsApp Image 2025-12-01 at 11.07.23.jpeg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USe58e0cb59d635d/design/2025-12-01_dd30cdcb986258.jpeg",
+        "isRealLifePhoto": 1
+      }
+    ],
+    "design_bom": [],
+    "design_guide": [],
+    "design_other": [],
+    "model_files": [
+      {
+        "thumbnailName": "Et bombado stl.jpeg",
+        "thumbnailSize": 21882,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USe58e0cb59d635d/msfile/2025-12-01_f1db838b199488.stl.jpeg?at=1765192942&exp=1765196542&key=f59033f2400d2700e43ea6cf0571751a&uid=0",
+        "modelName": "AlienMaromba.stl",
+        "modelSize": 17379734,
+        "modelUrl": "",
+        "modelType": "stl",
+        "modelUpdateTime": "2025-12-01T14:06:26.857Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "3c625982-47f2-45ed-8267-8fed54b453d3",
+        "children": null
+      },
+      {
+        "thumbnailName": "Et bombado.jpeg",
+        "thumbnailSize": 0,
+        "thumbnailUrl": "",
+        "modelName": "Et bombado.3mf",
+        "modelSize": 5447483,
+        "modelUrl": "",
+        "modelType": "3mf",
+        "modelUpdateTime": "2025-12-01T14:12:07.626Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "297d4c48-79a1-4e12-a5a2-b487b653fb42",
+        "children": null
+      }
+    ],
+    "instances_order": [],
+    "boms_needed": false,
+    "boms": [],
+    "boms_of_filaments": [],
+    "boms_of_materials": [],
+    "boms_v2": null,
+    "boms_of_filaments_v2": null,
+    "boms_of_materials_v2": null,
+    "boms_of_other_parts": "",
+    "boms_of_other_part_list": [],
+    "boms_links": [],
+    "preset": {
+      "type": "",
+      "filamentConfig": [],
+      "printerConfig": [],
+      "processConfig": [],
+      "printerSettings": [],
+      "file": {
+        "name": "",
+        "size": 0,
+        "url": ""
+      }
+    },
+    "bomsRegion": {
+      "name": "",
+      "icon": "",
+      "link": "",
+      "countries": null
+    }
+  },
+  "status": 1,
+  "defaultInstanceId": 2229003,
+  "isStaffPicked": false,
+  "pickReason": "",
+  "isPrintable": true,
+  "isOfficial": false,
+  "isPointRedeemable": false,
+  "pointRedeemDetail": {
+    "price": 0,
+    "sku": "",
+    "status": 0
+  },
+  "isAlreadyRedeemed": false,
+  "isExclusive": false,
+  "designCustomizeCount": 0,
+  "customizedByMakerLab": false,
+  "contest": {
+    "contestId": 0,
+    "rank": 0,
+    "status": 0,
+    "contestName": "",
+    "contestStatus": 0,
+    "comment": ""
+  },
+  "categoryByMakerLab": "",
+  "boostInfo": {
+    "total": 3,
+    "boostDesignCnt": 0,
+    "boostDesignUserCnt": 0,
+    "canBoost": false,
+    "availableTotal": 0
+  },
+  "preset": {
+    "type": "",
+    "filamentConfig": [],
+    "printerConfig": [],
+    "processConfig": [],
+    "printerSettings": [],
+    "file": {
+      "name": "",
+      "size": 0,
+      "url": ""
+    }
+  },
+  "coverLandscape": "",
+  "coverPortrait": "https://makerworld.bblmw.com/makerworld/model/USe58e0cb59d635d/design/2025-12-01_340e1d3ea2ca28.jpeg",
+  "steps": [],
+  "cyberBrick": {
+    "cyberBrickNeeded": false,
+    "mainControlConfig": {
+      "name": "",
+      "size": 0,
+      "url": "",
+      "uniKey": "",
+      "configName": "",
+      "note": "",
+      "encodeKey": "",
+      "encodeHash": "",
+      "fileCover": "",
+      "fileCoverTitle": "",
+      "checkSumFile": "",
+      "checkSum0": ""
+    },
+    "controlConfig": null,
+    "motionConfig": null,
+    "microPython": null,
+    "microPythonType": "",
+    "isOfficialController": false,
+    "controllerCover": {
+      "isRealLifePhoto": 0
+    },
+    "switchCovers": null,
+    "cyberBrickFramework": "",
+    "firmwareVersion": "",
+    "creationProtection": "",
+    "originMicroPython": null
+  },
+  "cyberBrickNeeded": false,
+  "isFeaturedBoms": false,
+  "isFeaturedCyberBrick": false,
+  "paidSetting": {
+    "isPaid": false,
+    "crowdfunding": 0
+  },
+  "hasBacked": false,
+  "isAIGC": false,
+  "crowdfundingInfo": {
+    "projectId": 0,
+    "rewardItemId": 0,
+    "title": "",
+    "subtitle": "",
+    "image": "",
+    "slug": ""
+  },
+  "abTestVariations": {
+    "bomPositionAndPrice": 0
+  },
+  "relateDesignDetail": null,
+  "relateDesignInfo": null,
+  "licenseDescriptionInfo": {
+    "title": "",
+    "content": ""
+  },
+  "tagsOriginal": [
+    "alien",
+    "maromba",
+    "alien maromba",
+    "et maromba",
+    "musculoso",
+    "bodybuilder",
+    "colecionavel",
+    "academia",
+    "musculao",
+    "musculacao"
+  ]
+}

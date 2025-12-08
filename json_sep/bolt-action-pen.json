@@ -1,0 +1,872 @@
+{
+  "id": 2081870,
+  "designType": 0,
+  "title": "bolt action pen",
+  "slug": "bolt-action-pen",
+  "titleTranslated": "",
+  "coverUrl": "https://makerworld.bblmw.com/makerworld/model/USc5120a7f1a9a7f/design/2025-12-05_f92bd398fef98.jpg",
+  "summary": "<p>this is a bolt action pen I would prefer PETG but PLA would probably work fine</p>",
+  "summaryTranslated": "",
+  "likeCount": 40,
+  "collectionCount": 102,
+  "shareCount": 0,
+  "printCount": 17,
+  "commentCount": 1,
+  "downloadCount": 61,
+  "rawModelFileDownloadCount": 3,
+  "readCount": 0,
+  "tags": [
+    "pen",
+    "office",
+    "Bolt Action",
+    "bolt action pen",
+    "office supplies",
+    "Pencil",
+    "ink",
+    "fidget"
+  ],
+  "tagsTranslated": [
+    "pen",
+    "office",
+    "Bolt Action",
+    "bolt action pen",
+    "office supplies",
+    "Pencil",
+    "ink",
+    "fidget"
+  ],
+  "designCreator": {
+    "uid": 1905594052,
+    "name": "Off The Roll 3D Prints",
+    "avatar": "https://public-cdn.bblmw.com/avatar/3167f6c0-cb29-11f0-8b28-b94b15d83756.jpg",
+    "fanCount": 3,
+    "followCount": 1,
+    "isFollowed": false,
+    "isBlacklist": false,
+    "certificated": false,
+    "handle": "OTR3DPrints",
+    "level": 12,
+    "gradeType": 1,
+    "canBeSubscribed": false,
+    "availableCreatorMembershipLevelCnt": 0,
+    "gotoPersonalHomepage": true,
+    "socialPreferenceMainSwitch": 1,
+    "blockUserChat": 1,
+    "blockUserCommentOrRatingOnModelOrProfile": 0,
+    "blockUserCommentOnPost": 0,
+    "blockUserMentionMe": 0
+  },
+  "designCreatorCustomization": {
+    "designHeader": "",
+    "designHeaderTranslated": "",
+    "designFooter": "",
+    "designFooterTranslated": ""
+  },
+  "categories": [
+    {
+      "id": 404,
+      "name": "Office",
+      "slug": "",
+      "picUrl": "",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    },
+    {
+      "id": 400,
+      "name": "Household",
+      "slug": "",
+      "picUrl": "https://public-cdn.bambulab.com/category/household.svg",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    }
+  ],
+  "modelId": "USc5120a7f1a9a7f",
+  "hasLike": false,
+  "hasDislike": false,
+  "hasCollect": false,
+  "instances": [
+    {
+      "id": 2249711,
+      "profileId": 506115742,
+      "profile2dId": "",
+      "status": 1,
+      "title": "0.2mm layer, 2 walls, 15% infill",
+      "titleTranslated": "",
+      "summary": "<p>bolt action pen (PETG)</p>",
+      "summaryTranslated": "",
+      "createTime": "2025-12-06T04:21:24Z",
+      "updateTime": "2025-12-08T06:46:36Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "2025-12-05_f92bd398fef98.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/USc5120a7f1a9a7f/506115742/instance/2025-12-05_f92bd398fef98.jpg",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "N7",
+            "devProductName": "P2S",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C12",
+              "devProductName": "P1S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N2S",
+              "devProductName": "A1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N1",
+              "devProductName": "A1 mini",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USc5120a7f1a9a7f/506115742/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 2150,
+              "weight": 13,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PETG",
+                  "color": "#000000",
+                  "usedM": "4.22",
+                  "usedG": "13"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 2150,
+      "weight": 13,
+      "instanceCreator": {
+        "uid": 1905594052,
+        "name": "Off The Roll 3D Prints",
+        "avatar": "https://public-cdn.bblmw.com/avatar/3167f6c0-cb29-11f0-8b28-b94b15d83756.jpg",
+        "fanCount": 3,
+        "followCount": 1,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "OTR3DPrints",
+        "level": 12,
+        "gradeType": 1,
+        "canBeSubscribed": false,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/USc5120a7f1a9a7f/506115742/instance/2025-12-05_f92bd398fef98.jpg",
+      "materialCnt": 1,
+      "isDefault": false,
+      "materialColorCnt": 1,
+      "needAms": false,
+      "instanceFilaments": [
+        {
+          "type": "PETG",
+          "color": "#000000",
+          "usedM": "4.22",
+          "usedG": "13"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-06T04:21:23Z",
+      "downloadCount": 58,
+      "printCount": 17,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "2025-12-05_f92bd398fef98.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/USc5120a7f1a9a7f/506115742/instance/2025-12-05_f92bd398fef98.jpg",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    }
+  ],
+  "license": "Standard Digital File License",
+  "allowReCreation": false,
+  "nsfw": false,
+  "originals": [],
+  "createTime": "2025-12-06T04:21:23Z",
+  "updateTime": "2025-12-08T10:04:51Z",
+  "modelSource": 1,
+  "designExtension": {
+    "design_setting": {
+      "allowOthersProfile": false,
+      "submitAsPrivate": false,
+      "designUpdateMsg": {
+        "noticeInstanceAuthor": false,
+        "noticeDownloadUser": false,
+        "content": "",
+        "images": null
+      },
+      "makerLab": "",
+      "makerLabVersion": ""
+    },
+    "design_pictures": [
+      {
+        "name": "cover",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USc5120a7f1a9a7f/design/2025-12-05_f92bd398fef98.jpg",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "IMG_3232.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USc5120a7f1a9a7f/design/2025-12-05_aa8d5f5dc9813.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "IMG_3233.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USc5120a7f1a9a7f/design/2025-12-05_3788e4c08fbc08.jpg",
+        "isRealLifePhoto": 1
+      }
+    ],
+    "design_bom": [],
+    "design_guide": [],
+    "design_other": [],
+    "model_files": [
+      {
+        "thumbnailName": "boltactionpen.jpeg",
+        "thumbnailSize": 0,
+        "thumbnailUrl": "",
+        "modelName": "boltactionpen.3mf",
+        "modelSize": 43722,
+        "modelUrl": "",
+        "modelType": "3mf",
+        "modelUpdateTime": "2025-12-06T04:08:06.073Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "af21fad9-2e2a-490e-b89c-8c8a236749ee",
+        "children": null
+      }
+    ],
+    "instances_order": [],
+    "boms_needed": true,
+    "boms": [],
+    "boms_of_filaments": [],
+    "boms_of_materials": [],
+    "boms_v2": [
+      {
+        "sku": "b-aa037",
+        "spuName": "M3 Socket Head Cap Machine Screws (SHCS)",
+        "handle": "m3-socket-head-cap-machine-screws-shcs-1",
+        "quantity": 1,
+        "productProperyList": [
+          {
+            "key": "Size",
+            "keyId": "10699333894280",
+            "values": [
+              {
+                "value": "M3x5 SHCS Machine Screw (20PCS) - AA158",
+                "valueId": "564681886680248332",
+                "colorImage": ""
+              },
+              {
+                "value": "M3x6 SHCS Machine Screw (20PCS) - AA036",
+                "valueId": "564681886680248333",
+                "colorImage": ""
+              },
+              {
+                "value": "M3x8 SHCS Machine Screw (20PCS) - AA037",
+                "valueId": "564681886680248334",
+                "colorImage": ""
+              },
+              {
+                "value": "M3x10 SHCS Machine Screw (20PCS) - AA159",
+                "valueId": "564681886680248335",
+                "colorImage": ""
+              },
+              {
+                "value": "M3x12 SHCS Machine Screw (20PCS) - AA038",
+                "valueId": "564681886680248336",
+                "colorImage": ""
+              },
+              {
+                "value": "M3x14 SHCS Machine Screw (20PCS) - AA160",
+                "valueId": "564681886680248337",
+                "colorImage": ""
+              },
+              {
+                "value": "M3x16 SHCS Machine Screw (10PCS) - AA039",
+                "valueId": "564681886680248338",
+                "colorImage": ""
+              },
+              {
+                "value": "M3x18 SHCS Machine Screw (10PCS) - AA161",
+                "valueId": "564681886680248339",
+                "colorImage": ""
+              },
+              {
+                "value": "M3x20 SHCS Machine Screw (10PCS) - AA040",
+                "valueId": "564681886680248340",
+                "colorImage": ""
+              },
+              {
+                "value": "M3x25 SHCS Machine Screw (5PCS) - AA041",
+                "valueId": "564681886680248341",
+                "colorImage": ""
+              },
+              {
+                "value": "M3x30 SHCS Machine Screw (5PCS) - AA042",
+                "valueId": "564681886680248342",
+                "colorImage": ""
+              }
+            ]
+          }
+        ],
+        "productSkuList": [
+          {
+            "sku": "b-aa158",
+            "skuId": "42334746542216",
+            "skuName": "M3x5 SHCS Machine Screw (20PCS) - AA158",
+            "price": 1.06,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/d30726583bf94fcab91305ca7adcfa17/AA005_4f1d01b3-ee96-43e7-b464-25247ac31cf8.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10699333894280",
+                "value": "M3x5 SHCS Machine Screw (20PCS) - AA158",
+                "valueId": "564681886680248332"
+              }
+            ],
+            "priceStr": "$1.06 USD",
+            "promotionInfo": null
+          },
+          {
+            "sku": "b-aa036",
+            "skuId": "42334746574984",
+            "skuName": "M3x6 SHCS Machine Screw (20PCS) - AA036",
+            "price": 1.06,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/42ec7274f72d490a9482bccdbf81c7be/AA005-3_1a90e239-d2ca-45c3-9cb2-b07f0a45e4fb.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10699333894280",
+                "value": "M3x6 SHCS Machine Screw (20PCS) - AA036",
+                "valueId": "564681886680248333"
+              }
+            ],
+            "priceStr": "$1.06 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 0.8,
+              "lowestPriceStr": "$0.80",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 25,
+                  "valueStr": "25",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 15,
+                  "valueStr": "15"
+                }
+              }
+            }
+          },
+          {
+            "sku": "b-aa037",
+            "skuId": "42334746607752",
+            "skuName": "M3x8 SHCS Machine Screw (20PCS) - AA037",
+            "price": 1.06,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/df4ef4382bf14109bb566e503512bc94/AA005-7_22a04ab3-1f7d-4dd7-b73a-af8957ea97a6.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10699333894280",
+                "value": "M3x8 SHCS Machine Screw (20PCS) - AA037",
+                "valueId": "564681886680248334"
+              }
+            ],
+            "priceStr": "$1.06 USD",
+            "promotionInfo": null
+          },
+          {
+            "sku": "b-aa159",
+            "skuId": "42334746640520",
+            "skuName": "M3x10 SHCS Machine Screw (20PCS) - AA159",
+            "price": 1.17,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/e9fe462906eb41f780b42ff2203ceb3a/AA005-1_f961c5c9-113b-48ba-99a4-54ef96863ab3.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10699333894280",
+                "value": "M3x10 SHCS Machine Screw (20PCS) - AA159",
+                "valueId": "564681886680248335"
+              }
+            ],
+            "priceStr": "$1.17 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 0.88,
+              "lowestPriceStr": "$0.88",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 25,
+                  "valueStr": "25",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 15,
+                  "valueStr": "15"
+                }
+              }
+            }
+          },
+          {
+            "sku": "b-aa038",
+            "skuId": "42334746673288",
+            "skuName": "M3x12 SHCS Machine Screw (20PCS) - AA038",
+            "price": 1.18,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/867342432dbe4ca0ac09fe93c058a6b7/AA005-4_d84b9441-45b9-4076-9d2f-6b60277c20a8.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10699333894280",
+                "value": "M3x12 SHCS Machine Screw (20PCS) - AA038",
+                "valueId": "564681886680248336"
+              }
+            ],
+            "priceStr": "$1.18 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 0.89,
+              "lowestPriceStr": "$0.89",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 25,
+                  "valueStr": "25",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 15,
+                  "valueStr": "15"
+                }
+              }
+            }
+          },
+          {
+            "sku": "b-aa160",
+            "skuId": "42334746706056",
+            "skuName": "M3x14 SHCS Machine Screw (20PCS) - AA160",
+            "price": 1.18,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/73d4eefa074e4c99a61f0046a80707bb/AA005-8.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10699333894280",
+                "value": "M3x14 SHCS Machine Screw (20PCS) - AA160",
+                "valueId": "564681886680248337"
+              }
+            ],
+            "priceStr": "$1.18 USD",
+            "promotionInfo": null
+          },
+          {
+            "sku": "b-aa039",
+            "skuId": "42334746738824",
+            "skuName": "M3x16 SHCS Machine Screw (10PCS) - AA039",
+            "price": 1.14,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/e4985267b224423b8c482d6b6ab75175/AA005-2_6ef22a88-70a9-4120-a79c-e0f34d06a107.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10699333894280",
+                "value": "M3x16 SHCS Machine Screw (10PCS) - AA039",
+                "valueId": "564681886680248338"
+              }
+            ],
+            "priceStr": "$1.14 USD",
+            "promotionInfo": null
+          },
+          {
+            "sku": "b-aa161",
+            "skuId": "42334746771592",
+            "skuName": "M3x18 SHCS Machine Screw (10PCS) - AA161",
+            "price": 1.04,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/41deedeeaf9f46a392d2e4c21d7c4793/AA005-5_fc6727d3-7201-406b-b6f0-3daf9229c6c8.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10699333894280",
+                "value": "M3x18 SHCS Machine Screw (10PCS) - AA161",
+                "valueId": "564681886680248339"
+              }
+            ],
+            "priceStr": "$1.04 USD",
+            "promotionInfo": null
+          },
+          {
+            "sku": "b-aa040",
+            "skuId": "42334746804360",
+            "skuName": "M3x20 SHCS Machine Screw (10PCS) - AA040",
+            "price": 1.06,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/e7adf636edca4528b962d721cc8c7ec9/AA005-9_c912b3a8-cc49-4d5c-b759-3145a6196372.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10699333894280",
+                "value": "M3x20 SHCS Machine Screw (10PCS) - AA040",
+                "valueId": "564681886680248340"
+              }
+            ],
+            "priceStr": "$1.06 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 0.8,
+              "lowestPriceStr": "$0.80",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 25,
+                  "valueStr": "25",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 15,
+                  "valueStr": "15"
+                }
+              }
+            }
+          },
+          {
+            "sku": "b-aa041",
+            "skuId": "42334746837128",
+            "skuName": "M3x25 SHCS Machine Screw (5PCS) - AA041",
+            "price": 1.06,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/5cd4226193364ecbb1b9591cdd5bc1b6/AA005-6_5df6f2f6-2f46-4767-aded-90768ea34290.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10699333894280",
+                "value": "M3x25 SHCS Machine Screw (5PCS) - AA041",
+                "valueId": "564681886680248341"
+              }
+            ],
+            "priceStr": "$1.06 USD",
+            "promotionInfo": null
+          },
+          {
+            "sku": "b-aa042",
+            "skuId": "42334746869896",
+            "skuName": "M3x30 SHCS Machine Screw (5PCS) - AA042",
+            "price": 1.08,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/8c2eb302f18e402783fafe627a14d00b/AA005-10.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10699333894280",
+                "value": "M3x30 SHCS Machine Screw (5PCS) - AA042",
+                "valueId": "564681886680248342"
+              }
+            ],
+            "priceStr": "$1.08 USD",
+            "promotionInfo": null
+          }
+        ]
+      }
+    ],
+    "boms_of_filaments_v2": [],
+    "boms_of_materials_v2": [],
+    "boms_of_other_parts": "",
+    "boms_of_other_part_list": [],
+    "boms_links": [],
+    "preset": {
+      "type": "",
+      "filamentConfig": [],
+      "printerConfig": [],
+      "processConfig": [],
+      "printerSettings": [],
+      "file": {
+        "name": "",
+        "size": 0,
+        "url": ""
+      }
+    },
+    "bomsRegion": {
+      "name": "USA",
+      "icon": "https://makerworld.bblmw.com/makerworld/product/public/us.png",
+      "link": "https://us.store.bambulab.com/?skr=yes",
+      "countries": [
+        "United States"
+      ]
+    }
+  },
+  "status": 1,
+  "defaultInstanceId": 2249711,
+  "isStaffPicked": false,
+  "pickReason": "",
+  "isPrintable": true,
+  "isOfficial": false,
+  "isPointRedeemable": false,
+  "pointRedeemDetail": {
+    "price": 0,
+    "sku": "",
+    "status": 0
+  },
+  "isAlreadyRedeemed": false,
+  "isExclusive": false,
+  "designCustomizeCount": 0,
+  "customizedByMakerLab": false,
+  "contest": {
+    "contestId": 0,
+    "rank": 0,
+    "status": 0,
+    "contestName": "",
+    "contestStatus": 0,
+    "comment": ""
+  },
+  "categoryByMakerLab": "",
+  "boostInfo": {
+    "total": 1,
+    "boostDesignCnt": 0,
+    "boostDesignUserCnt": 0,
+    "canBoost": false,
+    "availableTotal": 0
+  },
+  "preset": {
+    "type": "",
+    "filamentConfig": [],
+    "printerConfig": [],
+    "processConfig": [],
+    "printerSettings": [],
+    "file": {
+      "name": "",
+      "size": 0,
+      "url": ""
+    }
+  },
+  "coverLandscape": "",
+  "coverPortrait": "https://makerworld.bblmw.com/makerworld/model/USc5120a7f1a9a7f/design/2025-12-05_fd424e560f099.jpg",
+  "steps": [],
+  "cyberBrick": {
+    "cyberBrickNeeded": false,
+    "mainControlConfig": {
+      "name": "",
+      "size": 0,
+      "url": "",
+      "uniKey": "",
+      "configName": "",
+      "note": "",
+      "encodeKey": "",
+      "encodeHash": "",
+      "fileCover": "",
+      "fileCoverTitle": "",
+      "checkSumFile": "",
+      "checkSum0": ""
+    },
+    "controlConfig": null,
+    "motionConfig": null,
+    "microPython": null,
+    "microPythonType": "",
+    "isOfficialController": false,
+    "controllerCover": {
+      "isRealLifePhoto": 0
+    },
+    "switchCovers": null,
+    "cyberBrickFramework": "",
+    "firmwareVersion": "",
+    "creationProtection": "",
+    "originMicroPython": null
+  },
+  "cyberBrickNeeded": false,
+  "isFeaturedBoms": false,
+  "isFeaturedCyberBrick": false,
+  "paidSetting": {
+    "isPaid": false,
+    "crowdfunding": 0
+  },
+  "hasBacked": false,
+  "isAIGC": false,
+  "crowdfundingInfo": {
+    "projectId": 0,
+    "rewardItemId": 0,
+    "title": "",
+    "subtitle": "",
+    "image": "",
+    "slug": ""
+  },
+  "abTestVariations": {
+    "bomPositionAndPrice": 0
+  },
+  "relateDesignDetail": null,
+  "relateDesignInfo": null,
+  "licenseDescriptionInfo": {
+    "title": "This user content is licensed under a Standard Digital File License.",
+    "content": "You shall not share, sub-license, sell, rent, host, transfer, or distribute in any way the digital or 3D printed versions of this object, nor any other derivative work of this object in its digital or physical format (including - but not limited to - remixes of this object, and hosting on other digital platforms). The objects may not be used without permission in any way whatsoever in which you charge money, or collect fees."
+  },
+  "tagsOriginal": [
+    "pen",
+    "office",
+    "Bolt Action",
+    "bolt action pen",
+    "office supplies",
+    "Pencil",
+    "ink",
+    "fidget"
+  ]
+}

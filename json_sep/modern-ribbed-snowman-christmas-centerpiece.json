@@ -1,0 +1,514 @@
+{
+  "id": 2073671,
+  "designType": 0,
+  "title": "Modern Ribbed Snowman – Christmas Centerpiece",
+  "slug": "modern-ribbed-snowman-christmas-centerpiece",
+  "titleTranslated": "",
+  "coverUrl": "https://makerworld.bblmw.com/makerworld/model/US94d0dd4470029e/design/2025-12-03_982ff8e1e8bd18.png",
+  "summary": "<p>Bring a touch of modern elegance to your holiday decor with this beautiful ribbed snowman designed for 3D printing.</p><p>This model features a distinct vertical ribbed texture across three stacked spheres, giving it a sophisticated, almost ceramic-like appearance. It is designed primarily as a decorative piece for your Christmas table centerpiece, mantle, or windowsill.</p><p><strong>✨ Key Features:</strong></p><ul><li><strong>Modern Aesthetics:</strong> A minimalist take on the classic snowman.</li><li><strong>Fast &amp; Efficient Print:</strong> Designed to be printed hollow, using very little filament and printing quickly.</li><li><strong>Scalable:</strong> Easily scale it up for a grand statement or down for cute miniature decorations.</li></ul><p><strong>💡 Printing Recommendations (Crucial for the look!):</strong> To achieve the hollow, thin-walled look seen in the preview, this model is best printed using <strong>&#34;Spiral Vase&#34; mode</strong> (also known as Vase Mode) in your slicer.</p><ul><li><strong>Mode:</strong> Spiral Vase (check the box in the &#34;Others&#34; tab in Bambu Studio).</li><li><strong>Material:</strong> Looks fantastic in Matte White PLA for a snowy look, or Silk White for extra shine. Try translucent filament if you want to put an LED tea light underneath!</li><li><strong>Supports:</strong> No supports needed.</li><li><strong>Infill:</strong> 0% (Vase mode automatically handles this).</li></ul><p><i>Happy holiday printing! Please share photos of your festive setups!</i></p>",
+  "summaryTranslated": "",
+  "likeCount": 13,
+  "collectionCount": 42,
+  "shareCount": 0,
+  "printCount": 1,
+  "commentCount": 0,
+  "downloadCount": 4,
+  "rawModelFileDownloadCount": 0,
+  "readCount": 0,
+  "tags": [
+    "Christmas",
+    "xmas",
+    "snowman",
+    "xmas decor",
+    "decor",
+    "ribbed texture",
+    "holiday",
+    "decoration",
+    "winter",
+    "centerpiece",
+    "minimalist",
+    "no supports"
+  ],
+  "tagsTranslated": [
+    "Christmas",
+    "xmas",
+    "snowman",
+    "xmas decor",
+    "decor",
+    "ribbed texture",
+    "holiday",
+    "decoration",
+    "winter",
+    "centerpiece",
+    "minimalist",
+    "no supports"
+  ],
+  "designCreator": {
+    "uid": 2862097209,
+    "name": "fisacek",
+    "avatar": "https://public-cdn.bblmw.com/avatar/2862097209/2024-01-08_adc5279694dae.jpg",
+    "fanCount": 28,
+    "followCount": 8,
+    "isFollowed": false,
+    "isBlacklist": false,
+    "certificated": false,
+    "handle": "fisacek",
+    "level": 18,
+    "gradeType": 2,
+    "canBeSubscribed": false,
+    "availableCreatorMembershipLevelCnt": 0,
+    "gotoPersonalHomepage": true,
+    "socialPreferenceMainSwitch": 1,
+    "blockUserChat": 1,
+    "blockUserCommentOrRatingOnModelOrProfile": 0,
+    "blockUserCommentOnPost": 0,
+    "blockUserMentionMe": 0
+  },
+  "designCreatorCustomization": {
+    "designHeader": "",
+    "designHeaderTranslated": "",
+    "designFooter": "",
+    "designFooterTranslated": ""
+  },
+  "categories": [
+    {
+      "id": 401,
+      "name": "Decor",
+      "slug": "",
+      "picUrl": "",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    },
+    {
+      "id": 400,
+      "name": "Household",
+      "slug": "",
+      "picUrl": "https://public-cdn.bambulab.com/category/household.svg",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    }
+  ],
+  "modelId": "US94d0dd4470029e",
+  "hasLike": false,
+  "hasDislike": false,
+  "hasCollect": false,
+  "instances": [
+    {
+      "id": 2239981,
+      "profileId": 502744212,
+      "profile2dId": "",
+      "status": 1,
+      "title": "0.2mm layer, 2 walls, 15% infill",
+      "titleTranslated": "",
+      "summary": "<ul><li><strong>Layer height:</strong> 0.20mm / 0.24mm.</li><li><strong>Walls:</strong> 1 wall loop</li><li><strong>Top/Bottom Layers:</strong><ul><li><i>Bottom:</i> 3-4 layers </li><li><i>Top:</i> 0 layers </li></ul></li><li><strong>Infill:</strong> 0%</li><li><strong>Support:</strong> Disabled </li><li><strong>Special Mode:</strong> <strong>Spiral Vase: Enabled</strong></li></ul>",
+      "summaryTranslated": "",
+      "createTime": "2025-12-03T21:06:02Z",
+      "updateTime": "2025-12-05T23:09:59Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "2025-12-03_982ff8e1e8bd18.png",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US94d0dd4470029e/502744212/instance/2025-12-03_982ff8e1e8bd18.png",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "C12",
+            "devProductName": "P1S",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N2S",
+              "devProductName": "A1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US94d0dd4470029e/502744212/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 34089,
+              "weight": 385,
+              "filaments": [
+                {
+                  "id": "3",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "129.06",
+                  "usedG": "385"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 34089,
+      "weight": 385,
+      "instanceCreator": {
+        "uid": 2862097209,
+        "name": "fisacek",
+        "avatar": "https://public-cdn.bblmw.com/avatar/2862097209/2024-01-08_adc5279694dae.jpg",
+        "fanCount": 28,
+        "followCount": 8,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "fisacek",
+        "level": 18,
+        "gradeType": 2,
+        "canBeSubscribed": false,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/US94d0dd4470029e/502744212/instance/2025-12-03_982ff8e1e8bd18.png",
+      "materialCnt": 1,
+      "isDefault": false,
+      "materialColorCnt": 1,
+      "needAms": false,
+      "instanceFilaments": [
+        {
+          "type": "PLA",
+          "color": "#FFFFFF",
+          "usedM": "129.06",
+          "usedG": "385"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-03T21:06:02Z",
+      "downloadCount": 4,
+      "printCount": 1,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "2025-12-03_982ff8e1e8bd18.png",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US94d0dd4470029e/502744212/instance/2025-12-03_982ff8e1e8bd18.png",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    }
+  ],
+  "license": "Standard Digital File License",
+  "allowReCreation": false,
+  "nsfw": false,
+  "originals": [],
+  "createTime": "2025-12-03T21:06:01Z",
+  "updateTime": "2025-12-07T12:48:27Z",
+  "modelSource": 1,
+  "designExtension": {
+    "design_setting": {
+      "allowOthersProfile": false,
+      "submitAsPrivate": false,
+      "designUpdateMsg": {
+        "noticeInstanceAuthor": false,
+        "noticeDownloadUser": false,
+        "content": "",
+        "images": null
+      },
+      "makerLab": "",
+      "makerLabVersion": ""
+    },
+    "design_pictures": [
+      {
+        "name": "cover",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US94d0dd4470029e/design/2025-12-03_982ff8e1e8bd18.png",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "snowman.PNG",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US94d0dd4470029e/design/2025-12-03_78324416791988.png",
+        "isRealLifePhoto": 1
+      }
+    ],
+    "design_bom": [],
+    "design_guide": [],
+    "design_other": [],
+    "model_files": [
+      {
+        "thumbnailName": "Part Studio 1 - Part 1 (61).jpeg",
+        "thumbnailSize": 18855,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US94d0dd4470029e/msfile/2025-12-03_22e1caa5fcb71.stl.jpeg?at=1765192974&exp=1765196574&key=99533fe591ac0bccebe1e7ec03b49dd0&uid=0",
+        "modelName": "Part Studio 1 - Part 1 (61).stl",
+        "modelSize": 487984,
+        "modelUrl": "",
+        "modelType": "stl",
+        "modelUpdateTime": "2025-12-03T20:58:18.626Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "978922c3-ff64-4826-8ab5-5204e2c9e32b",
+        "children": null
+      }
+    ],
+    "instances_order": [],
+    "boms_needed": false,
+    "boms": [],
+    "boms_of_filaments": [],
+    "boms_of_materials": [],
+    "boms_v2": null,
+    "boms_of_filaments_v2": null,
+    "boms_of_materials_v2": null,
+    "boms_of_other_parts": "",
+    "boms_of_other_part_list": [],
+    "boms_links": [],
+    "preset": {
+      "type": "",
+      "filamentConfig": [],
+      "printerConfig": [],
+      "processConfig": [],
+      "printerSettings": [],
+      "file": {
+        "name": "",
+        "size": 0,
+        "url": ""
+      }
+    },
+    "bomsRegion": {
+      "name": "",
+      "icon": "",
+      "link": "",
+      "countries": null
+    }
+  },
+  "status": 1,
+  "defaultInstanceId": 2239981,
+  "isStaffPicked": false,
+  "pickReason": "",
+  "isPrintable": true,
+  "isOfficial": false,
+  "isPointRedeemable": false,
+  "pointRedeemDetail": {
+    "price": 0,
+    "sku": "",
+    "status": 0
+  },
+  "isAlreadyRedeemed": false,
+  "isExclusive": false,
+  "designCustomizeCount": 0,
+  "customizedByMakerLab": false,
+  "contest": {
+    "contestId": 0,
+    "rank": 0,
+    "status": 0,
+    "contestName": "",
+    "contestStatus": 0,
+    "comment": ""
+  },
+  "categoryByMakerLab": "",
+  "boostInfo": {
+    "total": 0,
+    "boostDesignCnt": 0,
+    "boostDesignUserCnt": 0,
+    "canBoost": false,
+    "availableTotal": 0
+  },
+  "preset": {
+    "type": "",
+    "filamentConfig": [],
+    "printerConfig": [],
+    "processConfig": [],
+    "printerSettings": [],
+    "file": {
+      "name": "",
+      "size": 0,
+      "url": ""
+    }
+  },
+  "coverLandscape": "",
+  "coverPortrait": "https://makerworld.bblmw.com/makerworld/model/US94d0dd4470029e/design/2025-12-03_eb21098f880f1.png",
+  "steps": [],
+  "cyberBrick": {
+    "cyberBrickNeeded": false,
+    "mainControlConfig": {
+      "name": "",
+      "size": 0,
+      "url": "",
+      "uniKey": "",
+      "configName": "",
+      "note": "",
+      "encodeKey": "",
+      "encodeHash": "",
+      "fileCover": "",
+      "fileCoverTitle": "",
+      "checkSumFile": "",
+      "checkSum0": ""
+    },
+    "controlConfig": null,
+    "motionConfig": null,
+    "microPython": null,
+    "microPythonType": "",
+    "isOfficialController": false,
+    "controllerCover": {
+      "isRealLifePhoto": 0
+    },
+    "switchCovers": null,
+    "cyberBrickFramework": "",
+    "firmwareVersion": "",
+    "creationProtection": "",
+    "originMicroPython": null
+  },
+  "cyberBrickNeeded": false,
+  "isFeaturedBoms": false,
+  "isFeaturedCyberBrick": false,
+  "paidSetting": {
+    "isPaid": false,
+    "crowdfunding": 0
+  },
+  "hasBacked": false,
+  "isAIGC": false,
+  "crowdfundingInfo": {
+    "projectId": 0,
+    "rewardItemId": 0,
+    "title": "",
+    "subtitle": "",
+    "image": "",
+    "slug": ""
+  },
+  "abTestVariations": {
+    "bomPositionAndPrice": 0
+  },
+  "relateDesignDetail": null,
+  "relateDesignInfo": null,
+  "licenseDescriptionInfo": {
+    "title": "This user content is licensed under a Standard Digital File License.",
+    "content": "You shall not share, sub-license, sell, rent, host, transfer, or distribute in any way the digital or 3D printed versions of this object, nor any other derivative work of this object in its digital or physical format (including - but not limited to - remixes of this object, and hosting on other digital platforms). The objects may not be used without permission in any way whatsoever in which you charge money, or collect fees."
+  },
+  "tagsOriginal": [
+    "Christmas",
+    "xmas",
+    "snowman",
+    "xmas decor",
+    "decor",
+    "ribbed texture",
+    "holiday",
+    "decoration",
+    "winter",
+    "centerpiece",
+    "minimalist",
+    "no supports"
+  ]
+}

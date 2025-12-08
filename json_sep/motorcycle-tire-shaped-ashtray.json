@@ -1,0 +1,506 @@
+{
+  "id": 2068184,
+  "designType": 0,
+  "title": "Motorcycle tire-shaped ashtray",
+  "slug": "motorcycle-tire-shaped-ashtray",
+  "titleTranslated": "Motorcycle tire-shaped ashtray",
+  "coverUrl": "https://makerworld.bblmw.com/makerworld/model/DSM00000002068184/design/2025-12-02_761a4c92f7ece.png",
+  "summary": "<p>Questo oggetto è un <strong>posacenere a forma di pneumatico</strong>, progettato per essere stampato in 3D. Presenta una struttura circolare con pareti spesse e solide, mentre il bordo superiore è caratterizzato da <strong>incisioni che imitano il battistrada di una gomma</strong>, creando un look realistico e originale.</p><p>All’interno è presente una <strong>vasca concava</strong> dove la cenere può depositarsi facilmente. Sul bordo sono integrati uno o più <strong>alloggiamenti a forma di U</strong>, pensati per reggere una sigaretta in modo stabile senza farla rotolare.</p><p>L’oggetto è ideale per l’uso come gadget da bar, arredamento tematico (motori, racing, officine), o come semplice componente decorativo stampato in casa.</p><h3><strong>Caratteristiche principali:</strong></h3><ul><li>Forma circolare ispirata a un vero pneumatico</li><li>Battistrada inciso lungo tutto il bordo esterno</li><li>Alloggiamento/U-notch per appoggiare la sigaretta</li><li>Interno concavo per raccogliere cenere e mozziconi</li><li>Design robusto e facile da stampare</li><li>Nessun supporto necessario (generalmente)</li></ul>",
+  "summaryTranslated": "<p>This item is a <strong>tire-shaped ashtray</strong>, designed for 3D printing. It features a circular structure with thick, solid walls, while the upper edge is characterized by <strong>engravings that imitate a tire tread</strong>, creating a realistic and original look.</p><p>Inside, there is a <strong>conical basin</strong> where ash can easily settle. Integrated into the rim are one or more <strong>U-shaped slots</strong>, designed to hold a cigarette stably without it rolling away.</p><p>The item is ideal for use as a bar gadget, thematic decor (motors, racing, workshops), or as a simple decorative component printed at home.</p><h3><strong>Main features:</strong></h3><ul><li>Circular shape inspired by a real tire</li><li>Tread engraved along the entire outer edge</li><li>Slot/U-notch for resting cigarettes</li><li>Concave interior to collect ash and butts</li><li>Robust and easy-to-print design</li><li>No supports needed (generally)</li></ul>",
+  "likeCount": 10,
+  "collectionCount": 23,
+  "shareCount": 0,
+  "printCount": 11,
+  "commentCount": 0,
+  "downloadCount": 16,
+  "rawModelFileDownloadCount": 2,
+  "readCount": 0,
+  "tags": [
+    "posacenere",
+    "tire",
+    "sigarette",
+    "moto",
+    "home",
+    "bar"
+  ],
+  "tagsTranslated": [
+    "posacenere",
+    "tire",
+    "sigarette",
+    "moto",
+    "home",
+    "bar"
+  ],
+  "designCreator": {
+    "uid": 1528338912,
+    "name": "Ev4nz 3D",
+    "avatar": "https://public-cdn.bblmw.com/avatar/1528338912/2025-09-30_dfef074be33a88.png",
+    "fanCount": 11,
+    "followCount": 3,
+    "isFollowed": false,
+    "isBlacklist": false,
+    "certificated": false,
+    "handle": "Ev4nz",
+    "level": 18,
+    "gradeType": 2,
+    "canBeSubscribed": false,
+    "availableCreatorMembershipLevelCnt": 0,
+    "gotoPersonalHomepage": true,
+    "socialPreferenceMainSwitch": 1,
+    "blockUserChat": 1,
+    "blockUserCommentOrRatingOnModelOrProfile": 0,
+    "blockUserCommentOnPost": 0,
+    "blockUserMentionMe": 0
+  },
+  "designCreatorCustomization": {
+    "designHeader": "",
+    "designHeaderTranslated": "",
+    "designFooter": "",
+    "designFooterTranslated": ""
+  },
+  "categories": [
+    {
+      "id": 406,
+      "name": "Other House Models",
+      "slug": "",
+      "picUrl": "",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    },
+    {
+      "id": 400,
+      "name": "Household",
+      "slug": "",
+      "picUrl": "https://public-cdn.bambulab.com/category/household.svg",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    }
+  ],
+  "modelId": "US63cbe663d451b5",
+  "hasLike": false,
+  "hasDislike": false,
+  "hasCollect": false,
+  "instances": [
+    {
+      "id": 2233530,
+      "profileId": 500687807,
+      "profile2dId": "",
+      "status": 1,
+      "title": "0.2mm layer, 2 walls, 15% infill",
+      "titleTranslated": "",
+      "summary": "",
+      "summaryTranslated": "",
+      "createTime": "2025-12-02T14:15:36Z",
+      "updateTime": "2025-12-07T23:57:13Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "IMG_9911.PNG",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US63cbe663d451b5/500687807/instance/2025-12-02_66a2aa8e3627c8.png",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "N2S",
+            "devProductName": "A1",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N1",
+              "devProductName": "A1 mini",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C12",
+              "devProductName": "P1S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US63cbe663d451b5/500687807/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 7677,
+              "weight": 43,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "13.87",
+                  "usedG": "43"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 7677,
+      "weight": 43,
+      "instanceCreator": {
+        "uid": 1528338912,
+        "name": "Ev4nz 3D",
+        "avatar": "https://public-cdn.bblmw.com/avatar/1528338912/2025-09-30_dfef074be33a88.png",
+        "fanCount": 11,
+        "followCount": 3,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "Ev4nz",
+        "level": 18,
+        "gradeType": 2,
+        "canBeSubscribed": false,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/US63cbe663d451b5/500687807/instance/2025-12-02_66a2aa8e3627c8.png",
+      "materialCnt": 1,
+      "isDefault": false,
+      "materialColorCnt": 1,
+      "needAms": false,
+      "instanceFilaments": [
+        {
+          "type": "PLA",
+          "color": "#FFFFFF",
+          "usedM": "13.87",
+          "usedG": "43"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-02T14:15:36Z",
+      "downloadCount": 14,
+      "printCount": 11,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "IMG_9911.PNG",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US63cbe663d451b5/500687807/instance/2025-12-02_66a2aa8e3627c8.png",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    }
+  ],
+  "license": "Standard Digital File License",
+  "allowReCreation": false,
+  "nsfw": false,
+  "originals": [],
+  "createTime": "2025-12-02T14:11:39Z",
+  "updateTime": "2025-12-08T01:22:14Z",
+  "modelSource": 1,
+  "designExtension": {
+    "design_setting": {
+      "allowOthersProfile": false,
+      "submitAsPrivate": false,
+      "designUpdateMsg": {
+        "noticeInstanceAuthor": false,
+        "noticeDownloadUser": false,
+        "content": "",
+        "images": null
+      },
+      "makerLab": "",
+      "makerLabVersion": ""
+    },
+    "design_pictures": [
+      {
+        "name": "cover",
+        "url": "https://makerworld.bblmw.com/makerworld/model/DSM00000002068184/design/2025-12-02_761a4c92f7ece.png",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "5560c18a-4c24-464e-bd09-d17852404f9c.png",
+        "url": "https://makerworld.bblmw.com/makerworld/model/DSM00000002068184/design/2025-12-02_0fed9e86aef21.png",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "IMG_9911.PNG",
+        "url": "https://makerworld.bblmw.com/makerworld/model/DSM00000002068184/design/2025-12-02_13aa6d2d7e063.png",
+        "isRealLifePhoto": 1
+      }
+    ],
+    "design_bom": [],
+    "design_guide": [],
+    "design_other": [],
+    "model_files": [
+      {
+        "thumbnailName": "pnemucatico_posacenere.jpeg",
+        "thumbnailSize": 21102,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/DSM00000002068184/msfile/2025-12-02_d9293df250a.stl.jpeg?at=1765189888&exp=1765193488&key=3bd6b1da03b768caba988f9ae0adb997&uid=0",
+        "modelName": "pnemucatico_posacenere.STL",
+        "modelSize": 3043584,
+        "modelUrl": "",
+        "modelType": "stl",
+        "modelUpdateTime": "2025-12-02T13:58:11.215Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "4d4eb0a6-8b3c-42eb-a1c1-36e2e8d04df3",
+        "children": null
+      }
+    ],
+    "instances_order": [],
+    "boms_needed": false,
+    "boms": [],
+    "boms_of_filaments": [],
+    "boms_of_materials": [],
+    "boms_v2": null,
+    "boms_of_filaments_v2": null,
+    "boms_of_materials_v2": null,
+    "boms_of_other_parts": "",
+    "boms_of_other_part_list": [],
+    "boms_links": [],
+    "preset": {
+      "type": "",
+      "filamentConfig": [],
+      "printerConfig": [],
+      "processConfig": [],
+      "printerSettings": [],
+      "file": {
+        "name": "",
+        "size": 0,
+        "url": ""
+      }
+    },
+    "bomsRegion": {
+      "name": "",
+      "icon": "",
+      "link": "",
+      "countries": null
+    }
+  },
+  "status": 1,
+  "defaultInstanceId": 2233530,
+  "isStaffPicked": false,
+  "pickReason": "",
+  "isPrintable": true,
+  "isOfficial": false,
+  "isPointRedeemable": false,
+  "pointRedeemDetail": {
+    "price": 0,
+    "sku": "",
+    "status": 0
+  },
+  "isAlreadyRedeemed": false,
+  "isExclusive": false,
+  "designCustomizeCount": 0,
+  "customizedByMakerLab": false,
+  "contest": {
+    "contestId": 0,
+    "rank": 0,
+    "status": 0,
+    "contestName": "",
+    "contestStatus": 0,
+    "comment": ""
+  },
+  "categoryByMakerLab": "",
+  "boostInfo": {
+    "total": 0,
+    "boostDesignCnt": 0,
+    "boostDesignUserCnt": 0,
+    "canBoost": false,
+    "availableTotal": 0
+  },
+  "preset": {
+    "type": "",
+    "filamentConfig": [],
+    "printerConfig": [],
+    "processConfig": [],
+    "printerSettings": [],
+    "file": {
+      "name": "",
+      "size": 0,
+      "url": ""
+    }
+  },
+  "coverLandscape": "",
+  "coverPortrait": "https://makerworld.bblmw.com/makerworld/model/DSM00000002068184/design/2025-12-02_3aa08d4ef07a48.png",
+  "steps": [],
+  "cyberBrick": {
+    "cyberBrickNeeded": false,
+    "mainControlConfig": {
+      "name": "",
+      "size": 0,
+      "url": "",
+      "uniKey": "",
+      "configName": "",
+      "note": "",
+      "encodeKey": "",
+      "encodeHash": "",
+      "fileCover": "",
+      "fileCoverTitle": "",
+      "checkSumFile": "",
+      "checkSum0": ""
+    },
+    "controlConfig": null,
+    "motionConfig": null,
+    "microPython": null,
+    "microPythonType": "",
+    "isOfficialController": false,
+    "controllerCover": {
+      "isRealLifePhoto": 0
+    },
+    "switchCovers": null,
+    "cyberBrickFramework": "",
+    "firmwareVersion": "",
+    "creationProtection": "",
+    "originMicroPython": null
+  },
+  "cyberBrickNeeded": false,
+  "isFeaturedBoms": false,
+  "isFeaturedCyberBrick": false,
+  "paidSetting": {
+    "isPaid": false,
+    "crowdfunding": 0
+  },
+  "hasBacked": false,
+  "isAIGC": false,
+  "crowdfundingInfo": {
+    "projectId": 0,
+    "rewardItemId": 0,
+    "title": "",
+    "subtitle": "",
+    "image": "",
+    "slug": ""
+  },
+  "abTestVariations": {
+    "bomPositionAndPrice": 0
+  },
+  "relateDesignDetail": null,
+  "relateDesignInfo": null,
+  "licenseDescriptionInfo": {
+    "title": "This user content is licensed under a Standard Digital File License.",
+    "content": "You shall not share, sub-license, sell, rent, host, transfer, or distribute in any way the digital or 3D printed versions of this object, nor any other derivative work of this object in its digital or physical format (including - but not limited to - remixes of this object, and hosting on other digital platforms). The objects may not be used without permission in any way whatsoever in which you charge money, or collect fees."
+  },
+  "tagsOriginal": [
+    "posacenere",
+    "pneumatico",
+    "sigarette",
+    "moto",
+    "casa",
+    "bar"
+  ]
+}

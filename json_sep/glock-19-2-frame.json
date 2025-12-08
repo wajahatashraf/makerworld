@@ -1,0 +1,448 @@
+{
+  "id": 2074548,
+  "designType": 0,
+  "title": "Glock 19.2 frame",
+  "slug": "glock-19-2-frame",
+  "titleTranslated": "",
+  "coverUrl": "https://makerworld.bblmw.com/makerworld/model/US28b1488e7ed8ed/design/2025-12-03_f7d71ea15cf5a8.jpg",
+  "summary": "<p>Glock 19.2 frame <br><br>The 3mf file uses a profile of PAHT as the main filament and ABS as the support interface. </p>",
+  "summaryTranslated": "",
+  "likeCount": 38,
+  "collectionCount": 101,
+  "shareCount": 0,
+  "printCount": 0,
+  "commentCount": 4,
+  "downloadCount": 42,
+  "rawModelFileDownloadCount": 7,
+  "readCount": 0,
+  "tags": [],
+  "tagsTranslated": [],
+  "designCreator": {
+    "uid": 2096426893,
+    "name": "NathanZ",
+    "avatar": "https://public-cdn.bblmw.com/avatar/2096426893/2025-11-05_3813f3a81c26.jpg",
+    "fanCount": 8,
+    "followCount": 1,
+    "isFollowed": false,
+    "isBlacklist": false,
+    "certificated": false,
+    "handle": "NathanZ",
+    "level": 8,
+    "gradeType": 1,
+    "canBeSubscribed": false,
+    "availableCreatorMembershipLevelCnt": 0,
+    "gotoPersonalHomepage": true,
+    "socialPreferenceMainSwitch": 1,
+    "blockUserChat": 0,
+    "blockUserCommentOrRatingOnModelOrProfile": 0,
+    "blockUserCommentOnPost": 0,
+    "blockUserMentionMe": 0
+  },
+  "designCreatorCustomization": {
+    "designHeader": "",
+    "designHeaderTranslated": "",
+    "designFooter": "",
+    "designFooterTranslated": ""
+  },
+  "categories": [
+    {
+      "id": 306,
+      "name": "Sport & Outdoors",
+      "slug": "",
+      "picUrl": "",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    },
+    {
+      "id": 300,
+      "name": "Hobby & DIY",
+      "slug": "",
+      "picUrl": "https://public-cdn.bambulab.com/category/hobbydiy.svg",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    }
+  ],
+  "modelId": "US28b1488e7ed8ed",
+  "hasLike": false,
+  "hasDislike": false,
+  "hasCollect": false,
+  "instances": [
+    {
+      "id": 2240966,
+      "profileId": 503098542,
+      "profile2dId": "",
+      "status": 1,
+      "title": "0.6mm nozzle, 0.18mm layer, 3 walls, 100% infill",
+      "titleTranslated": "",
+      "summary": "<p>.6mm hardened steel nozzle, with .18mm layer height, 100% infill for strength.,</p>",
+      "summaryTranslated": "",
+      "createTime": "2025-12-04T02:58:15Z",
+      "updateTime": "2025-12-08T04:54:18Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "2025-12-03_f7d71ea15cf5a8.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US28b1488e7ed8ed/503098542/instance/2025-12-03_f7d71ea15cf5a8.jpg",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "O1S",
+            "devProductName": "H2S",
+            "nozzleDiameter": 0.6
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.6
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.6
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.6
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US28b1488e7ed8ed/503098542/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 28610,
+              "weight": 125,
+              "filaments": [
+                {
+                  "id": "3",
+                  "type": "ABS",
+                  "color": "#000000",
+                  "usedM": "3.91",
+                  "usedG": "10"
+                },
+                {
+                  "id": "6",
+                  "type": "PA-CF",
+                  "color": "#000000",
+                  "usedM": "44.83",
+                  "usedG": "115"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 28610,
+      "weight": 125,
+      "instanceCreator": {
+        "uid": 2096426893,
+        "name": "NathanZ",
+        "avatar": "https://public-cdn.bblmw.com/avatar/2096426893/2025-11-05_3813f3a81c26.jpg",
+        "fanCount": 8,
+        "followCount": 1,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "NathanZ",
+        "level": 8,
+        "gradeType": 1,
+        "canBeSubscribed": false,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 0,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/US28b1488e7ed8ed/503098542/instance/2025-12-03_f7d71ea15cf5a8.jpg",
+      "materialCnt": 2,
+      "isDefault": false,
+      "materialColorCnt": 1,
+      "needAms": true,
+      "instanceFilaments": [
+        {
+          "type": "ABS",
+          "color": "#000000",
+          "usedM": "3.91",
+          "usedG": "10"
+        },
+        {
+          "type": "PA-CF",
+          "color": "#000000",
+          "usedM": "44.83",
+          "usedG": "115"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-04T02:58:14Z",
+      "downloadCount": 36,
+      "printCount": 0,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "2025-12-03_f7d71ea15cf5a8.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US28b1488e7ed8ed/503098542/instance/2025-12-03_f7d71ea15cf5a8.jpg",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    }
+  ],
+  "license": "CC0",
+  "allowReCreation": true,
+  "nsfw": false,
+  "originals": [],
+  "createTime": "2025-12-04T02:58:14Z",
+  "updateTime": "2025-12-08T04:54:18Z",
+  "modelSource": 1,
+  "designExtension": {
+    "design_setting": {
+      "allowOthersProfile": false,
+      "submitAsPrivate": false,
+      "designUpdateMsg": {
+        "noticeInstanceAuthor": false,
+        "noticeDownloadUser": false,
+        "content": "",
+        "images": null
+      },
+      "makerLab": "",
+      "makerLabVersion": ""
+    },
+    "design_pictures": [
+      {
+        "name": "cover",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US28b1488e7ed8ed/design/2025-12-03_f7d71ea15cf5a8.jpg",
+        "isRealLifePhoto": 0
+      }
+    ],
+    "design_bom": [],
+    "design_guide": [],
+    "design_other": [],
+    "model_files": [
+      {
+        "thumbnailName": "19.jpeg",
+        "thumbnailSize": 17839,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US28b1488e7ed8ed/msfile/2025-12-03_a0ea483689edf.stl.jpeg?at=1765192807&exp=1765196407&key=5c8ca0c6aa9d257fddbb7182fc738d9e&uid=0",
+        "modelName": "19.stl",
+        "modelSize": 3284984,
+        "modelUrl": "",
+        "modelType": "stl",
+        "modelUpdateTime": "2025-12-04T02:54:32.626Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "0fa29550-194c-4fc6-b6b4-380e45dbf39e",
+        "children": null
+      }
+    ],
+    "instances_order": [],
+    "boms_needed": false,
+    "boms": [],
+    "boms_of_filaments": [],
+    "boms_of_materials": [],
+    "boms_v2": null,
+    "boms_of_filaments_v2": null,
+    "boms_of_materials_v2": null,
+    "boms_of_other_parts": "",
+    "boms_of_other_part_list": [],
+    "boms_links": [],
+    "preset": {
+      "type": "",
+      "filamentConfig": [],
+      "printerConfig": [],
+      "processConfig": [],
+      "printerSettings": [],
+      "file": {
+        "name": "",
+        "size": 0,
+        "url": ""
+      }
+    },
+    "bomsRegion": {
+      "name": "",
+      "icon": "",
+      "link": "",
+      "countries": null
+    }
+  },
+  "status": 1,
+  "defaultInstanceId": 2240966,
+  "isStaffPicked": false,
+  "pickReason": "",
+  "isPrintable": true,
+  "isOfficial": false,
+  "isPointRedeemable": false,
+  "pointRedeemDetail": {
+    "price": 0,
+    "sku": "",
+    "status": 0
+  },
+  "isAlreadyRedeemed": false,
+  "isExclusive": false,
+  "designCustomizeCount": 0,
+  "customizedByMakerLab": false,
+  "contest": {
+    "contestId": 0,
+    "rank": 0,
+    "status": 0,
+    "contestName": "",
+    "contestStatus": 0,
+    "comment": ""
+  },
+  "categoryByMakerLab": "",
+  "boostInfo": {
+    "total": 2,
+    "boostDesignCnt": 0,
+    "boostDesignUserCnt": 0,
+    "canBoost": false,
+    "availableTotal": 0
+  },
+  "preset": {
+    "type": "",
+    "filamentConfig": [],
+    "printerConfig": [],
+    "processConfig": [],
+    "printerSettings": [],
+    "file": {
+      "name": "",
+      "size": 0,
+      "url": ""
+    }
+  },
+  "coverLandscape": "",
+  "coverPortrait": "",
+  "steps": [],
+  "cyberBrick": {
+    "cyberBrickNeeded": false,
+    "mainControlConfig": {
+      "name": "",
+      "size": 0,
+      "url": "",
+      "uniKey": "",
+      "configName": "",
+      "note": "",
+      "encodeKey": "",
+      "encodeHash": "",
+      "fileCover": "",
+      "fileCoverTitle": "",
+      "checkSumFile": "",
+      "checkSum0": ""
+    },
+    "controlConfig": null,
+    "motionConfig": null,
+    "microPython": null,
+    "microPythonType": "",
+    "isOfficialController": false,
+    "controllerCover": {
+      "isRealLifePhoto": 0
+    },
+    "switchCovers": null,
+    "cyberBrickFramework": "",
+    "firmwareVersion": "",
+    "creationProtection": "",
+    "originMicroPython": null
+  },
+  "cyberBrickNeeded": false,
+  "isFeaturedBoms": false,
+  "isFeaturedCyberBrick": false,
+  "paidSetting": {
+    "isPaid": false,
+    "crowdfunding": 0
+  },
+  "hasBacked": false,
+  "isAIGC": false,
+  "crowdfundingInfo": {
+    "projectId": 0,
+    "rewardItemId": 0,
+    "title": "",
+    "subtitle": "",
+    "image": "",
+    "slug": ""
+  },
+  "abTestVariations": {
+    "bomPositionAndPrice": 0
+  },
+  "relateDesignDetail": null,
+  "relateDesignInfo": null,
+  "licenseDescriptionInfo": {
+    "title": "",
+    "content": ""
+  },
+  "tagsOriginal": []
+}

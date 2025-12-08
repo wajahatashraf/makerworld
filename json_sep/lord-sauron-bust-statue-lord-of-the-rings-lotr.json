@@ -1,0 +1,530 @@
+{
+  "id": 2065189,
+  "designType": 0,
+  "title": "Lord Sauron Bust Statue (Lord Of The Rings - LOTR)",
+  "slug": "lord-sauron-bust-statue-lord-of-the-rings-lotr",
+  "titleTranslated": "",
+  "coverUrl": "https://makerworld.bblmw.com/makerworld/model/US43e3910d0df3a5/design/2025-12-01_f1cd751a1515c.jpg",
+  "summary": "<h2>Lord Sauron With His Ring</h2><h4>With the hype around Lord of the Rings never dying down, I decided to put together a 3D-printed bust of Sauron perfect as a dramatic little display piece for your shelf, desk, or collection. It prints great on both FDM and resin machines, with crisp details that make it fun to paint or cool to leave as is. I’m always adding new characters to the series, so if there’s someone else from Middle earth you want to see as a bust, just let me know and I’ll try to make it happen!</h4>",
+  "summaryTranslated": "",
+  "likeCount": 93,
+  "collectionCount": 233,
+  "shareCount": 0,
+  "printCount": 67,
+  "commentCount": 4,
+  "downloadCount": 126,
+  "rawModelFileDownloadCount": 23,
+  "readCount": 0,
+  "tags": [
+    "lotr",
+    "DND",
+    "dungeons and dragons",
+    "lord of the ring",
+    "sauron",
+    "one ring",
+    "one ring to rule them all",
+    "hobbits",
+    "miniature",
+    "bust",
+    "lord sauron",
+    "dark lord",
+    "sauron bust",
+    "sauron miniature"
+  ],
+  "tagsTranslated": [
+    "lotr",
+    "DND",
+    "dungeons and dragons",
+    "lord of the ring",
+    "sauron",
+    "one ring",
+    "one ring to rule them all",
+    "hobbits",
+    "miniature",
+    "bust",
+    "lord sauron",
+    "dark lord",
+    "sauron bust",
+    "sauron miniature"
+  ],
+  "designCreator": {
+    "uid": 1639582809,
+    "name": "Stache",
+    "avatar": "https://public-cdn.bblmw.com/avatar/1639582809/2025-11-26_ed1056d5450aa8.png",
+    "fanCount": 25,
+    "followCount": 0,
+    "isFollowed": false,
+    "isBlacklist": false,
+    "certificated": false,
+    "handle": "stache",
+    "level": 8,
+    "gradeType": 1,
+    "canBeSubscribed": false,
+    "availableCreatorMembershipLevelCnt": 0,
+    "gotoPersonalHomepage": true,
+    "socialPreferenceMainSwitch": 1,
+    "blockUserChat": 1,
+    "blockUserCommentOrRatingOnModelOrProfile": 0,
+    "blockUserCommentOnPost": 0,
+    "blockUserMentionMe": 0
+  },
+  "designCreatorCustomization": {
+    "designHeader": "",
+    "designHeaderTranslated": "",
+    "designFooter": "<boostme><boosttitle>Boost Me</boosttitle><boostcontent>🚀 Boosts help my models find the right people, they are greatly appreciated!</boostcontent></boostme>",
+    "designFooterTranslated": ""
+  },
+  "categories": [
+    {
+      "id": 604,
+      "name": "People",
+      "slug": "",
+      "picUrl": "",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    },
+    {
+      "id": 600,
+      "name": "Miniatures",
+      "slug": "",
+      "picUrl": "https://public-cdn.bambulab.com/category/miniatures.svg",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    }
+  ],
+  "modelId": "US43e3910d0df3a5",
+  "hasLike": false,
+  "hasDislike": false,
+  "hasCollect": false,
+  "instances": [
+    {
+      "id": 2230116,
+      "profileId": 499590427,
+      "profile2dId": "",
+      "status": 1,
+      "title": "0.16mm layer, 2 walls, 15% infill",
+      "titleTranslated": "",
+      "summary": "<ul><li>Do not forget supports, as they are needed for quite a few details!</li></ul>",
+      "summaryTranslated": "",
+      "createTime": "2025-12-01T18:56:45Z",
+      "updateTime": "2025-12-08T09:58:16Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "2025-12-01_f1cd751a1515c.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US43e3910d0df3a5/499590427/instance/2025-12-01_f1cd751a1515c.jpg",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "N1",
+            "devProductName": "A1 mini",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C12",
+              "devProductName": "P1S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N2S",
+              "devProductName": "A1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US43e3910d0df3a5/499590427/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 5888,
+              "weight": 16,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#00AE42",
+                  "usedM": "5.14",
+                  "usedG": "16"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 5888,
+      "weight": 16,
+      "instanceCreator": {
+        "uid": 1639582809,
+        "name": "Stache",
+        "avatar": "https://public-cdn.bblmw.com/avatar/1639582809/2025-11-26_ed1056d5450aa8.png",
+        "fanCount": 25,
+        "followCount": 0,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "stache",
+        "level": 8,
+        "gradeType": 1,
+        "canBeSubscribed": false,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/US43e3910d0df3a5/499590427/instance/2025-12-01_f1cd751a1515c.jpg",
+      "materialCnt": 1,
+      "isDefault": false,
+      "materialColorCnt": 1,
+      "needAms": false,
+      "instanceFilaments": [
+        {
+          "type": "PLA",
+          "color": "#00AE42",
+          "usedM": "5.14",
+          "usedG": "16"
+        }
+      ],
+      "ratingScoreTotal": 10,
+      "ratingCount": 2,
+      "score": 0.5979430758191819,
+      "publishTime": "2025-12-01T18:56:39Z",
+      "downloadCount": 105,
+      "printCount": 64,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "2025-12-01_f1cd751a1515c.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US43e3910d0df3a5/499590427/instance/2025-12-01_f1cd751a1515c.jpg",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    }
+  ],
+  "license": "Standard Digital File License",
+  "allowReCreation": false,
+  "nsfw": false,
+  "originals": [],
+  "createTime": "2025-12-01T18:56:38Z",
+  "updateTime": "2025-12-08T11:15:26Z",
+  "modelSource": 1,
+  "designExtension": {
+    "design_setting": {
+      "allowOthersProfile": false,
+      "submitAsPrivate": false,
+      "designUpdateMsg": {
+        "noticeInstanceAuthor": false,
+        "noticeDownloadUser": false,
+        "content": "",
+        "images": null
+      },
+      "makerLab": "",
+      "makerLabVersion": ""
+    },
+    "design_pictures": [
+      {
+        "name": "cover",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US43e3910d0df3a5/design/2025-12-01_f1cd751a1515c.jpg",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "Screenshot 2025-12-01 at 20.47.16.png",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US43e3910d0df3a5/design/2025-12-01_5ec2bfde5ecd38.png",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "sauronontable.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US43e3910d0df3a5/design/2025-12-01_01f05e508ea91.jpg",
+        "isRealLifePhoto": 1
+      }
+    ],
+    "design_bom": [],
+    "design_guide": [],
+    "design_other": [],
+    "model_files": [
+      {
+        "thumbnailName": "sauron.jpeg",
+        "thumbnailSize": 52504,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US43e3910d0df3a5/msfile/2025-12-01_c6bdbccade635.stl.jpeg?at=1765192787&exp=1765196387&key=b31ae41fadbffbcc055d349766d2a448&uid=0",
+        "modelName": "sauron.stl",
+        "modelSize": 74942384,
+        "modelUrl": "",
+        "modelType": "stl",
+        "modelUpdateTime": "2025-12-01T18:44:04.319Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "faa7e89d-f9f3-4fe9-ad21-ffa7a04abd55",
+        "children": null
+      }
+    ],
+    "instances_order": [],
+    "boms_needed": false,
+    "boms": [],
+    "boms_of_filaments": [],
+    "boms_of_materials": [],
+    "boms_v2": null,
+    "boms_of_filaments_v2": null,
+    "boms_of_materials_v2": null,
+    "boms_of_other_parts": "",
+    "boms_of_other_part_list": [],
+    "boms_links": [],
+    "preset": {
+      "type": "",
+      "filamentConfig": [],
+      "printerConfig": [],
+      "processConfig": [],
+      "printerSettings": [],
+      "file": {
+        "name": "",
+        "size": 0,
+        "url": ""
+      }
+    },
+    "bomsRegion": {
+      "name": "",
+      "icon": "",
+      "link": "",
+      "countries": null
+    }
+  },
+  "status": 1,
+  "defaultInstanceId": 2230116,
+  "isStaffPicked": false,
+  "pickReason": "",
+  "isPrintable": true,
+  "isOfficial": false,
+  "isPointRedeemable": false,
+  "pointRedeemDetail": {
+    "price": 0,
+    "sku": "",
+    "status": 0
+  },
+  "isAlreadyRedeemed": false,
+  "isExclusive": false,
+  "designCustomizeCount": 0,
+  "customizedByMakerLab": false,
+  "contest": {
+    "contestId": 0,
+    "rank": 0,
+    "status": 0,
+    "contestName": "",
+    "contestStatus": 0,
+    "comment": ""
+  },
+  "categoryByMakerLab": "",
+  "boostInfo": {
+    "total": 3,
+    "boostDesignCnt": 0,
+    "boostDesignUserCnt": 0,
+    "canBoost": false,
+    "availableTotal": 0
+  },
+  "preset": {
+    "type": "",
+    "filamentConfig": [],
+    "printerConfig": [],
+    "processConfig": [],
+    "printerSettings": [],
+    "file": {
+      "name": "",
+      "size": 0,
+      "url": ""
+    }
+  },
+  "coverLandscape": "",
+  "coverPortrait": "https://makerworld.bblmw.com/makerworld/model/US43e3910d0df3a5/design/2025-12-01_13aefd1d84b8a.jpg",
+  "steps": [],
+  "cyberBrick": {
+    "cyberBrickNeeded": false,
+    "mainControlConfig": {
+      "name": "",
+      "size": 0,
+      "url": "",
+      "uniKey": "",
+      "configName": "",
+      "note": "",
+      "encodeKey": "",
+      "encodeHash": "",
+      "fileCover": "",
+      "fileCoverTitle": "",
+      "checkSumFile": "",
+      "checkSum0": ""
+    },
+    "controlConfig": null,
+    "motionConfig": null,
+    "microPython": null,
+    "microPythonType": "",
+    "isOfficialController": false,
+    "controllerCover": {
+      "isRealLifePhoto": 0
+    },
+    "switchCovers": null,
+    "cyberBrickFramework": "",
+    "firmwareVersion": "",
+    "creationProtection": "",
+    "originMicroPython": null
+  },
+  "cyberBrickNeeded": false,
+  "isFeaturedBoms": false,
+  "isFeaturedCyberBrick": false,
+  "paidSetting": {
+    "isPaid": false,
+    "crowdfunding": 0
+  },
+  "hasBacked": false,
+  "isAIGC": false,
+  "crowdfundingInfo": {
+    "projectId": 0,
+    "rewardItemId": 0,
+    "title": "",
+    "subtitle": "",
+    "image": "",
+    "slug": ""
+  },
+  "abTestVariations": {
+    "bomPositionAndPrice": 0
+  },
+  "relateDesignDetail": null,
+  "relateDesignInfo": null,
+  "licenseDescriptionInfo": {
+    "title": "This user content is licensed under a Standard Digital File License.",
+    "content": "You shall not share, sub-license, sell, rent, host, transfer, or distribute in any way the digital or 3D printed versions of this object, nor any other derivative work of this object in its digital or physical format (including - but not limited to - remixes of this object, and hosting on other digital platforms). The objects may not be used without permission in any way whatsoever in which you charge money, or collect fees."
+  },
+  "tagsOriginal": [
+    "lotr",
+    "DND",
+    "dungeons and dragons",
+    "lord of the ring",
+    "sauron",
+    "one ring",
+    "one ring to rule them all",
+    "hobbits",
+    "miniature",
+    "bust",
+    "lord sauron",
+    "dark lord",
+    "sauron bust",
+    "sauron miniature"
+  ]
+}

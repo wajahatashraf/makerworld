@@ -1,0 +1,510 @@
+{
+  "id": 2070345,
+  "designType": 0,
+  "title": "Twist Lock Honeycomb Bee Container",
+  "slug": "twist-lock-honeycomb-bee-container",
+  "titleTranslated": "",
+  "coverUrl": "https://makerworld.bblmw.com/makerworld/model/USdfe91cc434d2/design/2025-12-02_22a64aa19c99b.jpg",
+  "summary": "<p>This twist lock Honeycomb Bee container is easily printed. I printed in PLA but I would imagine many types of filament would print just fine as well. There is a satisfying click when it is securely closed and again when you open the container. Due to how I modeled it, I do not see any issues if you wanted to scale up as well to an extent, but only in PLA due to honeycomb texture. Currently this model has a diameter of 90mm. A good size for gifts, MISC nuts/bolts, or anything else you wish to contain and keep safe. Enjoy!</p><p>&nbsp;</p><p>Please comment if you have any criticism or ideas for me to model in the future. Thanks!</p><p>&nbsp;</p><boostme><boosttitle>Boost Me</boosttitle><boostcontent>Feel free to boost if you would like to!</boostcontent></boostme>",
+  "summaryTranslated": "",
+  "likeCount": 13,
+  "collectionCount": 72,
+  "shareCount": 0,
+  "printCount": 9,
+  "commentCount": 3,
+  "downloadCount": 16,
+  "rawModelFileDownloadCount": 3,
+  "readCount": 0,
+  "tags": [
+    "Box",
+    "90mm",
+    "bee",
+    "honeycomb",
+    "container",
+    "twist lock",
+    "twist",
+    "lock",
+    "jewelry"
+  ],
+  "tagsTranslated": [
+    "Box",
+    "90mm",
+    "bee",
+    "honeycomb",
+    "container",
+    "twist lock",
+    "twist",
+    "lock",
+    "jewelry"
+  ],
+  "designCreator": {
+    "uid": 2219680674,
+    "name": "3DGeekFactory",
+    "avatar": "https://public-cdn.bblmw.com/avatar/0d9b1b10-ccae-11f0-bd1b-45edfe6e9caa.jpg",
+    "fanCount": 4,
+    "followCount": 0,
+    "isFollowed": false,
+    "isBlacklist": false,
+    "certificated": false,
+    "handle": "user_2219680674",
+    "level": 10,
+    "gradeType": 1,
+    "canBeSubscribed": false,
+    "availableCreatorMembershipLevelCnt": 0,
+    "gotoPersonalHomepage": true,
+    "socialPreferenceMainSwitch": 1,
+    "blockUserChat": 1,
+    "blockUserCommentOrRatingOnModelOrProfile": 0,
+    "blockUserCommentOnPost": 0,
+    "blockUserMentionMe": 0
+  },
+  "designCreatorCustomization": {
+    "designHeader": "",
+    "designHeaderTranslated": "",
+    "designFooter": "",
+    "designFooterTranslated": ""
+  },
+  "categories": [
+    {
+      "id": 406,
+      "name": "Other House Models",
+      "slug": "",
+      "picUrl": "",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    },
+    {
+      "id": 400,
+      "name": "Household",
+      "slug": "",
+      "picUrl": "https://public-cdn.bambulab.com/category/household.svg",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    }
+  ],
+  "modelId": "USdfe91cc434d2",
+  "hasLike": false,
+  "hasDislike": false,
+  "hasCollect": false,
+  "instances": [
+    {
+      "id": 2236094,
+      "profileId": 501430979,
+      "profile2dId": "",
+      "status": 1,
+      "title": "0.2mm layer, 3 walls, 15% infill",
+      "titleTranslated": "",
+      "summary": "<p>90mm Outer Diameter</p>",
+      "summaryTranslated": "",
+      "createTime": "2025-12-02T23:49:30Z",
+      "updateTime": "2025-12-07T08:06:56Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "2025-12-02_22a64aa19c99b.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/USdfe91cc434d2/501430979/instance/2025-12-02_22a64aa19c99b.jpg",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "C12",
+            "devProductName": "P1S",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N2S",
+              "devProductName": "A1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USdfe91cc434d2/501430979/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 8439,
+              "weight": 69,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#AF7933",
+                  "usedM": "23.02",
+                  "usedG": "69"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 8439,
+      "weight": 69,
+      "instanceCreator": {
+        "uid": 2219680674,
+        "name": "3DGeekFactory",
+        "avatar": "https://public-cdn.bblmw.com/avatar/0d9b1b10-ccae-11f0-bd1b-45edfe6e9caa.jpg",
+        "fanCount": 4,
+        "followCount": 0,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "user_2219680674",
+        "level": 10,
+        "gradeType": 1,
+        "canBeSubscribed": false,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/USdfe91cc434d2/501430979/instance/2025-12-02_22a64aa19c99b.jpg",
+      "materialCnt": 1,
+      "isDefault": false,
+      "materialColorCnt": 1,
+      "needAms": false,
+      "instanceFilaments": [
+        {
+          "type": "PLA",
+          "color": "#AF7933",
+          "usedM": "23.02",
+          "usedG": "69"
+        }
+      ],
+      "ratingScoreTotal": 4,
+      "ratingCount": 1,
+      "score": 0.27103209019947966,
+      "publishTime": "2025-12-02T23:49:29Z",
+      "downloadCount": 13,
+      "printCount": 9,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "2025-12-02_22a64aa19c99b.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/USdfe91cc434d2/501430979/instance/2025-12-02_22a64aa19c99b.jpg",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    }
+  ],
+  "license": "MakerWorld Exclusive License",
+  "allowReCreation": true,
+  "nsfw": false,
+  "originals": [],
+  "createTime": "2025-12-02T23:49:28Z",
+  "updateTime": "2025-12-07T20:40:50Z",
+  "modelSource": 1,
+  "designExtension": {
+    "design_setting": {
+      "allowOthersProfile": false,
+      "submitAsPrivate": false,
+      "designUpdateMsg": {
+        "noticeInstanceAuthor": false,
+        "noticeDownloadUser": false,
+        "content": "",
+        "images": null
+      },
+      "makerLab": "",
+      "makerLabVersion": ""
+    },
+    "design_pictures": [
+      {
+        "name": "cover",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USdfe91cc434d2/design/2025-12-02_22a64aa19c99b.jpg",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "20251202_151326.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USdfe91cc434d2/design/2025-12-02_3319770973f9.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "20251202_151250.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USdfe91cc434d2/design/2025-12-02_3dada8b26298e.jpg",
+        "isRealLifePhoto": 1
+      }
+    ],
+    "design_bom": [],
+    "design_guide": [],
+    "design_other": [],
+    "model_files": [
+      {
+        "thumbnailName": "Twist Lock Container Bee Box.jpeg",
+        "thumbnailSize": 0,
+        "thumbnailUrl": "",
+        "modelName": "Twist Lock Container Bee Box.step",
+        "modelSize": 8870118,
+        "modelUrl": "",
+        "modelType": "step",
+        "modelUpdateTime": "2025-12-02T22:11:10.278Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "a6d6a21a-7a87-47ed-9cad-8e6bce27543d",
+        "children": null
+      }
+    ],
+    "instances_order": [],
+    "boms_needed": false,
+    "boms": [],
+    "boms_of_filaments": [],
+    "boms_of_materials": [],
+    "boms_v2": null,
+    "boms_of_filaments_v2": null,
+    "boms_of_materials_v2": null,
+    "boms_of_other_parts": "",
+    "boms_of_other_part_list": [],
+    "boms_links": [],
+    "preset": {
+      "type": "",
+      "filamentConfig": [],
+      "printerConfig": [],
+      "processConfig": [],
+      "printerSettings": [],
+      "file": {
+        "name": "",
+        "size": 0,
+        "url": ""
+      }
+    },
+    "bomsRegion": {
+      "name": "",
+      "icon": "",
+      "link": "",
+      "countries": null
+    }
+  },
+  "status": 1,
+  "defaultInstanceId": 2236094,
+  "isStaffPicked": false,
+  "pickReason": "",
+  "isPrintable": true,
+  "isOfficial": false,
+  "isPointRedeemable": false,
+  "pointRedeemDetail": {
+    "price": 0,
+    "sku": "",
+    "status": 0
+  },
+  "isAlreadyRedeemed": false,
+  "isExclusive": false,
+  "designCustomizeCount": 0,
+  "customizedByMakerLab": false,
+  "contest": {
+    "contestId": 0,
+    "rank": 0,
+    "status": 0,
+    "contestName": "",
+    "contestStatus": 0,
+    "comment": ""
+  },
+  "categoryByMakerLab": "",
+  "boostInfo": {
+    "total": 0,
+    "boostDesignCnt": 0,
+    "boostDesignUserCnt": 0,
+    "canBoost": false,
+    "availableTotal": 0
+  },
+  "preset": {
+    "type": "",
+    "filamentConfig": [],
+    "printerConfig": [],
+    "processConfig": [],
+    "printerSettings": [],
+    "file": {
+      "name": "",
+      "size": 0,
+      "url": ""
+    }
+  },
+  "coverLandscape": "",
+  "coverPortrait": "https://makerworld.bblmw.com/makerworld/model/USdfe91cc434d2/design/2025-12-02_95069adfa80398.jpg",
+  "steps": [],
+  "cyberBrick": {
+    "cyberBrickNeeded": false,
+    "mainControlConfig": {
+      "name": "",
+      "size": 0,
+      "url": "",
+      "uniKey": "",
+      "configName": "",
+      "note": "",
+      "encodeKey": "",
+      "encodeHash": "",
+      "fileCover": "",
+      "fileCoverTitle": "",
+      "checkSumFile": "",
+      "checkSum0": ""
+    },
+    "controlConfig": null,
+    "motionConfig": null,
+    "microPython": null,
+    "microPythonType": "",
+    "isOfficialController": false,
+    "controllerCover": {
+      "isRealLifePhoto": 0
+    },
+    "switchCovers": null,
+    "cyberBrickFramework": "",
+    "firmwareVersion": "",
+    "creationProtection": "",
+    "originMicroPython": null
+  },
+  "cyberBrickNeeded": false,
+  "isFeaturedBoms": false,
+  "isFeaturedCyberBrick": false,
+  "paidSetting": {
+    "isPaid": false,
+    "crowdfunding": 0
+  },
+  "hasBacked": false,
+  "isAIGC": false,
+  "crowdfundingInfo": {
+    "projectId": 0,
+    "rewardItemId": 0,
+    "title": "",
+    "subtitle": "",
+    "image": "",
+    "slug": ""
+  },
+  "abTestVariations": {
+    "bomPositionAndPrice": 0
+  },
+  "relateDesignDetail": null,
+  "relateDesignInfo": null,
+  "licenseDescriptionInfo": {
+    "title": "This user content is licensed under the MakerWorld Exclusive License.",
+    "content": "You may create derivative works based on this object, provided that all such derivative works are published exclusively on the MakerWorld platform and include proper attribution to the original creator. You may not share, upload, host, distribute, or publish this object—or any derivative work of this object—on any other digital platform, marketplace, or distribution channel. Commercial use of this object and any derivative works is strictly prohibited. This includes, but is not limited to, selling, renting, sublicensing, or using the object in any context in which you receive monetary compensation or other financial benefits."
+  },
+  "tagsOriginal": [
+    "Box",
+    "90mm",
+    "bee",
+    "honeycomb",
+    "container",
+    "twist lock",
+    "twist",
+    "lock",
+    "jewelry"
+  ]
+}

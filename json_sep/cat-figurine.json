@@ -1,0 +1,522 @@
+{
+  "id": 2083373,
+  "designType": 0,
+  "title": "Cat Figurine",
+  "slug": "cat-figurine",
+  "titleTranslated": "Cat Figurine",
+  "coverUrl": "https://makerworld.bblmw.com/makerworld/model/US4b7a399f3346ca/design/2025-12-06_cb7e781bd6657.jpeg",
+  "summary": "<p>🐱 <strong>Stilisierte Katzenfigur – als 3D-Druckmodell für ruhige Momente</strong></p><p>Diese minimalistische Katzenfigur bringt Ruhe und Eleganz in deine Szene: Mit geschlossenen Augen, geschwungenem Schwanz und sanfter Körperhaltung strahlt sie Gelassenheit aus. Die klare Formensprache macht sie ideal für moderne Dekorationen – ob als Einzelstück, Teil eines Dioramas oder als liebevolles Geschenk für Katzenfreunde.</p><p>🖨️ <strong>Für den 3D-Druck optimiert</strong> Das Modell ist stabil konstruiert und lässt sich fast  ohne Stützstrukturen drucken. Die geschlossene Form und die harmonischen Rundungen sorgen für ein sauberes Druckbild – sowohl auf FDM- als auch Resin-Druckern.</p><p>✨ <strong>Details</strong></p><ul><li>Ausdrucksstarke, reduzierte Form mit emotionaler Tiefe</li><li>fast kein Support nötig – ideal für Anfänger und Profis</li><li>Vielseitig einsetzbar: als Deko, Geschenk oder Teil eines Dioramas</li><li>Harmoniert besonders gut mit winterlichen oder kontemplativen Szenen</li></ul>",
+  "summaryTranslated": "<p>🐱 <strong>Stylized Cat Figurine – as a 3D Print Model for Serene Moments</strong></p><p>This minimalist cat figurine brings tranquility and elegance to your scene: With closed eyes, a curved tail, and a gentle posture, it radiates serenity. Its clear design language makes it ideal for modern decorations – whether as a standalone piece, part of a diorama, or a loving gift for cat lovers.</p><p>🖨️ <strong>Optimized for 3D Printing</strong> The model is stably constructed and can be printed almost without support structures. Its closed form and harmonious curves ensure a clean print – on both FDM and resin printers.</p><p>✨ <strong>Details</strong></p><ul><li>Expressive, minimalist form with emotional depth</li><li>almost no support needed – ideal for beginners and pros</li><li>Versatile: as decoration, a gift, or part of a diorama</li><li>Harmonizes particularly well with winter or contemplative scenes</li></ul>",
+  "likeCount": 3,
+  "collectionCount": 10,
+  "shareCount": 0,
+  "printCount": 1,
+  "commentCount": 0,
+  "downloadCount": 4,
+  "rawModelFileDownloadCount": 0,
+  "readCount": 0,
+  "tags": [
+    "Cat",
+    "cat",
+    "figur",
+    "decor",
+    "decor",
+    "decoration",
+    "decoration",
+    "figure"
+  ],
+  "tagsTranslated": [
+    "Cat",
+    "cat",
+    "figur",
+    "decor",
+    "decor",
+    "decoration",
+    "decoration",
+    "figure"
+  ],
+  "designCreator": {
+    "uid": 3157446986,
+    "name": "3D Drucker",
+    "avatar": "https://public-cdn.bblmw.com/avatar/d43c87e0-d370-11f0-8a30-4d1b7cc71e19.jpg",
+    "fanCount": 1908,
+    "followCount": 0,
+    "isFollowed": false,
+    "isBlacklist": false,
+    "certificated": false,
+    "handle": "user_3157446986",
+    "level": 29,
+    "gradeType": 4,
+    "canBeSubscribed": true,
+    "availableCreatorMembershipLevelCnt": 1,
+    "gotoPersonalHomepage": true,
+    "socialPreferenceMainSwitch": 1,
+    "blockUserChat": 1,
+    "blockUserCommentOrRatingOnModelOrProfile": 0,
+    "blockUserCommentOnPost": 0,
+    "blockUserMentionMe": 0
+  },
+  "designCreatorCustomization": {
+    "designHeader": "",
+    "designHeaderTranslated": "",
+    "designFooter": "",
+    "designFooterTranslated": ""
+  },
+  "categories": [
+    {
+      "id": 401,
+      "name": "Decor",
+      "slug": "",
+      "picUrl": "",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    },
+    {
+      "id": 400,
+      "name": "Household",
+      "slug": "",
+      "picUrl": "https://public-cdn.bambulab.com/category/household.svg",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    }
+  ],
+  "modelId": "US4b7a399f3346ca",
+  "hasLike": false,
+  "hasDislike": false,
+  "hasCollect": false,
+  "instances": [
+    {
+      "id": 2251541,
+      "profileId": 506643155,
+      "profile2dId": "",
+      "status": 1,
+      "title": "0.2mm layer, 3 walls, 5% infill",
+      "titleTranslated": "",
+      "summary": "",
+      "summaryTranslated": "",
+      "createTime": "2025-12-06T14:20:04Z",
+      "updateTime": "2025-12-07T14:00:01Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "2025-12-06_cb7e781bd6657.jpeg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US4b7a399f3346ca/506643155/instance/2025-12-06_cb7e781bd6657.jpeg",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "BL-P001",
+            "devProductName": "X1 Carbon",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "C12",
+              "devProductName": "P1S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N2S",
+              "devProductName": "A1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N1",
+              "devProductName": "A1 mini",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US4b7a399f3346ca/506643155/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 5051,
+              "weight": 33,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#0078BF",
+                  "usedM": "10.33",
+                  "usedG": "33"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 5051,
+      "weight": 33,
+      "instanceCreator": {
+        "uid": 3157446986,
+        "name": "3D Drucker",
+        "avatar": "https://public-cdn.bblmw.com/avatar/d43c87e0-d370-11f0-8a30-4d1b7cc71e19.jpg",
+        "fanCount": 1908,
+        "followCount": 0,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "user_3157446986",
+        "level": 29,
+        "gradeType": 4,
+        "canBeSubscribed": true,
+        "availableCreatorMembershipLevelCnt": 1,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/US4b7a399f3346ca/506643155/instance/2025-12-06_cb7e781bd6657.jpeg",
+      "materialCnt": 1,
+      "isDefault": false,
+      "materialColorCnt": 1,
+      "needAms": false,
+      "instanceFilaments": [
+        {
+          "type": "PLA",
+          "color": "#0078BF",
+          "usedM": "10.33",
+          "usedG": "33"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-06T14:19:55Z",
+      "downloadCount": 4,
+      "printCount": 1,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "2025-12-06_cb7e781bd6657.jpeg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US4b7a399f3346ca/506643155/instance/2025-12-06_cb7e781bd6657.jpeg",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    }
+  ],
+  "license": "Standard Digital File License",
+  "allowReCreation": false,
+  "nsfw": false,
+  "originals": [],
+  "createTime": "2025-12-06T14:19:54Z",
+  "updateTime": "2025-12-07T15:11:03Z",
+  "modelSource": 1,
+  "designExtension": {
+    "design_setting": {
+      "allowOthersProfile": false,
+      "submitAsPrivate": false,
+      "designUpdateMsg": {
+        "noticeInstanceAuthor": false,
+        "noticeDownloadUser": false,
+        "content": "",
+        "images": null
+      },
+      "makerLab": "",
+      "makerLabVersion": ""
+    },
+    "design_pictures": [
+      {
+        "name": "cover",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US4b7a399f3346ca/design/2025-12-06_cb7e781bd6657.jpeg",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "IMG_7392.jpeg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US4b7a399f3346ca/design/2025-12-06_994e166712c708.jpeg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "IMG_7393.jpeg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US4b7a399f3346ca/design/2025-12-06_4d28bf6bbf1ba.jpeg",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "IMG_7394.jpeg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US4b7a399f3346ca/design/2025-12-06_0f6931b61fe53.jpeg",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "IMG_7395.jpeg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US4b7a399f3346ca/design/2025-12-06_d7b2892be64da8.jpeg",
+        "isRealLifePhoto": 0
+      }
+    ],
+    "design_bom": [],
+    "design_guide": [],
+    "design_other": [],
+    "model_files": [
+      {
+        "thumbnailName": "Katzenfigur.jpeg",
+        "thumbnailSize": 14546,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US4b7a399f3346ca/msfile/2025-12-06_72d09a4c3fefe.stl.jpeg?at=1765189833&exp=1765193433&key=2a4d7e6a5c9508d395cf256d98da0ef2&uid=0",
+        "modelName": "Katzenfigur.stl",
+        "modelSize": 24577084,
+        "modelUrl": "",
+        "modelType": "stl",
+        "modelUpdateTime": "2025-12-06T14:16:02.058Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "7fa7322a-85f9-469b-8c58-c994c69cf96d",
+        "children": null
+      }
+    ],
+    "instances_order": [],
+    "boms_needed": false,
+    "boms": [],
+    "boms_of_filaments": [],
+    "boms_of_materials": [],
+    "boms_v2": null,
+    "boms_of_filaments_v2": null,
+    "boms_of_materials_v2": null,
+    "boms_of_other_parts": "",
+    "boms_of_other_part_list": [],
+    "boms_links": [],
+    "preset": {
+      "type": "",
+      "filamentConfig": [],
+      "printerConfig": [],
+      "processConfig": [],
+      "printerSettings": [],
+      "file": {
+        "name": "",
+        "size": 0,
+        "url": ""
+      }
+    },
+    "bomsRegion": {
+      "name": "",
+      "icon": "",
+      "link": "",
+      "countries": null
+    }
+  },
+  "status": 1,
+  "defaultInstanceId": 2251541,
+  "isStaffPicked": false,
+  "pickReason": "",
+  "isPrintable": true,
+  "isOfficial": false,
+  "isPointRedeemable": false,
+  "pointRedeemDetail": {
+    "price": 0,
+    "sku": "",
+    "status": 0
+  },
+  "isAlreadyRedeemed": false,
+  "isExclusive": false,
+  "designCustomizeCount": 0,
+  "customizedByMakerLab": false,
+  "contest": {
+    "contestId": 0,
+    "rank": 0,
+    "status": 0,
+    "contestName": "",
+    "contestStatus": 0,
+    "comment": ""
+  },
+  "categoryByMakerLab": "",
+  "boostInfo": {
+    "total": 0,
+    "boostDesignCnt": 0,
+    "boostDesignUserCnt": 0,
+    "canBoost": false,
+    "availableTotal": 0
+  },
+  "preset": {
+    "type": "",
+    "filamentConfig": [],
+    "printerConfig": [],
+    "processConfig": [],
+    "printerSettings": [],
+    "file": {
+      "name": "",
+      "size": 0,
+      "url": ""
+    }
+  },
+  "coverLandscape": "",
+  "coverPortrait": "https://makerworld.bblmw.com/makerworld/model/US4b7a399f3346ca/design/2025-12-06_61b958832505c8.jpeg",
+  "steps": [],
+  "cyberBrick": {
+    "cyberBrickNeeded": false,
+    "mainControlConfig": {
+      "name": "",
+      "size": 0,
+      "url": "",
+      "uniKey": "",
+      "configName": "",
+      "note": "",
+      "encodeKey": "",
+      "encodeHash": "",
+      "fileCover": "",
+      "fileCoverTitle": "",
+      "checkSumFile": "",
+      "checkSum0": ""
+    },
+    "controlConfig": null,
+    "motionConfig": null,
+    "microPython": null,
+    "microPythonType": "",
+    "isOfficialController": false,
+    "controllerCover": {
+      "isRealLifePhoto": 0
+    },
+    "switchCovers": null,
+    "cyberBrickFramework": "",
+    "firmwareVersion": "",
+    "creationProtection": "",
+    "originMicroPython": null
+  },
+  "cyberBrickNeeded": false,
+  "isFeaturedBoms": false,
+  "isFeaturedCyberBrick": false,
+  "paidSetting": {
+    "isPaid": false,
+    "crowdfunding": 0
+  },
+  "hasBacked": false,
+  "isAIGC": false,
+  "crowdfundingInfo": {
+    "projectId": 0,
+    "rewardItemId": 0,
+    "title": "",
+    "subtitle": "",
+    "image": "",
+    "slug": ""
+  },
+  "abTestVariations": {
+    "bomPositionAndPrice": 0
+  },
+  "relateDesignDetail": null,
+  "relateDesignInfo": null,
+  "licenseDescriptionInfo": {
+    "title": "This user content is licensed under a Standard Digital File License.",
+    "content": "You shall not share, sub-license, sell, rent, host, transfer, or distribute in any way the digital or 3D printed versions of this object, nor any other derivative work of this object in its digital or physical format (including - but not limited to - remixes of this object, and hosting on other digital platforms). The objects may not be used without permission in any way whatsoever in which you charge money, or collect fees."
+  },
+  "tagsOriginal": [
+    "Cat",
+    "katze",
+    "figur",
+    "decor",
+    "dekor",
+    "decoration",
+    "dekoration",
+    "figure"
+  ]
+}

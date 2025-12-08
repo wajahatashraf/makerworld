@@ -1,0 +1,991 @@
+{
+  "id": 2075509,
+  "designType": 0,
+  "title": "Configurable WiFi realtime bitcoin price tracker",
+  "slug": "configurable-wifi-realtime-bitcoin-price-tracker",
+  "titleTranslated": "",
+  "coverUrl": "https://makerworld.bblmw.com/makerworld/model/US71914a8a7e74e1/design/2025-12-04_8ae0305aed1dc.png",
+  "summary": "<boostme><boosttitle>Boost Me</boosttitle><boostcontent>If you liked it or want to support me, please consider boosting. Thanks</boostcontent></boostme><p><br>This is a free and open-source project that lets you monitor cryptocurrency prices in real time using a small hardware device.</p><p>Unlike many similar gadgets, it uses WebSockets to push live updates to the display—multiple times per second—so the information you see is always current.</p><p>I originally built these devices for personal use while experimenting with 3D design and ESP32 development, and decided to release them publicly so anyone can build their own.</p><p>Available versions: Bitcoin (BTC), Ethereum (ETH), and Ripple (XRP).<br><br>Original repository: <a target=\"_blank\" rel=\"noopener noreferrer ugc\" href=\"https://github.com/giovantenne/CG2\">https://github.com/giovantenne/CG2</a></p><p>&nbsp;</p><figure class=\"image\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002075509/design/2025-12-04_ba841d7b33fcf8.png\"></figure><h2><strong>Features</strong></h2><ul><li>WiFi powered. No PC needed</li><li>True real-time price</li><li>Display up to 9 digits</li><li>Adjustable display brightness</li><li>24h price change</li><li>Support for more than 600 pairs</li><li>Upgradable firmware</li></ul><h2><strong>User manual</strong></h2><p>This is a stand-alone device. This means that you don’t need a PC to get it running and that you can simply power it through the micro-usb port. Before doing so you will need to connect it to your WiFi network by following these simple steps:</p><ul><li>Power-up your device. When setting it up for the first time, and everytime it is not able to connect to an existing WiFi network, the device will start in “access-point/captive-portal&#34; mode and it will broadcast the WiFi SSID “ToTheMoon”.</li><li>Connect your phone/computer to the “ToTheMoon” WiFi network using the following password: 12345678</li><li>Your phone/computer should prompt you with a login/welcome page. If not you can simply browse to the following address: <a target=\"_blank\" rel=\"noopener noreferrer ugc\" href=\"http://172.217.28.1/\"><u>http://172.217.28.1</u></a>. You should then be able to see and access the device setup interface.</li><li>On the menu click “Configure new AP”. You should then be presented with a list of existing WiFi networks.</li><li>Click on your network SSID name, enter your passphrase and click “Apply”.</li></ul><p>After the first setup, may you want to change your currency pair, adjust the number of decimal digits or change the display brightness, you can simply browse to the address shown on the display during the booting process after the logo. Before doing so, please ensure to be connected to the same WiFi network.</p><p>You also can easily update the device firmware by downloading the latest version, if needed, from the following link: <a target=\"_blank\" rel=\"noopener noreferrer ugc\" href=\"https://github.com/giovantenne/CG2/releases\"><u>https://github.com/giovantenne/CG2/releases</u></a></p><p>You can check the firmware version you are currently running by simply looking at the display during the booting process, below the bitcoin logo.<br> </p><h2><strong>Unboxing and setup video</strong></h2><figure class=\"media\"><oembed url=\"https://www.youtube.com/watch?v=KbjArYrW6Es\"></oembed></figure><h2><strong>Requirements</strong></h2><ul><li>TTGO T-Display - <a target=\"_blank\" rel=\"noopener noreferrer ugc\" href=\"https://www.lilygo.cc/products/lilygo%C2%AE-ttgo-t-display-1-14-inch-lcd-esp32-control-board\"><u>here</u></a></li><li>3.7V 1100mAh LiPo Battery with Micro JST 1.25 connector (optional)</li></ul><h2><strong>Download and load the firmware</strong></h2><p>The easiest way to flash firmware. Build your own CGv2 using the following firmware flash tool:</p><ul><li>Download the latest firmware from the <a target=\"_blank\" rel=\"noopener noreferrer ugc\" href=\"https://github.com/giovantenne/CG2/releases\"><u>Releases</u></a> page</li><li>Download the <a target=\"_blank\" rel=\"noopener noreferrer ugc\" href=\"https://github.com/giovantenne/CG2/raw/refs/heads/master/bin/partitions.bin\"><u>partitions.bin</u></a> file</li><li>Download the <a target=\"_blank\" rel=\"noopener noreferrer ugc\" href=\"https://github.com/giovantenne/CG2/raw/refs/heads/master/bin/bootloader.bin\"><u>bootloader.bin</u></a> file</li><li>Open the <a target=\"_blank\" rel=\"noopener noreferrer ugc\" href=\"https://esp.huhn.me/\"><u>ESP Web Tool</u></a> to flash the firmware directly from your browser (recommended via Google Chrome incognito mode)</li><li>Connect your device, set the table as shown in the image below, and click <i>PROGRAM</i>:</li></ul><figure class=\"image\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002075509/design/2025-12-04_e70dffb126be08.png\"></figure><h2><strong>Build from source and load the firmware</strong></h2><ul><li>Install <a target=\"_blank\" rel=\"noopener noreferrer ugc\" href=\"https://platformio.org/install/cli\"><u>PlatformIO Core</u></a></li><li>Connect the board via USB</li><li>Clone the repository: $&gt; <i>git clone https://github.com/giovantenne/CG2</i></li><li>Run cd CG2 &amp;&amp; pio run -t upload</li></ul><h4>(Optional, but often required) Add UDEV rule on Linux</h4><p>If the board is not recognized correctly or you get permission errors, add <a target=\"_blank\" rel=\"noopener noreferrer ugc\" href=\"https://docs.platformio.org/en/stable/core/installation/udev-rules.html\">this UDEV rule</a></p><h2><strong>Donations/Project contributions</strong></h2><p>If you would like to contribute and help dev team with this project you can send a donation to the following LN address ⚡<u>cg@pos.btcpayserver.it</u>⚡ or on-chain <u>bc1qdxyt2df70xh6cnysenr32pt0z0pyuelschsctv</u> <br> </p><p>If you want to order a fully assembled multipurpose V2 or V3 devices you can contribute to my job at <a target=\"_blank\" rel=\"noopener noreferrer ugc\" href=\"https://www.cryptogadgets.net/\"><u>https://www.cryptogadgets.net</u></a></p><boostme><boosttitle>Boost Me</boosttitle><boostcontent>...and happy bull-run 😄</boostcontent></boostme><p>&nbsp;</p>",
+  "summaryTranslated": "",
+  "likeCount": 11,
+  "collectionCount": 18,
+  "shareCount": 0,
+  "printCount": 0,
+  "commentCount": 0,
+  "downloadCount": 3,
+  "rawModelFileDownloadCount": 2,
+  "readCount": 0,
+  "tags": [
+    "bitcoin",
+    "ethereum",
+    "xrp",
+    "trading",
+    "crypto",
+    "cryptocurrencies",
+    "btc",
+    "eth",
+    "ESP 32"
+  ],
+  "tagsTranslated": [
+    "bitcoin",
+    "ethereum",
+    "xrp",
+    "trading",
+    "crypto",
+    "cryptocurrencies",
+    "btc",
+    "eth",
+    "ESP 32"
+  ],
+  "designCreator": {
+    "uid": 3595824004,
+    "name": "Claudio Benvenuti",
+    "avatar": "https://public-cdn.bblmw.com/avatar/3595824004/2025-10-18_f49e304c0965a.jpg",
+    "fanCount": 1,
+    "followCount": 0,
+    "isFollowed": false,
+    "isBlacklist": false,
+    "certificated": false,
+    "handle": "giovantenne",
+    "level": 10,
+    "gradeType": 1,
+    "canBeSubscribed": false,
+    "availableCreatorMembershipLevelCnt": 0,
+    "gotoPersonalHomepage": true,
+    "socialPreferenceMainSwitch": 1,
+    "blockUserChat": 1,
+    "blockUserCommentOrRatingOnModelOrProfile": 0,
+    "blockUserCommentOnPost": 0,
+    "blockUserMentionMe": 0
+  },
+  "designCreatorCustomization": {
+    "designHeader": "",
+    "designHeaderTranslated": "",
+    "designFooter": "",
+    "designFooterTranslated": ""
+  },
+  "categories": [
+    {
+      "id": 301,
+      "name": "Electronics",
+      "slug": "",
+      "picUrl": "",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    },
+    {
+      "id": 300,
+      "name": "Hobby & DIY",
+      "slug": "",
+      "picUrl": "https://public-cdn.bambulab.com/category/hobbydiy.svg",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    }
+  ],
+  "modelId": "US71914a8a7e74e1",
+  "hasLike": false,
+  "hasDislike": false,
+  "hasCollect": false,
+  "instances": [
+    {
+      "id": 2242081,
+      "profileId": 503757154,
+      "profile2dId": "",
+      "status": 1,
+      "title": "BTC version - 0.2mm layer, 2 walls, 15% infill",
+      "titleTranslated": "",
+      "summary": "",
+      "summaryTranslated": "",
+      "createTime": "2025-12-04T11:13:32Z",
+      "updateTime": "2025-12-05T07:50:41Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "2025-12-04_8ae0305aed1dc.png",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US71914a8a7e74e1/503757154/instance/2025-12-04_8ae0305aed1dc.png",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "N7",
+            "devProductName": "P2S",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [],
+          "plates": [
+            {
+              "index": 1,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US71914a8a7e74e1/503757154/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 3809,
+              "weight": 26,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#161616",
+                  "usedM": "4.10",
+                  "usedG": "13"
+                },
+                {
+                  "id": "3",
+                  "type": "PLA",
+                  "color": "#F98C36",
+                  "usedM": "4.26",
+                  "usedG": "13"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 3809,
+      "weight": 26,
+      "instanceCreator": {
+        "uid": 3595824004,
+        "name": "Claudio Benvenuti",
+        "avatar": "https://public-cdn.bblmw.com/avatar/3595824004/2025-10-18_f49e304c0965a.jpg",
+        "fanCount": 1,
+        "followCount": 0,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "giovantenne",
+        "level": 10,
+        "gradeType": 1,
+        "canBeSubscribed": false,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/US71914a8a7e74e1/503757154/instance/2025-12-04_8ae0305aed1dc.png",
+      "materialCnt": 2,
+      "isDefault": false,
+      "materialColorCnt": 2,
+      "needAms": true,
+      "instanceFilaments": [
+        {
+          "type": "PLA",
+          "color": "#161616",
+          "usedM": "4.10",
+          "usedG": "13"
+        },
+        {
+          "type": "PLA",
+          "color": "#F98C36",
+          "usedM": "4.26",
+          "usedG": "13"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-04T15:11:57Z",
+      "downloadCount": 1,
+      "printCount": 0,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "2025-12-04_8ae0305aed1dc.png",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US71914a8a7e74e1/503757154/instance/2025-12-04_8ae0305aed1dc.png",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    },
+    {
+      "id": 2242128,
+      "profileId": 503602580,
+      "profile2dId": "",
+      "status": 1,
+      "title": "ETH version - 0.2mm layer, 2 walls, 15% infill",
+      "titleTranslated": "",
+      "summary": "",
+      "summaryTranslated": "",
+      "createTime": "2025-12-04T11:32:12Z",
+      "updateTime": "2025-12-05T07:50:56Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "eth.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US71914a8a7e74e1/503602580/instance/2025-12-04_e2dc2eb65780b.jpg",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "N7",
+            "devProductName": "P2S",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N2S",
+              "devProductName": "A1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C12",
+              "devProductName": "P1S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N1",
+              "devProductName": "A1 mini",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US71914a8a7e74e1/503602580/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 3664,
+              "weight": 26,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#161616",
+                  "usedM": "8.43",
+                  "usedG": "26"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 3664,
+      "weight": 26,
+      "instanceCreator": {
+        "uid": 3595824004,
+        "name": "Claudio Benvenuti",
+        "avatar": "https://public-cdn.bblmw.com/avatar/3595824004/2025-10-18_f49e304c0965a.jpg",
+        "fanCount": 1,
+        "followCount": 0,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "giovantenne",
+        "level": 10,
+        "gradeType": 1,
+        "canBeSubscribed": false,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/US71914a8a7e74e1/503602580/instance/2025-12-04_e2dc2eb65780b.jpg",
+      "materialCnt": 1,
+      "isDefault": false,
+      "materialColorCnt": 1,
+      "needAms": false,
+      "instanceFilaments": [
+        {
+          "type": "PLA",
+          "color": "#161616",
+          "usedM": "8.43",
+          "usedG": "26"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-04T13:08:27Z",
+      "downloadCount": 0,
+      "printCount": 0,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "eth.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US71914a8a7e74e1/503602580/instance/2025-12-04_e2dc2eb65780b.jpg",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    },
+    {
+      "id": 2242133,
+      "profileId": 503603320,
+      "profile2dId": "",
+      "status": 1,
+      "title": "XRP version - 0.2mm layer, 2 walls, 15% infill",
+      "titleTranslated": "",
+      "summary": "",
+      "summaryTranslated": "",
+      "createTime": "2025-12-04T11:33:48Z",
+      "updateTime": "2025-12-05T07:50:40Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "xrp.png",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US71914a8a7e74e1/503603320/instance/2025-12-04_418120b1aadd28.png",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "N7",
+            "devProductName": "P2S",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C12",
+              "devProductName": "P1S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N2S",
+              "devProductName": "A1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N1",
+              "devProductName": "A1 mini",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US71914a8a7e74e1/503603320/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 3652,
+              "weight": 26,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#161616",
+                  "usedM": "8.50",
+                  "usedG": "26"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 3652,
+      "weight": 26,
+      "instanceCreator": {
+        "uid": 3595824004,
+        "name": "Claudio Benvenuti",
+        "avatar": "https://public-cdn.bblmw.com/avatar/3595824004/2025-10-18_f49e304c0965a.jpg",
+        "fanCount": 1,
+        "followCount": 0,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "giovantenne",
+        "level": 10,
+        "gradeType": 1,
+        "canBeSubscribed": false,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/US71914a8a7e74e1/503603320/instance/2025-12-04_418120b1aadd28.png",
+      "materialCnt": 1,
+      "isDefault": false,
+      "materialColorCnt": 1,
+      "needAms": false,
+      "instanceFilaments": [
+        {
+          "type": "PLA",
+          "color": "#161616",
+          "usedM": "8.50",
+          "usedG": "26"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-04T13:09:07Z",
+      "downloadCount": 0,
+      "printCount": 0,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "xrp.png",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US71914a8a7e74e1/503603320/instance/2025-12-04_418120b1aadd28.png",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    }
+  ],
+  "license": "Standard Digital File License",
+  "allowReCreation": false,
+  "nsfw": false,
+  "originals": [],
+  "createTime": "2025-12-04T11:13:29Z",
+  "updateTime": "2025-12-08T00:50:37Z",
+  "modelSource": 1,
+  "designExtension": {
+    "design_setting": {
+      "allowOthersProfile": false,
+      "submitAsPrivate": false,
+      "designUpdateMsg": {
+        "noticeInstanceAuthor": false,
+        "noticeDownloadUser": false,
+        "content": "",
+        "images": null
+      },
+      "makerLab": "",
+      "makerLabVersion": ""
+    },
+    "design_pictures": [
+      {
+        "name": "cover",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US71914a8a7e74e1/design/2025-12-04_8ae0305aed1dc.png",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "PXL_20230209_141911229.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US71914a8a7e74e1/design/2025-12-04_58ac1148748c.jpg",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "PXL_20230209_141916840.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US71914a8a7e74e1/design/2025-12-04_4e74e070e20108.jpg",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "1680892734-btc-edited-edited.png",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US71914a8a7e74e1/design/2025-12-04_c80d104f4a8058.png",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "eth.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US71914a8a7e74e1/design/2025-12-04_3c384d5ebafef.jpg",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "xrp.png",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US71914a8a7e74e1/design/2025-12-04_c87787d232c9d.png",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "PXL_20230209_133517268.PORTRAIT.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US71914a8a7e74e1/design/2025-12-04_cd7d64d1441908.jpg",
+        "isRealLifePhoto": 1
+      }
+    ],
+    "design_bom": [],
+    "design_guide": [],
+    "design_other": [],
+    "model_files": [
+      {
+        "thumbnailName": "CG2_case.jpeg",
+        "thumbnailSize": 27578,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US71914a8a7e74e1/msfile/2025-12-04_fdda0108be6ee.stl.jpeg?at=1765189845&exp=1765193445&key=c2cdf528ba320832cf5a377cac59ce15&uid=0",
+        "modelName": "CG2_case.stl",
+        "modelSize": 72584,
+        "modelUrl": "",
+        "modelType": "stl",
+        "modelUpdateTime": "2025-12-04T10:47:38.776Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "766817ce-6b56-440c-a057-02d4e77883da",
+        "children": null
+      },
+      {
+        "thumbnailName": "BTC.jpeg",
+        "thumbnailSize": 21106,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US71914a8a7e74e1/msfile/2025-12-04_eecf490938ff.stl.jpeg?at=1765189845&exp=1765193445&key=c2cdf528ba320832cf5a377cac59ce15&uid=0",
+        "modelName": "BTC.stl",
+        "modelSize": 90884,
+        "modelUrl": "",
+        "modelType": "stl",
+        "modelUpdateTime": "2025-12-04T10:47:38.776Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "eda99c74-50d5-4cf4-8a80-4300d18e6923",
+        "children": null
+      },
+      {
+        "thumbnailName": "XRP.jpeg",
+        "thumbnailSize": 28002,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US71914a8a7e74e1/msfile/2025-12-04_7a84ef1a82a24.stl.jpeg?at=1765189845&exp=1765193445&key=c2cdf528ba320832cf5a377cac59ce15&uid=0",
+        "modelName": "XRP.stl",
+        "modelSize": 337484,
+        "modelUrl": "",
+        "modelType": "stl",
+        "modelUpdateTime": "2025-12-04T10:47:38.776Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "66ccee1c-6043-4d87-a3c5-fad1cf436b8a",
+        "children": null
+      },
+      {
+        "thumbnailName": "ETH.jpeg",
+        "thumbnailSize": 28619,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US71914a8a7e74e1/msfile/2025-12-04_755aec2da874a8.stl.jpeg?at=1765189845&exp=1765193445&key=c2cdf528ba320832cf5a377cac59ce15&uid=0",
+        "modelName": "ETH.stl",
+        "modelSize": 215684,
+        "modelUrl": "",
+        "modelType": "stl",
+        "modelUpdateTime": "2025-12-04T10:47:38.776Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "b892ad6f-f2c8-4bec-a08d-1d9f456556fd",
+        "children": null
+      }
+    ],
+    "instances_order": [],
+    "boms_needed": false,
+    "boms": [],
+    "boms_of_filaments": [],
+    "boms_of_materials": [],
+    "boms_v2": null,
+    "boms_of_filaments_v2": null,
+    "boms_of_materials_v2": null,
+    "boms_of_other_parts": "",
+    "boms_of_other_part_list": [],
+    "boms_links": [],
+    "preset": {
+      "type": "",
+      "filamentConfig": [],
+      "printerConfig": [],
+      "processConfig": [],
+      "printerSettings": [],
+      "file": {
+        "name": "",
+        "size": 0,
+        "url": ""
+      }
+    },
+    "bomsRegion": {
+      "name": "",
+      "icon": "",
+      "link": "",
+      "countries": null
+    }
+  },
+  "status": 1,
+  "defaultInstanceId": 2242081,
+  "isStaffPicked": false,
+  "pickReason": "",
+  "isPrintable": true,
+  "isOfficial": false,
+  "isPointRedeemable": false,
+  "pointRedeemDetail": {
+    "price": 0,
+    "sku": "",
+    "status": 0
+  },
+  "isAlreadyRedeemed": false,
+  "isExclusive": false,
+  "designCustomizeCount": 0,
+  "customizedByMakerLab": false,
+  "contest": {
+    "contestId": 0,
+    "rank": 0,
+    "status": 0,
+    "contestName": "",
+    "contestStatus": 0,
+    "comment": ""
+  },
+  "categoryByMakerLab": "",
+  "boostInfo": {
+    "total": 0,
+    "boostDesignCnt": 0,
+    "boostDesignUserCnt": 0,
+    "canBoost": false,
+    "availableTotal": 0
+  },
+  "preset": {
+    "type": "",
+    "filamentConfig": [],
+    "printerConfig": [],
+    "processConfig": [],
+    "printerSettings": [],
+    "file": {
+      "name": "",
+      "size": 0,
+      "url": ""
+    }
+  },
+  "coverLandscape": "",
+  "coverPortrait": "https://makerworld.bblmw.com/makerworld/model/US71914a8a7e74e1/design/2025-12-04_3e43dd90002aa8.png",
+  "steps": [],
+  "cyberBrick": {
+    "cyberBrickNeeded": false,
+    "mainControlConfig": {
+      "name": "",
+      "size": 0,
+      "url": "",
+      "uniKey": "",
+      "configName": "",
+      "note": "",
+      "encodeKey": "",
+      "encodeHash": "",
+      "fileCover": "",
+      "fileCoverTitle": "",
+      "checkSumFile": "",
+      "checkSum0": ""
+    },
+    "controlConfig": null,
+    "motionConfig": null,
+    "microPython": null,
+    "microPythonType": "",
+    "isOfficialController": false,
+    "controllerCover": {
+      "isRealLifePhoto": 0
+    },
+    "switchCovers": null,
+    "cyberBrickFramework": "",
+    "firmwareVersion": "",
+    "creationProtection": "",
+    "originMicroPython": null
+  },
+  "cyberBrickNeeded": false,
+  "isFeaturedBoms": false,
+  "isFeaturedCyberBrick": false,
+  "paidSetting": {
+    "isPaid": false,
+    "crowdfunding": 0
+  },
+  "hasBacked": false,
+  "isAIGC": false,
+  "crowdfundingInfo": {
+    "projectId": 0,
+    "rewardItemId": 0,
+    "title": "",
+    "subtitle": "",
+    "image": "",
+    "slug": ""
+  },
+  "abTestVariations": {
+    "bomPositionAndPrice": 0
+  },
+  "relateDesignDetail": null,
+  "relateDesignInfo": null,
+  "licenseDescriptionInfo": {
+    "title": "This user content is licensed under a Standard Digital File License.",
+    "content": "You shall not share, sub-license, sell, rent, host, transfer, or distribute in any way the digital or 3D printed versions of this object, nor any other derivative work of this object in its digital or physical format (including - but not limited to - remixes of this object, and hosting on other digital platforms). The objects may not be used without permission in any way whatsoever in which you charge money, or collect fees."
+  },
+  "tagsOriginal": [
+    "bitcoin",
+    "ethereum",
+    "xrp",
+    "trading",
+    "crypto",
+    "cryptocurrencies",
+    "btc",
+    "eth",
+    "ESP 32"
+  ]
+}

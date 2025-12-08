@@ -1,0 +1,3648 @@
+{
+  "id": 2085443,
+  "designType": 0,
+  "title": "Filament Spool Repurpose",
+  "slug": "filament-spool-repurpose",
+  "titleTranslated": "",
+  "coverUrl": "https://makerworld.bblmw.com/makerworld/model/USa7df3d18ef2068/design/2025-12-06_6302c7dbde89c.jpeg",
+  "summary": "<p>I wasn&#39;t sure what to do with my empty 3D printer filament spools. Instead of throwing them out I tried to think of a way to repurpose it. </p><p>By wrapping Christmas lights around the spool, you create a neat, circular reel that prevents tangling and makes storage easier. </p><p>Printed from PETG because its typically stored in a non-climate-controlled environment.</p><p>4 Plates: Two are the same but with a slightly thicker or thinner grip for holding, depending on your preference.</p><p>Adjust any of the setting or plates as you see fit!</p><p>Fits Elegoo and Sunlu spools, but I think it would work on any spool with the inside diameter bigger than 2.75 inches.</p><p>You can flip the handle to hold the end of the light string and to stack on top of each other easily.</p>",
+  "summaryTranslated": "",
+  "likeCount": 12,
+  "collectionCount": 20,
+  "shareCount": 0,
+  "printCount": 0,
+  "commentCount": 0,
+  "downloadCount": 0,
+  "rawModelFileDownloadCount": 0,
+  "readCount": 0,
+  "tags": [
+    "filament spool accessory",
+    "SUNLU",
+    "spool",
+    "ELEGOO",
+    "re use",
+    "light spool",
+    "repurpose"
+  ],
+  "tagsTranslated": [
+    "filament spool accessory",
+    "SUNLU",
+    "spool",
+    "ELEGOO",
+    "re use",
+    "light spool",
+    "repurpose"
+  ],
+  "designCreator": {
+    "uid": 1982795433,
+    "name": "Angry Gnome 3D",
+    "avatar": "https://public-cdn.bblmw.com/avatar/1982795433/2024-07-19_47d330241881a.png",
+    "fanCount": 5,
+    "followCount": 1,
+    "isFollowed": false,
+    "isBlacklist": false,
+    "certificated": false,
+    "handle": "AngryGnome_3D",
+    "level": 16,
+    "gradeType": 2,
+    "canBeSubscribed": false,
+    "availableCreatorMembershipLevelCnt": 0,
+    "gotoPersonalHomepage": true,
+    "socialPreferenceMainSwitch": 1,
+    "blockUserChat": 1,
+    "blockUserCommentOrRatingOnModelOrProfile": 0,
+    "blockUserCommentOnPost": 0,
+    "blockUserMentionMe": 0
+  },
+  "designCreatorCustomization": {
+    "designHeader": "",
+    "designHeaderTranslated": "",
+    "designFooter": "",
+    "designFooterTranslated": ""
+  },
+  "categories": [
+    {
+      "id": 701,
+      "name": "Organizers",
+      "slug": "",
+      "picUrl": "",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    },
+    {
+      "id": 700,
+      "name": "Tools",
+      "slug": "",
+      "picUrl": "https://public-cdn.bambulab.com/category/tools.svg",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    }
+  ],
+  "modelId": "USa7df3d18ef2068",
+  "hasLike": false,
+  "hasDislike": false,
+  "hasCollect": false,
+  "instances": [
+    {
+      "id": 2253899,
+      "profileId": 507441869,
+      "profile2dId": "",
+      "status": 1,
+      "title": "0.2mm layer, 4 walls, 10% infill",
+      "titleTranslated": "",
+      "summary": "<p>4 Plates- Feel free to combine and adjust as you see fit!</p><p>Mostly standard settings:</p><ul><li>Less Infill</li><li>More walls</li><li>Increased support Top Z distance</li><li>Increased support object layer gap</li></ul><p>Please adjust to personal preference or to save time and material!</p>",
+      "summaryTranslated": "",
+      "createTime": "2025-12-07T01:06:02Z",
+      "updateTime": "2025-12-07T01:15:26Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "2025-12-06_6302c7dbde89c.jpeg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/USa7df3d18ef2068/507441869/instance/2025-12-06_6302c7dbde89c.jpeg",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "C12",
+            "devProductName": "P1S",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N1",
+              "devProductName": "A1 mini",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N2S",
+              "devProductName": "A1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "Thinner Grip Holder",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USa7df3d18ef2068/507441869/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 10848,
+              "weight": 85,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PETG",
+                  "color": "#000000",
+                  "usedM": "27.38",
+                  "usedG": "85"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 2,
+              "name": "End Cap",
+              "thumbnail": {
+                "name": "plate_2.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USa7df3d18ef2068/507441869/instance/plate_2.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 5706,
+              "weight": 49,
+              "filaments": [
+                {
+                  "id": "2",
+                  "type": "PETG",
+                  "color": "#FFFFFF",
+                  "usedM": "15.90",
+                  "usedG": "49"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 3,
+              "name": "Thicker Grip Holder",
+              "thumbnail": {
+                "name": "plate_3.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USa7df3d18ef2068/507441869/instance/plate_3.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 10399,
+              "weight": 83,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PETG",
+                  "color": "#000000",
+                  "usedM": "26.67",
+                  "usedG": "83"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 4,
+              "name": "Threaded Holder",
+              "thumbnail": {
+                "name": "plate_4.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USa7df3d18ef2068/507441869/instance/plate_4.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 1858,
+              "weight": 6,
+              "filaments": [
+                {
+                  "id": "2",
+                  "type": "PETG",
+                  "color": "#FFFFFF",
+                  "usedM": "1.65",
+                  "usedG": "6"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 28811,
+      "weight": 223,
+      "instanceCreator": {
+        "uid": 1982795433,
+        "name": "Angry Gnome 3D",
+        "avatar": "https://public-cdn.bblmw.com/avatar/1982795433/2024-07-19_47d330241881a.png",
+        "fanCount": 5,
+        "followCount": 1,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "AngryGnome_3D",
+        "level": 16,
+        "gradeType": 2,
+        "canBeSubscribed": false,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/USa7df3d18ef2068/507441869/instance/2025-12-06_6302c7dbde89c.jpeg",
+      "materialCnt": 2,
+      "isDefault": false,
+      "materialColorCnt": 2,
+      "needAms": false,
+      "instanceFilaments": [
+        {
+          "type": "PETG",
+          "color": "#000000",
+          "usedM": "54.05",
+          "usedG": "168"
+        },
+        {
+          "type": "PETG",
+          "color": "#FFFFFF",
+          "usedM": "17.55",
+          "usedG": "55"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-07T01:06:00Z",
+      "downloadCount": 0,
+      "printCount": 0,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "2025-12-06_6302c7dbde89c.jpeg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/USa7df3d18ef2068/507441869/instance/2025-12-06_6302c7dbde89c.jpeg",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    }
+  ],
+  "license": "Standard Digital File License",
+  "allowReCreation": false,
+  "nsfw": false,
+  "originals": [],
+  "createTime": "2025-12-07T01:06:00Z",
+  "updateTime": "2025-12-08T10:46:07Z",
+  "modelSource": 1,
+  "designExtension": {
+    "design_setting": {
+      "allowOthersProfile": false,
+      "submitAsPrivate": false,
+      "designUpdateMsg": {
+        "noticeInstanceAuthor": false,
+        "noticeDownloadUser": false,
+        "content": "",
+        "images": null
+      },
+      "makerLab": "",
+      "makerLabVersion": ""
+    },
+    "design_pictures": [
+      {
+        "name": "cover",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USa7df3d18ef2068/design/2025-12-06_6302c7dbde89c.jpeg",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "Thick Holder.jpeg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USa7df3d18ef2068/design/2025-12-06_b09d12ee430ab8.jpeg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "Thin Holder.jpeg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USa7df3d18ef2068/design/2025-12-06_66f8212c548918.jpeg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "Spool Holder Handle.jpeg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USa7df3d18ef2068/design/2025-12-06_1dbba98cc6433.jpeg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "Spool Holder thin & Thick.jpeg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USa7df3d18ef2068/design/2025-12-06_26c4e3cb3e06f8.jpeg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "Handle on Spool.jpeg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USa7df3d18ef2068/design/2025-12-06_18d77e0c23a2c.jpeg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "Securing End of Plug.jpeg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USa7df3d18ef2068/design/2025-12-06_001c65c9d5c018.jpeg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "In Use .gif",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USa7df3d18ef2068/design/2025-12-06_aee16baee073e.gif",
+        "isRealLifePhoto": 1
+      }
+    ],
+    "design_bom": [],
+    "design_guide": [],
+    "design_other": [],
+    "model_files": [],
+    "instances_order": [],
+    "boms_needed": false,
+    "boms": [],
+    "boms_of_filaments": [],
+    "boms_of_materials": [],
+    "boms_v2": [],
+    "boms_of_filaments_v2": [
+      {
+        "sku": "g02-k0-1.75-1000-splfree",
+        "spuName": "PETG HF",
+        "handle": "petg-hf",
+        "quantity": 1,
+        "productProperyList": [
+          {
+            "key": "Color",
+            "keyId": "10935428120712",
+            "values": [
+              {
+                "value": "Black (33102)",
+                "valueId": "564681894469070866",
+                "colorImage": "https://store.bblcdn.com/s7/default/6c735633c22748908ff584f9f5e1de89/0cf39d0e4c6c43b38fef498561894508.png"
+              },
+              {
+                "value": "White (33100)",
+                "valueId": "564681894469070867",
+                "colorImage": "https://store.bblcdn.com/s7/default/4a7f9361225f4f69b388615e247f3b62/d0124e2bbb174c8ba1bad0675d35e37a.png"
+              },
+              {
+                "value": "Red (33200)",
+                "valueId": "564681894469070864",
+                "colorImage": "https://store.bblcdn.com/s7/default/709cf02acaca4145952913934f200a53/6f6460b12d9348e99b5070a8284c0409.png"
+              },
+              {
+                "value": "Gray (33101)",
+                "valueId": "564681894469070868",
+                "colorImage": "https://store.bblcdn.com/s7/default/5582df632ed74f38a00384ddb2c2064e/9a7dade47ad44a37a39325b7363a0370.png"
+              },
+              {
+                "value": "Dark Gray (33103)",
+                "valueId": "564681894469070874",
+                "colorImage": "https://store.bblcdn.com/s7/default/c5498dad6adb4a4eaadde859a7f997ea/1607ecea09a94ff7b3d985685aa31d54.png"
+              },
+              {
+                "value": "Cream (33401)",
+                "valueId": "564681894469070875",
+                "colorImage": "https://store.bblcdn.com/s7/default/13884494e0354d6f952db38ca365f3e0/61202de96c7c49ccab34f0cc001157ee.png"
+              },
+              {
+                "value": "Yellow (33400)",
+                "valueId": "564681894469070869",
+                "colorImage": "https://store.bblcdn.com/s7/default/58af1b6933954bd5af530072c5e9c5b1/884a185a0d6e4b58a9c055dcfabe7174.png"
+              },
+              {
+                "value": "Orange (33300)",
+                "valueId": "564681894469070870",
+                "colorImage": "https://store.bblcdn.com/s7/default/5c5e4de6b8424bb8b84793e8dcc9802e/bfa461028ea3467aa362bbe369a84500.png"
+              },
+              {
+                "value": "Peanut Brown (33801)",
+                "valueId": "564681894469070873",
+                "colorImage": "https://store.bblcdn.com/s7/default/365fda6e85eb4d8896228f46a1d544b0/99c7222bb9d644df8f46109bb1a099da.png"
+              },
+              {
+                "value": "Lime Green (33501)",
+                "valueId": "564681894469070876",
+                "colorImage": "https://store.bblcdn.com/s7/default/153b1266f7334a3f8cce41e99924e32a/38812377e81940668994d607c5af121f.png"
+              },
+              {
+                "value": "Green (33500)",
+                "valueId": "564681894469070871",
+                "colorImage": "https://store.bblcdn.com/s7/default/f2b2a518b63248339b48fa4da8ed5c3e/aee675e95734414ca1e9b6f83ba6e7cf.png"
+              },
+              {
+                "value": "Forest Green (33502)",
+                "valueId": "564681894469070872",
+                "colorImage": "https://store.bblcdn.com/s7/default/8620e8a63e7d46d2a488d7282c2b97fb/616eb09aec544622963c5f1a9fb6424a.png"
+              },
+              {
+                "value": "Lake Blue (33601)",
+                "valueId": "564681894469070877",
+                "colorImage": "https://store.bblcdn.com/s7/default/9d372967762642129819a39527033e1b/26cf49afc41b4a8eb01f53084a0aba3c.png"
+              },
+              {
+                "value": "Blue (33600)",
+                "valueId": "564681894469070865",
+                "colorImage": "https://store.bblcdn.com/s7/default/945e8fad01b048b6b79c3c15859265b8/a3478612f8b24e47b12a3d86116de7a6.png"
+              }
+            ]
+          },
+          {
+            "key": "Type",
+            "keyId": "10935428153480",
+            "values": [
+              {
+                "value": "Refill",
+                "valueId": "564681894469070878",
+                "colorImage": ""
+              },
+              {
+                "value": "Filament with spool",
+                "valueId": "564681894469070879",
+                "colorImage": ""
+              }
+            ]
+          },
+          {
+            "key": "Size",
+            "keyId": "10935428186248",
+            "values": [
+              {
+                "value": "1 kg",
+                "valueId": "564681894469070880",
+                "colorImage": ""
+              }
+            ]
+          }
+        ],
+        "productSkuList": [
+          {
+            "sku": "g02-b0-1.75-1000-spl",
+            "skuId": "42735939420296",
+            "skuName": "Blue (33600) / Filament with spool / 1 kg",
+            "price": 22.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/74a83c3b90a94a438ba1012d99405751/PETGHF_5.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "10935428120712",
+                "value": "Blue (33600)",
+                "valueId": "564681894469070865"
+              },
+              {
+                "key": "Type",
+                "keyId": "10935428153480",
+                "value": "Filament with spool",
+                "valueId": "564681894469070879"
+              },
+              {
+                "key": "Size",
+                "keyId": "10935428186248",
+                "value": "1 kg",
+                "valueId": "564681894469070880"
+              }
+            ],
+            "priceStr": "$22.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 13.79,
+              "lowestPriceStr": "$13.79",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "g02-r0-1.75-1000-spl",
+            "skuId": "42735939551368",
+            "skuName": "Red (33200) / Filament with spool / 1 kg",
+            "price": 22.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/2167472e11724b8bb44afcc2e365a703/5_86b594d6-b4dd-498d-8adc-51ca350410e3.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "10935428120712",
+                "value": "Red (33200)",
+                "valueId": "564681894469070864"
+              },
+              {
+                "key": "Type",
+                "keyId": "10935428153480",
+                "value": "Filament with spool",
+                "valueId": "564681894469070879"
+              },
+              {
+                "key": "Size",
+                "keyId": "10935428186248",
+                "value": "1 kg",
+                "valueId": "564681894469070880"
+              }
+            ],
+            "priceStr": "$22.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 13.79,
+              "lowestPriceStr": "$13.79",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "g02-y0-1.75-1000-splfree",
+            "skuId": "42735939649672",
+            "skuName": "Yellow (33400) / Refill / 1 kg",
+            "price": 19.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/e6e2585de3cf45bdafcdc906b5c30e78/PETGHF_2.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "10935428120712",
+                "value": "Yellow (33400)",
+                "valueId": "564681894469070869"
+              },
+              {
+                "key": "Type",
+                "keyId": "10935428153480",
+                "value": "Refill",
+                "valueId": "564681894469070878"
+              },
+              {
+                "key": "Size",
+                "keyId": "10935428186248",
+                "value": "1 kg",
+                "valueId": "564681894469070880"
+              }
+            ],
+            "priceStr": "$19.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 11.99,
+              "lowestPriceStr": "$11.99",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "g02-k0-1.75-1000-spl",
+            "skuId": "42735939682440",
+            "skuName": "Black (33102) / Filament with spool / 1 kg",
+            "price": 22.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/834a8ad1816747b290e1d6c0ea018942/PETGHF_6.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "10935428120712",
+                "value": "Black (33102)",
+                "valueId": "564681894469070866"
+              },
+              {
+                "key": "Type",
+                "keyId": "10935428153480",
+                "value": "Filament with spool",
+                "valueId": "564681894469070879"
+              },
+              {
+                "key": "Size",
+                "keyId": "10935428186248",
+                "value": "1 kg",
+                "valueId": "564681894469070880"
+              }
+            ],
+            "priceStr": "$22.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 13.79,
+              "lowestPriceStr": "$13.79",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "g02-k0-1.75-1000-splfree",
+            "skuId": "42735939715208",
+            "skuName": "Black (33102) / Refill / 1 kg",
+            "price": 19.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/834a8ad1816747b290e1d6c0ea018942/PETGHF_6.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "10935428120712",
+                "value": "Black (33102)",
+                "valueId": "564681894469070866"
+              },
+              {
+                "key": "Type",
+                "keyId": "10935428153480",
+                "value": "Refill",
+                "valueId": "564681894469070878"
+              },
+              {
+                "key": "Size",
+                "keyId": "10935428186248",
+                "value": "1 kg",
+                "valueId": "564681894469070880"
+              }
+            ],
+            "priceStr": "$19.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 11.99,
+              "lowestPriceStr": "$11.99",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "g02-d0-1.75-1000-spl",
+            "skuId": "42735939747976",
+            "skuName": "Gray (33101) / Filament with spool / 1 kg",
+            "price": 22.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/b63d30f16c0746abba10d7ea131b3227/PETGHF_1.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "10935428120712",
+                "value": "Gray (33101)",
+                "valueId": "564681894469070868"
+              },
+              {
+                "key": "Type",
+                "keyId": "10935428153480",
+                "value": "Filament with spool",
+                "valueId": "564681894469070879"
+              },
+              {
+                "key": "Size",
+                "keyId": "10935428186248",
+                "value": "1 kg",
+                "valueId": "564681894469070880"
+              }
+            ],
+            "priceStr": "$22.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 13.79,
+              "lowestPriceStr": "$13.79",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "g02-w0-1.75-1000-spl",
+            "skuId": "42735939813512",
+            "skuName": "White (33100) / Filament with spool / 1 kg",
+            "price": 22.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/7c949a22d4fb484da7aefd5d2abed7b0/PETGHF_7.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "10935428120712",
+                "value": "White (33100)",
+                "valueId": "564681894469070867"
+              },
+              {
+                "key": "Type",
+                "keyId": "10935428153480",
+                "value": "Filament with spool",
+                "valueId": "564681894469070879"
+              },
+              {
+                "key": "Size",
+                "keyId": "10935428186248",
+                "value": "1 kg",
+                "valueId": "564681894469070880"
+              }
+            ],
+            "priceStr": "$22.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 13.79,
+              "lowestPriceStr": "$13.79",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "g02-w0-1.75-1000-splfree",
+            "skuId": "42735939846280",
+            "skuName": "White (33100) / Refill / 1 kg",
+            "price": 19.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/7c949a22d4fb484da7aefd5d2abed7b0/PETGHF_7.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "10935428120712",
+                "value": "White (33100)",
+                "valueId": "564681894469070867"
+              },
+              {
+                "key": "Type",
+                "keyId": "10935428153480",
+                "value": "Refill",
+                "valueId": "564681894469070878"
+              },
+              {
+                "key": "Size",
+                "keyId": "10935428186248",
+                "value": "1 kg",
+                "valueId": "564681894469070880"
+              }
+            ],
+            "priceStr": "$19.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 11.99,
+              "lowestPriceStr": "$11.99",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "g02-g2-1.75-1000-splfree",
+            "skuId": "42881144979592",
+            "skuName": "Forest Green (33502) / Refill / 1 kg",
+            "price": 19.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/6bebbfff173047e591f6cb045d259283/PETGHFNEWCOLOR_6.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "10935428120712",
+                "value": "Forest Green (33502)",
+                "valueId": "564681894469070872"
+              },
+              {
+                "key": "Type",
+                "keyId": "10935428153480",
+                "value": "Refill",
+                "valueId": "564681894469070878"
+              },
+              {
+                "key": "Size",
+                "keyId": "10935428186248",
+                "value": "1 kg",
+                "valueId": "564681894469070880"
+              }
+            ],
+            "priceStr": "$19.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 11.99,
+              "lowestPriceStr": "$11.99",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "g02-n1-1.75-1000-splfree",
+            "skuId": "42881146650760",
+            "skuName": "Peanut Brown (33801) / Refill / 1 kg",
+            "price": 19.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/8462f8d707ff46b697da7361c2cdb6e7/PETGHFNEWCOLOR_1.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "10935428120712",
+                "value": "Peanut Brown (33801)",
+                "valueId": "564681894469070873"
+              },
+              {
+                "key": "Type",
+                "keyId": "10935428153480",
+                "value": "Refill",
+                "valueId": "564681894469070878"
+              },
+              {
+                "key": "Size",
+                "keyId": "10935428186248",
+                "value": "1 kg",
+                "valueId": "564681894469070880"
+              }
+            ],
+            "priceStr": "$19.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 11.99,
+              "lowestPriceStr": "$11.99",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "g02-g1-1.75-1000-splfree",
+            "skuId": "42881154973832",
+            "skuName": "Lime Green (33501) / Refill / 1 kg",
+            "price": 19.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/f61a217d0fbf4926b7c7ee89db2d9e97/PETGHFNEWCOLOR_4.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "10935428120712",
+                "value": "Lime Green (33501)",
+                "valueId": "564681894469070876"
+              },
+              {
+                "key": "Type",
+                "keyId": "10935428153480",
+                "value": "Refill",
+                "valueId": "564681894469070878"
+              },
+              {
+                "key": "Size",
+                "keyId": "10935428186248",
+                "value": "1 kg",
+                "valueId": "564681894469070880"
+              }
+            ],
+            "priceStr": "$19.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 11.99,
+              "lowestPriceStr": "$11.99",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "g02-d1-1.75-1000-spl",
+            "skuId": "654207405072093185",
+            "skuName": "Dark Gray (33103) / Filament with spool / 1 kg",
+            "price": 22.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/d7a3410895784371a81c014019dd5c63/PETGHFNEWCOLOR_3.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "10935428120712",
+                "value": "Dark Gray (33103)",
+                "valueId": "564681894469070874"
+              },
+              {
+                "key": "Type",
+                "keyId": "10935428153480",
+                "value": "Filament with spool",
+                "valueId": "564681894469070879"
+              },
+              {
+                "key": "Size",
+                "keyId": "10935428186248",
+                "value": "1 kg",
+                "valueId": "564681894469070880"
+              }
+            ],
+            "priceStr": "$22.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 13.79,
+              "lowestPriceStr": "$13.79",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "g02-y1-1.75-1000-spl",
+            "skuId": "654207405072093191",
+            "skuName": "Cream (33401) / Filament with spool / 1 kg",
+            "price": 22.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/dafd5b1c76024c6d8ee05be7f56886b7/PETGHFNEWCOLOR_5.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "10935428120712",
+                "value": "Cream (33401)",
+                "valueId": "564681894469070875"
+              },
+              {
+                "key": "Type",
+                "keyId": "10935428153480",
+                "value": "Filament with spool",
+                "valueId": "564681894469070879"
+              },
+              {
+                "key": "Size",
+                "keyId": "10935428186248",
+                "value": "1 kg",
+                "valueId": "564681894469070880"
+              }
+            ],
+            "priceStr": "$22.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 13.79,
+              "lowestPriceStr": "$13.79",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "g02-a0-1.75-1000-spl",
+            "skuId": "654207405072093197",
+            "skuName": "Orange (33300) / Filament with spool / 1 kg",
+            "price": 22.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/d8d6f7ca45704fc09849fca8dc510c75/PETGHF_4.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "10935428120712",
+                "value": "Orange (33300)",
+                "valueId": "564681894469070870"
+              },
+              {
+                "key": "Type",
+                "keyId": "10935428153480",
+                "value": "Filament with spool",
+                "valueId": "564681894469070879"
+              },
+              {
+                "key": "Size",
+                "keyId": "10935428186248",
+                "value": "1 kg",
+                "valueId": "564681894469070880"
+              }
+            ],
+            "priceStr": "$22.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 13.79,
+              "lowestPriceStr": "$13.79",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "g02-g0-1.75-1000-spl",
+            "skuId": "654207405072093203",
+            "skuName": "Green (33500) / Filament with spool / 1 kg",
+            "price": 22.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/f6fd695db6484056b39eec780eaec2f2/PETGHF_3.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "10935428120712",
+                "value": "Green (33500)",
+                "valueId": "564681894469070871"
+              },
+              {
+                "key": "Type",
+                "keyId": "10935428153480",
+                "value": "Filament with spool",
+                "valueId": "564681894469070879"
+              },
+              {
+                "key": "Size",
+                "keyId": "10935428186248",
+                "value": "1 kg",
+                "valueId": "564681894469070880"
+              }
+            ],
+            "priceStr": "$22.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 13.79,
+              "lowestPriceStr": "$13.79",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "g02-y0-1.75-1000-spl",
+            "skuId": "654943233990885377",
+            "skuName": "Yellow (33400) / Filament with spool / 1 kg",
+            "price": 22.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/e6e2585de3cf45bdafcdc906b5c30e78/PETGHF_2.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "10935428120712",
+                "value": "Yellow (33400)",
+                "valueId": "564681894469070869"
+              },
+              {
+                "key": "Type",
+                "keyId": "10935428153480",
+                "value": "Filament with spool",
+                "valueId": "564681894469070879"
+              },
+              {
+                "key": "Size",
+                "keyId": "10935428186248",
+                "value": "1 kg",
+                "valueId": "564681894469070880"
+              }
+            ],
+            "priceStr": "$22.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 13.79,
+              "lowestPriceStr": "$13.79",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "g02-g1-1.75-1000-spl",
+            "skuId": "654943233990885383",
+            "skuName": "Lime Green (33501) / Filament with spool / 1 kg",
+            "price": 22.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/f61a217d0fbf4926b7c7ee89db2d9e97/PETGHFNEWCOLOR_4.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "10935428120712",
+                "value": "Lime Green (33501)",
+                "valueId": "564681894469070876"
+              },
+              {
+                "key": "Type",
+                "keyId": "10935428153480",
+                "value": "Filament with spool",
+                "valueId": "564681894469070879"
+              },
+              {
+                "key": "Size",
+                "keyId": "10935428186248",
+                "value": "1 kg",
+                "valueId": "564681894469070880"
+              }
+            ],
+            "priceStr": "$22.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 13.79,
+              "lowestPriceStr": "$13.79",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "g02-g2-1.75-1000-spl",
+            "skuId": "654943233990885389",
+            "skuName": "Forest Green (33502) / Filament with spool / 1 kg",
+            "price": 22.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/6bebbfff173047e591f6cb045d259283/PETGHFNEWCOLOR_6.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "10935428120712",
+                "value": "Forest Green (33502)",
+                "valueId": "564681894469070872"
+              },
+              {
+                "key": "Type",
+                "keyId": "10935428153480",
+                "value": "Filament with spool",
+                "valueId": "564681894469070879"
+              },
+              {
+                "key": "Size",
+                "keyId": "10935428186248",
+                "value": "1 kg",
+                "valueId": "564681894469070880"
+              }
+            ],
+            "priceStr": "$22.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 13.79,
+              "lowestPriceStr": "$13.79",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "g02-b1-1.75-1000-spl",
+            "skuId": "654943233990885395",
+            "skuName": "Lake Blue (33601) / Filament with spool / 1 kg",
+            "price": 22.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/9e720394f3014a2784fd7992d6c49ec1/PETGHFNEWCOLOR_2.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "10935428120712",
+                "value": "Lake Blue (33601)",
+                "valueId": "564681894469070877"
+              },
+              {
+                "key": "Type",
+                "keyId": "10935428153480",
+                "value": "Filament with spool",
+                "valueId": "564681894469070879"
+              },
+              {
+                "key": "Size",
+                "keyId": "10935428186248",
+                "value": "1 kg",
+                "valueId": "564681894469070880"
+              }
+            ],
+            "priceStr": "$22.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 13.79,
+              "lowestPriceStr": "$13.79",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "g02-r0-1.75-1000-splfree",
+            "skuId": "659260886999187457",
+            "skuName": "Red (33200) / Refill / 1 kg",
+            "price": 19.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/2167472e11724b8bb44afcc2e365a703/5_86b594d6-b4dd-498d-8adc-51ca350410e3.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "10935428120712",
+                "value": "Red (33200)",
+                "valueId": "564681894469070864"
+              },
+              {
+                "key": "Type",
+                "keyId": "10935428153480",
+                "value": "Refill",
+                "valueId": "564681894469070878"
+              },
+              {
+                "key": "Size",
+                "keyId": "10935428186248",
+                "value": "1 kg",
+                "valueId": "564681894469070880"
+              }
+            ],
+            "priceStr": "$19.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 11.99,
+              "lowestPriceStr": "$11.99",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "g02-d1-1.75-1000-splfree",
+            "skuId": "659260887003381761",
+            "skuName": "Dark Gray (33103) / Refill / 1 kg",
+            "price": 19.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/d7a3410895784371a81c014019dd5c63/PETGHFNEWCOLOR_3.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "10935428120712",
+                "value": "Dark Gray (33103)",
+                "valueId": "564681894469070874"
+              },
+              {
+                "key": "Type",
+                "keyId": "10935428153480",
+                "value": "Refill",
+                "valueId": "564681894469070878"
+              },
+              {
+                "key": "Size",
+                "keyId": "10935428186248",
+                "value": "1 kg",
+                "valueId": "564681894469070880"
+              }
+            ],
+            "priceStr": "$19.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 11.99,
+              "lowestPriceStr": "$11.99",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "g02-y1-1.75-1000-splfree",
+            "skuId": "659260887003381767",
+            "skuName": "Cream (33401) / Refill / 1 kg",
+            "price": 19.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/dafd5b1c76024c6d8ee05be7f56886b7/PETGHFNEWCOLOR_5.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "10935428120712",
+                "value": "Cream (33401)",
+                "valueId": "564681894469070875"
+              },
+              {
+                "key": "Type",
+                "keyId": "10935428153480",
+                "value": "Refill",
+                "valueId": "564681894469070878"
+              },
+              {
+                "key": "Size",
+                "keyId": "10935428186248",
+                "value": "1 kg",
+                "valueId": "564681894469070880"
+              }
+            ],
+            "priceStr": "$19.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 11.99,
+              "lowestPriceStr": "$11.99",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "g02-a0-1.75-1000-splfree",
+            "skuId": "659260887003381773",
+            "skuName": "Orange (33300) / Refill / 1 kg",
+            "price": 19.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/d8d6f7ca45704fc09849fca8dc510c75/PETGHF_4.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "10935428120712",
+                "value": "Orange (33300)",
+                "valueId": "564681894469070870"
+              },
+              {
+                "key": "Type",
+                "keyId": "10935428153480",
+                "value": "Refill",
+                "valueId": "564681894469070878"
+              },
+              {
+                "key": "Size",
+                "keyId": "10935428186248",
+                "value": "1 kg",
+                "valueId": "564681894469070880"
+              }
+            ],
+            "priceStr": "$19.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 11.99,
+              "lowestPriceStr": "$11.99",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "g02-g0-1.75-1000-splfree",
+            "skuId": "659260887003381779",
+            "skuName": "Green (33500) / Refill / 1 kg",
+            "price": 19.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/f6fd695db6484056b39eec780eaec2f2/PETGHF_3.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "10935428120712",
+                "value": "Green (33500)",
+                "valueId": "564681894469070871"
+              },
+              {
+                "key": "Type",
+                "keyId": "10935428153480",
+                "value": "Refill",
+                "valueId": "564681894469070878"
+              },
+              {
+                "key": "Size",
+                "keyId": "10935428186248",
+                "value": "1 kg",
+                "valueId": "564681894469070880"
+              }
+            ],
+            "priceStr": "$19.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 11.99,
+              "lowestPriceStr": "$11.99",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "g02-b1-1.75-1000-splfree",
+            "skuId": "659260887003381785",
+            "skuName": "Lake Blue (33601) / Refill / 1 kg",
+            "price": 19.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/9e720394f3014a2784fd7992d6c49ec1/PETGHFNEWCOLOR_2.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "10935428120712",
+                "value": "Lake Blue (33601)",
+                "valueId": "564681894469070877"
+              },
+              {
+                "key": "Type",
+                "keyId": "10935428153480",
+                "value": "Refill",
+                "valueId": "564681894469070878"
+              },
+              {
+                "key": "Size",
+                "keyId": "10935428186248",
+                "value": "1 kg",
+                "valueId": "564681894469070880"
+              }
+            ],
+            "priceStr": "$19.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 11.99,
+              "lowestPriceStr": "$11.99",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "g02-b0-1.75-1000-splfree",
+            "skuId": "659260887003381791",
+            "skuName": "Blue (33600) / Refill / 1 kg",
+            "price": 19.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/74a83c3b90a94a438ba1012d99405751/PETGHF_5.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "10935428120712",
+                "value": "Blue (33600)",
+                "valueId": "564681894469070865"
+              },
+              {
+                "key": "Type",
+                "keyId": "10935428153480",
+                "value": "Refill",
+                "valueId": "564681894469070878"
+              },
+              {
+                "key": "Size",
+                "keyId": "10935428186248",
+                "value": "1 kg",
+                "valueId": "564681894469070880"
+              }
+            ],
+            "priceStr": "$19.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 11.99,
+              "lowestPriceStr": "$11.99",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "g02-n1-1.75-1000-spl",
+            "skuId": "659540022699311104",
+            "skuName": "Peanut Brown (33801) / Filament with spool / 1 kg",
+            "price": 22.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/8462f8d707ff46b697da7361c2cdb6e7/PETGHFNEWCOLOR_1.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "10935428120712",
+                "value": "Peanut Brown (33801)",
+                "valueId": "564681894469070873"
+              },
+              {
+                "key": "Type",
+                "keyId": "10935428153480",
+                "value": "Filament with spool",
+                "valueId": "564681894469070879"
+              },
+              {
+                "key": "Size",
+                "keyId": "10935428186248",
+                "value": "1 kg",
+                "valueId": "564681894469070880"
+              }
+            ],
+            "priceStr": "$22.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 13.79,
+              "lowestPriceStr": "$13.79",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          }
+        ]
+      },
+      {
+        "sku": "g02-w0-1.75-1000-splfree",
+        "spuName": "PETG HF",
+        "handle": "petg-hf",
+        "quantity": 1,
+        "productProperyList": [
+          {
+            "key": "Color",
+            "keyId": "10935428120712",
+            "values": [
+              {
+                "value": "Black (33102)",
+                "valueId": "564681894469070866",
+                "colorImage": "https://store.bblcdn.com/s7/default/6c735633c22748908ff584f9f5e1de89/0cf39d0e4c6c43b38fef498561894508.png"
+              },
+              {
+                "value": "White (33100)",
+                "valueId": "564681894469070867",
+                "colorImage": "https://store.bblcdn.com/s7/default/4a7f9361225f4f69b388615e247f3b62/d0124e2bbb174c8ba1bad0675d35e37a.png"
+              },
+              {
+                "value": "Red (33200)",
+                "valueId": "564681894469070864",
+                "colorImage": "https://store.bblcdn.com/s7/default/709cf02acaca4145952913934f200a53/6f6460b12d9348e99b5070a8284c0409.png"
+              },
+              {
+                "value": "Gray (33101)",
+                "valueId": "564681894469070868",
+                "colorImage": "https://store.bblcdn.com/s7/default/5582df632ed74f38a00384ddb2c2064e/9a7dade47ad44a37a39325b7363a0370.png"
+              },
+              {
+                "value": "Dark Gray (33103)",
+                "valueId": "564681894469070874",
+                "colorImage": "https://store.bblcdn.com/s7/default/c5498dad6adb4a4eaadde859a7f997ea/1607ecea09a94ff7b3d985685aa31d54.png"
+              },
+              {
+                "value": "Cream (33401)",
+                "valueId": "564681894469070875",
+                "colorImage": "https://store.bblcdn.com/s7/default/13884494e0354d6f952db38ca365f3e0/61202de96c7c49ccab34f0cc001157ee.png"
+              },
+              {
+                "value": "Yellow (33400)",
+                "valueId": "564681894469070869",
+                "colorImage": "https://store.bblcdn.com/s7/default/58af1b6933954bd5af530072c5e9c5b1/884a185a0d6e4b58a9c055dcfabe7174.png"
+              },
+              {
+                "value": "Orange (33300)",
+                "valueId": "564681894469070870",
+                "colorImage": "https://store.bblcdn.com/s7/default/5c5e4de6b8424bb8b84793e8dcc9802e/bfa461028ea3467aa362bbe369a84500.png"
+              },
+              {
+                "value": "Peanut Brown (33801)",
+                "valueId": "564681894469070873",
+                "colorImage": "https://store.bblcdn.com/s7/default/365fda6e85eb4d8896228f46a1d544b0/99c7222bb9d644df8f46109bb1a099da.png"
+              },
+              {
+                "value": "Lime Green (33501)",
+                "valueId": "564681894469070876",
+                "colorImage": "https://store.bblcdn.com/s7/default/153b1266f7334a3f8cce41e99924e32a/38812377e81940668994d607c5af121f.png"
+              },
+              {
+                "value": "Green (33500)",
+                "valueId": "564681894469070871",
+                "colorImage": "https://store.bblcdn.com/s7/default/f2b2a518b63248339b48fa4da8ed5c3e/aee675e95734414ca1e9b6f83ba6e7cf.png"
+              },
+              {
+                "value": "Forest Green (33502)",
+                "valueId": "564681894469070872",
+                "colorImage": "https://store.bblcdn.com/s7/default/8620e8a63e7d46d2a488d7282c2b97fb/616eb09aec544622963c5f1a9fb6424a.png"
+              },
+              {
+                "value": "Lake Blue (33601)",
+                "valueId": "564681894469070877",
+                "colorImage": "https://store.bblcdn.com/s7/default/9d372967762642129819a39527033e1b/26cf49afc41b4a8eb01f53084a0aba3c.png"
+              },
+              {
+                "value": "Blue (33600)",
+                "valueId": "564681894469070865",
+                "colorImage": "https://store.bblcdn.com/s7/default/945e8fad01b048b6b79c3c15859265b8/a3478612f8b24e47b12a3d86116de7a6.png"
+              }
+            ]
+          },
+          {
+            "key": "Type",
+            "keyId": "10935428153480",
+            "values": [
+              {
+                "value": "Refill",
+                "valueId": "564681894469070878",
+                "colorImage": ""
+              },
+              {
+                "value": "Filament with spool",
+                "valueId": "564681894469070879",
+                "colorImage": ""
+              }
+            ]
+          },
+          {
+            "key": "Size",
+            "keyId": "10935428186248",
+            "values": [
+              {
+                "value": "1 kg",
+                "valueId": "564681894469070880",
+                "colorImage": ""
+              }
+            ]
+          }
+        ],
+        "productSkuList": [
+          {
+            "sku": "g02-b0-1.75-1000-spl",
+            "skuId": "42735939420296",
+            "skuName": "Blue (33600) / Filament with spool / 1 kg",
+            "price": 22.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/74a83c3b90a94a438ba1012d99405751/PETGHF_5.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "10935428120712",
+                "value": "Blue (33600)",
+                "valueId": "564681894469070865"
+              },
+              {
+                "key": "Type",
+                "keyId": "10935428153480",
+                "value": "Filament with spool",
+                "valueId": "564681894469070879"
+              },
+              {
+                "key": "Size",
+                "keyId": "10935428186248",
+                "value": "1 kg",
+                "valueId": "564681894469070880"
+              }
+            ],
+            "priceStr": "$22.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 13.79,
+              "lowestPriceStr": "$13.79",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "g02-r0-1.75-1000-spl",
+            "skuId": "42735939551368",
+            "skuName": "Red (33200) / Filament with spool / 1 kg",
+            "price": 22.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/2167472e11724b8bb44afcc2e365a703/5_86b594d6-b4dd-498d-8adc-51ca350410e3.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "10935428120712",
+                "value": "Red (33200)",
+                "valueId": "564681894469070864"
+              },
+              {
+                "key": "Type",
+                "keyId": "10935428153480",
+                "value": "Filament with spool",
+                "valueId": "564681894469070879"
+              },
+              {
+                "key": "Size",
+                "keyId": "10935428186248",
+                "value": "1 kg",
+                "valueId": "564681894469070880"
+              }
+            ],
+            "priceStr": "$22.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 13.79,
+              "lowestPriceStr": "$13.79",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "g02-y0-1.75-1000-splfree",
+            "skuId": "42735939649672",
+            "skuName": "Yellow (33400) / Refill / 1 kg",
+            "price": 19.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/e6e2585de3cf45bdafcdc906b5c30e78/PETGHF_2.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "10935428120712",
+                "value": "Yellow (33400)",
+                "valueId": "564681894469070869"
+              },
+              {
+                "key": "Type",
+                "keyId": "10935428153480",
+                "value": "Refill",
+                "valueId": "564681894469070878"
+              },
+              {
+                "key": "Size",
+                "keyId": "10935428186248",
+                "value": "1 kg",
+                "valueId": "564681894469070880"
+              }
+            ],
+            "priceStr": "$19.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 11.99,
+              "lowestPriceStr": "$11.99",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "g02-k0-1.75-1000-spl",
+            "skuId": "42735939682440",
+            "skuName": "Black (33102) / Filament with spool / 1 kg",
+            "price": 22.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/834a8ad1816747b290e1d6c0ea018942/PETGHF_6.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "10935428120712",
+                "value": "Black (33102)",
+                "valueId": "564681894469070866"
+              },
+              {
+                "key": "Type",
+                "keyId": "10935428153480",
+                "value": "Filament with spool",
+                "valueId": "564681894469070879"
+              },
+              {
+                "key": "Size",
+                "keyId": "10935428186248",
+                "value": "1 kg",
+                "valueId": "564681894469070880"
+              }
+            ],
+            "priceStr": "$22.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 13.79,
+              "lowestPriceStr": "$13.79",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "g02-k0-1.75-1000-splfree",
+            "skuId": "42735939715208",
+            "skuName": "Black (33102) / Refill / 1 kg",
+            "price": 19.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/834a8ad1816747b290e1d6c0ea018942/PETGHF_6.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "10935428120712",
+                "value": "Black (33102)",
+                "valueId": "564681894469070866"
+              },
+              {
+                "key": "Type",
+                "keyId": "10935428153480",
+                "value": "Refill",
+                "valueId": "564681894469070878"
+              },
+              {
+                "key": "Size",
+                "keyId": "10935428186248",
+                "value": "1 kg",
+                "valueId": "564681894469070880"
+              }
+            ],
+            "priceStr": "$19.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 11.99,
+              "lowestPriceStr": "$11.99",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "g02-d0-1.75-1000-spl",
+            "skuId": "42735939747976",
+            "skuName": "Gray (33101) / Filament with spool / 1 kg",
+            "price": 22.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/b63d30f16c0746abba10d7ea131b3227/PETGHF_1.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "10935428120712",
+                "value": "Gray (33101)",
+                "valueId": "564681894469070868"
+              },
+              {
+                "key": "Type",
+                "keyId": "10935428153480",
+                "value": "Filament with spool",
+                "valueId": "564681894469070879"
+              },
+              {
+                "key": "Size",
+                "keyId": "10935428186248",
+                "value": "1 kg",
+                "valueId": "564681894469070880"
+              }
+            ],
+            "priceStr": "$22.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 13.79,
+              "lowestPriceStr": "$13.79",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "g02-w0-1.75-1000-spl",
+            "skuId": "42735939813512",
+            "skuName": "White (33100) / Filament with spool / 1 kg",
+            "price": 22.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/7c949a22d4fb484da7aefd5d2abed7b0/PETGHF_7.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "10935428120712",
+                "value": "White (33100)",
+                "valueId": "564681894469070867"
+              },
+              {
+                "key": "Type",
+                "keyId": "10935428153480",
+                "value": "Filament with spool",
+                "valueId": "564681894469070879"
+              },
+              {
+                "key": "Size",
+                "keyId": "10935428186248",
+                "value": "1 kg",
+                "valueId": "564681894469070880"
+              }
+            ],
+            "priceStr": "$22.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 13.79,
+              "lowestPriceStr": "$13.79",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "g02-w0-1.75-1000-splfree",
+            "skuId": "42735939846280",
+            "skuName": "White (33100) / Refill / 1 kg",
+            "price": 19.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/7c949a22d4fb484da7aefd5d2abed7b0/PETGHF_7.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "10935428120712",
+                "value": "White (33100)",
+                "valueId": "564681894469070867"
+              },
+              {
+                "key": "Type",
+                "keyId": "10935428153480",
+                "value": "Refill",
+                "valueId": "564681894469070878"
+              },
+              {
+                "key": "Size",
+                "keyId": "10935428186248",
+                "value": "1 kg",
+                "valueId": "564681894469070880"
+              }
+            ],
+            "priceStr": "$19.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 11.99,
+              "lowestPriceStr": "$11.99",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "g02-g2-1.75-1000-splfree",
+            "skuId": "42881144979592",
+            "skuName": "Forest Green (33502) / Refill / 1 kg",
+            "price": 19.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/6bebbfff173047e591f6cb045d259283/PETGHFNEWCOLOR_6.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "10935428120712",
+                "value": "Forest Green (33502)",
+                "valueId": "564681894469070872"
+              },
+              {
+                "key": "Type",
+                "keyId": "10935428153480",
+                "value": "Refill",
+                "valueId": "564681894469070878"
+              },
+              {
+                "key": "Size",
+                "keyId": "10935428186248",
+                "value": "1 kg",
+                "valueId": "564681894469070880"
+              }
+            ],
+            "priceStr": "$19.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 11.99,
+              "lowestPriceStr": "$11.99",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "g02-n1-1.75-1000-splfree",
+            "skuId": "42881146650760",
+            "skuName": "Peanut Brown (33801) / Refill / 1 kg",
+            "price": 19.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/8462f8d707ff46b697da7361c2cdb6e7/PETGHFNEWCOLOR_1.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "10935428120712",
+                "value": "Peanut Brown (33801)",
+                "valueId": "564681894469070873"
+              },
+              {
+                "key": "Type",
+                "keyId": "10935428153480",
+                "value": "Refill",
+                "valueId": "564681894469070878"
+              },
+              {
+                "key": "Size",
+                "keyId": "10935428186248",
+                "value": "1 kg",
+                "valueId": "564681894469070880"
+              }
+            ],
+            "priceStr": "$19.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 11.99,
+              "lowestPriceStr": "$11.99",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "g02-g1-1.75-1000-splfree",
+            "skuId": "42881154973832",
+            "skuName": "Lime Green (33501) / Refill / 1 kg",
+            "price": 19.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/f61a217d0fbf4926b7c7ee89db2d9e97/PETGHFNEWCOLOR_4.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "10935428120712",
+                "value": "Lime Green (33501)",
+                "valueId": "564681894469070876"
+              },
+              {
+                "key": "Type",
+                "keyId": "10935428153480",
+                "value": "Refill",
+                "valueId": "564681894469070878"
+              },
+              {
+                "key": "Size",
+                "keyId": "10935428186248",
+                "value": "1 kg",
+                "valueId": "564681894469070880"
+              }
+            ],
+            "priceStr": "$19.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 11.99,
+              "lowestPriceStr": "$11.99",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "g02-d1-1.75-1000-spl",
+            "skuId": "654207405072093185",
+            "skuName": "Dark Gray (33103) / Filament with spool / 1 kg",
+            "price": 22.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/d7a3410895784371a81c014019dd5c63/PETGHFNEWCOLOR_3.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "10935428120712",
+                "value": "Dark Gray (33103)",
+                "valueId": "564681894469070874"
+              },
+              {
+                "key": "Type",
+                "keyId": "10935428153480",
+                "value": "Filament with spool",
+                "valueId": "564681894469070879"
+              },
+              {
+                "key": "Size",
+                "keyId": "10935428186248",
+                "value": "1 kg",
+                "valueId": "564681894469070880"
+              }
+            ],
+            "priceStr": "$22.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 13.79,
+              "lowestPriceStr": "$13.79",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "g02-y1-1.75-1000-spl",
+            "skuId": "654207405072093191",
+            "skuName": "Cream (33401) / Filament with spool / 1 kg",
+            "price": 22.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/dafd5b1c76024c6d8ee05be7f56886b7/PETGHFNEWCOLOR_5.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "10935428120712",
+                "value": "Cream (33401)",
+                "valueId": "564681894469070875"
+              },
+              {
+                "key": "Type",
+                "keyId": "10935428153480",
+                "value": "Filament with spool",
+                "valueId": "564681894469070879"
+              },
+              {
+                "key": "Size",
+                "keyId": "10935428186248",
+                "value": "1 kg",
+                "valueId": "564681894469070880"
+              }
+            ],
+            "priceStr": "$22.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 13.79,
+              "lowestPriceStr": "$13.79",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "g02-a0-1.75-1000-spl",
+            "skuId": "654207405072093197",
+            "skuName": "Orange (33300) / Filament with spool / 1 kg",
+            "price": 22.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/d8d6f7ca45704fc09849fca8dc510c75/PETGHF_4.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "10935428120712",
+                "value": "Orange (33300)",
+                "valueId": "564681894469070870"
+              },
+              {
+                "key": "Type",
+                "keyId": "10935428153480",
+                "value": "Filament with spool",
+                "valueId": "564681894469070879"
+              },
+              {
+                "key": "Size",
+                "keyId": "10935428186248",
+                "value": "1 kg",
+                "valueId": "564681894469070880"
+              }
+            ],
+            "priceStr": "$22.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 13.79,
+              "lowestPriceStr": "$13.79",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "g02-g0-1.75-1000-spl",
+            "skuId": "654207405072093203",
+            "skuName": "Green (33500) / Filament with spool / 1 kg",
+            "price": 22.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/f6fd695db6484056b39eec780eaec2f2/PETGHF_3.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "10935428120712",
+                "value": "Green (33500)",
+                "valueId": "564681894469070871"
+              },
+              {
+                "key": "Type",
+                "keyId": "10935428153480",
+                "value": "Filament with spool",
+                "valueId": "564681894469070879"
+              },
+              {
+                "key": "Size",
+                "keyId": "10935428186248",
+                "value": "1 kg",
+                "valueId": "564681894469070880"
+              }
+            ],
+            "priceStr": "$22.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 13.79,
+              "lowestPriceStr": "$13.79",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "g02-y0-1.75-1000-spl",
+            "skuId": "654943233990885377",
+            "skuName": "Yellow (33400) / Filament with spool / 1 kg",
+            "price": 22.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/e6e2585de3cf45bdafcdc906b5c30e78/PETGHF_2.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "10935428120712",
+                "value": "Yellow (33400)",
+                "valueId": "564681894469070869"
+              },
+              {
+                "key": "Type",
+                "keyId": "10935428153480",
+                "value": "Filament with spool",
+                "valueId": "564681894469070879"
+              },
+              {
+                "key": "Size",
+                "keyId": "10935428186248",
+                "value": "1 kg",
+                "valueId": "564681894469070880"
+              }
+            ],
+            "priceStr": "$22.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 13.79,
+              "lowestPriceStr": "$13.79",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "g02-g1-1.75-1000-spl",
+            "skuId": "654943233990885383",
+            "skuName": "Lime Green (33501) / Filament with spool / 1 kg",
+            "price": 22.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/f61a217d0fbf4926b7c7ee89db2d9e97/PETGHFNEWCOLOR_4.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "10935428120712",
+                "value": "Lime Green (33501)",
+                "valueId": "564681894469070876"
+              },
+              {
+                "key": "Type",
+                "keyId": "10935428153480",
+                "value": "Filament with spool",
+                "valueId": "564681894469070879"
+              },
+              {
+                "key": "Size",
+                "keyId": "10935428186248",
+                "value": "1 kg",
+                "valueId": "564681894469070880"
+              }
+            ],
+            "priceStr": "$22.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 13.79,
+              "lowestPriceStr": "$13.79",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "g02-g2-1.75-1000-spl",
+            "skuId": "654943233990885389",
+            "skuName": "Forest Green (33502) / Filament with spool / 1 kg",
+            "price": 22.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/6bebbfff173047e591f6cb045d259283/PETGHFNEWCOLOR_6.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "10935428120712",
+                "value": "Forest Green (33502)",
+                "valueId": "564681894469070872"
+              },
+              {
+                "key": "Type",
+                "keyId": "10935428153480",
+                "value": "Filament with spool",
+                "valueId": "564681894469070879"
+              },
+              {
+                "key": "Size",
+                "keyId": "10935428186248",
+                "value": "1 kg",
+                "valueId": "564681894469070880"
+              }
+            ],
+            "priceStr": "$22.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 13.79,
+              "lowestPriceStr": "$13.79",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "g02-b1-1.75-1000-spl",
+            "skuId": "654943233990885395",
+            "skuName": "Lake Blue (33601) / Filament with spool / 1 kg",
+            "price": 22.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/9e720394f3014a2784fd7992d6c49ec1/PETGHFNEWCOLOR_2.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "10935428120712",
+                "value": "Lake Blue (33601)",
+                "valueId": "564681894469070877"
+              },
+              {
+                "key": "Type",
+                "keyId": "10935428153480",
+                "value": "Filament with spool",
+                "valueId": "564681894469070879"
+              },
+              {
+                "key": "Size",
+                "keyId": "10935428186248",
+                "value": "1 kg",
+                "valueId": "564681894469070880"
+              }
+            ],
+            "priceStr": "$22.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 13.79,
+              "lowestPriceStr": "$13.79",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "g02-r0-1.75-1000-splfree",
+            "skuId": "659260886999187457",
+            "skuName": "Red (33200) / Refill / 1 kg",
+            "price": 19.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/2167472e11724b8bb44afcc2e365a703/5_86b594d6-b4dd-498d-8adc-51ca350410e3.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "10935428120712",
+                "value": "Red (33200)",
+                "valueId": "564681894469070864"
+              },
+              {
+                "key": "Type",
+                "keyId": "10935428153480",
+                "value": "Refill",
+                "valueId": "564681894469070878"
+              },
+              {
+                "key": "Size",
+                "keyId": "10935428186248",
+                "value": "1 kg",
+                "valueId": "564681894469070880"
+              }
+            ],
+            "priceStr": "$19.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 11.99,
+              "lowestPriceStr": "$11.99",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "g02-d1-1.75-1000-splfree",
+            "skuId": "659260887003381761",
+            "skuName": "Dark Gray (33103) / Refill / 1 kg",
+            "price": 19.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/d7a3410895784371a81c014019dd5c63/PETGHFNEWCOLOR_3.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "10935428120712",
+                "value": "Dark Gray (33103)",
+                "valueId": "564681894469070874"
+              },
+              {
+                "key": "Type",
+                "keyId": "10935428153480",
+                "value": "Refill",
+                "valueId": "564681894469070878"
+              },
+              {
+                "key": "Size",
+                "keyId": "10935428186248",
+                "value": "1 kg",
+                "valueId": "564681894469070880"
+              }
+            ],
+            "priceStr": "$19.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 11.99,
+              "lowestPriceStr": "$11.99",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "g02-y1-1.75-1000-splfree",
+            "skuId": "659260887003381767",
+            "skuName": "Cream (33401) / Refill / 1 kg",
+            "price": 19.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/dafd5b1c76024c6d8ee05be7f56886b7/PETGHFNEWCOLOR_5.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "10935428120712",
+                "value": "Cream (33401)",
+                "valueId": "564681894469070875"
+              },
+              {
+                "key": "Type",
+                "keyId": "10935428153480",
+                "value": "Refill",
+                "valueId": "564681894469070878"
+              },
+              {
+                "key": "Size",
+                "keyId": "10935428186248",
+                "value": "1 kg",
+                "valueId": "564681894469070880"
+              }
+            ],
+            "priceStr": "$19.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 11.99,
+              "lowestPriceStr": "$11.99",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "g02-a0-1.75-1000-splfree",
+            "skuId": "659260887003381773",
+            "skuName": "Orange (33300) / Refill / 1 kg",
+            "price": 19.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/d8d6f7ca45704fc09849fca8dc510c75/PETGHF_4.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "10935428120712",
+                "value": "Orange (33300)",
+                "valueId": "564681894469070870"
+              },
+              {
+                "key": "Type",
+                "keyId": "10935428153480",
+                "value": "Refill",
+                "valueId": "564681894469070878"
+              },
+              {
+                "key": "Size",
+                "keyId": "10935428186248",
+                "value": "1 kg",
+                "valueId": "564681894469070880"
+              }
+            ],
+            "priceStr": "$19.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 11.99,
+              "lowestPriceStr": "$11.99",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "g02-g0-1.75-1000-splfree",
+            "skuId": "659260887003381779",
+            "skuName": "Green (33500) / Refill / 1 kg",
+            "price": 19.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/f6fd695db6484056b39eec780eaec2f2/PETGHF_3.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "10935428120712",
+                "value": "Green (33500)",
+                "valueId": "564681894469070871"
+              },
+              {
+                "key": "Type",
+                "keyId": "10935428153480",
+                "value": "Refill",
+                "valueId": "564681894469070878"
+              },
+              {
+                "key": "Size",
+                "keyId": "10935428186248",
+                "value": "1 kg",
+                "valueId": "564681894469070880"
+              }
+            ],
+            "priceStr": "$19.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 11.99,
+              "lowestPriceStr": "$11.99",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "g02-b1-1.75-1000-splfree",
+            "skuId": "659260887003381785",
+            "skuName": "Lake Blue (33601) / Refill / 1 kg",
+            "price": 19.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/9e720394f3014a2784fd7992d6c49ec1/PETGHFNEWCOLOR_2.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "10935428120712",
+                "value": "Lake Blue (33601)",
+                "valueId": "564681894469070877"
+              },
+              {
+                "key": "Type",
+                "keyId": "10935428153480",
+                "value": "Refill",
+                "valueId": "564681894469070878"
+              },
+              {
+                "key": "Size",
+                "keyId": "10935428186248",
+                "value": "1 kg",
+                "valueId": "564681894469070880"
+              }
+            ],
+            "priceStr": "$19.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 11.99,
+              "lowestPriceStr": "$11.99",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "g02-b0-1.75-1000-splfree",
+            "skuId": "659260887003381791",
+            "skuName": "Blue (33600) / Refill / 1 kg",
+            "price": 19.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/74a83c3b90a94a438ba1012d99405751/PETGHF_5.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "10935428120712",
+                "value": "Blue (33600)",
+                "valueId": "564681894469070865"
+              },
+              {
+                "key": "Type",
+                "keyId": "10935428153480",
+                "value": "Refill",
+                "valueId": "564681894469070878"
+              },
+              {
+                "key": "Size",
+                "keyId": "10935428186248",
+                "value": "1 kg",
+                "valueId": "564681894469070880"
+              }
+            ],
+            "priceStr": "$19.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 11.99,
+              "lowestPriceStr": "$11.99",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "g02-n1-1.75-1000-spl",
+            "skuId": "659540022699311104",
+            "skuName": "Peanut Brown (33801) / Filament with spool / 1 kg",
+            "price": 22.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/8462f8d707ff46b697da7361c2cdb6e7/PETGHFNEWCOLOR_1.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "10935428120712",
+                "value": "Peanut Brown (33801)",
+                "valueId": "564681894469070873"
+              },
+              {
+                "key": "Type",
+                "keyId": "10935428153480",
+                "value": "Filament with spool",
+                "valueId": "564681894469070879"
+              },
+              {
+                "key": "Size",
+                "keyId": "10935428186248",
+                "value": "1 kg",
+                "valueId": "564681894469070880"
+              }
+            ],
+            "priceStr": "$22.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 13.79,
+              "lowestPriceStr": "$13.79",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "boms_of_materials_v2": [],
+    "boms_of_other_parts": "",
+    "boms_of_other_part_list": [],
+    "boms_links": [],
+    "preset": {
+      "type": "",
+      "filamentConfig": [],
+      "printerConfig": [],
+      "processConfig": [],
+      "printerSettings": [],
+      "file": {
+        "name": "",
+        "size": 0,
+        "url": ""
+      }
+    },
+    "bomsRegion": {
+      "name": "USA",
+      "icon": "https://makerworld.bblmw.com/makerworld/product/public/us.png",
+      "link": "https://us.store.bambulab.com/?skr=yes",
+      "countries": [
+        "United States"
+      ]
+    }
+  },
+  "status": 1,
+  "defaultInstanceId": 2253899,
+  "isStaffPicked": false,
+  "pickReason": "",
+  "isPrintable": true,
+  "isOfficial": false,
+  "isPointRedeemable": false,
+  "pointRedeemDetail": {
+    "price": 0,
+    "sku": "",
+    "status": 0
+  },
+  "isAlreadyRedeemed": false,
+  "isExclusive": false,
+  "designCustomizeCount": 0,
+  "customizedByMakerLab": false,
+  "contest": {
+    "contestId": 0,
+    "rank": 0,
+    "status": 0,
+    "contestName": "",
+    "contestStatus": 0,
+    "comment": ""
+  },
+  "categoryByMakerLab": "",
+  "boostInfo": {
+    "total": 0,
+    "boostDesignCnt": 0,
+    "boostDesignUserCnt": 0,
+    "canBoost": false,
+    "availableTotal": 0
+  },
+  "preset": {
+    "type": "",
+    "filamentConfig": [],
+    "printerConfig": [],
+    "processConfig": [],
+    "printerSettings": [],
+    "file": {
+      "name": "",
+      "size": 0,
+      "url": ""
+    }
+  },
+  "coverLandscape": "",
+  "coverPortrait": "https://makerworld.bblmw.com/makerworld/model/USa7df3d18ef2068/design/2025-12-06_59ef834523ef7.jpeg",
+  "steps": [],
+  "cyberBrick": {
+    "cyberBrickNeeded": false,
+    "mainControlConfig": {
+      "name": "",
+      "size": 0,
+      "url": "",
+      "uniKey": "",
+      "configName": "",
+      "note": "",
+      "encodeKey": "",
+      "encodeHash": "",
+      "fileCover": "",
+      "fileCoverTitle": "",
+      "checkSumFile": "",
+      "checkSum0": ""
+    },
+    "controlConfig": null,
+    "motionConfig": null,
+    "microPython": null,
+    "microPythonType": "",
+    "isOfficialController": false,
+    "controllerCover": {
+      "isRealLifePhoto": 0
+    },
+    "switchCovers": null,
+    "cyberBrickFramework": "",
+    "firmwareVersion": "",
+    "creationProtection": "",
+    "originMicroPython": null
+  },
+  "cyberBrickNeeded": false,
+  "isFeaturedBoms": false,
+  "isFeaturedCyberBrick": false,
+  "paidSetting": {
+    "isPaid": false,
+    "crowdfunding": 0
+  },
+  "hasBacked": false,
+  "isAIGC": false,
+  "crowdfundingInfo": {
+    "projectId": 0,
+    "rewardItemId": 0,
+    "title": "",
+    "subtitle": "",
+    "image": "",
+    "slug": ""
+  },
+  "abTestVariations": {
+    "bomPositionAndPrice": 0
+  },
+  "relateDesignDetail": null,
+  "relateDesignInfo": null,
+  "licenseDescriptionInfo": {
+    "title": "This user content is licensed under a Standard Digital File License.",
+    "content": "You shall not share, sub-license, sell, rent, host, transfer, or distribute in any way the digital or 3D printed versions of this object, nor any other derivative work of this object in its digital or physical format (including - but not limited to - remixes of this object, and hosting on other digital platforms). The objects may not be used without permission in any way whatsoever in which you charge money, or collect fees."
+  },
+  "tagsOriginal": [
+    "filament spool accessory",
+    "SUNLU",
+    "spool",
+    "ELEGOO",
+    "re use",
+    "light spool",
+    "repurpose"
+  ]
+}

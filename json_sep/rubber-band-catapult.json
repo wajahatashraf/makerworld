@@ -1,0 +1,941 @@
+{
+  "id": 2074446,
+  "designType": 0,
+  "title": "Rubber Band Catapult",
+  "slug": "rubber-band-catapult",
+  "titleTranslated": "",
+  "coverUrl": "https://makerworld.bblmw.com/makerworld/model/US88340c33574432/design/2025-12-03_31fb295f34d44.png",
+  "summary": "<p>This is a catapult that uses 1.4x20mm rubber bands. The arm snaps into the base easily and hinges. The model does not require supports but the ball requires a brim to print properly. I used 10 rubber bands for a good amount of power. If you plan to add more, I recommend printing the model out of a stronger filament than PLA.</p>",
+  "summaryTranslated": "",
+  "likeCount": 93,
+  "collectionCount": 253,
+  "shareCount": 0,
+  "printCount": 49,
+  "commentCount": 4,
+  "downloadCount": 79,
+  "rawModelFileDownloadCount": 0,
+  "readCount": 0,
+  "tags": [
+    "catapult gun",
+    "catapult",
+    "ball launcher",
+    "rubber band catapult",
+    "ball shooter",
+    "launcher",
+    "shooter"
+  ],
+  "tagsTranslated": [
+    "catapult gun",
+    "catapult",
+    "ball launcher",
+    "rubber band catapult",
+    "ball shooter",
+    "launcher",
+    "shooter"
+  ],
+  "designCreator": {
+    "uid": 792502619,
+    "name": "CB Studios",
+    "avatar": "https://public-cdn.bblmw.com/avatar/792502619/2025-02-20_d1591a8069b63.jpg",
+    "fanCount": 24,
+    "followCount": 2,
+    "isFollowed": false,
+    "isBlacklist": false,
+    "certificated": false,
+    "handle": "CB__Studios",
+    "level": 18,
+    "gradeType": 2,
+    "canBeSubscribed": false,
+    "availableCreatorMembershipLevelCnt": 0,
+    "gotoPersonalHomepage": true,
+    "socialPreferenceMainSwitch": 1,
+    "blockUserChat": 1,
+    "blockUserCommentOrRatingOnModelOrProfile": 0,
+    "blockUserCommentOnPost": 0,
+    "blockUserMentionMe": 0
+  },
+  "designCreatorCustomization": {
+    "designHeader": "",
+    "designHeaderTranslated": "",
+    "designFooter": "",
+    "designFooterTranslated": ""
+  },
+  "categories": [
+    {
+      "id": 805,
+      "name": "Other Toys & Games",
+      "slug": "",
+      "picUrl": "",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    },
+    {
+      "id": 800,
+      "name": "Toys & Games",
+      "slug": "",
+      "picUrl": "https://public-cdn.bambulab.com/category/toygames.svg",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    }
+  ],
+  "modelId": "US88340c33574432",
+  "hasLike": false,
+  "hasDislike": false,
+  "hasCollect": false,
+  "instances": [
+    {
+      "id": 2240848,
+      "profileId": 505939400,
+      "profile2dId": "",
+      "status": 1,
+      "title": "0.2mm layer, 2 walls, 15% infill",
+      "titleTranslated": "",
+      "summary": "",
+      "summaryTranslated": "",
+      "createTime": "2025-12-04T02:12:38Z",
+      "updateTime": "2025-12-08T09:34:41Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "2025-12-03_31fb295f34d44.png",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US88340c33574432/505939400/instance/2025-12-03_31fb295f34d44.png",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "C12",
+            "devProductName": "P1S",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N2S",
+              "devProductName": "A1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US88340c33574432/505939400/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 8761,
+              "weight": 48,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "ABS",
+                  "color": "#0ACC38",
+                  "usedM": "19.17",
+                  "usedG": "48"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 8761,
+      "weight": 48,
+      "instanceCreator": {
+        "uid": 792502619,
+        "name": "CB Studios",
+        "avatar": "https://public-cdn.bblmw.com/avatar/792502619/2025-02-20_d1591a8069b63.jpg",
+        "fanCount": 24,
+        "followCount": 2,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "CB__Studios",
+        "level": 18,
+        "gradeType": 2,
+        "canBeSubscribed": false,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/US88340c33574432/505939400/instance/2025-12-03_31fb295f34d44.png",
+      "materialCnt": 1,
+      "isDefault": false,
+      "materialColorCnt": 1,
+      "needAms": false,
+      "instanceFilaments": [
+        {
+          "type": "ABS",
+          "color": "#0ACC38",
+          "usedM": "19.17",
+          "usedG": "48"
+        }
+      ],
+      "ratingScoreTotal": 6,
+      "ratingCount": 2,
+      "score": 0.18296020589647666,
+      "publishTime": "2025-12-06T00:35:12Z",
+      "downloadCount": 80,
+      "printCount": 49,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "2025-12-03_31fb295f34d44.png",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US88340c33574432/505939400/instance/2025-12-03_31fb295f34d44.png",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    }
+  ],
+  "license": "Standard Digital File License",
+  "allowReCreation": false,
+  "nsfw": false,
+  "originals": [],
+  "createTime": "2025-12-04T02:12:36Z",
+  "updateTime": "2025-12-08T09:34:41Z",
+  "modelSource": 1,
+  "designExtension": {
+    "design_setting": {
+      "allowOthersProfile": false,
+      "submitAsPrivate": false,
+      "designUpdateMsg": {
+        "noticeInstanceAuthor": false,
+        "noticeDownloadUser": false,
+        "content": "",
+        "images": null
+      },
+      "makerLab": "",
+      "makerLabVersion": ""
+    },
+    "design_pictures": [
+      {
+        "name": "cover",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US88340c33574432/design/2025-12-03_31fb295f34d44.png",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "IMG_5456.jpeg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US88340c33574432/design/2025-12-03_5a72f6d152daf.jpeg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "IMG_5464.jpeg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US88340c33574432/design/2025-12-03_17c86b1c5c3d2.jpeg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "IMG_5463.jpeg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US88340c33574432/design/2025-12-03_eeb1f895c4be08.jpeg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "IMG_5462.jpeg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US88340c33574432/design/2025-12-03_b44b9db4214cc.jpeg",
+        "isRealLifePhoto": 1
+      }
+    ],
+    "design_bom": [],
+    "design_guide": [],
+    "design_other": [],
+    "model_files": [],
+    "instances_order": [],
+    "boms_needed": true,
+    "boms": [],
+    "boms_of_filaments": [],
+    "boms_of_materials": [],
+    "boms_v2": [
+      {
+        "sku": "b-ra002",
+        "spuName": "Rubber Bands",
+        "handle": "rubber-bands",
+        "quantity": 1,
+        "productProperyList": [
+          {
+            "key": "Size",
+            "keyId": "10858718920840",
+            "values": [
+              {
+                "value": "1.4x16mm Basic (100PCS) - RA001",
+                "valueId": "564681921140650003",
+                "colorImage": ""
+              },
+              {
+                "value": "1.4x20mm Basic (100PCS) - RA002",
+                "valueId": "564681921140650004",
+                "colorImage": ""
+              },
+              {
+                "value": "1.4x28mm Basic (100PCS) - RA003",
+                "valueId": "564681921140650005",
+                "colorImage": ""
+              },
+              {
+                "value": "1.4x35mm Basic (100PCS) - RA004",
+                "valueId": "564681921140650006",
+                "colorImage": ""
+              },
+              {
+                "value": "1.4x40mm Basic (100PCS) - RA005",
+                "valueId": "564681921140650007",
+                "colorImage": ""
+              },
+              {
+                "value": "1.4x45mm Basic (100PCS) - RA006",
+                "valueId": "564681921140650008",
+                "colorImage": ""
+              },
+              {
+                "value": "1.4x50mm Basic (100PCS) - RA007",
+                "valueId": "564681921140650009",
+                "colorImage": ""
+              },
+              {
+                "value": "1.4x60mm Basic (100PCS) - RA008",
+                "valueId": "564681921140650010",
+                "colorImage": ""
+              },
+              {
+                "value": "1.4x70mm Basic (100PCS) - RA009",
+                "valueId": "564681921140650011",
+                "colorImage": ""
+              },
+              {
+                "value": "0.9x16mm Black (100PCS) - RA010",
+                "valueId": "564681921140650012",
+                "colorImage": ""
+              },
+              {
+                "value": "1.4x20mm Black (100PCS) - RA011",
+                "valueId": "564681921140650013",
+                "colorImage": ""
+              },
+              {
+                "value": "1.4x28mm Black (100PCS) - RA012",
+                "valueId": "564681921140650014",
+                "colorImage": ""
+              },
+              {
+                "value": "1.4x40mm Black (100PCS) - RA013",
+                "valueId": "564681921140650015",
+                "colorImage": ""
+              },
+              {
+                "value": "4x25mm Wide (50PCS) - RA014",
+                "valueId": "564681921140650016",
+                "colorImage": ""
+              },
+              {
+                "value": "5x38mm Wide (50PCS) - RA015",
+                "valueId": "564681921140650017",
+                "colorImage": ""
+              },
+              {
+                "value": "5x50mm Wide (50PCS) - RA016",
+                "valueId": "564681921140650018",
+                "colorImage": ""
+              },
+              {
+                "value": "5x60mm Wide (50PCS) - RA017",
+                "valueId": "564681921140650019",
+                "colorImage": ""
+              },
+              {
+                "value": "5x70mm Wide (50PCS) - RA018",
+                "valueId": "564681921140650020",
+                "colorImage": ""
+              }
+            ]
+          }
+        ],
+        "productSkuList": [
+          {
+            "sku": "b-ra001",
+            "skuId": "42614449766536",
+            "skuName": "1.4x16mm Basic (100PCS) - RA001",
+            "price": 1.49,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/ad2a216099ea4400a93aff24ca944257/4444467.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10858718920840",
+                "value": "1.4x16mm Basic (100PCS) - RA001",
+                "valueId": "564681921140650003"
+              }
+            ],
+            "priceStr": "$1.49 USD",
+            "promotionInfo": null
+          },
+          {
+            "sku": "b-ra002",
+            "skuId": "42623495536776",
+            "skuName": "1.4x20mm Basic (100PCS) - RA002",
+            "price": 1.49,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/f6d4f4695b984d47ab7ad1d8dbc88643/4444469.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10858718920840",
+                "value": "1.4x20mm Basic (100PCS) - RA002",
+                "valueId": "564681921140650004"
+              }
+            ],
+            "priceStr": "$1.49 USD",
+            "promotionInfo": null
+          },
+          {
+            "sku": "b-ra003",
+            "skuId": "42623495569544",
+            "skuName": "1.4x28mm Basic (100PCS) - RA003",
+            "price": 1.69,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/4b90deae3bf94c7b80afa08e3dd938ab/4444470.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10858718920840",
+                "value": "1.4x28mm Basic (100PCS) - RA003",
+                "valueId": "564681921140650005"
+              }
+            ],
+            "priceStr": "$1.69 USD",
+            "promotionInfo": null
+          },
+          {
+            "sku": "b-ra004",
+            "skuId": "42623495602312",
+            "skuName": "1.4x35mm Basic (100PCS) - RA004",
+            "price": 1.79,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/fcc335de6a1845bb99844bc6e2e6d64b/4444471.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10858718920840",
+                "value": "1.4x35mm Basic (100PCS) - RA004",
+                "valueId": "564681921140650006"
+              }
+            ],
+            "priceStr": "$1.79 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 1.34,
+              "lowestPriceStr": "$1.34",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 25,
+                  "valueStr": "25",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 15,
+                  "valueStr": "15"
+                }
+              }
+            }
+          },
+          {
+            "sku": "b-ra005",
+            "skuId": "42623495635080",
+            "skuName": "1.4x40mm Basic (100PCS) - RA005",
+            "price": 2.08,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/7d468ceedd58494ebcb3e6b70fb4bbcd/4444472.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10858718920840",
+                "value": "1.4x40mm Basic (100PCS) - RA005",
+                "valueId": "564681921140650007"
+              }
+            ],
+            "priceStr": "$2.08 USD",
+            "promotionInfo": null
+          },
+          {
+            "sku": "b-ra006",
+            "skuId": "42623495667848",
+            "skuName": "1.4x45mm Basic (100PCS) - RA006",
+            "price": 2.08,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/0040cd12c7af467096573cf27b8c7ea3/4444473.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10858718920840",
+                "value": "1.4x45mm Basic (100PCS) - RA006",
+                "valueId": "564681921140650008"
+              }
+            ],
+            "priceStr": "$2.08 USD",
+            "promotionInfo": null
+          },
+          {
+            "sku": "b-ra007",
+            "skuId": "42623495700616",
+            "skuName": "1.4x50mm Basic (100PCS) - RA007",
+            "price": 2.19,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/94f321ddeb654d79a4eb9007c8835b5e/4444474.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10858718920840",
+                "value": "1.4x50mm Basic (100PCS) - RA007",
+                "valueId": "564681921140650009"
+              }
+            ],
+            "priceStr": "$2.19 USD",
+            "promotionInfo": null
+          },
+          {
+            "sku": "b-ra008",
+            "skuId": "42623495733384",
+            "skuName": "1.4x60mm Basic (100PCS) - RA008",
+            "price": 2.41,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/ac1ca7ea15d0416880e5264f2fa03889/4444475.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10858718920840",
+                "value": "1.4x60mm Basic (100PCS) - RA008",
+                "valueId": "564681921140650010"
+              }
+            ],
+            "priceStr": "$2.41 USD",
+            "promotionInfo": null
+          },
+          {
+            "sku": "b-ra009",
+            "skuId": "42623495766152",
+            "skuName": "1.4x70mm Basic (100PCS) - RA009",
+            "price": 2.63,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/a9ae1778c19b4a0290bd97c29d0c4b98/4444483.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10858718920840",
+                "value": "1.4x70mm Basic (100PCS) - RA009",
+                "valueId": "564681921140650011"
+              }
+            ],
+            "priceStr": "$2.63 USD",
+            "promotionInfo": null
+          },
+          {
+            "sku": "b-ra010",
+            "skuId": "42623495798920",
+            "skuName": "0.9x16mm Black (100PCS) - RA010",
+            "price": 1.39,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/e3d772b5711243eab3b41bedf0ce4bd6/4444468.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10858718920840",
+                "value": "0.9x16mm Black (100PCS) - RA010",
+                "valueId": "564681921140650012"
+              }
+            ],
+            "priceStr": "$1.39 USD",
+            "promotionInfo": null
+          },
+          {
+            "sku": "b-ra011",
+            "skuId": "42623495831688",
+            "skuName": "1.4x20mm Black (100PCS) - RA011",
+            "price": 1.49,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/4c2c582ea41045d6be8ca0e8bc0e782a/4444476.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10858718920840",
+                "value": "1.4x20mm Black (100PCS) - RA011",
+                "valueId": "564681921140650013"
+              }
+            ],
+            "priceStr": "$1.49 USD",
+            "promotionInfo": null
+          },
+          {
+            "sku": "b-ra012",
+            "skuId": "42623495864456",
+            "skuName": "1.4x28mm Black (100PCS) - RA012",
+            "price": 1.86,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/662a351a9da54dcebb21181da06438bd/4444477.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10858718920840",
+                "value": "1.4x28mm Black (100PCS) - RA012",
+                "valueId": "564681921140650014"
+              }
+            ],
+            "priceStr": "$1.86 USD",
+            "promotionInfo": null
+          },
+          {
+            "sku": "b-ra013",
+            "skuId": "42623495897224",
+            "skuName": "1.4x40mm Black (100PCS) - RA013",
+            "price": 1.89,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/9f24cca531c345a89c5466653b47ca92/4444478.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10858718920840",
+                "value": "1.4x40mm Black (100PCS) - RA013",
+                "valueId": "564681921140650015"
+              }
+            ],
+            "priceStr": "$1.89 USD",
+            "promotionInfo": null
+          },
+          {
+            "sku": "b-ra014",
+            "skuId": "42623495929992",
+            "skuName": "4x25mm Wide (50PCS) - RA014",
+            "price": 2.1,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/cdd0a711fb70496c948f1d9bd706fe35/198_effd8d5d-cda1-434a-8c68-06534cf400af.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10858718920840",
+                "value": "4x25mm Wide (50PCS) - RA014",
+                "valueId": "564681921140650016"
+              }
+            ],
+            "priceStr": "$2.10 USD",
+            "promotionInfo": null
+          },
+          {
+            "sku": "b-ra015",
+            "skuId": "42623495962760",
+            "skuName": "5x38mm Wide (50PCS) - RA015",
+            "price": 2.19,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/5b25ebf70d4e435f8e5e519e814a2968/4444479.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10858718920840",
+                "value": "5x38mm Wide (50PCS) - RA015",
+                "valueId": "564681921140650017"
+              }
+            ],
+            "priceStr": "$2.19 USD",
+            "promotionInfo": null
+          },
+          {
+            "sku": "b-ra016",
+            "skuId": "42623495995528",
+            "skuName": "5x50mm Wide (50PCS) - RA016",
+            "price": 2.49,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/5299f4ddeb4e43979d4b036d3e12992e/4444480.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10858718920840",
+                "value": "5x50mm Wide (50PCS) - RA016",
+                "valueId": "564681921140650018"
+              }
+            ],
+            "priceStr": "$2.49 USD",
+            "promotionInfo": null
+          },
+          {
+            "sku": "b-ra017",
+            "skuId": "42623496028296",
+            "skuName": "5x60mm Wide (50PCS) - RA017",
+            "price": 2.79,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/101a1905b2c24d3080288cc005315a92/4444481.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10858718920840",
+                "value": "5x60mm Wide (50PCS) - RA017",
+                "valueId": "564681921140650019"
+              }
+            ],
+            "priceStr": "$2.79 USD",
+            "promotionInfo": null
+          },
+          {
+            "sku": "b-ra018",
+            "skuId": "42623496061064",
+            "skuName": "5x70mm Wide (50PCS) - RA018",
+            "price": 3.19,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/a84258c019b148d5bb4a2ecb6437b6e6/4444482.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10858718920840",
+                "value": "5x70mm Wide (50PCS) - RA018",
+                "valueId": "564681921140650020"
+              }
+            ],
+            "priceStr": "$3.19 USD",
+            "promotionInfo": null
+          }
+        ]
+      }
+    ],
+    "boms_of_filaments_v2": [],
+    "boms_of_materials_v2": [],
+    "boms_of_other_parts": "",
+    "boms_of_other_part_list": [],
+    "boms_links": [],
+    "preset": {
+      "type": "",
+      "filamentConfig": [],
+      "printerConfig": [],
+      "processConfig": [],
+      "printerSettings": [],
+      "file": {
+        "name": "",
+        "size": 0,
+        "url": ""
+      }
+    },
+    "bomsRegion": {
+      "name": "USA",
+      "icon": "https://makerworld.bblmw.com/makerworld/product/public/us.png",
+      "link": "https://us.store.bambulab.com/?skr=yes",
+      "countries": [
+        "United States"
+      ]
+    }
+  },
+  "status": 1,
+  "defaultInstanceId": 2240848,
+  "isStaffPicked": false,
+  "pickReason": "",
+  "isPrintable": true,
+  "isOfficial": false,
+  "isPointRedeemable": false,
+  "pointRedeemDetail": {
+    "price": 0,
+    "sku": "",
+    "status": 0
+  },
+  "isAlreadyRedeemed": false,
+  "isExclusive": true,
+  "designCustomizeCount": 0,
+  "customizedByMakerLab": false,
+  "contest": {
+    "contestId": 0,
+    "rank": 0,
+    "status": 0,
+    "contestName": "",
+    "contestStatus": 0,
+    "comment": ""
+  },
+  "categoryByMakerLab": "",
+  "boostInfo": {
+    "total": 1,
+    "boostDesignCnt": 0,
+    "boostDesignUserCnt": 0,
+    "canBoost": false,
+    "availableTotal": 0
+  },
+  "preset": {
+    "type": "",
+    "filamentConfig": [],
+    "printerConfig": [],
+    "processConfig": [],
+    "printerSettings": [],
+    "file": {
+      "name": "",
+      "size": 0,
+      "url": ""
+    }
+  },
+  "coverLandscape": "",
+  "coverPortrait": "https://makerworld.bblmw.com/makerworld/model/US88340c33574432/design/2025-12-03_5417e029749788.png",
+  "steps": [],
+  "cyberBrick": {
+    "cyberBrickNeeded": false,
+    "mainControlConfig": {
+      "name": "",
+      "size": 0,
+      "url": "",
+      "uniKey": "",
+      "configName": "",
+      "note": "",
+      "encodeKey": "",
+      "encodeHash": "",
+      "fileCover": "",
+      "fileCoverTitle": "",
+      "checkSumFile": "",
+      "checkSum0": ""
+    },
+    "controlConfig": null,
+    "motionConfig": null,
+    "microPython": null,
+    "microPythonType": "",
+    "isOfficialController": false,
+    "controllerCover": {
+      "isRealLifePhoto": 0
+    },
+    "switchCovers": null,
+    "cyberBrickFramework": "",
+    "firmwareVersion": "",
+    "creationProtection": "",
+    "originMicroPython": null
+  },
+  "cyberBrickNeeded": false,
+  "isFeaturedBoms": false,
+  "isFeaturedCyberBrick": false,
+  "paidSetting": {
+    "isPaid": false,
+    "crowdfunding": 0
+  },
+  "hasBacked": false,
+  "isAIGC": false,
+  "crowdfundingInfo": {
+    "projectId": 0,
+    "rewardItemId": 0,
+    "title": "",
+    "subtitle": "",
+    "image": "",
+    "slug": ""
+  },
+  "abTestVariations": {
+    "bomPositionAndPrice": 0
+  },
+  "relateDesignDetail": null,
+  "relateDesignInfo": null,
+  "licenseDescriptionInfo": {
+    "title": "This user content is licensed under a Standard Digital File License.",
+    "content": "You shall not share, sub-license, sell, rent, host, transfer, or distribute in any way the digital or 3D printed versions of this object, nor any other derivative work of this object in its digital or physical format (including - but not limited to - remixes of this object, and hosting on other digital platforms). The objects may not be used without permission in any way whatsoever in which you charge money, or collect fees."
+  },
+  "tagsOriginal": [
+    "catapult gun",
+    "catapult",
+    "ball launcher",
+    "rubber band catapult",
+    "ball shooter",
+    "launcher",
+    "shooter"
+  ]
+}

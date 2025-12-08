@@ -1,0 +1,555 @@
+{
+  "id": 2077872,
+  "designType": 0,
+  "title": "Cabinet Gothic Style",
+  "slug": "cabinet-gothic-style",
+  "titleTranslated": "",
+  "coverUrl": "https://makerworld.bblmw.com/makerworld/model/US1f6e6b796eb7d/design/2025-12-05_fb2501a575ce18.png",
+  "summary": "<p>To be filled with light.</p><p>A TraceTrove product. </p>",
+  "summaryTranslated": "",
+  "likeCount": 11,
+  "collectionCount": 23,
+  "shareCount": 0,
+  "printCount": 0,
+  "commentCount": 0,
+  "downloadCount": 3,
+  "rawModelFileDownloadCount": 0,
+  "readCount": 0,
+  "tags": [
+    "decor",
+    "wall",
+    "shelf",
+    "cabinet",
+    "gothic",
+    "cathedral",
+    "church",
+    "religion",
+    "ornament",
+    "tracery",
+    "dnd",
+    "fantasy",
+    "light",
+    "tealight"
+  ],
+  "tagsTranslated": [
+    "decor",
+    "wall",
+    "shelf",
+    "cabinet",
+    "gothic",
+    "cathedral",
+    "church",
+    "religion",
+    "ornament",
+    "tracery",
+    "dnd",
+    "fantasy",
+    "light",
+    "tealight"
+  ],
+  "designCreator": {
+    "uid": 1450570084,
+    "name": "TraceTrove",
+    "avatar": "https://public-cdn.bblmw.com/avatar/1450570084/2025-09-03_f3cec57912a7b.jpg",
+    "fanCount": 982,
+    "followCount": 45,
+    "isFollowed": false,
+    "isBlacklist": false,
+    "certificated": false,
+    "handle": "tracetrove",
+    "level": 30,
+    "gradeType": 4,
+    "canBeSubscribed": true,
+    "availableCreatorMembershipLevelCnt": 2,
+    "gotoPersonalHomepage": true,
+    "socialPreferenceMainSwitch": 1,
+    "blockUserChat": 1,
+    "blockUserCommentOrRatingOnModelOrProfile": 0,
+    "blockUserCommentOnPost": 0,
+    "blockUserMentionMe": 0
+  },
+  "designCreatorCustomization": {
+    "designHeader": "",
+    "designHeaderTranslated": "",
+    "designFooter": "<p>&nbsp;</p><p><span style=\"background-color:rgb(50,50,50);color:rgb(255,255,255);\">༺━━━━≾✧T✧T✧≿━━━━༻</span></p><p>&nbsp;</p><p><img src=\"https://makerworld.bblmw.com/makerworld/user/1450570084/draft/2025-12-03_5c3394d9b5965.png\" width=\"262\" height=\"84\"></p><p><br>Designed by Humans.&nbsp;<br>TraceTrove is not using any AI to create the 3d models. The products are deisgned carefully ‘by hand’ and a lot of work flows into this procedure. Any support of our ‘human’&nbsp;</p><p>content is appreciated.&nbsp;</p><boostme><boosttitle>Boost Me</boosttitle><boostcontent>For more ornamental gothic tracery models.</boostcontent></boostme>",
+    "designFooterTranslated": ""
+  },
+  "categories": [
+    {
+      "id": 401,
+      "name": "Decor",
+      "slug": "",
+      "picUrl": "",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    },
+    {
+      "id": 400,
+      "name": "Household",
+      "slug": "",
+      "picUrl": "https://public-cdn.bambulab.com/category/household.svg",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    }
+  ],
+  "modelId": "US1f6e6b796eb7d",
+  "hasLike": false,
+  "hasDislike": false,
+  "hasCollect": false,
+  "instances": [
+    {
+      "id": 2245012,
+      "profileId": 504469110,
+      "profile2dId": "",
+      "status": 1,
+      "title": "0.28mm layer, 2 walls, 15% infill",
+      "titleTranslated": "",
+      "summary": "",
+      "summaryTranslated": "",
+      "createTime": "2025-12-05T00:36:39Z",
+      "updateTime": "2025-12-06T15:21:36Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "2025-12-05_fb2501a575ce18.png",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US1f6e6b796eb7d/504469110/instance/2025-12-05_fb2501a575ce18.png",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "N2S",
+            "devProductName": "A1",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C12",
+              "devProductName": "P1S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N1",
+              "devProductName": "A1 mini",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US1f6e6b796eb7d/504469110/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 3455,
+              "weight": 31,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#FEC600",
+                  "usedM": "10.20",
+                  "usedG": "31"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 2,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_2.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US1f6e6b796eb7d/504469110/instance/plate_2.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 8370,
+              "weight": 123,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#FEC600",
+                  "usedM": "40.89",
+                  "usedG": "123"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 11825,
+      "weight": 154,
+      "instanceCreator": {
+        "uid": 1450570084,
+        "name": "TraceTrove",
+        "avatar": "https://public-cdn.bblmw.com/avatar/1450570084/2025-09-03_f3cec57912a7b.jpg",
+        "fanCount": 982,
+        "followCount": 45,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "tracetrove",
+        "level": 30,
+        "gradeType": 4,
+        "canBeSubscribed": true,
+        "availableCreatorMembershipLevelCnt": 2,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/US1f6e6b796eb7d/504469110/instance/2025-12-05_fb2501a575ce18.png",
+      "materialCnt": 1,
+      "isDefault": false,
+      "materialColorCnt": 1,
+      "needAms": false,
+      "instanceFilaments": [
+        {
+          "type": "PLA",
+          "color": "#FEC600",
+          "usedM": "51.09",
+          "usedG": "154"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-05T00:36:28Z",
+      "downloadCount": 3,
+      "printCount": 0,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "2025-12-05_fb2501a575ce18.png",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US1f6e6b796eb7d/504469110/instance/2025-12-05_fb2501a575ce18.png",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    }
+  ],
+  "license": "Standard Digital File License",
+  "allowReCreation": false,
+  "nsfw": false,
+  "originals": [],
+  "createTime": "2025-12-05T00:36:27Z",
+  "updateTime": "2025-12-08T05:22:48Z",
+  "modelSource": 1,
+  "designExtension": {
+    "design_setting": {
+      "allowOthersProfile": false,
+      "submitAsPrivate": false,
+      "designUpdateMsg": {
+        "noticeInstanceAuthor": false,
+        "noticeDownloadUser": false,
+        "content": "",
+        "images": null
+      },
+      "makerLab": "",
+      "makerLabVersion": ""
+    },
+    "design_pictures": [
+      {
+        "name": "cover",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US1f6e6b796eb7d/design/2025-12-05_fb2501a575ce18.png",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "DSC00400.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US1f6e6b796eb7d/design/2025-12-05_558c0b90afe99.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "DSC00399.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US1f6e6b796eb7d/design/2025-12-05_16486c4649d6f8.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "DSC00396.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US1f6e6b796eb7d/design/2025-12-05_6f169859a5bcd.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "DSC00406.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US1f6e6b796eb7d/design/2025-12-05_4af8c4674c1998.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "DSC00419.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US1f6e6b796eb7d/design/2025-12-05_3244722f5479e8.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "7dc6f190c958c62276e78e32ae4b35a1.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US1f6e6b796eb7d/design/2025-12-05_d61f952b6b37f.jpg",
+        "isRealLifePhoto": 0
+      }
+    ],
+    "design_bom": [],
+    "design_guide": [],
+    "design_other": [],
+    "model_files": [],
+    "instances_order": [],
+    "boms_needed": false,
+    "boms": [],
+    "boms_of_filaments": [],
+    "boms_of_materials": [],
+    "boms_v2": null,
+    "boms_of_filaments_v2": null,
+    "boms_of_materials_v2": null,
+    "boms_of_other_parts": "",
+    "boms_of_other_part_list": [],
+    "boms_links": [],
+    "preset": {
+      "type": "",
+      "filamentConfig": [],
+      "printerConfig": [],
+      "processConfig": [],
+      "printerSettings": [],
+      "file": {
+        "name": "",
+        "size": 0,
+        "url": ""
+      }
+    },
+    "bomsRegion": {
+      "name": "",
+      "icon": "",
+      "link": "",
+      "countries": null
+    }
+  },
+  "status": 1,
+  "defaultInstanceId": 2245012,
+  "isStaffPicked": false,
+  "pickReason": "",
+  "isPrintable": true,
+  "isOfficial": false,
+  "isPointRedeemable": false,
+  "pointRedeemDetail": {
+    "price": 0,
+    "sku": "",
+    "status": 0
+  },
+  "isAlreadyRedeemed": false,
+  "isExclusive": true,
+  "designCustomizeCount": 0,
+  "customizedByMakerLab": false,
+  "contest": {
+    "contestId": 0,
+    "rank": 0,
+    "status": 0,
+    "contestName": "",
+    "contestStatus": 0,
+    "comment": ""
+  },
+  "categoryByMakerLab": "",
+  "boostInfo": {
+    "total": 0,
+    "boostDesignCnt": 0,
+    "boostDesignUserCnt": 0,
+    "canBoost": false,
+    "availableTotal": 0
+  },
+  "preset": {
+    "type": "",
+    "filamentConfig": [],
+    "printerConfig": [],
+    "processConfig": [],
+    "printerSettings": [],
+    "file": {
+      "name": "",
+      "size": 0,
+      "url": ""
+    }
+  },
+  "coverLandscape": "",
+  "coverPortrait": "https://makerworld.bblmw.com/makerworld/model/US1f6e6b796eb7d/design/2025-12-05_301fda57a3ee.png",
+  "steps": [],
+  "cyberBrick": {
+    "cyberBrickNeeded": false,
+    "mainControlConfig": {
+      "name": "",
+      "size": 0,
+      "url": "",
+      "uniKey": "",
+      "configName": "",
+      "note": "",
+      "encodeKey": "",
+      "encodeHash": "",
+      "fileCover": "",
+      "fileCoverTitle": "",
+      "checkSumFile": "",
+      "checkSum0": ""
+    },
+    "controlConfig": null,
+    "motionConfig": null,
+    "microPython": null,
+    "microPythonType": "",
+    "isOfficialController": false,
+    "controllerCover": {
+      "isRealLifePhoto": 0
+    },
+    "switchCovers": null,
+    "cyberBrickFramework": "",
+    "firmwareVersion": "",
+    "creationProtection": "",
+    "originMicroPython": null
+  },
+  "cyberBrickNeeded": false,
+  "isFeaturedBoms": false,
+  "isFeaturedCyberBrick": false,
+  "paidSetting": {
+    "isPaid": false,
+    "crowdfunding": 0
+  },
+  "hasBacked": false,
+  "isAIGC": false,
+  "crowdfundingInfo": {
+    "projectId": 0,
+    "rewardItemId": 0,
+    "title": "",
+    "subtitle": "",
+    "image": "",
+    "slug": ""
+  },
+  "abTestVariations": {
+    "bomPositionAndPrice": 0
+  },
+  "relateDesignDetail": null,
+  "relateDesignInfo": null,
+  "licenseDescriptionInfo": {
+    "title": "This user content is licensed under a Standard Digital File License.",
+    "content": "You shall not share, sub-license, sell, rent, host, transfer, or distribute in any way the digital or 3D printed versions of this object, nor any other derivative work of this object in its digital or physical format (including - but not limited to - remixes of this object, and hosting on other digital platforms). The objects may not be used without permission in any way whatsoever in which you charge money, or collect fees."
+  },
+  "tagsOriginal": [
+    "decor",
+    "wall",
+    "shelf",
+    "cabinet",
+    "gothic",
+    "cathedral",
+    "church",
+    "religion",
+    "ornament",
+    "tracery",
+    "dnd",
+    "fantasy",
+    "light",
+    "tealight"
+  ]
+}

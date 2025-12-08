@@ -1,0 +1,448 @@
+{
+  "id": 2066304,
+  "designType": 0,
+  "title": "Driver Case ",
+  "slug": "driver-case",
+  "titleTranslated": "",
+  "coverUrl": "https://makerworld.bblmw.com/makerworld/model/US392a9e3b1302a9/design/2025-12-01_9cdcf65e744818.png",
+  "summary": "<p>Originally designed by Impulse Ungineering for a different set of drivers.<br><a target=\"_blank\" rel=\"noopener noreferrer ugc\" href=\"https://www.printables.com/model/892777-yet-another-driver-case/files\">https://www.printables.com/model/892777-yet-another-driver-case/files</a> <br>I redid the sizes for this set, which has slightly different sizes.<br><a target=\"_blank\" rel=\"noopener noreferrer ugc\" href=\"https://www.amazon.com/RCpow-Hex-Driver-Screwdriver-Multi-Axis/dp/B0DN1KX4WR\">https://www.amazon.com/RCpow-Hex-Driver-Screwdriver-Multi-Axis/dp/B0DN1KX4WR</a><br>I will admit, I don&#39;t know why they have a 1.3 and 1.27mm option; they both measured the same on my calipers. so I don&#39;t nessesarally reccomend this set.<br><br> </p>",
+  "summaryTranslated": "",
+  "likeCount": 156,
+  "collectionCount": 346,
+  "shareCount": 0,
+  "printCount": 68,
+  "commentCount": 14,
+  "downloadCount": 200,
+  "rawModelFileDownloadCount": 0,
+  "readCount": 0,
+  "tags": [],
+  "tagsTranslated": [],
+  "designCreator": {
+    "uid": 1208443859,
+    "name": "user_1208443859",
+    "avatar": "https://public-cdn.bblmw.com/default/avatar.png",
+    "fanCount": 22,
+    "followCount": 1,
+    "isFollowed": false,
+    "isBlacklist": false,
+    "certificated": false,
+    "handle": "n0ah53",
+    "level": 10,
+    "gradeType": 1,
+    "canBeSubscribed": false,
+    "availableCreatorMembershipLevelCnt": 0,
+    "gotoPersonalHomepage": true,
+    "socialPreferenceMainSwitch": 1,
+    "blockUserChat": 1,
+    "blockUserCommentOrRatingOnModelOrProfile": 0,
+    "blockUserCommentOnPost": 0,
+    "blockUserMentionMe": 0
+  },
+  "designCreatorCustomization": {
+    "designHeader": "",
+    "designHeaderTranslated": "",
+    "designFooter": "",
+    "designFooterTranslated": ""
+  },
+  "categories": [
+    {
+      "id": 701,
+      "name": "Organizers",
+      "slug": "",
+      "picUrl": "",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    },
+    {
+      "id": 700,
+      "name": "Tools",
+      "slug": "",
+      "picUrl": "https://public-cdn.bambulab.com/category/tools.svg",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    }
+  ],
+  "modelId": "US392a9e3b1302a9",
+  "hasLike": false,
+  "hasDislike": false,
+  "hasCollect": false,
+  "instances": [
+    {
+      "id": 2231440,
+      "profileId": 499997731,
+      "profile2dId": "",
+      "status": 1,
+      "title": "0.2mm layer height, supports only where needed",
+      "titleTranslated": "",
+      "summary": "",
+      "summaryTranslated": "",
+      "createTime": "2025-12-02T00:45:54Z",
+      "updateTime": "2025-12-08T10:04:10Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "2025-12-01_9cdcf65e744818.png",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US392a9e3b1302a9/499997731/instance/2025-12-01_9cdcf65e744818.png",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "C12",
+            "devProductName": "P1S",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US392a9e3b1302a9/499997731/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 20222,
+              "weight": 187,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#00AE42",
+                  "usedM": "2.12",
+                  "usedG": "7"
+                },
+                {
+                  "id": "2",
+                  "type": "PLA",
+                  "color": "#2850E0",
+                  "usedM": "60.12",
+                  "usedG": "180"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": true,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 20222,
+      "weight": 187,
+      "instanceCreator": {
+        "uid": 1208443859,
+        "name": "user_1208443859",
+        "avatar": "https://public-cdn.bblmw.com/default/avatar.png",
+        "fanCount": 22,
+        "followCount": 1,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "n0ah53",
+        "level": 10,
+        "gradeType": 1,
+        "canBeSubscribed": false,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/US392a9e3b1302a9/499997731/instance/2025-12-01_9cdcf65e744818.png",
+      "materialCnt": 2,
+      "isDefault": false,
+      "materialColorCnt": 2,
+      "needAms": true,
+      "instanceFilaments": [
+        {
+          "type": "PLA",
+          "color": "#00AE42",
+          "usedM": "2.12",
+          "usedG": "7"
+        },
+        {
+          "type": "PLA",
+          "color": "#2850E0",
+          "usedM": "60.12",
+          "usedG": "180"
+        }
+      ],
+      "ratingScoreTotal": 20,
+      "ratingCount": 4,
+      "score": 0.7483909594372101,
+      "publishTime": "2025-12-02T00:45:53Z",
+      "downloadCount": 201,
+      "printCount": 68,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "2025-12-01_9cdcf65e744818.png",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US392a9e3b1302a9/499997731/instance/2025-12-01_9cdcf65e744818.png",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    }
+  ],
+  "license": "BY",
+  "allowReCreation": true,
+  "nsfw": false,
+  "originals": [
+    {
+      "link": "https://www.printables.com/model/892777-yet-another-driver-case/",
+      "author": "https://www.printables.com/model/892777-yet-another-driver-case/",
+      "homepage": "",
+      "designId": 0,
+      "title": "https://www.printables.com/model/892777-yet-another-driver-case/",
+      "cover": "",
+      "license": "",
+      "insideOriginalInfo": null,
+      "relatedUid": 0,
+      "relatedUser": null
+    }
+  ],
+  "createTime": "2025-12-02T00:45:53Z",
+  "updateTime": "2025-12-08T10:04:10Z",
+  "modelSource": 3,
+  "designExtension": {
+    "design_setting": {
+      "allowOthersProfile": false,
+      "submitAsPrivate": false,
+      "designUpdateMsg": {
+        "noticeInstanceAuthor": false,
+        "noticeDownloadUser": false,
+        "content": "",
+        "images": null
+      },
+      "makerLab": "",
+      "makerLabVersion": ""
+    },
+    "design_pictures": [
+      {
+        "name": "cover",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US392a9e3b1302a9/design/2025-12-01_9cdcf65e744818.png",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "2025-12-01 19_11_00-Video - Google Photos.png",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US392a9e3b1302a9/design/2025-12-01_d8f3858df0397.png",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "2025-12-01 19_11_33-Video - Google Photos.png",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US392a9e3b1302a9/design/2025-12-01_273444fa211838.png",
+        "isRealLifePhoto": 1
+      }
+    ],
+    "design_bom": [],
+    "design_guide": [],
+    "design_other": [],
+    "model_files": [],
+    "instances_order": [],
+    "boms_needed": false,
+    "boms": [],
+    "boms_of_filaments": [],
+    "boms_of_materials": [],
+    "boms_v2": null,
+    "boms_of_filaments_v2": null,
+    "boms_of_materials_v2": null,
+    "boms_of_other_parts": "",
+    "boms_of_other_part_list": [],
+    "boms_links": [],
+    "preset": {
+      "type": "",
+      "filamentConfig": [],
+      "printerConfig": [],
+      "processConfig": [],
+      "printerSettings": [],
+      "file": {
+        "name": "",
+        "size": 0,
+        "url": ""
+      }
+    },
+    "bomsRegion": {
+      "name": "",
+      "icon": "",
+      "link": "",
+      "countries": null
+    }
+  },
+  "status": 1,
+  "defaultInstanceId": 2231440,
+  "isStaffPicked": false,
+  "pickReason": "",
+  "isPrintable": true,
+  "isOfficial": false,
+  "isPointRedeemable": false,
+  "pointRedeemDetail": {
+    "price": 0,
+    "sku": "",
+    "status": 0
+  },
+  "isAlreadyRedeemed": false,
+  "isExclusive": false,
+  "designCustomizeCount": 0,
+  "customizedByMakerLab": false,
+  "contest": {
+    "contestId": 0,
+    "rank": 0,
+    "status": 0,
+    "contestName": "",
+    "contestStatus": 0,
+    "comment": ""
+  },
+  "categoryByMakerLab": "",
+  "boostInfo": {
+    "total": 9,
+    "boostDesignCnt": 0,
+    "boostDesignUserCnt": 0,
+    "canBoost": false,
+    "availableTotal": 0
+  },
+  "preset": {
+    "type": "",
+    "filamentConfig": [],
+    "printerConfig": [],
+    "processConfig": [],
+    "printerSettings": [],
+    "file": {
+      "name": "",
+      "size": 0,
+      "url": ""
+    }
+  },
+  "coverLandscape": "",
+  "coverPortrait": "https://makerworld.bblmw.com/makerworld/model/US392a9e3b1302a9/design/2025-12-01_82d7604e4433d8.png",
+  "steps": [],
+  "cyberBrick": {
+    "cyberBrickNeeded": false,
+    "mainControlConfig": {
+      "name": "",
+      "size": 0,
+      "url": "",
+      "uniKey": "",
+      "configName": "",
+      "note": "",
+      "encodeKey": "",
+      "encodeHash": "",
+      "fileCover": "",
+      "fileCoverTitle": "",
+      "checkSumFile": "",
+      "checkSum0": ""
+    },
+    "controlConfig": null,
+    "motionConfig": null,
+    "microPython": null,
+    "microPythonType": "",
+    "isOfficialController": false,
+    "controllerCover": {
+      "isRealLifePhoto": 0
+    },
+    "switchCovers": null,
+    "cyberBrickFramework": "",
+    "firmwareVersion": "",
+    "creationProtection": "",
+    "originMicroPython": null
+  },
+  "cyberBrickNeeded": false,
+  "isFeaturedBoms": false,
+  "isFeaturedCyberBrick": false,
+  "paidSetting": {
+    "isPaid": false,
+    "crowdfunding": 0
+  },
+  "hasBacked": false,
+  "isAIGC": false,
+  "crowdfundingInfo": {
+    "projectId": 0,
+    "rewardItemId": 0,
+    "title": "",
+    "subtitle": "",
+    "image": "",
+    "slug": ""
+  },
+  "abTestVariations": {
+    "bomPositionAndPrice": 0
+  },
+  "relateDesignDetail": null,
+  "relateDesignInfo": null,
+  "licenseDescriptionInfo": {
+    "title": "",
+    "content": ""
+  },
+  "tagsOriginal": []
+}

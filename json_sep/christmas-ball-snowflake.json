@@ -1,0 +1,3456 @@
+{
+  "id": 2070774,
+  "designType": 0,
+  "title": "Christmas ball snowflake",
+  "slug": "christmas-ball-snowflake",
+  "titleTranslated": "",
+  "coverUrl": "https://makerworld.bblmw.com/makerworld/model/US92f527371f9e1/design/2025-12-02_40d35e57beb658.jpg",
+  "summary": "<p>Christmas ornament with snowflake. Prints in 3 parts and you have to glue it together. Be sure to align the snowflake correctly when gluing it.</p><p>&nbsp;</p><p>Consider giving me a boost! thanks!!</p><boostme><boosttitle>Boost Me</boosttitle></boostme><p>&nbsp;</p>",
+  "summaryTranslated": "",
+  "likeCount": 17,
+  "collectionCount": 37,
+  "shareCount": 0,
+  "printCount": 1,
+  "commentCount": 0,
+  "downloadCount": 9,
+  "rawModelFileDownloadCount": 0,
+  "readCount": 0,
+  "tags": [
+    "Christmas",
+    "snowflake"
+  ],
+  "tagsTranslated": [
+    "Christmas",
+    "snowflake"
+  ],
+  "designCreator": {
+    "uid": 1194254467,
+    "name": "Mors",
+    "avatar": "https://public-cdn.bblmw.com/avatar/1194254467/2024-05-14_932b267885213.jpg",
+    "fanCount": 46,
+    "followCount": 23,
+    "isFollowed": false,
+    "isBlacklist": false,
+    "certificated": false,
+    "handle": "Mors",
+    "level": 30,
+    "gradeType": 4,
+    "canBeSubscribed": false,
+    "availableCreatorMembershipLevelCnt": 0,
+    "gotoPersonalHomepage": true,
+    "socialPreferenceMainSwitch": 1,
+    "blockUserChat": 1,
+    "blockUserCommentOrRatingOnModelOrProfile": 0,
+    "blockUserCommentOnPost": 0,
+    "blockUserMentionMe": 0
+  },
+  "designCreatorCustomization": {
+    "designHeader": "",
+    "designHeaderTranslated": "",
+    "designFooter": "",
+    "designFooterTranslated": ""
+  },
+  "categories": [
+    {
+      "id": 401,
+      "name": "Decor",
+      "slug": "",
+      "picUrl": "",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    },
+    {
+      "id": 400,
+      "name": "Household",
+      "slug": "",
+      "picUrl": "https://public-cdn.bambulab.com/category/household.svg",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    }
+  ],
+  "modelId": "US92f527371f9e1",
+  "hasLike": false,
+  "hasDislike": false,
+  "hasCollect": false,
+  "instances": [
+    {
+      "id": 2236569,
+      "profileId": 501631023,
+      "profile2dId": "",
+      "status": 1,
+      "title": "0.2mm layer, 3 walls, 2% infill",
+      "titleTranslated": "",
+      "summary": "<p>0.20 layer hight</p><p>60mm outer walls and top surface to give it extra shine when using silk filaments.</p><p>3 walls</p><p>5% gyroid infill</p><p>&nbsp;</p>",
+      "summaryTranslated": "",
+      "createTime": "2025-12-03T03:30:41Z",
+      "updateTime": "2025-12-06T09:12:20Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "2025-12-02_40d35e57beb658.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US92f527371f9e1/501631023/instance/2025-12-02_40d35e57beb658.jpg",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "BL-P001",
+            "devProductName": "X1 Carbon",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N2S",
+              "devProductName": "A1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C12",
+              "devProductName": "P1S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US92f527371f9e1/501631023/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 47518,
+              "weight": 279,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "38.08",
+                  "usedG": "117"
+                },
+                {
+                  "id": "3",
+                  "type": "PLA",
+                  "color": "#C8C8C8",
+                  "usedM": "4.03",
+                  "usedG": "13"
+                },
+                {
+                  "id": "6",
+                  "type": "PLA",
+                  "color": "#D02727",
+                  "usedM": "48.45",
+                  "usedG": "149"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 47518,
+      "weight": 279,
+      "instanceCreator": {
+        "uid": 1194254467,
+        "name": "Mors",
+        "avatar": "https://public-cdn.bblmw.com/avatar/1194254467/2024-05-14_932b267885213.jpg",
+        "fanCount": 46,
+        "followCount": 23,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "Mors",
+        "level": 30,
+        "gradeType": 4,
+        "canBeSubscribed": false,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/US92f527371f9e1/501631023/instance/2025-12-02_40d35e57beb658.jpg",
+      "materialCnt": 3,
+      "isDefault": false,
+      "materialColorCnt": 3,
+      "needAms": true,
+      "instanceFilaments": [
+        {
+          "type": "PLA",
+          "color": "#FFFFFF",
+          "usedM": "38.08",
+          "usedG": "117"
+        },
+        {
+          "type": "PLA",
+          "color": "#C8C8C8",
+          "usedM": "4.03",
+          "usedG": "13"
+        },
+        {
+          "type": "PLA",
+          "color": "#D02727",
+          "usedM": "48.45",
+          "usedG": "149"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-03T03:30:41Z",
+      "downloadCount": 9,
+      "printCount": 1,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "2025-12-02_40d35e57beb658.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US92f527371f9e1/501631023/instance/2025-12-02_40d35e57beb658.jpg",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    }
+  ],
+  "license": "MakerWorld Exclusive License",
+  "allowReCreation": true,
+  "nsfw": false,
+  "originals": [],
+  "createTime": "2025-12-03T03:30:41Z",
+  "updateTime": "2025-12-07T18:18:52Z",
+  "modelSource": 1,
+  "designExtension": {
+    "design_setting": {
+      "allowOthersProfile": false,
+      "submitAsPrivate": false,
+      "designUpdateMsg": {
+        "noticeInstanceAuthor": false,
+        "noticeDownloadUser": false,
+        "content": "",
+        "images": null
+      },
+      "makerLab": "",
+      "makerLabVersion": ""
+    },
+    "design_pictures": [
+      {
+        "name": "cover",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US92f527371f9e1/design/2025-12-02_40d35e57beb658.jpg",
+        "isRealLifePhoto": 0
+      }
+    ],
+    "design_bom": [],
+    "design_guide": [],
+    "design_other": [],
+    "model_files": [],
+    "instances_order": [],
+    "boms_needed": false,
+    "boms": [],
+    "boms_of_filaments": [],
+    "boms_of_materials": [],
+    "boms_v2": [],
+    "boms_of_filaments_v2": [
+      {
+        "sku": "a06-w0-1.75-1000-spl",
+        "spuName": "PLA Silk+",
+        "handle": "pla-silk-upgrade",
+        "quantity": 1,
+        "productProperyList": [
+          {
+            "key": "Color",
+            "keyId": "11127080976520",
+            "values": [
+              {
+                "value": "Gold (13405)",
+                "valueId": "564681970696351759",
+                "colorImage": "https://store.bblcdn.com/s7/default/0f1992d21e4f4c9d872b9596b442055d/e3138a7f12ff424a9f033dae1ecc3e5b.png"
+              },
+              {
+                "value": "Titan Gray (13108)",
+                "valueId": "564681970696351760",
+                "colorImage": "https://store.bblcdn.com/s7/default/9bedc7ffdbfe4d63a456d7e1d454f27a/8508648cec13489ab718c418b5f1f6fc.png"
+              },
+              {
+                "value": "Silver (13109)",
+                "valueId": "564681970696351771",
+                "colorImage": "https://store.bblcdn.com/s7/default/d94ce891eea54282b2a4fd12658385ca/07d108b79a8a4b2bbf2e1087381a720b.png"
+              },
+              {
+                "value": "White (13110)",
+                "valueId": "564681970696351770",
+                "colorImage": "https://store.bblcdn.com/s7/default/d668a260a33a4169954d3438e852646d/5710aedc075446f694ec8a393a779be2.png"
+              },
+              {
+                "value": "Candy Red (13205)",
+                "valueId": "564681970696351763",
+                "colorImage": "https://store.bblcdn.com/s7/default/83ead94c84eb418d81347df534869637/74d0884c3c3e48deb606dff285cb9c50.png"
+              },
+              {
+                "value": "Candy Green (13506)",
+                "valueId": "564681970696351764",
+                "colorImage": "https://store.bblcdn.com/s7/default/a3525a1adc244ab88e58847d5fbec51a/acece968b6744a20987536468921111c.png"
+              },
+              {
+                "value": "Mint (13507)",
+                "valueId": "564681970696351767",
+                "colorImage": "https://store.bblcdn.com/s7/default/5b6c2452a2ed46bdab869dd23d304a7f/0315945587e04863be19889a3fcb308e.png"
+              },
+              {
+                "value": "Blue (13604)",
+                "valueId": "564681970696351761",
+                "colorImage": "https://store.bblcdn.com/s7/default/4674d5e282be42519fa5895bfece3864/a8ca2a3c76ed4b9aa59cbe9252a257da.png"
+              },
+              {
+                "value": "Baby Blue (13603)",
+                "valueId": "564681970696351766",
+                "colorImage": "https://store.bblcdn.com/s7/default/290c3c8b818640f9a72f8fdf491a4d41/7d8ebe300b2f401b9050108f73f5b031.png"
+              },
+              {
+                "value": "Purple (13702)",
+                "valueId": "564681970696351762",
+                "colorImage": "https://store.bblcdn.com/s7/default/37671f4673034e6da095e2aa931bd876/48b55cfca8ad4fe7bf2c6ad634bdd591.png"
+              },
+              {
+                "value": "Rose Gold (13206)",
+                "valueId": "564681970696351765",
+                "colorImage": "https://store.bblcdn.com/s7/default/ebe07dccf2c4487db94f525c32590f0e/cc16fe6653384ba8be2339ea007fceb5.png"
+              },
+              {
+                "value": "Pink (13207)",
+                "valueId": "564681970696351768",
+                "colorImage": "https://store.bblcdn.com/s7/default/135f0fe860c649c08e16381784701e17/c78393158aba4d519ae220102d177a5e.png"
+              },
+              {
+                "value": "Champagne (13404)",
+                "valueId": "564681970696351769",
+                "colorImage": "https://store.bblcdn.com/s7/default/0c05c5356e164c7097e708c8bfa80f19/7b2acb3c9bbe45b88dda6135f77828ba.png"
+              }
+            ]
+          },
+          {
+            "key": "Type",
+            "keyId": "11127081009288",
+            "values": [
+              {
+                "value": "Filament with spool",
+                "valueId": "564681970696351772",
+                "colorImage": ""
+              },
+              {
+                "value": "Refill",
+                "valueId": "669699942791499777",
+                "colorImage": ""
+              }
+            ]
+          },
+          {
+            "key": "Size",
+            "keyId": "11127081042056",
+            "values": [
+              {
+                "value": "1 kg",
+                "valueId": "564681970696351773",
+                "colorImage": ""
+              }
+            ]
+          }
+        ],
+        "productSkuList": [
+          {
+            "sku": "a06-b1-1.75-1000-spl",
+            "skuId": "43128679628936",
+            "skuName": "Blue (13604) / Filament with spool / 1 kg",
+            "price": 22.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/5f3e5ce01de7453a9ceb39837a2574b1/PLA_Silk_4.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "11127080976520",
+                "value": "Blue (13604)",
+                "valueId": "564681970696351761"
+              },
+              {
+                "key": "Type",
+                "keyId": "11127081009288",
+                "value": "Filament with spool",
+                "valueId": "564681970696351772"
+              },
+              {
+                "key": "Size",
+                "keyId": "11127081042056",
+                "value": "1 kg",
+                "valueId": "564681970696351773"
+              }
+            ],
+            "priceStr": "$22.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 13.79,
+              "lowestPriceStr": "$13.79",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "a06-p0-1.75-1000-spl",
+            "skuId": "43128679661704",
+            "skuName": "Purple (13702) / Filament with spool / 1 kg",
+            "price": 22.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/a20bb5bfc489456895f3d594efc256d9/PLA_Silk_9.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "11127080976520",
+                "value": "Purple (13702)",
+                "valueId": "564681970696351762"
+              },
+              {
+                "key": "Type",
+                "keyId": "11127081009288",
+                "value": "Filament with spool",
+                "valueId": "564681970696351772"
+              },
+              {
+                "key": "Size",
+                "keyId": "11127081042056",
+                "value": "1 kg",
+                "valueId": "564681970696351773"
+              }
+            ],
+            "priceStr": "$22.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 13.79,
+              "lowestPriceStr": "$13.79",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "a06-r2-1.75-1000-spl",
+            "skuId": "43128679694472",
+            "skuName": "Pink (13207) / Filament with spool / 1 kg",
+            "price": 22.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/f1c6753f09b6462e81452926a8360c94/PLA_Silk_1.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "11127080976520",
+                "value": "Pink (13207)",
+                "valueId": "564681970696351768"
+              },
+              {
+                "key": "Type",
+                "keyId": "11127081009288",
+                "value": "Filament with spool",
+                "valueId": "564681970696351772"
+              },
+              {
+                "key": "Size",
+                "keyId": "11127081042056",
+                "value": "1 kg",
+                "valueId": "564681970696351773"
+              }
+            ],
+            "priceStr": "$22.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 13.79,
+              "lowestPriceStr": "$13.79",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "a06-w0-1.75-1000-spl",
+            "skuId": "43128679727240",
+            "skuName": "White (13110) / Filament with spool / 1 kg",
+            "price": 22.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/c3d94745f6ea493d9c786497701a09b2/PLA_Silk_6.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "11127080976520",
+                "value": "White (13110)",
+                "valueId": "564681970696351770"
+              },
+              {
+                "key": "Type",
+                "keyId": "11127081009288",
+                "value": "Filament with spool",
+                "valueId": "564681970696351772"
+              },
+              {
+                "key": "Size",
+                "keyId": "11127081042056",
+                "value": "1 kg",
+                "valueId": "564681970696351773"
+              }
+            ],
+            "priceStr": "$22.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 13.79,
+              "lowestPriceStr": "$13.79",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "a06-d1-1.75-1000-spl",
+            "skuId": "43128679760008",
+            "skuName": "Silver (13109) / Filament with spool / 1 kg",
+            "price": 22.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/0e3f181bc25342ca9c3a96fe019bb796/PLA_Silk_11.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "11127080976520",
+                "value": "Silver (13109)",
+                "valueId": "564681970696351771"
+              },
+              {
+                "key": "Type",
+                "keyId": "11127081009288",
+                "value": "Filament with spool",
+                "valueId": "564681970696351772"
+              },
+              {
+                "key": "Size",
+                "keyId": "11127081042056",
+                "value": "1 kg",
+                "valueId": "564681970696351773"
+              }
+            ],
+            "priceStr": "$22.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 13.79,
+              "lowestPriceStr": "$13.79",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "a06-y1-1.75-1000-spl",
+            "skuId": "43128679792776",
+            "skuName": "Gold (13405) / Filament with spool / 1 kg",
+            "price": 22.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/8ffced148867425fb0d6d3fb59de0f37/PLA_Silk_8_d3d9592f-96fd-4456-8a9c-fbe9996b41ce.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "11127080976520",
+                "value": "Gold (13405)",
+                "valueId": "564681970696351759"
+              },
+              {
+                "key": "Type",
+                "keyId": "11127081009288",
+                "value": "Filament with spool",
+                "valueId": "564681970696351772"
+              },
+              {
+                "key": "Size",
+                "keyId": "11127081042056",
+                "value": "1 kg",
+                "valueId": "564681970696351773"
+              }
+            ],
+            "priceStr": "$22.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 13.79,
+              "lowestPriceStr": "$13.79",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "a06-g1-1.75-1000-spl",
+            "skuId": "43128679825544",
+            "skuName": "Mint (13507) / Filament with spool / 1 kg",
+            "price": 22.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/c9d92c7ba5f34919a263318fb16852f0/PLA_Silk_2_58fea091-c6cb-45e3-95f0-3c9b11c57f89.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "11127080976520",
+                "value": "Mint (13507)",
+                "valueId": "564681970696351767"
+              },
+              {
+                "key": "Type",
+                "keyId": "11127081009288",
+                "value": "Filament with spool",
+                "valueId": "564681970696351772"
+              },
+              {
+                "key": "Size",
+                "keyId": "11127081042056",
+                "value": "1 kg",
+                "valueId": "564681970696351773"
+              }
+            ],
+            "priceStr": "$22.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 13.79,
+              "lowestPriceStr": "$13.79",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "a06-d0-1.75-1000-spl",
+            "skuId": "43128679858312",
+            "skuName": "Titan Gray (13108) / Filament with spool / 1 kg",
+            "price": 22.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/7a8f7b8c0848412d90ea0f4594b897e1/PLA_Silk_13.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "11127080976520",
+                "value": "Titan Gray (13108)",
+                "valueId": "564681970696351760"
+              },
+              {
+                "key": "Type",
+                "keyId": "11127081009288",
+                "value": "Filament with spool",
+                "valueId": "564681970696351772"
+              },
+              {
+                "key": "Size",
+                "keyId": "11127081042056",
+                "value": "1 kg",
+                "valueId": "564681970696351773"
+              }
+            ],
+            "priceStr": "$22.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 13.79,
+              "lowestPriceStr": "$13.79",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "a06-r1-1.75-1000-spl",
+            "skuId": "43128679891080",
+            "skuName": "Rose Gold (13206) / Filament with spool / 1 kg",
+            "price": 22.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/913d068062cb4e2299f6d51238b611e2/PLA_Silk_10.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "11127080976520",
+                "value": "Rose Gold (13206)",
+                "valueId": "564681970696351765"
+              },
+              {
+                "key": "Type",
+                "keyId": "11127081009288",
+                "value": "Filament with spool",
+                "valueId": "564681970696351772"
+              },
+              {
+                "key": "Size",
+                "keyId": "11127081042056",
+                "value": "1 kg",
+                "valueId": "564681970696351773"
+              }
+            ],
+            "priceStr": "$22.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 13.79,
+              "lowestPriceStr": "$13.79",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "a06-y0-1.75-1000-spl",
+            "skuId": "43128679923848",
+            "skuName": "Champagne (13404) / Filament with spool / 1 kg",
+            "price": 22.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/02258af41f4048839e070cf2215ca724/PLA_Silk_3.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "11127080976520",
+                "value": "Champagne (13404)",
+                "valueId": "564681970696351769"
+              },
+              {
+                "key": "Type",
+                "keyId": "11127081009288",
+                "value": "Filament with spool",
+                "valueId": "564681970696351772"
+              },
+              {
+                "key": "Size",
+                "keyId": "11127081042056",
+                "value": "1 kg",
+                "valueId": "564681970696351773"
+              }
+            ],
+            "priceStr": "$22.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 13.79,
+              "lowestPriceStr": "$13.79",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "a06-b0-1.75-1000-spl",
+            "skuId": "43128679956616",
+            "skuName": "Baby Blue (13603) / Filament with spool / 1 kg",
+            "price": 22.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/2401f9efeeb9486a9a21dd02364a13a7/PLA_Silk_7.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "11127080976520",
+                "value": "Baby Blue (13603)",
+                "valueId": "564681970696351766"
+              },
+              {
+                "key": "Type",
+                "keyId": "11127081009288",
+                "value": "Filament with spool",
+                "valueId": "564681970696351772"
+              },
+              {
+                "key": "Size",
+                "keyId": "11127081042056",
+                "value": "1 kg",
+                "valueId": "564681970696351773"
+              }
+            ],
+            "priceStr": "$22.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 13.79,
+              "lowestPriceStr": "$13.79",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "a06-g0-1.75-1000-spl",
+            "skuId": "43128679989384",
+            "skuName": "Candy Green (13506) / Filament with spool / 1 kg",
+            "price": 22.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/b28f83dcbfaf45fe8f0dcf8e96559fb5/PLA_Silk_12.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "11127080976520",
+                "value": "Candy Green (13506)",
+                "valueId": "564681970696351764"
+              },
+              {
+                "key": "Type",
+                "keyId": "11127081009288",
+                "value": "Filament with spool",
+                "valueId": "564681970696351772"
+              },
+              {
+                "key": "Size",
+                "keyId": "11127081042056",
+                "value": "1 kg",
+                "valueId": "564681970696351773"
+              }
+            ],
+            "priceStr": "$22.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 13.79,
+              "lowestPriceStr": "$13.79",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "a06-r0-1.75-1000-spl",
+            "skuId": "43128680022152",
+            "skuName": "Candy Red (13205) / Filament with spool / 1 kg",
+            "price": 22.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/dd7fc499e4144dd0a1826ca43f3dd4d0/PLA_Silk_5.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "11127080976520",
+                "value": "Candy Red (13205)",
+                "valueId": "564681970696351763"
+              },
+              {
+                "key": "Type",
+                "keyId": "11127081009288",
+                "value": "Filament with spool",
+                "valueId": "564681970696351772"
+              },
+              {
+                "key": "Size",
+                "keyId": "11127081042056",
+                "value": "1 kg",
+                "valueId": "564681970696351773"
+              }
+            ],
+            "priceStr": "$22.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 13.79,
+              "lowestPriceStr": "$13.79",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "a06-y1-1.75-1000-splfree",
+            "skuId": "669699942791499778",
+            "skuName": "Gold (13405) / Refill / 1 kg",
+            "price": 19.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/8ffced148867425fb0d6d3fb59de0f37/PLA_Silk_8_d3d9592f-96fd-4456-8a9c-fbe9996b41ce.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "11127080976520",
+                "value": "Gold (13405)",
+                "valueId": "564681970696351759"
+              },
+              {
+                "key": "Type",
+                "keyId": "11127081009288",
+                "value": "Refill",
+                "valueId": "669699942791499777"
+              },
+              {
+                "key": "Size",
+                "keyId": "11127081042056",
+                "value": "1 kg",
+                "valueId": "564681970696351773"
+              }
+            ],
+            "priceStr": "$19.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 11.99,
+              "lowestPriceStr": "$11.99",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "a06-d0-1.75-1000-splfree",
+            "skuId": "669699942791499784",
+            "skuName": "Titan Gray (13108) / Refill / 1 kg",
+            "price": 19.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/7a8f7b8c0848412d90ea0f4594b897e1/PLA_Silk_13.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "11127080976520",
+                "value": "Titan Gray (13108)",
+                "valueId": "564681970696351760"
+              },
+              {
+                "key": "Type",
+                "keyId": "11127081009288",
+                "value": "Refill",
+                "valueId": "669699942791499777"
+              },
+              {
+                "key": "Size",
+                "keyId": "11127081042056",
+                "value": "1 kg",
+                "valueId": "564681970696351773"
+              }
+            ],
+            "priceStr": "$19.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 11.99,
+              "lowestPriceStr": "$11.99",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "a06-d1-1.75-1000-splfree",
+            "skuId": "669699942791499790",
+            "skuName": "Silver (13109) / Refill / 1 kg",
+            "price": 19.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/0e3f181bc25342ca9c3a96fe019bb796/PLA_Silk_11.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "11127080976520",
+                "value": "Silver (13109)",
+                "valueId": "564681970696351771"
+              },
+              {
+                "key": "Type",
+                "keyId": "11127081009288",
+                "value": "Refill",
+                "valueId": "669699942791499777"
+              },
+              {
+                "key": "Size",
+                "keyId": "11127081042056",
+                "value": "1 kg",
+                "valueId": "564681970696351773"
+              }
+            ],
+            "priceStr": "$19.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 11.99,
+              "lowestPriceStr": "$11.99",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "a06-w0-1.75-1000-splfree",
+            "skuId": "669699942791499796",
+            "skuName": "White (13110) / Refill / 1 kg",
+            "price": 19.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/c3d94745f6ea493d9c786497701a09b2/PLA_Silk_6.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "11127080976520",
+                "value": "White (13110)",
+                "valueId": "564681970696351770"
+              },
+              {
+                "key": "Type",
+                "keyId": "11127081009288",
+                "value": "Refill",
+                "valueId": "669699942791499777"
+              },
+              {
+                "key": "Size",
+                "keyId": "11127081042056",
+                "value": "1 kg",
+                "valueId": "564681970696351773"
+              }
+            ],
+            "priceStr": "$19.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 11.99,
+              "lowestPriceStr": "$11.99",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          }
+        ]
+      },
+      {
+        "sku": "a06-d1-1.75-1000-spl",
+        "spuName": "PLA Silk+",
+        "handle": "pla-silk-upgrade",
+        "quantity": 1,
+        "productProperyList": [
+          {
+            "key": "Color",
+            "keyId": "11127080976520",
+            "values": [
+              {
+                "value": "Gold (13405)",
+                "valueId": "564681970696351759",
+                "colorImage": "https://store.bblcdn.com/s7/default/0f1992d21e4f4c9d872b9596b442055d/e3138a7f12ff424a9f033dae1ecc3e5b.png"
+              },
+              {
+                "value": "Titan Gray (13108)",
+                "valueId": "564681970696351760",
+                "colorImage": "https://store.bblcdn.com/s7/default/9bedc7ffdbfe4d63a456d7e1d454f27a/8508648cec13489ab718c418b5f1f6fc.png"
+              },
+              {
+                "value": "Silver (13109)",
+                "valueId": "564681970696351771",
+                "colorImage": "https://store.bblcdn.com/s7/default/d94ce891eea54282b2a4fd12658385ca/07d108b79a8a4b2bbf2e1087381a720b.png"
+              },
+              {
+                "value": "White (13110)",
+                "valueId": "564681970696351770",
+                "colorImage": "https://store.bblcdn.com/s7/default/d668a260a33a4169954d3438e852646d/5710aedc075446f694ec8a393a779be2.png"
+              },
+              {
+                "value": "Candy Red (13205)",
+                "valueId": "564681970696351763",
+                "colorImage": "https://store.bblcdn.com/s7/default/83ead94c84eb418d81347df534869637/74d0884c3c3e48deb606dff285cb9c50.png"
+              },
+              {
+                "value": "Candy Green (13506)",
+                "valueId": "564681970696351764",
+                "colorImage": "https://store.bblcdn.com/s7/default/a3525a1adc244ab88e58847d5fbec51a/acece968b6744a20987536468921111c.png"
+              },
+              {
+                "value": "Mint (13507)",
+                "valueId": "564681970696351767",
+                "colorImage": "https://store.bblcdn.com/s7/default/5b6c2452a2ed46bdab869dd23d304a7f/0315945587e04863be19889a3fcb308e.png"
+              },
+              {
+                "value": "Blue (13604)",
+                "valueId": "564681970696351761",
+                "colorImage": "https://store.bblcdn.com/s7/default/4674d5e282be42519fa5895bfece3864/a8ca2a3c76ed4b9aa59cbe9252a257da.png"
+              },
+              {
+                "value": "Baby Blue (13603)",
+                "valueId": "564681970696351766",
+                "colorImage": "https://store.bblcdn.com/s7/default/290c3c8b818640f9a72f8fdf491a4d41/7d8ebe300b2f401b9050108f73f5b031.png"
+              },
+              {
+                "value": "Purple (13702)",
+                "valueId": "564681970696351762",
+                "colorImage": "https://store.bblcdn.com/s7/default/37671f4673034e6da095e2aa931bd876/48b55cfca8ad4fe7bf2c6ad634bdd591.png"
+              },
+              {
+                "value": "Rose Gold (13206)",
+                "valueId": "564681970696351765",
+                "colorImage": "https://store.bblcdn.com/s7/default/ebe07dccf2c4487db94f525c32590f0e/cc16fe6653384ba8be2339ea007fceb5.png"
+              },
+              {
+                "value": "Pink (13207)",
+                "valueId": "564681970696351768",
+                "colorImage": "https://store.bblcdn.com/s7/default/135f0fe860c649c08e16381784701e17/c78393158aba4d519ae220102d177a5e.png"
+              },
+              {
+                "value": "Champagne (13404)",
+                "valueId": "564681970696351769",
+                "colorImage": "https://store.bblcdn.com/s7/default/0c05c5356e164c7097e708c8bfa80f19/7b2acb3c9bbe45b88dda6135f77828ba.png"
+              }
+            ]
+          },
+          {
+            "key": "Type",
+            "keyId": "11127081009288",
+            "values": [
+              {
+                "value": "Filament with spool",
+                "valueId": "564681970696351772",
+                "colorImage": ""
+              },
+              {
+                "value": "Refill",
+                "valueId": "669699942791499777",
+                "colorImage": ""
+              }
+            ]
+          },
+          {
+            "key": "Size",
+            "keyId": "11127081042056",
+            "values": [
+              {
+                "value": "1 kg",
+                "valueId": "564681970696351773",
+                "colorImage": ""
+              }
+            ]
+          }
+        ],
+        "productSkuList": [
+          {
+            "sku": "a06-b1-1.75-1000-spl",
+            "skuId": "43128679628936",
+            "skuName": "Blue (13604) / Filament with spool / 1 kg",
+            "price": 22.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/5f3e5ce01de7453a9ceb39837a2574b1/PLA_Silk_4.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "11127080976520",
+                "value": "Blue (13604)",
+                "valueId": "564681970696351761"
+              },
+              {
+                "key": "Type",
+                "keyId": "11127081009288",
+                "value": "Filament with spool",
+                "valueId": "564681970696351772"
+              },
+              {
+                "key": "Size",
+                "keyId": "11127081042056",
+                "value": "1 kg",
+                "valueId": "564681970696351773"
+              }
+            ],
+            "priceStr": "$22.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 13.79,
+              "lowestPriceStr": "$13.79",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "a06-p0-1.75-1000-spl",
+            "skuId": "43128679661704",
+            "skuName": "Purple (13702) / Filament with spool / 1 kg",
+            "price": 22.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/a20bb5bfc489456895f3d594efc256d9/PLA_Silk_9.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "11127080976520",
+                "value": "Purple (13702)",
+                "valueId": "564681970696351762"
+              },
+              {
+                "key": "Type",
+                "keyId": "11127081009288",
+                "value": "Filament with spool",
+                "valueId": "564681970696351772"
+              },
+              {
+                "key": "Size",
+                "keyId": "11127081042056",
+                "value": "1 kg",
+                "valueId": "564681970696351773"
+              }
+            ],
+            "priceStr": "$22.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 13.79,
+              "lowestPriceStr": "$13.79",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "a06-r2-1.75-1000-spl",
+            "skuId": "43128679694472",
+            "skuName": "Pink (13207) / Filament with spool / 1 kg",
+            "price": 22.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/f1c6753f09b6462e81452926a8360c94/PLA_Silk_1.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "11127080976520",
+                "value": "Pink (13207)",
+                "valueId": "564681970696351768"
+              },
+              {
+                "key": "Type",
+                "keyId": "11127081009288",
+                "value": "Filament with spool",
+                "valueId": "564681970696351772"
+              },
+              {
+                "key": "Size",
+                "keyId": "11127081042056",
+                "value": "1 kg",
+                "valueId": "564681970696351773"
+              }
+            ],
+            "priceStr": "$22.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 13.79,
+              "lowestPriceStr": "$13.79",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "a06-w0-1.75-1000-spl",
+            "skuId": "43128679727240",
+            "skuName": "White (13110) / Filament with spool / 1 kg",
+            "price": 22.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/c3d94745f6ea493d9c786497701a09b2/PLA_Silk_6.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "11127080976520",
+                "value": "White (13110)",
+                "valueId": "564681970696351770"
+              },
+              {
+                "key": "Type",
+                "keyId": "11127081009288",
+                "value": "Filament with spool",
+                "valueId": "564681970696351772"
+              },
+              {
+                "key": "Size",
+                "keyId": "11127081042056",
+                "value": "1 kg",
+                "valueId": "564681970696351773"
+              }
+            ],
+            "priceStr": "$22.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 13.79,
+              "lowestPriceStr": "$13.79",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "a06-d1-1.75-1000-spl",
+            "skuId": "43128679760008",
+            "skuName": "Silver (13109) / Filament with spool / 1 kg",
+            "price": 22.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/0e3f181bc25342ca9c3a96fe019bb796/PLA_Silk_11.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "11127080976520",
+                "value": "Silver (13109)",
+                "valueId": "564681970696351771"
+              },
+              {
+                "key": "Type",
+                "keyId": "11127081009288",
+                "value": "Filament with spool",
+                "valueId": "564681970696351772"
+              },
+              {
+                "key": "Size",
+                "keyId": "11127081042056",
+                "value": "1 kg",
+                "valueId": "564681970696351773"
+              }
+            ],
+            "priceStr": "$22.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 13.79,
+              "lowestPriceStr": "$13.79",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "a06-y1-1.75-1000-spl",
+            "skuId": "43128679792776",
+            "skuName": "Gold (13405) / Filament with spool / 1 kg",
+            "price": 22.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/8ffced148867425fb0d6d3fb59de0f37/PLA_Silk_8_d3d9592f-96fd-4456-8a9c-fbe9996b41ce.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "11127080976520",
+                "value": "Gold (13405)",
+                "valueId": "564681970696351759"
+              },
+              {
+                "key": "Type",
+                "keyId": "11127081009288",
+                "value": "Filament with spool",
+                "valueId": "564681970696351772"
+              },
+              {
+                "key": "Size",
+                "keyId": "11127081042056",
+                "value": "1 kg",
+                "valueId": "564681970696351773"
+              }
+            ],
+            "priceStr": "$22.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 13.79,
+              "lowestPriceStr": "$13.79",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "a06-g1-1.75-1000-spl",
+            "skuId": "43128679825544",
+            "skuName": "Mint (13507) / Filament with spool / 1 kg",
+            "price": 22.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/c9d92c7ba5f34919a263318fb16852f0/PLA_Silk_2_58fea091-c6cb-45e3-95f0-3c9b11c57f89.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "11127080976520",
+                "value": "Mint (13507)",
+                "valueId": "564681970696351767"
+              },
+              {
+                "key": "Type",
+                "keyId": "11127081009288",
+                "value": "Filament with spool",
+                "valueId": "564681970696351772"
+              },
+              {
+                "key": "Size",
+                "keyId": "11127081042056",
+                "value": "1 kg",
+                "valueId": "564681970696351773"
+              }
+            ],
+            "priceStr": "$22.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 13.79,
+              "lowestPriceStr": "$13.79",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "a06-d0-1.75-1000-spl",
+            "skuId": "43128679858312",
+            "skuName": "Titan Gray (13108) / Filament with spool / 1 kg",
+            "price": 22.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/7a8f7b8c0848412d90ea0f4594b897e1/PLA_Silk_13.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "11127080976520",
+                "value": "Titan Gray (13108)",
+                "valueId": "564681970696351760"
+              },
+              {
+                "key": "Type",
+                "keyId": "11127081009288",
+                "value": "Filament with spool",
+                "valueId": "564681970696351772"
+              },
+              {
+                "key": "Size",
+                "keyId": "11127081042056",
+                "value": "1 kg",
+                "valueId": "564681970696351773"
+              }
+            ],
+            "priceStr": "$22.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 13.79,
+              "lowestPriceStr": "$13.79",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "a06-r1-1.75-1000-spl",
+            "skuId": "43128679891080",
+            "skuName": "Rose Gold (13206) / Filament with spool / 1 kg",
+            "price": 22.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/913d068062cb4e2299f6d51238b611e2/PLA_Silk_10.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "11127080976520",
+                "value": "Rose Gold (13206)",
+                "valueId": "564681970696351765"
+              },
+              {
+                "key": "Type",
+                "keyId": "11127081009288",
+                "value": "Filament with spool",
+                "valueId": "564681970696351772"
+              },
+              {
+                "key": "Size",
+                "keyId": "11127081042056",
+                "value": "1 kg",
+                "valueId": "564681970696351773"
+              }
+            ],
+            "priceStr": "$22.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 13.79,
+              "lowestPriceStr": "$13.79",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "a06-y0-1.75-1000-spl",
+            "skuId": "43128679923848",
+            "skuName": "Champagne (13404) / Filament with spool / 1 kg",
+            "price": 22.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/02258af41f4048839e070cf2215ca724/PLA_Silk_3.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "11127080976520",
+                "value": "Champagne (13404)",
+                "valueId": "564681970696351769"
+              },
+              {
+                "key": "Type",
+                "keyId": "11127081009288",
+                "value": "Filament with spool",
+                "valueId": "564681970696351772"
+              },
+              {
+                "key": "Size",
+                "keyId": "11127081042056",
+                "value": "1 kg",
+                "valueId": "564681970696351773"
+              }
+            ],
+            "priceStr": "$22.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 13.79,
+              "lowestPriceStr": "$13.79",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "a06-b0-1.75-1000-spl",
+            "skuId": "43128679956616",
+            "skuName": "Baby Blue (13603) / Filament with spool / 1 kg",
+            "price": 22.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/2401f9efeeb9486a9a21dd02364a13a7/PLA_Silk_7.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "11127080976520",
+                "value": "Baby Blue (13603)",
+                "valueId": "564681970696351766"
+              },
+              {
+                "key": "Type",
+                "keyId": "11127081009288",
+                "value": "Filament with spool",
+                "valueId": "564681970696351772"
+              },
+              {
+                "key": "Size",
+                "keyId": "11127081042056",
+                "value": "1 kg",
+                "valueId": "564681970696351773"
+              }
+            ],
+            "priceStr": "$22.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 13.79,
+              "lowestPriceStr": "$13.79",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "a06-g0-1.75-1000-spl",
+            "skuId": "43128679989384",
+            "skuName": "Candy Green (13506) / Filament with spool / 1 kg",
+            "price": 22.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/b28f83dcbfaf45fe8f0dcf8e96559fb5/PLA_Silk_12.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "11127080976520",
+                "value": "Candy Green (13506)",
+                "valueId": "564681970696351764"
+              },
+              {
+                "key": "Type",
+                "keyId": "11127081009288",
+                "value": "Filament with spool",
+                "valueId": "564681970696351772"
+              },
+              {
+                "key": "Size",
+                "keyId": "11127081042056",
+                "value": "1 kg",
+                "valueId": "564681970696351773"
+              }
+            ],
+            "priceStr": "$22.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 13.79,
+              "lowestPriceStr": "$13.79",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "a06-r0-1.75-1000-spl",
+            "skuId": "43128680022152",
+            "skuName": "Candy Red (13205) / Filament with spool / 1 kg",
+            "price": 22.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/dd7fc499e4144dd0a1826ca43f3dd4d0/PLA_Silk_5.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "11127080976520",
+                "value": "Candy Red (13205)",
+                "valueId": "564681970696351763"
+              },
+              {
+                "key": "Type",
+                "keyId": "11127081009288",
+                "value": "Filament with spool",
+                "valueId": "564681970696351772"
+              },
+              {
+                "key": "Size",
+                "keyId": "11127081042056",
+                "value": "1 kg",
+                "valueId": "564681970696351773"
+              }
+            ],
+            "priceStr": "$22.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 13.79,
+              "lowestPriceStr": "$13.79",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "a06-y1-1.75-1000-splfree",
+            "skuId": "669699942791499778",
+            "skuName": "Gold (13405) / Refill / 1 kg",
+            "price": 19.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/8ffced148867425fb0d6d3fb59de0f37/PLA_Silk_8_d3d9592f-96fd-4456-8a9c-fbe9996b41ce.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "11127080976520",
+                "value": "Gold (13405)",
+                "valueId": "564681970696351759"
+              },
+              {
+                "key": "Type",
+                "keyId": "11127081009288",
+                "value": "Refill",
+                "valueId": "669699942791499777"
+              },
+              {
+                "key": "Size",
+                "keyId": "11127081042056",
+                "value": "1 kg",
+                "valueId": "564681970696351773"
+              }
+            ],
+            "priceStr": "$19.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 11.99,
+              "lowestPriceStr": "$11.99",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "a06-d0-1.75-1000-splfree",
+            "skuId": "669699942791499784",
+            "skuName": "Titan Gray (13108) / Refill / 1 kg",
+            "price": 19.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/7a8f7b8c0848412d90ea0f4594b897e1/PLA_Silk_13.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "11127080976520",
+                "value": "Titan Gray (13108)",
+                "valueId": "564681970696351760"
+              },
+              {
+                "key": "Type",
+                "keyId": "11127081009288",
+                "value": "Refill",
+                "valueId": "669699942791499777"
+              },
+              {
+                "key": "Size",
+                "keyId": "11127081042056",
+                "value": "1 kg",
+                "valueId": "564681970696351773"
+              }
+            ],
+            "priceStr": "$19.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 11.99,
+              "lowestPriceStr": "$11.99",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "a06-d1-1.75-1000-splfree",
+            "skuId": "669699942791499790",
+            "skuName": "Silver (13109) / Refill / 1 kg",
+            "price": 19.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/0e3f181bc25342ca9c3a96fe019bb796/PLA_Silk_11.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "11127080976520",
+                "value": "Silver (13109)",
+                "valueId": "564681970696351771"
+              },
+              {
+                "key": "Type",
+                "keyId": "11127081009288",
+                "value": "Refill",
+                "valueId": "669699942791499777"
+              },
+              {
+                "key": "Size",
+                "keyId": "11127081042056",
+                "value": "1 kg",
+                "valueId": "564681970696351773"
+              }
+            ],
+            "priceStr": "$19.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 11.99,
+              "lowestPriceStr": "$11.99",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "a06-w0-1.75-1000-splfree",
+            "skuId": "669699942791499796",
+            "skuName": "White (13110) / Refill / 1 kg",
+            "price": 19.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/c3d94745f6ea493d9c786497701a09b2/PLA_Silk_6.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "11127080976520",
+                "value": "White (13110)",
+                "valueId": "564681970696351770"
+              },
+              {
+                "key": "Type",
+                "keyId": "11127081009288",
+                "value": "Refill",
+                "valueId": "669699942791499777"
+              },
+              {
+                "key": "Size",
+                "keyId": "11127081042056",
+                "value": "1 kg",
+                "valueId": "564681970696351773"
+              }
+            ],
+            "priceStr": "$19.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 11.99,
+              "lowestPriceStr": "$11.99",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          }
+        ]
+      },
+      {
+        "sku": "a06-r0-1.75-1000-spl",
+        "spuName": "PLA Silk+",
+        "handle": "pla-silk-upgrade",
+        "quantity": 1,
+        "productProperyList": [
+          {
+            "key": "Color",
+            "keyId": "11127080976520",
+            "values": [
+              {
+                "value": "Gold (13405)",
+                "valueId": "564681970696351759",
+                "colorImage": "https://store.bblcdn.com/s7/default/0f1992d21e4f4c9d872b9596b442055d/e3138a7f12ff424a9f033dae1ecc3e5b.png"
+              },
+              {
+                "value": "Titan Gray (13108)",
+                "valueId": "564681970696351760",
+                "colorImage": "https://store.bblcdn.com/s7/default/9bedc7ffdbfe4d63a456d7e1d454f27a/8508648cec13489ab718c418b5f1f6fc.png"
+              },
+              {
+                "value": "Silver (13109)",
+                "valueId": "564681970696351771",
+                "colorImage": "https://store.bblcdn.com/s7/default/d94ce891eea54282b2a4fd12658385ca/07d108b79a8a4b2bbf2e1087381a720b.png"
+              },
+              {
+                "value": "White (13110)",
+                "valueId": "564681970696351770",
+                "colorImage": "https://store.bblcdn.com/s7/default/d668a260a33a4169954d3438e852646d/5710aedc075446f694ec8a393a779be2.png"
+              },
+              {
+                "value": "Candy Red (13205)",
+                "valueId": "564681970696351763",
+                "colorImage": "https://store.bblcdn.com/s7/default/83ead94c84eb418d81347df534869637/74d0884c3c3e48deb606dff285cb9c50.png"
+              },
+              {
+                "value": "Candy Green (13506)",
+                "valueId": "564681970696351764",
+                "colorImage": "https://store.bblcdn.com/s7/default/a3525a1adc244ab88e58847d5fbec51a/acece968b6744a20987536468921111c.png"
+              },
+              {
+                "value": "Mint (13507)",
+                "valueId": "564681970696351767",
+                "colorImage": "https://store.bblcdn.com/s7/default/5b6c2452a2ed46bdab869dd23d304a7f/0315945587e04863be19889a3fcb308e.png"
+              },
+              {
+                "value": "Blue (13604)",
+                "valueId": "564681970696351761",
+                "colorImage": "https://store.bblcdn.com/s7/default/4674d5e282be42519fa5895bfece3864/a8ca2a3c76ed4b9aa59cbe9252a257da.png"
+              },
+              {
+                "value": "Baby Blue (13603)",
+                "valueId": "564681970696351766",
+                "colorImage": "https://store.bblcdn.com/s7/default/290c3c8b818640f9a72f8fdf491a4d41/7d8ebe300b2f401b9050108f73f5b031.png"
+              },
+              {
+                "value": "Purple (13702)",
+                "valueId": "564681970696351762",
+                "colorImage": "https://store.bblcdn.com/s7/default/37671f4673034e6da095e2aa931bd876/48b55cfca8ad4fe7bf2c6ad634bdd591.png"
+              },
+              {
+                "value": "Rose Gold (13206)",
+                "valueId": "564681970696351765",
+                "colorImage": "https://store.bblcdn.com/s7/default/ebe07dccf2c4487db94f525c32590f0e/cc16fe6653384ba8be2339ea007fceb5.png"
+              },
+              {
+                "value": "Pink (13207)",
+                "valueId": "564681970696351768",
+                "colorImage": "https://store.bblcdn.com/s7/default/135f0fe860c649c08e16381784701e17/c78393158aba4d519ae220102d177a5e.png"
+              },
+              {
+                "value": "Champagne (13404)",
+                "valueId": "564681970696351769",
+                "colorImage": "https://store.bblcdn.com/s7/default/0c05c5356e164c7097e708c8bfa80f19/7b2acb3c9bbe45b88dda6135f77828ba.png"
+              }
+            ]
+          },
+          {
+            "key": "Type",
+            "keyId": "11127081009288",
+            "values": [
+              {
+                "value": "Filament with spool",
+                "valueId": "564681970696351772",
+                "colorImage": ""
+              },
+              {
+                "value": "Refill",
+                "valueId": "669699942791499777",
+                "colorImage": ""
+              }
+            ]
+          },
+          {
+            "key": "Size",
+            "keyId": "11127081042056",
+            "values": [
+              {
+                "value": "1 kg",
+                "valueId": "564681970696351773",
+                "colorImage": ""
+              }
+            ]
+          }
+        ],
+        "productSkuList": [
+          {
+            "sku": "a06-b1-1.75-1000-spl",
+            "skuId": "43128679628936",
+            "skuName": "Blue (13604) / Filament with spool / 1 kg",
+            "price": 22.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/5f3e5ce01de7453a9ceb39837a2574b1/PLA_Silk_4.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "11127080976520",
+                "value": "Blue (13604)",
+                "valueId": "564681970696351761"
+              },
+              {
+                "key": "Type",
+                "keyId": "11127081009288",
+                "value": "Filament with spool",
+                "valueId": "564681970696351772"
+              },
+              {
+                "key": "Size",
+                "keyId": "11127081042056",
+                "value": "1 kg",
+                "valueId": "564681970696351773"
+              }
+            ],
+            "priceStr": "$22.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 13.79,
+              "lowestPriceStr": "$13.79",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "a06-p0-1.75-1000-spl",
+            "skuId": "43128679661704",
+            "skuName": "Purple (13702) / Filament with spool / 1 kg",
+            "price": 22.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/a20bb5bfc489456895f3d594efc256d9/PLA_Silk_9.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "11127080976520",
+                "value": "Purple (13702)",
+                "valueId": "564681970696351762"
+              },
+              {
+                "key": "Type",
+                "keyId": "11127081009288",
+                "value": "Filament with spool",
+                "valueId": "564681970696351772"
+              },
+              {
+                "key": "Size",
+                "keyId": "11127081042056",
+                "value": "1 kg",
+                "valueId": "564681970696351773"
+              }
+            ],
+            "priceStr": "$22.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 13.79,
+              "lowestPriceStr": "$13.79",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "a06-r2-1.75-1000-spl",
+            "skuId": "43128679694472",
+            "skuName": "Pink (13207) / Filament with spool / 1 kg",
+            "price": 22.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/f1c6753f09b6462e81452926a8360c94/PLA_Silk_1.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "11127080976520",
+                "value": "Pink (13207)",
+                "valueId": "564681970696351768"
+              },
+              {
+                "key": "Type",
+                "keyId": "11127081009288",
+                "value": "Filament with spool",
+                "valueId": "564681970696351772"
+              },
+              {
+                "key": "Size",
+                "keyId": "11127081042056",
+                "value": "1 kg",
+                "valueId": "564681970696351773"
+              }
+            ],
+            "priceStr": "$22.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 13.79,
+              "lowestPriceStr": "$13.79",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "a06-w0-1.75-1000-spl",
+            "skuId": "43128679727240",
+            "skuName": "White (13110) / Filament with spool / 1 kg",
+            "price": 22.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/c3d94745f6ea493d9c786497701a09b2/PLA_Silk_6.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "11127080976520",
+                "value": "White (13110)",
+                "valueId": "564681970696351770"
+              },
+              {
+                "key": "Type",
+                "keyId": "11127081009288",
+                "value": "Filament with spool",
+                "valueId": "564681970696351772"
+              },
+              {
+                "key": "Size",
+                "keyId": "11127081042056",
+                "value": "1 kg",
+                "valueId": "564681970696351773"
+              }
+            ],
+            "priceStr": "$22.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 13.79,
+              "lowestPriceStr": "$13.79",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "a06-d1-1.75-1000-spl",
+            "skuId": "43128679760008",
+            "skuName": "Silver (13109) / Filament with spool / 1 kg",
+            "price": 22.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/0e3f181bc25342ca9c3a96fe019bb796/PLA_Silk_11.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "11127080976520",
+                "value": "Silver (13109)",
+                "valueId": "564681970696351771"
+              },
+              {
+                "key": "Type",
+                "keyId": "11127081009288",
+                "value": "Filament with spool",
+                "valueId": "564681970696351772"
+              },
+              {
+                "key": "Size",
+                "keyId": "11127081042056",
+                "value": "1 kg",
+                "valueId": "564681970696351773"
+              }
+            ],
+            "priceStr": "$22.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 13.79,
+              "lowestPriceStr": "$13.79",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "a06-y1-1.75-1000-spl",
+            "skuId": "43128679792776",
+            "skuName": "Gold (13405) / Filament with spool / 1 kg",
+            "price": 22.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/8ffced148867425fb0d6d3fb59de0f37/PLA_Silk_8_d3d9592f-96fd-4456-8a9c-fbe9996b41ce.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "11127080976520",
+                "value": "Gold (13405)",
+                "valueId": "564681970696351759"
+              },
+              {
+                "key": "Type",
+                "keyId": "11127081009288",
+                "value": "Filament with spool",
+                "valueId": "564681970696351772"
+              },
+              {
+                "key": "Size",
+                "keyId": "11127081042056",
+                "value": "1 kg",
+                "valueId": "564681970696351773"
+              }
+            ],
+            "priceStr": "$22.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 13.79,
+              "lowestPriceStr": "$13.79",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "a06-g1-1.75-1000-spl",
+            "skuId": "43128679825544",
+            "skuName": "Mint (13507) / Filament with spool / 1 kg",
+            "price": 22.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/c9d92c7ba5f34919a263318fb16852f0/PLA_Silk_2_58fea091-c6cb-45e3-95f0-3c9b11c57f89.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "11127080976520",
+                "value": "Mint (13507)",
+                "valueId": "564681970696351767"
+              },
+              {
+                "key": "Type",
+                "keyId": "11127081009288",
+                "value": "Filament with spool",
+                "valueId": "564681970696351772"
+              },
+              {
+                "key": "Size",
+                "keyId": "11127081042056",
+                "value": "1 kg",
+                "valueId": "564681970696351773"
+              }
+            ],
+            "priceStr": "$22.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 13.79,
+              "lowestPriceStr": "$13.79",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "a06-d0-1.75-1000-spl",
+            "skuId": "43128679858312",
+            "skuName": "Titan Gray (13108) / Filament with spool / 1 kg",
+            "price": 22.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/7a8f7b8c0848412d90ea0f4594b897e1/PLA_Silk_13.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "11127080976520",
+                "value": "Titan Gray (13108)",
+                "valueId": "564681970696351760"
+              },
+              {
+                "key": "Type",
+                "keyId": "11127081009288",
+                "value": "Filament with spool",
+                "valueId": "564681970696351772"
+              },
+              {
+                "key": "Size",
+                "keyId": "11127081042056",
+                "value": "1 kg",
+                "valueId": "564681970696351773"
+              }
+            ],
+            "priceStr": "$22.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 13.79,
+              "lowestPriceStr": "$13.79",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "a06-r1-1.75-1000-spl",
+            "skuId": "43128679891080",
+            "skuName": "Rose Gold (13206) / Filament with spool / 1 kg",
+            "price": 22.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/913d068062cb4e2299f6d51238b611e2/PLA_Silk_10.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "11127080976520",
+                "value": "Rose Gold (13206)",
+                "valueId": "564681970696351765"
+              },
+              {
+                "key": "Type",
+                "keyId": "11127081009288",
+                "value": "Filament with spool",
+                "valueId": "564681970696351772"
+              },
+              {
+                "key": "Size",
+                "keyId": "11127081042056",
+                "value": "1 kg",
+                "valueId": "564681970696351773"
+              }
+            ],
+            "priceStr": "$22.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 13.79,
+              "lowestPriceStr": "$13.79",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "a06-y0-1.75-1000-spl",
+            "skuId": "43128679923848",
+            "skuName": "Champagne (13404) / Filament with spool / 1 kg",
+            "price": 22.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/02258af41f4048839e070cf2215ca724/PLA_Silk_3.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "11127080976520",
+                "value": "Champagne (13404)",
+                "valueId": "564681970696351769"
+              },
+              {
+                "key": "Type",
+                "keyId": "11127081009288",
+                "value": "Filament with spool",
+                "valueId": "564681970696351772"
+              },
+              {
+                "key": "Size",
+                "keyId": "11127081042056",
+                "value": "1 kg",
+                "valueId": "564681970696351773"
+              }
+            ],
+            "priceStr": "$22.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 13.79,
+              "lowestPriceStr": "$13.79",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "a06-b0-1.75-1000-spl",
+            "skuId": "43128679956616",
+            "skuName": "Baby Blue (13603) / Filament with spool / 1 kg",
+            "price": 22.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/2401f9efeeb9486a9a21dd02364a13a7/PLA_Silk_7.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "11127080976520",
+                "value": "Baby Blue (13603)",
+                "valueId": "564681970696351766"
+              },
+              {
+                "key": "Type",
+                "keyId": "11127081009288",
+                "value": "Filament with spool",
+                "valueId": "564681970696351772"
+              },
+              {
+                "key": "Size",
+                "keyId": "11127081042056",
+                "value": "1 kg",
+                "valueId": "564681970696351773"
+              }
+            ],
+            "priceStr": "$22.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 13.79,
+              "lowestPriceStr": "$13.79",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "a06-g0-1.75-1000-spl",
+            "skuId": "43128679989384",
+            "skuName": "Candy Green (13506) / Filament with spool / 1 kg",
+            "price": 22.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/b28f83dcbfaf45fe8f0dcf8e96559fb5/PLA_Silk_12.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "11127080976520",
+                "value": "Candy Green (13506)",
+                "valueId": "564681970696351764"
+              },
+              {
+                "key": "Type",
+                "keyId": "11127081009288",
+                "value": "Filament with spool",
+                "valueId": "564681970696351772"
+              },
+              {
+                "key": "Size",
+                "keyId": "11127081042056",
+                "value": "1 kg",
+                "valueId": "564681970696351773"
+              }
+            ],
+            "priceStr": "$22.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 13.79,
+              "lowestPriceStr": "$13.79",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "a06-r0-1.75-1000-spl",
+            "skuId": "43128680022152",
+            "skuName": "Candy Red (13205) / Filament with spool / 1 kg",
+            "price": 22.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/dd7fc499e4144dd0a1826ca43f3dd4d0/PLA_Silk_5.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "11127080976520",
+                "value": "Candy Red (13205)",
+                "valueId": "564681970696351763"
+              },
+              {
+                "key": "Type",
+                "keyId": "11127081009288",
+                "value": "Filament with spool",
+                "valueId": "564681970696351772"
+              },
+              {
+                "key": "Size",
+                "keyId": "11127081042056",
+                "value": "1 kg",
+                "valueId": "564681970696351773"
+              }
+            ],
+            "priceStr": "$22.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 13.79,
+              "lowestPriceStr": "$13.79",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "a06-y1-1.75-1000-splfree",
+            "skuId": "669699942791499778",
+            "skuName": "Gold (13405) / Refill / 1 kg",
+            "price": 19.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/8ffced148867425fb0d6d3fb59de0f37/PLA_Silk_8_d3d9592f-96fd-4456-8a9c-fbe9996b41ce.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "11127080976520",
+                "value": "Gold (13405)",
+                "valueId": "564681970696351759"
+              },
+              {
+                "key": "Type",
+                "keyId": "11127081009288",
+                "value": "Refill",
+                "valueId": "669699942791499777"
+              },
+              {
+                "key": "Size",
+                "keyId": "11127081042056",
+                "value": "1 kg",
+                "valueId": "564681970696351773"
+              }
+            ],
+            "priceStr": "$19.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 11.99,
+              "lowestPriceStr": "$11.99",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "a06-d0-1.75-1000-splfree",
+            "skuId": "669699942791499784",
+            "skuName": "Titan Gray (13108) / Refill / 1 kg",
+            "price": 19.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/7a8f7b8c0848412d90ea0f4594b897e1/PLA_Silk_13.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "11127080976520",
+                "value": "Titan Gray (13108)",
+                "valueId": "564681970696351760"
+              },
+              {
+                "key": "Type",
+                "keyId": "11127081009288",
+                "value": "Refill",
+                "valueId": "669699942791499777"
+              },
+              {
+                "key": "Size",
+                "keyId": "11127081042056",
+                "value": "1 kg",
+                "valueId": "564681970696351773"
+              }
+            ],
+            "priceStr": "$19.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 11.99,
+              "lowestPriceStr": "$11.99",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "a06-d1-1.75-1000-splfree",
+            "skuId": "669699942791499790",
+            "skuName": "Silver (13109) / Refill / 1 kg",
+            "price": 19.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/0e3f181bc25342ca9c3a96fe019bb796/PLA_Silk_11.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "11127080976520",
+                "value": "Silver (13109)",
+                "valueId": "564681970696351771"
+              },
+              {
+                "key": "Type",
+                "keyId": "11127081009288",
+                "value": "Refill",
+                "valueId": "669699942791499777"
+              },
+              {
+                "key": "Size",
+                "keyId": "11127081042056",
+                "value": "1 kg",
+                "valueId": "564681970696351773"
+              }
+            ],
+            "priceStr": "$19.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 11.99,
+              "lowestPriceStr": "$11.99",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "a06-w0-1.75-1000-splfree",
+            "skuId": "669699942791499796",
+            "skuName": "White (13110) / Refill / 1 kg",
+            "price": 19.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/c3d94745f6ea493d9c786497701a09b2/PLA_Silk_6.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "11127080976520",
+                "value": "White (13110)",
+                "valueId": "564681970696351770"
+              },
+              {
+                "key": "Type",
+                "keyId": "11127081009288",
+                "value": "Refill",
+                "valueId": "669699942791499777"
+              },
+              {
+                "key": "Size",
+                "keyId": "11127081042056",
+                "value": "1 kg",
+                "valueId": "564681970696351773"
+              }
+            ],
+            "priceStr": "$19.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 11.99,
+              "lowestPriceStr": "$11.99",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "boms_of_materials_v2": [],
+    "boms_of_other_parts": "",
+    "boms_of_other_part_list": [],
+    "boms_links": [],
+    "preset": {
+      "type": "",
+      "filamentConfig": [],
+      "printerConfig": [],
+      "processConfig": [],
+      "printerSettings": [],
+      "file": {
+        "name": "",
+        "size": 0,
+        "url": ""
+      }
+    },
+    "bomsRegion": {
+      "name": "USA",
+      "icon": "https://makerworld.bblmw.com/makerworld/product/public/us.png",
+      "link": "https://us.store.bambulab.com/?skr=yes",
+      "countries": [
+        "United States"
+      ]
+    }
+  },
+  "status": 1,
+  "defaultInstanceId": 2236569,
+  "isStaffPicked": false,
+  "pickReason": "",
+  "isPrintable": true,
+  "isOfficial": false,
+  "isPointRedeemable": false,
+  "pointRedeemDetail": {
+    "price": 0,
+    "sku": "",
+    "status": 0
+  },
+  "isAlreadyRedeemed": false,
+  "isExclusive": true,
+  "designCustomizeCount": 0,
+  "customizedByMakerLab": false,
+  "contest": {
+    "contestId": 120,
+    "rank": 0,
+    "status": 1,
+    "contestName": "Printmas 2025",
+    "contestStatus": 2,
+    "comment": ""
+  },
+  "categoryByMakerLab": "",
+  "boostInfo": {
+    "total": 0,
+    "boostDesignCnt": 0,
+    "boostDesignUserCnt": 0,
+    "canBoost": false,
+    "availableTotal": 0
+  },
+  "preset": {
+    "type": "",
+    "filamentConfig": [],
+    "printerConfig": [],
+    "processConfig": [],
+    "printerSettings": [],
+    "file": {
+      "name": "",
+      "size": 0,
+      "url": ""
+    }
+  },
+  "coverLandscape": "",
+  "coverPortrait": "https://makerworld.bblmw.com/makerworld/model/US92f527371f9e1/design/2025-12-02_e9cd3044ce8358.jpg",
+  "steps": [],
+  "cyberBrick": {
+    "cyberBrickNeeded": false,
+    "mainControlConfig": {
+      "name": "",
+      "size": 0,
+      "url": "",
+      "uniKey": "",
+      "configName": "",
+      "note": "",
+      "encodeKey": "",
+      "encodeHash": "",
+      "fileCover": "",
+      "fileCoverTitle": "",
+      "checkSumFile": "",
+      "checkSum0": ""
+    },
+    "controlConfig": null,
+    "motionConfig": null,
+    "microPython": null,
+    "microPythonType": "",
+    "isOfficialController": false,
+    "controllerCover": {
+      "isRealLifePhoto": 0
+    },
+    "switchCovers": null,
+    "cyberBrickFramework": "",
+    "firmwareVersion": "",
+    "creationProtection": "",
+    "originMicroPython": null
+  },
+  "cyberBrickNeeded": false,
+  "isFeaturedBoms": false,
+  "isFeaturedCyberBrick": false,
+  "paidSetting": {
+    "isPaid": false,
+    "crowdfunding": 0
+  },
+  "hasBacked": false,
+  "isAIGC": false,
+  "crowdfundingInfo": {
+    "projectId": 0,
+    "rewardItemId": 0,
+    "title": "",
+    "subtitle": "",
+    "image": "",
+    "slug": ""
+  },
+  "abTestVariations": {
+    "bomPositionAndPrice": 0
+  },
+  "relateDesignDetail": null,
+  "relateDesignInfo": null,
+  "licenseDescriptionInfo": {
+    "title": "This user content is licensed under the MakerWorld Exclusive License.",
+    "content": "You may create derivative works based on this object, provided that all such derivative works are published exclusively on the MakerWorld platform and include proper attribution to the original creator. You may not share, upload, host, distribute, or publish this object—or any derivative work of this object—on any other digital platform, marketplace, or distribution channel. Commercial use of this object and any derivative works is strictly prohibited. This includes, but is not limited to, selling, renting, sublicensing, or using the object in any context in which you receive monetary compensation or other financial benefits."
+  },
+  "tagsOriginal": [
+    "Christmas",
+    "snowflake"
+  ]
+}

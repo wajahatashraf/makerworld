@@ -1,0 +1,633 @@
+{
+  "id": 2064406,
+  "designType": 0,
+  "title": "Stacked Engineer’s Desk Organizer",
+  "slug": "stacked-engineer-s-desk-organizer",
+  "titleTranslated": "",
+  "coverUrl": "https://makerworld.bblmw.com/makerworld/model/USfa84a33be3802e/design/2025-11-30_7a0e00f293a678.png",
+  "summary": "<h2><strong>Stacked Engineer&#39;s Desk Organizer</strong></h2><h4>Upgrade your workspace with the <strong>Stacked Engineer’s Desk Organizer</strong> — a dual-layer modular tray designed for engineers, makers, and tinkerers who value both order and function.</h4><p>The <strong>top tray</strong> features dedicated compartments for everyday tools and EDC gear — pens, knives, flash drives, or precision parts. Integrated <strong>arms securely hold digital calipers</strong>, while a <strong>built-in pencil slot</strong> keeps your drafting essentials ready at hand.</p><p>&nbsp;</p><p>Lift the upper organizer to reveal a <strong>hidden lower tray</strong>, perfect for spare bits, small tools, or gear you use less frequently. The compact stacked design keeps your desk clean, efficient, and visually balanced — with a modern aesthetic that pairs perfectly with any workspace setup.</p><p>&nbsp;</p><p><strong>Highlights:</strong></p><ul><li><strong>No Supports Required!</strong></li><li>Dual-layer modular tray system with hidden storage</li><li>Integrated caliper arms &amp; side pencil slot</li><li>Designed for engineers, makers, and desk enthusiasts</li><li>Compact footprint fits neatly under monitors or shelves</li></ul><p>&nbsp;</p><h4>Size and Dimensions:</h4><figure class=\"image image_resized\" style=\"width: 65.6%\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002064406/design/2025-12-01_ea8943ca0e48c.png\"></figure>",
+  "summaryTranslated": "",
+  "likeCount": 63,
+  "collectionCount": 211,
+  "shareCount": 0,
+  "printCount": 31,
+  "commentCount": 3,
+  "downloadCount": 69,
+  "rawModelFileDownloadCount": 6,
+  "readCount": 0,
+  "tags": [
+    "desk",
+    "organizer",
+    "desk organization",
+    "office organizer",
+    "workspace",
+    "workspace accessories",
+    "storage",
+    "tool organizer",
+    "edc",
+    "edc tray",
+    "edc organizer",
+    "desk tray",
+    "dual layer",
+    "stacked organizer",
+    "hidden storage",
+    "desk accessories",
+    "engineer",
+    "maker",
+    "designer",
+    "caliper",
+    "caliper holder",
+    "minimal",
+    "home office"
+  ],
+  "tagsTranslated": [
+    "desk",
+    "organizer",
+    "desk organization",
+    "office organizer",
+    "workspace",
+    "workspace accessories",
+    "storage",
+    "tool organizer",
+    "edc",
+    "edc tray",
+    "edc organizer",
+    "desk tray",
+    "dual layer",
+    "stacked organizer",
+    "hidden storage",
+    "desk accessories",
+    "engineer",
+    "maker",
+    "designer",
+    "caliper",
+    "caliper holder",
+    "minimal",
+    "home office"
+  ],
+  "designCreator": {
+    "uid": 71731807,
+    "name": "SimpleMaker",
+    "avatar": "https://public-cdn.bblmw.com/default/avatar.png",
+    "fanCount": 4,
+    "followCount": 2,
+    "isFollowed": false,
+    "isBlacklist": false,
+    "certificated": false,
+    "handle": "TheSimpleMaker",
+    "level": 9,
+    "gradeType": 1,
+    "canBeSubscribed": false,
+    "availableCreatorMembershipLevelCnt": 0,
+    "gotoPersonalHomepage": true,
+    "socialPreferenceMainSwitch": 1,
+    "blockUserChat": 1,
+    "blockUserCommentOrRatingOnModelOrProfile": 0,
+    "blockUserCommentOnPost": 0,
+    "blockUserMentionMe": 0
+  },
+  "designCreatorCustomization": {
+    "designHeader": "",
+    "designHeaderTranslated": "",
+    "designFooter": "",
+    "designFooterTranslated": ""
+  },
+  "categories": [
+    {
+      "id": 701,
+      "name": "Organizers",
+      "slug": "",
+      "picUrl": "",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    },
+    {
+      "id": 700,
+      "name": "Tools",
+      "slug": "",
+      "picUrl": "https://public-cdn.bambulab.com/category/tools.svg",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    }
+  ],
+  "modelId": "USfa84a33be3802e",
+  "hasLike": false,
+  "hasDislike": false,
+  "hasCollect": false,
+  "instances": [
+    {
+      "id": 2229199,
+      "profileId": 499277134,
+      "profile2dId": "",
+      "status": 1,
+      "title": "0.2mm layer, 2 walls, 15% infill",
+      "titleTranslated": "",
+      "summary": "",
+      "summaryTranslated": "",
+      "createTime": "2025-12-01T15:09:28Z",
+      "updateTime": "2025-12-07T03:27:42Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "2025-11-30_7a0e00f293a678.png",
+              "url": "https://makerworld.bblmw.com/makerworld/model/USfa84a33be3802e/499277134/instance/2025-11-30_7a0e00f293a678.png",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "C12",
+            "devProductName": "P1S",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N2S",
+              "devProductName": "A1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N1",
+              "devProductName": "A1 mini",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USfa84a33be3802e/499277134/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 5650,
+              "weight": 73,
+              "filaments": [
+                {
+                  "id": "2",
+                  "type": "PLA",
+                  "color": "#898989",
+                  "usedM": "23.97",
+                  "usedG": "73"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 2,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_2.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USfa84a33be3802e/499277134/instance/plate_2.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 11705,
+              "weight": 131,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PETG",
+                  "color": "#39541A",
+                  "usedM": "42.37",
+                  "usedG": "131"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 17355,
+      "weight": 204,
+      "instanceCreator": {
+        "uid": 71731807,
+        "name": "SimpleMaker",
+        "avatar": "https://public-cdn.bblmw.com/default/avatar.png",
+        "fanCount": 4,
+        "followCount": 2,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "TheSimpleMaker",
+        "level": 9,
+        "gradeType": 1,
+        "canBeSubscribed": false,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/USfa84a33be3802e/499277134/instance/2025-11-30_7a0e00f293a678.png",
+      "materialCnt": 2,
+      "isDefault": false,
+      "materialColorCnt": 2,
+      "needAms": false,
+      "instanceFilaments": [
+        {
+          "type": "PLA",
+          "color": "#898989",
+          "usedM": "23.97",
+          "usedG": "73"
+        },
+        {
+          "type": "PETG",
+          "color": "#39541A",
+          "usedM": "42.37",
+          "usedG": "131"
+        }
+      ],
+      "ratingScoreTotal": 15,
+      "ratingCount": 3,
+      "score": 0.690480574479838,
+      "publishTime": "2025-12-01T15:09:26Z",
+      "downloadCount": 64,
+      "printCount": 31,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "2025-11-30_7a0e00f293a678.png",
+          "url": "https://makerworld.bblmw.com/makerworld/model/USfa84a33be3802e/499277134/instance/2025-11-30_7a0e00f293a678.png",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    }
+  ],
+  "license": "MakerWorld Exclusive License",
+  "allowReCreation": true,
+  "nsfw": false,
+  "originals": [],
+  "createTime": "2025-12-01T15:09:26Z",
+  "updateTime": "2025-12-08T10:51:37Z",
+  "modelSource": 1,
+  "designExtension": {
+    "design_setting": {
+      "allowOthersProfile": false,
+      "submitAsPrivate": false,
+      "designUpdateMsg": {
+        "noticeInstanceAuthor": false,
+        "noticeDownloadUser": false,
+        "content": "",
+        "images": null
+      },
+      "makerLab": "",
+      "makerLabVersion": ""
+    },
+    "design_pictures": [
+      {
+        "name": "cover",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USfa84a33be3802e/design/2025-11-30_7a0e00f293a678.png",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "ChatGPT Image Nov 30, 2025, 11_33_12 PM.png",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USfa84a33be3802e/design/2025-11-30_1cfb8ad9ae5b48.png",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "IMG_8864.JPG",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USfa84a33be3802e/design/2025-11-30_db72e6a6485278.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "IMG_8859.JPG",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USfa84a33be3802e/design/2025-11-30_dc3e9d96229e78.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "IMG_8871.JPG",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USfa84a33be3802e/design/2025-11-30_54681633f18458.jpg",
+        "isRealLifePhoto": 1
+      }
+    ],
+    "design_bom": [],
+    "design_guide": [],
+    "design_other": [],
+    "model_files": [
+      {
+        "thumbnailName": "Bottom Insert Engineer.jpeg",
+        "thumbnailSize": 9345,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USfa84a33be3802e/msfile/2025-11-30_b0275bc7eee55.stl.jpeg?at=1765192825&exp=1765196425&key=572da395b118dd48808bd366012b2d8a&uid=0",
+        "modelName": "Bottom Insert Engineer.STL",
+        "modelSize": 848984,
+        "modelUrl": "",
+        "modelType": "stl",
+        "modelUpdateTime": "2025-12-01T05:28:08.957Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "69dc8fb4-fe9b-4aa6-85d5-856fd54ce4ee",
+        "children": null
+      },
+      {
+        "thumbnailName": "Top Insert_Engineer.jpeg",
+        "thumbnailSize": 7881,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USfa84a33be3802e/msfile/2025-11-30_34fc5045297b08.stl.jpeg?at=1765192825&exp=1765196425&key=572da395b118dd48808bd366012b2d8a&uid=0",
+        "modelName": "Top Insert_Engineer.STL",
+        "modelSize": 357484,
+        "modelUrl": "",
+        "modelType": "stl",
+        "modelUpdateTime": "2025-12-01T05:28:08.958Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "bc7e4754-1a17-4653-a693-c5e9180c1a42",
+        "children": null
+      }
+    ],
+    "instances_order": [],
+    "boms_needed": false,
+    "boms": [],
+    "boms_of_filaments": [],
+    "boms_of_materials": [],
+    "boms_v2": null,
+    "boms_of_filaments_v2": null,
+    "boms_of_materials_v2": null,
+    "boms_of_other_parts": "",
+    "boms_of_other_part_list": [],
+    "boms_links": [],
+    "preset": {
+      "type": "",
+      "filamentConfig": [],
+      "printerConfig": [],
+      "processConfig": [],
+      "printerSettings": [],
+      "file": {
+        "name": "",
+        "size": 0,
+        "url": ""
+      }
+    },
+    "bomsRegion": {
+      "name": "",
+      "icon": "",
+      "link": "",
+      "countries": null
+    }
+  },
+  "status": 1,
+  "defaultInstanceId": 2229199,
+  "isStaffPicked": false,
+  "pickReason": "",
+  "isPrintable": true,
+  "isOfficial": false,
+  "isPointRedeemable": false,
+  "pointRedeemDetail": {
+    "price": 0,
+    "sku": "",
+    "status": 0
+  },
+  "isAlreadyRedeemed": false,
+  "isExclusive": false,
+  "designCustomizeCount": 0,
+  "customizedByMakerLab": false,
+  "contest": {
+    "contestId": 0,
+    "rank": 0,
+    "status": 0,
+    "contestName": "",
+    "contestStatus": 0,
+    "comment": ""
+  },
+  "categoryByMakerLab": "",
+  "boostInfo": {
+    "total": 0,
+    "boostDesignCnt": 0,
+    "boostDesignUserCnt": 0,
+    "canBoost": false,
+    "availableTotal": 0
+  },
+  "preset": {
+    "type": "",
+    "filamentConfig": [],
+    "printerConfig": [],
+    "processConfig": [],
+    "printerSettings": [],
+    "file": {
+      "name": "",
+      "size": 0,
+      "url": ""
+    }
+  },
+  "coverLandscape": "",
+  "coverPortrait": "https://makerworld.bblmw.com/makerworld/model/USfa84a33be3802e/design/2025-11-30_3e902814450bb8.png",
+  "steps": [],
+  "cyberBrick": {
+    "cyberBrickNeeded": false,
+    "mainControlConfig": {
+      "name": "",
+      "size": 0,
+      "url": "",
+      "uniKey": "",
+      "configName": "",
+      "note": "",
+      "encodeKey": "",
+      "encodeHash": "",
+      "fileCover": "",
+      "fileCoverTitle": "",
+      "checkSumFile": "",
+      "checkSum0": ""
+    },
+    "controlConfig": null,
+    "motionConfig": null,
+    "microPython": null,
+    "microPythonType": "",
+    "isOfficialController": false,
+    "controllerCover": {
+      "isRealLifePhoto": 0
+    },
+    "switchCovers": null,
+    "cyberBrickFramework": "",
+    "firmwareVersion": "",
+    "creationProtection": "",
+    "originMicroPython": null
+  },
+  "cyberBrickNeeded": false,
+  "isFeaturedBoms": false,
+  "isFeaturedCyberBrick": false,
+  "paidSetting": {
+    "isPaid": false,
+    "crowdfunding": 0
+  },
+  "hasBacked": false,
+  "isAIGC": false,
+  "crowdfundingInfo": {
+    "projectId": 0,
+    "rewardItemId": 0,
+    "title": "",
+    "subtitle": "",
+    "image": "",
+    "slug": ""
+  },
+  "abTestVariations": {
+    "bomPositionAndPrice": 0
+  },
+  "relateDesignDetail": null,
+  "relateDesignInfo": null,
+  "licenseDescriptionInfo": {
+    "title": "This user content is licensed under the MakerWorld Exclusive License.",
+    "content": "You may create derivative works based on this object, provided that all such derivative works are published exclusively on the MakerWorld platform and include proper attribution to the original creator. You may not share, upload, host, distribute, or publish this object—or any derivative work of this object—on any other digital platform, marketplace, or distribution channel. Commercial use of this object and any derivative works is strictly prohibited. This includes, but is not limited to, selling, renting, sublicensing, or using the object in any context in which you receive monetary compensation or other financial benefits."
+  },
+  "tagsOriginal": [
+    "desk",
+    "organizer",
+    "desk organization",
+    "office organizer",
+    "workspace",
+    "workspace accessories",
+    "storage",
+    "tool organizer",
+    "edc",
+    "edc tray",
+    "edc organizer",
+    "desk tray",
+    "dual layer",
+    "stacked organizer",
+    "hidden storage",
+    "desk accessories",
+    "engineer",
+    "maker",
+    "designer",
+    "caliper",
+    "caliper holder",
+    "minimal",
+    "home office"
+  ]
+}

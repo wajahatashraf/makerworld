@@ -1,0 +1,2026 @@
+{
+  "id": 2072142,
+  "designType": 0,
+  "title": "Hexagonal Nut Cover Generator (Parametric)",
+  "slug": "hexagonal-nut-cover-generator-parametric",
+  "titleTranslated": "",
+  "coverUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/design/2025-12-03_211ccba565c7a.jpg",
+  "summary": "<boostme><boosttitle>Boost Me</boosttitle><boostcontent>Generous people live longer! Share a boost and a pic of your print.</boostcontent></boostme><p>A customizable OpenSCAD model for creating protective covers that fit over hexagonal nuts. Perfect for covering exposed nuts on furniture, machinery, or any project where you need a clean, finished look.</p><ul><li>Fits any hex nut size (default 30mm across flats)</li><li>Choice of spherical dome or flat top</li><li>Adjustable height, wall thickness, and clearance</li><li>Optional fillet rounding on flat tops</li><li>Hexagonal cavity at bottom with chamfered entry for easy installation</li></ul><p>&nbsp;</p><p><strong>PARAMETERS:</strong></p><p>&nbsp;</p><p><strong>NUT SIZE SELECTION:</strong></p><ul><li><strong>nut_size</strong> - Select from M2, M2.5, M3, M4, M5, M6, M8, M10, M12, M14, M16, M20, M24, M30, M36, M42, M48, M56, M64, or CUSTOM<ul><li>Standard sizes automatically set the correct dimensions based on ISO 4032/4033</li></ul></li></ul><p><strong>CUSTOM NUT DIMENSIONS</strong> (only if CUSTOM nut_size selected):</p><ul><li><strong>custom_flat_to_flat</strong> - Your nut&#39;s size measured across the flats (mm)</li><li><strong>custom_nut_height</strong> - Thickness of your nut (mm)</li></ul><p><strong>COVER PARAMETERS:</strong></p><ul><li><strong>extra_height</strong> - Additional height above the nut (default: 3mm)</li><li><strong>top_style</strong> - Choose &#34;flat&#34; for flat top or &#34;sphere&#34; for spherical dome</li><li><strong>top_fillet</strong> - Rounded edge radius for flat tops (mm, default: 1mm)</li><li><strong>wall_thickness</strong> - Adjust strength vs material usage (default: 2mm)</li><li><strong>clearance</strong> - Fit tolerance around nut; increase for looser fit (default: 1mm)</li><li><strong>chamfer</strong> - Entry chamfer at bottom opening for easier installation (default: 1.5mm)</li></ul><p>&nbsp;</p><p>Originally made for toddler&#39;s safety and covering protruding parts of pipes.</p><figure class=\"image\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002072142/design/2025-12-03_625916919d1058.jpg\"></figure><p>&nbsp;</p><p>Here&#39;s a size guide for reference:</p><p><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002072142/design/2025-12-03_8b87f0ee6ecf08.png\"></p>",
+  "summaryTranslated": "",
+  "likeCount": 16,
+  "collectionCount": 18,
+  "shareCount": 0,
+  "printCount": 2,
+  "commentCount": 0,
+  "downloadCount": 9,
+  "rawModelFileDownloadCount": 8,
+  "readCount": 0,
+  "tags": [
+    "nut",
+    "parametric",
+    "hardware",
+    "generator",
+    "safety",
+    "hexagonal",
+    "cover"
+  ],
+  "tagsTranslated": [
+    "nut",
+    "parametric",
+    "hardware",
+    "generator",
+    "safety",
+    "hexagonal",
+    "cover"
+  ],
+  "designCreator": {
+    "uid": 817101850,
+    "name": "kalmaarikalmer",
+    "avatar": "https://public-cdn.bblmw.com/avatar/817101850/2025-05-19_6e239c4087e46.jpg",
+    "fanCount": 9,
+    "followCount": 2,
+    "isFollowed": false,
+    "isBlacklist": false,
+    "certificated": false,
+    "handle": "kalmaarikalmer",
+    "level": 17,
+    "gradeType": 2,
+    "canBeSubscribed": false,
+    "availableCreatorMembershipLevelCnt": 0,
+    "gotoPersonalHomepage": true,
+    "socialPreferenceMainSwitch": 1,
+    "blockUserChat": 1,
+    "blockUserCommentOrRatingOnModelOrProfile": 0,
+    "blockUserCommentOnPost": 0,
+    "blockUserMentionMe": 0
+  },
+  "designCreatorCustomization": {
+    "designHeader": "",
+    "designHeaderTranslated": "",
+    "designFooter": "",
+    "designFooterTranslated": ""
+  },
+  "categories": [
+    {
+      "id": 706,
+      "name": "Other Tools",
+      "slug": "",
+      "picUrl": "",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    },
+    {
+      "id": 700,
+      "name": "Tools",
+      "slug": "",
+      "picUrl": "https://public-cdn.bambulab.com/category/tools.svg",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    }
+  ],
+  "modelId": "US18790e9201e481",
+  "hasLike": false,
+  "hasDislike": false,
+  "hasCollect": false,
+  "instances": [
+    {
+      "id": 2238700,
+      "profileId": 502339125,
+      "profile2dId": "",
+      "status": 1,
+      "title": "M2-M64 flat cap",
+      "titleTranslated": "",
+      "summary": "<p>All sizes flat caps, 1mm clearance, 3mm extra top</p>",
+      "summaryTranslated": "",
+      "createTime": "2025-12-03T16:12:12Z",
+      "updateTime": "2025-12-05T07:22:27Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "123.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/502339125/instance/2025-12-03_a36ab9c4457fa8.jpg",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "N1",
+            "devProductName": "A1 mini",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N2S",
+              "devProductName": "A1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C12",
+              "devProductName": "P1S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/502339125/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 7614,
+              "weight": 63,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PETG",
+                  "color": "#BCBCBC",
+                  "usedM": "20.27",
+                  "usedG": "63"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 2,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_2.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/502339125/instance/plate_2.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 13429,
+              "weight": 120,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PETG",
+                  "color": "#BCBCBC",
+                  "usedM": "38.78",
+                  "usedG": "120"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 3,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_3.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/502339125/instance/plate_3.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 7957,
+              "weight": 71,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PETG",
+                  "color": "#BCBCBC",
+                  "usedM": "22.92",
+                  "usedG": "71"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 4,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_4.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/502339125/instance/plate_4.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 10189,
+              "weight": 92,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PETG",
+                  "color": "#BCBCBC",
+                  "usedM": "29.79",
+                  "usedG": "92"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 39189,
+      "weight": 346,
+      "instanceCreator": {
+        "uid": 817101850,
+        "name": "kalmaarikalmer",
+        "avatar": "https://public-cdn.bblmw.com/avatar/817101850/2025-05-19_6e239c4087e46.jpg",
+        "fanCount": 9,
+        "followCount": 2,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "kalmaarikalmer",
+        "level": 17,
+        "gradeType": 2,
+        "canBeSubscribed": false,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/502339125/instance/2025-12-03_a36ab9c4457fa8.jpg",
+      "materialCnt": 1,
+      "isDefault": false,
+      "materialColorCnt": 1,
+      "needAms": false,
+      "instanceFilaments": [
+        {
+          "type": "PETG",
+          "color": "#BCBCBC",
+          "usedM": "111.76",
+          "usedG": "346"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-03T16:12:13Z",
+      "downloadCount": 1,
+      "printCount": 0,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "123.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/502339125/instance/2025-12-03_a36ab9c4457fa8.jpg",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    },
+    {
+      "id": 2238711,
+      "profileId": 502340921,
+      "profile2dId": "",
+      "status": 1,
+      "title": "M2-M64 sphere cap",
+      "titleTranslated": "",
+      "summary": "<p>All sizes spherical top, 1mm clearance, 3mm extra top</p>",
+      "summaryTranslated": "",
+      "createTime": "2025-12-03T16:14:34Z",
+      "updateTime": "2025-12-05T07:23:33Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "123.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/502340921/instance/2025-12-03_ef80bc227ea7b8.jpg",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "N1",
+            "devProductName": "A1 mini",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C12",
+              "devProductName": "P1S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N2S",
+              "devProductName": "A1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/502340921/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 9174,
+              "weight": 62,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PETG",
+                  "color": "#BCBCBC",
+                  "usedM": "20.06",
+                  "usedG": "62"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 2,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_2.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/502340921/instance/plate_2.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 16983,
+              "weight": 133,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PETG",
+                  "color": "#BCBCBC",
+                  "usedM": "42.94",
+                  "usedG": "133"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 3,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_3.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/502340921/instance/plate_3.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 10472,
+              "weight": 81,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PETG",
+                  "color": "#BCBCBC",
+                  "usedM": "26.07",
+                  "usedG": "81"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 4,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_4.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/502340921/instance/plate_4.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 13547,
+              "weight": 108,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PETG",
+                  "color": "#BCBCBC",
+                  "usedM": "34.89",
+                  "usedG": "108"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 5,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_5.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/502340921/instance/plate_5.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 17376,
+              "weight": 140,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PETG",
+                  "color": "#BCBCBC",
+                  "usedM": "45.33",
+                  "usedG": "140"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 67552,
+      "weight": 524,
+      "instanceCreator": {
+        "uid": 817101850,
+        "name": "kalmaarikalmer",
+        "avatar": "https://public-cdn.bblmw.com/avatar/817101850/2025-05-19_6e239c4087e46.jpg",
+        "fanCount": 9,
+        "followCount": 2,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "kalmaarikalmer",
+        "level": 17,
+        "gradeType": 2,
+        "canBeSubscribed": false,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/502340921/instance/2025-12-03_ef80bc227ea7b8.jpg",
+      "materialCnt": 1,
+      "isDefault": false,
+      "materialColorCnt": 1,
+      "needAms": false,
+      "instanceFilaments": [
+        {
+          "type": "PETG",
+          "color": "#BCBCBC",
+          "usedM": "169.29",
+          "usedG": "524"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-03T16:14:35Z",
+      "downloadCount": 0,
+      "printCount": 0,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "123.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/502340921/instance/2025-12-03_ef80bc227ea7b8.jpg",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    }
+  ],
+  "license": "Standard Digital File License",
+  "allowReCreation": false,
+  "nsfw": false,
+  "originals": [],
+  "createTime": "2025-12-03T13:57:26Z",
+  "updateTime": "2025-12-08T00:57:48Z",
+  "modelSource": 1,
+  "designExtension": {
+    "design_setting": {
+      "allowOthersProfile": false,
+      "submitAsPrivate": false,
+      "designUpdateMsg": {
+        "noticeInstanceAuthor": false,
+        "noticeDownloadUser": false,
+        "content": "",
+        "images": null
+      },
+      "makerLab": "",
+      "makerLabVersion": ""
+    },
+    "design_pictures": [
+      {
+        "name": "cover",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/design/2025-12-03_211ccba565c7a.jpg",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "20251203_142410.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/design/2025-12-03_fbb4c5395f9528.jpg",
+        "isRealLifePhoto": 1
+      }
+    ],
+    "design_bom": [],
+    "design_guide": [],
+    "design_other": [],
+    "model_files": [
+      {
+        "thumbnailName": "",
+        "thumbnailSize": 0,
+        "thumbnailUrl": "",
+        "modelName": "",
+        "modelSize": 0,
+        "modelUrl": "",
+        "modelType": "",
+        "modelUpdateTime": "",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": true,
+        "dirName": "M2-M64 flat cap",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "6fb9c706-44c3-4c6b-96af-f627e2d706a7",
+        "children": [
+          {
+            "thumbnailName": "nut_cover_M64_flat.jpeg",
+            "thumbnailSize": 14759,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_ae1af4adce7648.stl.jpeg?at=1765189849&exp=1765193449&key=063b1bb43a3bc86b6bd0c50a6fdca4a1&uid=0",
+            "modelName": "nut_cover_M64_flat.stl",
+            "modelSize": 52884,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-03T16:08:45.725Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "2519460a-8a7f-43ea-bd68-5ffd583dcb5b",
+            "children": null
+          },
+          {
+            "thumbnailName": "nut_cover_M56_flat.jpeg",
+            "thumbnailSize": 14791,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_6a612b53449d68.stl.jpeg?at=1765189849&exp=1765193449&key=063b1bb43a3bc86b6bd0c50a6fdca4a1&uid=0",
+            "modelName": "nut_cover_M56_flat.stl",
+            "modelSize": 52884,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-03T16:08:45.725Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "25360022-7c54-4399-a0ef-7c61de1e0916",
+            "children": null
+          },
+          {
+            "thumbnailName": "nut_cover_M48_flat.jpeg",
+            "thumbnailSize": 14741,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_eb9dcfcb4e16e8.stl.jpeg?at=1765189849&exp=1765193449&key=063b1bb43a3bc86b6bd0c50a6fdca4a1&uid=0",
+            "modelName": "nut_cover_M48_flat.stl",
+            "modelSize": 52884,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-03T16:08:45.725Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "4766ffad-7fea-429e-9a46-0ee0f50e87db",
+            "children": null
+          },
+          {
+            "thumbnailName": "nut_cover_M42_flat.jpeg",
+            "thumbnailSize": 14773,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_533a29098215a.stl.jpeg?at=1765189849&exp=1765193449&key=063b1bb43a3bc86b6bd0c50a6fdca4a1&uid=0",
+            "modelName": "nut_cover_M42_flat.stl",
+            "modelSize": 52884,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-03T16:08:45.725Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "4c858b45-11ff-464d-8b6d-3e17c4455831",
+            "children": null
+          },
+          {
+            "thumbnailName": "nut_cover_M36_flat.jpeg",
+            "thumbnailSize": 14921,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_0b4518091f4f68.stl.jpeg?at=1765189849&exp=1765193449&key=063b1bb43a3bc86b6bd0c50a6fdca4a1&uid=0",
+            "modelName": "nut_cover_M36_flat.stl",
+            "modelSize": 52884,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-03T16:08:45.725Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "f880ad3b-9d88-42ef-905f-6425d2d8eb9f",
+            "children": null
+          },
+          {
+            "thumbnailName": "nut_cover_M30_flat.jpeg",
+            "thumbnailSize": 14916,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_71e87b07de91c8.stl.jpeg?at=1765189849&exp=1765193449&key=063b1bb43a3bc86b6bd0c50a6fdca4a1&uid=0",
+            "modelName": "nut_cover_M30_flat.stl",
+            "modelSize": 52884,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-03T16:08:45.725Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "8398b9e3-2ba8-46df-8b07-5c750a08202f",
+            "children": null
+          },
+          {
+            "thumbnailName": "nut_cover_M24_flat.jpeg",
+            "thumbnailSize": 14897,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_7a0f2b0427c9b8.stl.jpeg?at=1765189849&exp=1765193449&key=063b1bb43a3bc86b6bd0c50a6fdca4a1&uid=0",
+            "modelName": "nut_cover_M24_flat.stl",
+            "modelSize": 52884,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-03T16:08:45.725Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "e55fef45-9044-4250-b478-f9e596a9b629",
+            "children": null
+          },
+          {
+            "thumbnailName": "nut_cover_M20_flat.jpeg",
+            "thumbnailSize": 15042,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_e362ceb171062.stl.jpeg?at=1765189849&exp=1765193449&key=063b1bb43a3bc86b6bd0c50a6fdca4a1&uid=0",
+            "modelName": "nut_cover_M20_flat.stl",
+            "modelSize": 52884,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-03T16:08:45.725Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "37bd9181-1ed7-4864-9f24-4ec7968f69ab",
+            "children": null
+          },
+          {
+            "thumbnailName": "nut_cover_M16_flat.jpeg",
+            "thumbnailSize": 15108,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_3c66e4fcdef778.stl.jpeg?at=1765189849&exp=1765193449&key=063b1bb43a3bc86b6bd0c50a6fdca4a1&uid=0",
+            "modelName": "nut_cover_M16_flat.stl",
+            "modelSize": 52884,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-03T16:08:45.725Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "d72a340f-619c-4655-9978-f372cfc22428",
+            "children": null
+          },
+          {
+            "thumbnailName": "nut_cover_M14_flat.jpeg",
+            "thumbnailSize": 15052,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_4b40ff75cd2858.stl.jpeg?at=1765189849&exp=1765193449&key=063b1bb43a3bc86b6bd0c50a6fdca4a1&uid=0",
+            "modelName": "nut_cover_M14_flat.stl",
+            "modelSize": 52884,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-03T16:08:45.725Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "3a47096b-9154-4156-ad90-5bd4e4ebe196",
+            "children": null
+          },
+          {
+            "thumbnailName": "nut_cover_M12_flat.jpeg",
+            "thumbnailSize": 15044,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_40178b409c15f8.stl.jpeg?at=1765189849&exp=1765193449&key=063b1bb43a3bc86b6bd0c50a6fdca4a1&uid=0",
+            "modelName": "nut_cover_M12_flat.stl",
+            "modelSize": 52884,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-03T16:08:45.725Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "0eb50d02-dd45-4a81-aca9-befdbadf636b",
+            "children": null
+          },
+          {
+            "thumbnailName": "nut_cover_M10_flat.jpeg",
+            "thumbnailSize": 14912,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_69bf8cfd570be8.stl.jpeg?at=1765189849&exp=1765193449&key=063b1bb43a3bc86b6bd0c50a6fdca4a1&uid=0",
+            "modelName": "nut_cover_M10_flat.stl",
+            "modelSize": 52884,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-03T16:08:45.725Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "78f30fed-87c1-49b2-9df5-9bb23bfbf971",
+            "children": null
+          },
+          {
+            "thumbnailName": "nut_cover_M8_flat.jpeg",
+            "thumbnailSize": 14956,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_6d90ed7bbb6728.stl.jpeg?at=1765189849&exp=1765193449&key=063b1bb43a3bc86b6bd0c50a6fdca4a1&uid=0",
+            "modelName": "nut_cover_M8_flat.stl",
+            "modelSize": 52884,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-03T16:08:45.725Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "ed067a5d-2476-499a-b965-7d754f9f2d34",
+            "children": null
+          },
+          {
+            "thumbnailName": "nut_cover_M6_flat.jpeg",
+            "thumbnailSize": 14975,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_262d72fe338a08.stl.jpeg?at=1765189849&exp=1765193449&key=063b1bb43a3bc86b6bd0c50a6fdca4a1&uid=0",
+            "modelName": "nut_cover_M6_flat.stl",
+            "modelSize": 52884,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-03T16:08:45.725Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "6905f5f4-e66c-4a2c-ad22-ab863c873a7f",
+            "children": null
+          },
+          {
+            "thumbnailName": "nut_cover_M5_flat.jpeg",
+            "thumbnailSize": 15089,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_bae9bace19a9e.stl.jpeg?at=1765189849&exp=1765193449&key=063b1bb43a3bc86b6bd0c50a6fdca4a1&uid=0",
+            "modelName": "nut_cover_M5_flat.stl",
+            "modelSize": 52884,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-03T16:08:45.725Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "eec6e38b-4697-4322-8f8b-6e8fded32f02",
+            "children": null
+          },
+          {
+            "thumbnailName": "nut_cover_M4_flat.jpeg",
+            "thumbnailSize": 14837,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_4bf6dfb743813.stl.jpeg?at=1765189849&exp=1765193449&key=063b1bb43a3bc86b6bd0c50a6fdca4a1&uid=0",
+            "modelName": "nut_cover_M4_flat.stl",
+            "modelSize": 52884,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-03T16:08:45.725Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "682bc492-579e-4d41-8f71-e2cdf03791a5",
+            "children": null
+          },
+          {
+            "thumbnailName": "nut_cover_M3_flat.jpeg",
+            "thumbnailSize": 14913,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_57ad2e91d7ced.stl.jpeg?at=1765189849&exp=1765193449&key=063b1bb43a3bc86b6bd0c50a6fdca4a1&uid=0",
+            "modelName": "nut_cover_M3_flat.stl",
+            "modelSize": 52884,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-03T16:08:45.725Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "ae32aa28-1465-416f-958d-a5c27883c693",
+            "children": null
+          },
+          {
+            "thumbnailName": "nut_cover_M2.5_flat.jpeg",
+            "thumbnailSize": 14882,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_6bafefa8d3a7c.stl.jpeg?at=1765189849&exp=1765193449&key=063b1bb43a3bc86b6bd0c50a6fdca4a1&uid=0",
+            "modelName": "nut_cover_M2.5_flat.stl",
+            "modelSize": 52884,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-03T16:08:45.725Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "b7daa2d1-843e-4be9-9fb4-b80d2524a89d",
+            "children": null
+          },
+          {
+            "thumbnailName": "nut_cover_M2_flat.jpeg",
+            "thumbnailSize": 14901,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_56d522170ae21.stl.jpeg?at=1765189849&exp=1765193449&key=063b1bb43a3bc86b6bd0c50a6fdca4a1&uid=0",
+            "modelName": "nut_cover_M2_flat.stl",
+            "modelSize": 52884,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-03T16:08:45.725Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "d7b9a223-c9aa-437a-b2e9-39ef842de4f3",
+            "children": null
+          }
+        ]
+      },
+      {
+        "thumbnailName": "",
+        "thumbnailSize": 0,
+        "thumbnailUrl": "",
+        "modelName": "",
+        "modelSize": 0,
+        "modelUrl": "",
+        "modelType": "",
+        "modelUpdateTime": "",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": true,
+        "dirName": "M2-M64 sphere cap",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "bb004c88-dd3b-4946-b494-e32470ee743f",
+        "children": [
+          {
+            "thumbnailName": "nut_cover_M64_sphere.jpeg",
+            "thumbnailSize": 16153,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_2b31ffac069b2.stl.jpeg?at=1765189849&exp=1765193449&key=063b1bb43a3bc86b6bd0c50a6fdca4a1&uid=0",
+            "modelName": "nut_cover_M64_sphere.stl",
+            "modelSize": 552284,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-03T16:09:05.328Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "01d5dfa0-fb91-4343-ae82-540896a754d0",
+            "children": null
+          },
+          {
+            "thumbnailName": "nut_cover_M56_sphere.jpeg",
+            "thumbnailSize": 16189,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_aa4d4045d45cc.stl.jpeg?at=1765189849&exp=1765193449&key=063b1bb43a3bc86b6bd0c50a6fdca4a1&uid=0",
+            "modelName": "nut_cover_M56_sphere.stl",
+            "modelSize": 542284,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-03T16:09:05.328Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "7cf04478-bc07-454b-9d95-c57fc6b44c27",
+            "children": null
+          },
+          {
+            "thumbnailName": "nut_cover_M48_sphere.jpeg",
+            "thumbnailSize": 16040,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_b857df32e00088.stl.jpeg?at=1765189849&exp=1765193449&key=063b1bb43a3bc86b6bd0c50a6fdca4a1&uid=0",
+            "modelName": "nut_cover_M48_sphere.stl",
+            "modelSize": 542284,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-03T16:09:05.328Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "cb2d915a-27a3-4b51-8247-d0c3835f47ac",
+            "children": null
+          },
+          {
+            "thumbnailName": "nut_cover_M42_sphere.jpeg",
+            "thumbnailSize": 16114,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_07387c32b767a8.stl.jpeg?at=1765189849&exp=1765193449&key=063b1bb43a3bc86b6bd0c50a6fdca4a1&uid=0",
+            "modelName": "nut_cover_M42_sphere.stl",
+            "modelSize": 542284,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-03T16:09:05.328Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "846bdb15-1870-4734-85a9-b96d9dfb33d6",
+            "children": null
+          },
+          {
+            "thumbnailName": "nut_cover_M36_sphere.jpeg",
+            "thumbnailSize": 16132,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_6101ce22b1d508.stl.jpeg?at=1765189849&exp=1765193449&key=063b1bb43a3bc86b6bd0c50a6fdca4a1&uid=0",
+            "modelName": "nut_cover_M36_sphere.stl",
+            "modelSize": 542284,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-03T16:09:05.328Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "f8e681fd-c691-4777-813d-4d9ff6dc4d64",
+            "children": null
+          },
+          {
+            "thumbnailName": "nut_cover_M30_sphere.jpeg",
+            "thumbnailSize": 16225,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_aee802e8d25e58.stl.jpeg?at=1765189849&exp=1765193449&key=063b1bb43a3bc86b6bd0c50a6fdca4a1&uid=0",
+            "modelName": "nut_cover_M30_sphere.stl",
+            "modelSize": 542284,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-03T16:09:05.328Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "29e84d79-6851-441f-925d-a702cd5ccc81",
+            "children": null
+          },
+          {
+            "thumbnailName": "nut_cover_M24_sphere.jpeg",
+            "thumbnailSize": 16219,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_d72dbf87bb4698.stl.jpeg?at=1765189849&exp=1765193449&key=063b1bb43a3bc86b6bd0c50a6fdca4a1&uid=0",
+            "modelName": "nut_cover_M24_sphere.stl",
+            "modelSize": 542284,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-03T16:09:05.328Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "666609b5-afcf-4b1a-a315-7750375b36b9",
+            "children": null
+          },
+          {
+            "thumbnailName": "nut_cover_M20_sphere.jpeg",
+            "thumbnailSize": 16211,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_5c18c76db3b48.stl.jpeg?at=1765189849&exp=1765193449&key=063b1bb43a3bc86b6bd0c50a6fdca4a1&uid=0",
+            "modelName": "nut_cover_M20_sphere.stl",
+            "modelSize": 542284,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-03T16:09:05.328Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "2be1d43c-8566-444a-9755-63dfbc6a8091",
+            "children": null
+          },
+          {
+            "thumbnailName": "nut_cover_M16_sphere.jpeg",
+            "thumbnailSize": 16197,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_530357cb1f80d.stl.jpeg?at=1765189849&exp=1765193449&key=063b1bb43a3bc86b6bd0c50a6fdca4a1&uid=0",
+            "modelName": "nut_cover_M16_sphere.stl",
+            "modelSize": 542284,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-03T16:09:05.328Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "25fa32d8-9290-47e4-8f07-bd97faae35eb",
+            "children": null
+          },
+          {
+            "thumbnailName": "nut_cover_M14_sphere.jpeg",
+            "thumbnailSize": 16217,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_a748f12385d2d.stl.jpeg?at=1765189849&exp=1765193449&key=063b1bb43a3bc86b6bd0c50a6fdca4a1&uid=0",
+            "modelName": "nut_cover_M14_sphere.stl",
+            "modelSize": 542284,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-03T16:09:05.328Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "ec02c4dc-ccba-49fd-91a0-195172aa5837",
+            "children": null
+          },
+          {
+            "thumbnailName": "nut_cover_M12_sphere.jpeg",
+            "thumbnailSize": 16079,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_acbc13915065d.stl.jpeg?at=1765189849&exp=1765193449&key=063b1bb43a3bc86b6bd0c50a6fdca4a1&uid=0",
+            "modelName": "nut_cover_M12_sphere.stl",
+            "modelSize": 542284,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-03T16:09:05.328Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "2299a877-23cf-419b-8c4f-549bd5aa49a3",
+            "children": null
+          },
+          {
+            "thumbnailName": "nut_cover_M10_sphere.jpeg",
+            "thumbnailSize": 16097,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_04fe66a7be33d.stl.jpeg?at=1765189849&exp=1765193449&key=063b1bb43a3bc86b6bd0c50a6fdca4a1&uid=0",
+            "modelName": "nut_cover_M10_sphere.stl",
+            "modelSize": 552284,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-03T16:09:05.328Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "ecb3acb8-9f02-4044-9cc0-c1e1a6db3e60",
+            "children": null
+          },
+          {
+            "thumbnailName": "nut_cover_M8_sphere.jpeg",
+            "thumbnailSize": 16032,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_36ae879cc9e2c.stl.jpeg?at=1765189849&exp=1765193449&key=063b1bb43a3bc86b6bd0c50a6fdca4a1&uid=0",
+            "modelName": "nut_cover_M8_sphere.stl",
+            "modelSize": 542284,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-03T16:09:05.328Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "322ef881-48a8-4a28-b55e-36201217c0a4",
+            "children": null
+          },
+          {
+            "thumbnailName": "nut_cover_M6_sphere.jpeg",
+            "thumbnailSize": 16083,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_ba718d8b617528.stl.jpeg?at=1765189849&exp=1765193449&key=063b1bb43a3bc86b6bd0c50a6fdca4a1&uid=0",
+            "modelName": "nut_cover_M6_sphere.stl",
+            "modelSize": 542284,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-03T16:09:05.328Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "89276f99-c052-4d04-9798-aa40b443c92d",
+            "children": null
+          },
+          {
+            "thumbnailName": "nut_cover_M5_sphere.jpeg",
+            "thumbnailSize": 16024,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_055b80068f86e8.stl.jpeg?at=1765189849&exp=1765193449&key=063b1bb43a3bc86b6bd0c50a6fdca4a1&uid=0",
+            "modelName": "nut_cover_M5_sphere.stl",
+            "modelSize": 542284,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-03T16:09:05.328Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "7f80756d-0eb2-4f56-b908-6a289429bf37",
+            "children": null
+          },
+          {
+            "thumbnailName": "nut_cover_M4_sphere.jpeg",
+            "thumbnailSize": 15994,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_89ec75dfa36478.stl.jpeg?at=1765189849&exp=1765193449&key=063b1bb43a3bc86b6bd0c50a6fdca4a1&uid=0",
+            "modelName": "nut_cover_M4_sphere.stl",
+            "modelSize": 542284,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-03T16:09:05.328Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "de35f777-fee5-41fb-ae40-18238ded2724",
+            "children": null
+          },
+          {
+            "thumbnailName": "nut_cover_M3_sphere.jpeg",
+            "thumbnailSize": 16061,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_9e7924cf253948.stl.jpeg?at=1765189849&exp=1765193449&key=063b1bb43a3bc86b6bd0c50a6fdca4a1&uid=0",
+            "modelName": "nut_cover_M3_sphere.stl",
+            "modelSize": 542284,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-03T16:09:05.328Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "e3c620c8-58a4-4b50-b20f-7eb414b87e7a",
+            "children": null
+          },
+          {
+            "thumbnailName": "nut_cover_M2.5_sphere.jpeg",
+            "thumbnailSize": 15896,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_edc4c4054e1078.stl.jpeg?at=1765189849&exp=1765193449&key=063b1bb43a3bc86b6bd0c50a6fdca4a1&uid=0",
+            "modelName": "nut_cover_M2.5_sphere.stl",
+            "modelSize": 542284,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-03T16:09:05.328Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "6f09053f-1e1d-4fbe-b1c4-f830e41d86a0",
+            "children": null
+          },
+          {
+            "thumbnailName": "nut_cover_M2_sphere.jpeg",
+            "thumbnailSize": 15837,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_3ec688b6adb6f.stl.jpeg?at=1765189849&exp=1765193449&key=063b1bb43a3bc86b6bd0c50a6fdca4a1&uid=0",
+            "modelName": "nut_cover_M2_sphere.stl",
+            "modelSize": 542284,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-03T16:09:05.328Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "22da867d-9070-43ea-8b44-b7f57d13231e",
+            "children": null
+          }
+        ]
+      },
+      {
+        "thumbnailName": "nut-cover-generator.jpeg",
+        "thumbnailSize": 14686,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_9e4501d62750c.scad.jpeg?at=1765189849&exp=1765193449&key=063b1bb43a3bc86b6bd0c50a6fdca4a1&uid=0",
+        "modelName": "nut-cover-generator.scad",
+        "modelSize": 4722,
+        "modelUrl": "",
+        "modelType": "scad",
+        "modelUpdateTime": "2025-12-03T14:49:04.156Z",
+        "modelFileName": "",
+        "scadStatus": 2,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "11614934-c2b8-4372-8386-5ad5df02b70b",
+        "children": null
+      }
+    ],
+    "instances_order": [],
+    "boms_needed": false,
+    "boms": [],
+    "boms_of_filaments": [],
+    "boms_of_materials": [],
+    "boms_v2": null,
+    "boms_of_filaments_v2": null,
+    "boms_of_materials_v2": null,
+    "boms_of_other_parts": "",
+    "boms_of_other_part_list": [],
+    "boms_links": [],
+    "preset": {
+      "type": "",
+      "filamentConfig": [],
+      "printerConfig": [],
+      "processConfig": [],
+      "printerSettings": [],
+      "file": {
+        "name": "",
+        "size": 0,
+        "url": ""
+      }
+    },
+    "bomsRegion": {
+      "name": "",
+      "icon": "",
+      "link": "",
+      "countries": null
+    }
+  },
+  "status": 1,
+  "defaultInstanceId": 2238700,
+  "isStaffPicked": false,
+  "pickReason": "",
+  "isPrintable": true,
+  "isOfficial": false,
+  "isPointRedeemable": false,
+  "pointRedeemDetail": {
+    "price": 0,
+    "sku": "",
+    "status": 0
+  },
+  "isAlreadyRedeemed": false,
+  "isExclusive": true,
+  "designCustomizeCount": 54,
+  "customizedByMakerLab": true,
+  "contest": {
+    "contestId": 0,
+    "rank": 0,
+    "status": 0,
+    "contestName": "",
+    "contestStatus": 0,
+    "comment": ""
+  },
+  "categoryByMakerLab": "",
+  "boostInfo": {
+    "total": 0,
+    "boostDesignCnt": 0,
+    "boostDesignUserCnt": 0,
+    "canBoost": false,
+    "availableTotal": 0
+  },
+  "preset": {
+    "type": "",
+    "filamentConfig": [],
+    "printerConfig": [],
+    "processConfig": [],
+    "printerSettings": [],
+    "file": {
+      "name": "",
+      "size": 0,
+      "url": ""
+    }
+  },
+  "coverLandscape": "",
+  "coverPortrait": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/design/2025-12-03_2813368e9e5b08.jpg",
+  "steps": [],
+  "cyberBrick": {
+    "cyberBrickNeeded": false,
+    "mainControlConfig": {
+      "name": "",
+      "size": 0,
+      "url": "",
+      "uniKey": "",
+      "configName": "",
+      "note": "",
+      "encodeKey": "",
+      "encodeHash": "",
+      "fileCover": "",
+      "fileCoverTitle": "",
+      "checkSumFile": "",
+      "checkSum0": ""
+    },
+    "controlConfig": null,
+    "motionConfig": null,
+    "microPython": null,
+    "microPythonType": "",
+    "isOfficialController": false,
+    "controllerCover": {
+      "isRealLifePhoto": 0
+    },
+    "switchCovers": null,
+    "cyberBrickFramework": "",
+    "firmwareVersion": "",
+    "creationProtection": "",
+    "originMicroPython": null
+  },
+  "cyberBrickNeeded": false,
+  "isFeaturedBoms": false,
+  "isFeaturedCyberBrick": false,
+  "paidSetting": {
+    "isPaid": false,
+    "crowdfunding": 0
+  },
+  "hasBacked": false,
+  "isAIGC": false,
+  "crowdfundingInfo": {
+    "projectId": 0,
+    "rewardItemId": 0,
+    "title": "",
+    "subtitle": "",
+    "image": "",
+    "slug": ""
+  },
+  "abTestVariations": {
+    "bomPositionAndPrice": 0
+  },
+  "relateDesignDetail": null,
+  "relateDesignInfo": null,
+  "licenseDescriptionInfo": {
+    "title": "This user content is licensed under a Standard Digital File License.",
+    "content": "You shall not share, sub-license, sell, rent, host, transfer, or distribute in any way the digital or 3D printed versions of this object, nor any other derivative work of this object in its digital or physical format (including - but not limited to - remixes of this object, and hosting on other digital platforms). The objects may not be used without permission in any way whatsoever in which you charge money, or collect fees."
+  },
+  "tagsOriginal": [
+    "nut",
+    "parametric",
+    "hardware",
+    "generator",
+    "safety",
+    "hexagonal",
+    "cover"
+  ]
+}

@@ -1,0 +1,585 @@
+{
+  "id": 2079246,
+  "designType": 0,
+  "title": "Cute Turkey Articulated",
+  "slug": "cute-turkey-articulated",
+  "titleTranslated": "",
+  "coverUrl": "https://makerworld.bblmw.com/makerworld/model/US9ddfe2650a2dbe/design/2025-12-05_1b825975e2b148.gif",
+  "summary": "<figure class=\"image\"><a href=\"https://www.patreon.com/inplace\" target=\"_blank\" rel=\"noopener noreferrer ugc\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002079246/design/2025-10-03_49f899e4badd98.jpg\"></a></figure><p>Join my <a target=\"_blank\" rel=\"noopener noreferrer ugc\" href=\"https://www.patreon.com/InPlace\">Patreon</a> and get a Welcome Pack with 60+designs, keychain versions, new models every week, as well as a license to sell the prints of my models.</p><p>&nbsp;</p><p>Here is our Cute Turkey Articulated!</p><p>This is a print-in-place model that needs no supports.</p><p>Hope you like!</p><p>3MF Multicolor file available and as well a STL Single color version.</p>",
+  "summaryTranslated": "",
+  "likeCount": 13,
+  "collectionCount": 19,
+  "shareCount": 0,
+  "printCount": 2,
+  "commentCount": 0,
+  "downloadCount": 5,
+  "rawModelFileDownloadCount": 1,
+  "readCount": 0,
+  "tags": [
+    "cute",
+    "toy",
+    "fidget",
+    "articulated",
+    "flexible",
+    "turkey",
+    "thanksgiving"
+  ],
+  "tagsTranslated": [
+    "cute",
+    "toy",
+    "fidget",
+    "articulated",
+    "flexible",
+    "turkey",
+    "thanksgiving"
+  ],
+  "designCreator": {
+    "uid": 1408522079,
+    "name": "InPlace",
+    "avatar": "https://public-cdn.bblmw.com/avatar/1408522079/2024-10-10_303661b048277.png",
+    "fanCount": 5018,
+    "followCount": 4,
+    "isFollowed": false,
+    "isBlacklist": false,
+    "certificated": false,
+    "handle": "inplace",
+    "level": 23,
+    "gradeType": 3,
+    "canBeSubscribed": true,
+    "availableCreatorMembershipLevelCnt": 1,
+    "gotoPersonalHomepage": true,
+    "socialPreferenceMainSwitch": 1,
+    "blockUserChat": 1,
+    "blockUserCommentOrRatingOnModelOrProfile": 0,
+    "blockUserCommentOnPost": 0,
+    "blockUserMentionMe": 0
+  },
+  "designCreatorCustomization": {
+    "designHeader": "",
+    "designHeaderTranslated": "",
+    "designFooter": "",
+    "designFooterTranslated": ""
+  },
+  "categories": [
+    {
+      "id": 105,
+      "name": "Other Art Models",
+      "slug": "",
+      "picUrl": "",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    },
+    {
+      "id": 100,
+      "name": "Art",
+      "slug": "",
+      "picUrl": "https://public-cdn.bambulab.com/category/art.svg",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    }
+  ],
+  "modelId": "US9ddfe2650a2dbe",
+  "hasLike": false,
+  "hasDislike": false,
+  "hasCollect": false,
+  "instances": [
+    {
+      "id": 2246521,
+      "profileId": 505017355,
+      "profile2dId": "",
+      "status": 1,
+      "title": "0.16mm layer, 2 walls, 15% infill",
+      "titleTranslated": "",
+      "summary": "",
+      "summaryTranslated": "",
+      "createTime": "2025-12-05T12:00:51Z",
+      "updateTime": "2025-12-07T22:28:43Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "2025-12-05_1b825975e2b148.gif",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US9ddfe2650a2dbe/505017355/instance/2025-12-05_1b825975e2b148.gif",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "N1",
+            "devProductName": "A1 mini",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "C12",
+              "devProductName": "P1S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N2S",
+              "devProductName": "A1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US9ddfe2650a2dbe/505017355/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 34851,
+              "weight": 107,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#000000",
+                  "usedM": "0.37",
+                  "usedG": "2"
+                },
+                {
+                  "id": "2",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "3.58",
+                  "usedG": "11"
+                },
+                {
+                  "id": "3",
+                  "type": "PLA",
+                  "color": "#A57354",
+                  "usedM": "16.48",
+                  "usedG": "50"
+                },
+                {
+                  "id": "4",
+                  "type": "PLA",
+                  "color": "#FF8000",
+                  "usedM": "14.40",
+                  "usedG": "44"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 34851,
+      "weight": 107,
+      "instanceCreator": {
+        "uid": 1408522079,
+        "name": "InPlace",
+        "avatar": "https://public-cdn.bblmw.com/avatar/1408522079/2024-10-10_303661b048277.png",
+        "fanCount": 5018,
+        "followCount": 4,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "inplace",
+        "level": 23,
+        "gradeType": 3,
+        "canBeSubscribed": true,
+        "availableCreatorMembershipLevelCnt": 1,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/US9ddfe2650a2dbe/505017355/instance/2025-12-05_1b825975e2b148.gif",
+      "materialCnt": 4,
+      "isDefault": false,
+      "materialColorCnt": 4,
+      "needAms": true,
+      "instanceFilaments": [
+        {
+          "type": "PLA",
+          "color": "#000000",
+          "usedM": "0.37",
+          "usedG": "2"
+        },
+        {
+          "type": "PLA",
+          "color": "#FFFFFF",
+          "usedM": "3.58",
+          "usedG": "11"
+        },
+        {
+          "type": "PLA",
+          "color": "#A57354",
+          "usedM": "16.48",
+          "usedG": "50"
+        },
+        {
+          "type": "PLA",
+          "color": "#FF8000",
+          "usedM": "14.40",
+          "usedG": "44"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-05T12:00:39Z",
+      "downloadCount": 4,
+      "printCount": 2,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "2025-12-05_1b825975e2b148.gif",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US9ddfe2650a2dbe/505017355/instance/2025-12-05_1b825975e2b148.gif",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    }
+  ],
+  "license": "Standard Digital File License",
+  "allowReCreation": false,
+  "nsfw": false,
+  "originals": [],
+  "createTime": "2025-12-05T12:00:38Z",
+  "updateTime": "2025-12-08T06:48:47Z",
+  "modelSource": 1,
+  "designExtension": {
+    "design_setting": {
+      "allowOthersProfile": false,
+      "submitAsPrivate": false,
+      "designUpdateMsg": {
+        "noticeInstanceAuthor": false,
+        "noticeDownloadUser": false,
+        "content": "",
+        "images": null
+      },
+      "makerLab": "",
+      "makerLabVersion": ""
+    },
+    "design_pictures": [
+      {
+        "name": "cover",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US9ddfe2650a2dbe/design/2025-12-05_1b825975e2b148.gif",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "1.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US9ddfe2650a2dbe/design/2025-12-05_cc8d81b0fe57a.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "2.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US9ddfe2650a2dbe/design/2025-12-05_d38b3220ec566.jpg",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "3.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US9ddfe2650a2dbe/design/2025-12-05_aa10d36a2cde98.jpg",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "foto.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US9ddfe2650a2dbe/design/2025-12-05_ce5e892eddef4.jpg",
+        "isRealLifePhoto": 0
+      }
+    ],
+    "design_bom": [],
+    "design_guide": [],
+    "design_other": [],
+    "model_files": [
+      {
+        "thumbnailName": "Cute Turkey(singlecolor).jpeg",
+        "thumbnailSize": 15239,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US9ddfe2650a2dbe/msfile/2025-12-05_85c9a0d3dcef28.stl.jpeg?at=1765192959&exp=1765196559&key=719b7b143c66877659b8c38d1759011e&uid=0",
+        "modelName": "Cute Turkey(singlecolor).stl",
+        "modelSize": 25175784,
+        "modelUrl": "",
+        "modelType": "stl",
+        "modelUpdateTime": "2025-12-05T11:57:43.393Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "9f5ad280-921e-4dd5-888e-bb7218274097",
+        "children": null
+      },
+      {
+        "thumbnailName": "Cute Turkey_darkeyes.jpeg",
+        "thumbnailSize": 0,
+        "thumbnailUrl": "",
+        "modelName": "Cute Turkey_darkeyes.3mf",
+        "modelSize": 8399252,
+        "modelUrl": "",
+        "modelType": "3mf",
+        "modelUpdateTime": "2025-12-05T11:57:43.393Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "1a2191dd-f65f-4a90-8064-e26635a51ec7",
+        "children": null
+      }
+    ],
+    "instances_order": [],
+    "boms_needed": false,
+    "boms": [],
+    "boms_of_filaments": [],
+    "boms_of_materials": [],
+    "boms_v2": null,
+    "boms_of_filaments_v2": null,
+    "boms_of_materials_v2": null,
+    "boms_of_other_parts": "",
+    "boms_of_other_part_list": [],
+    "boms_links": [],
+    "preset": {
+      "type": "",
+      "filamentConfig": [],
+      "printerConfig": [],
+      "processConfig": [],
+      "printerSettings": [],
+      "file": {
+        "name": "",
+        "size": 0,
+        "url": ""
+      }
+    },
+    "bomsRegion": {
+      "name": "",
+      "icon": "",
+      "link": "",
+      "countries": null
+    }
+  },
+  "status": 1,
+  "defaultInstanceId": 2246521,
+  "isStaffPicked": false,
+  "pickReason": "",
+  "isPrintable": true,
+  "isOfficial": false,
+  "isPointRedeemable": false,
+  "pointRedeemDetail": {
+    "price": 0,
+    "sku": "",
+    "status": 0
+  },
+  "isAlreadyRedeemed": false,
+  "isExclusive": true,
+  "designCustomizeCount": 0,
+  "customizedByMakerLab": false,
+  "contest": {
+    "contestId": 0,
+    "rank": 0,
+    "status": 0,
+    "contestName": "",
+    "contestStatus": 0,
+    "comment": ""
+  },
+  "categoryByMakerLab": "",
+  "boostInfo": {
+    "total": 0,
+    "boostDesignCnt": 0,
+    "boostDesignUserCnt": 0,
+    "canBoost": false,
+    "availableTotal": 0
+  },
+  "preset": {
+    "type": "",
+    "filamentConfig": [],
+    "printerConfig": [],
+    "processConfig": [],
+    "printerSettings": [],
+    "file": {
+      "name": "",
+      "size": 0,
+      "url": ""
+    }
+  },
+  "coverLandscape": "",
+  "coverPortrait": "https://makerworld.bblmw.com/makerworld/model/US9ddfe2650a2dbe/design/2025-12-05_0f70f96ea3e85.gif",
+  "steps": [],
+  "cyberBrick": {
+    "cyberBrickNeeded": false,
+    "mainControlConfig": {
+      "name": "",
+      "size": 0,
+      "url": "",
+      "uniKey": "",
+      "configName": "",
+      "note": "",
+      "encodeKey": "",
+      "encodeHash": "",
+      "fileCover": "",
+      "fileCoverTitle": "",
+      "checkSumFile": "",
+      "checkSum0": ""
+    },
+    "controlConfig": null,
+    "motionConfig": null,
+    "microPython": null,
+    "microPythonType": "",
+    "isOfficialController": false,
+    "controllerCover": {
+      "isRealLifePhoto": 0
+    },
+    "switchCovers": null,
+    "cyberBrickFramework": "",
+    "firmwareVersion": "",
+    "creationProtection": "",
+    "originMicroPython": null
+  },
+  "cyberBrickNeeded": false,
+  "isFeaturedBoms": false,
+  "isFeaturedCyberBrick": false,
+  "paidSetting": {
+    "isPaid": false,
+    "crowdfunding": 0
+  },
+  "hasBacked": false,
+  "isAIGC": false,
+  "crowdfundingInfo": {
+    "projectId": 0,
+    "rewardItemId": 0,
+    "title": "",
+    "subtitle": "",
+    "image": "",
+    "slug": ""
+  },
+  "abTestVariations": {
+    "bomPositionAndPrice": 0
+  },
+  "relateDesignDetail": null,
+  "relateDesignInfo": null,
+  "licenseDescriptionInfo": {
+    "title": "This user content is licensed under a Standard Digital File License.",
+    "content": "You shall not share, sub-license, sell, rent, host, transfer, or distribute in any way the digital or 3D printed versions of this object, nor any other derivative work of this object in its digital or physical format (including - but not limited to - remixes of this object, and hosting on other digital platforms). The objects may not be used without permission in any way whatsoever in which you charge money, or collect fees."
+  },
+  "tagsOriginal": [
+    "cute",
+    "toy",
+    "fidget",
+    "articulated",
+    "flexible",
+    "turkey",
+    "thanksgiving"
+  ]
+}

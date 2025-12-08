@@ -1,0 +1,782 @@
+{
+  "id": 2076869,
+  "designType": 0,
+  "title": "Absolute Infinite Snowflake Generator Release 2025",
+  "slug": "absolute-infinite-snowflake-generator-release-2025",
+  "titleTranslated": "",
+  "coverUrl": "https://makerworld.bblmw.com/makerworld/model/US4e02139082a01/design/2025-12-04_f1b6408bba8798.png",
+  "summary": "<p style=\"text-align: center\"><i><u>Please bear in mind that with infinite combinations come infinite edge cases. The generator might occasionally glitch or produce unexpected geometry that I wasn&#39;t able to catch during testing. Apologies in advance if that happens! If you run into any specific bugs, please let me know in the comments.</u></i></p><h2 style=\"text-align: center\">❄️ Infinite 3D Snowflake Creator - User Manual</h2><p><br>I have designed this tool to be your personal factory for winter wonders. It is not just a simple random generator; it is a bridge between mathematical precision and your artistic vision.</p><p><br><strong>Why did I create this?</strong><br>I wanted to give you a tool that offers infinite possibilities. With this configurator, you will never have to print the same design twice - unless you want to.</p><p><br> </p><ul><li><strong>From Ornament to Utility</strong>: I made sure that every single design you generate can be instantly transformed from a delicate Christmas tree hanger into a sturdy coaster, a jewelry bowl, or a soap dish.</li><li><strong>Total Control</strong>: You can let fate decide the shape, or you can manually sculpt every detail, from the thickness of the core to the angle of the tiniest frost needle.</li></ul><p><br>Let me guide you through my tool. Don&#39;t worry, it&#39;s designed to be intuitive!</p><p style=\"text-align: center\"><u>________________________________________________________________________________________________________________________________________________</u></p><h2 style=\"text-align: center\"><br>🚀 How It Works: A Deep Dive into the Sections</h2><p><br>I have organized the interface into logical sections. Here is exactly what they do and how I recommend using them to get the best results.</p><p>&nbsp;</p><h3><strong>Main Settings - The Command Center</strong></h3><p><br>This is where I set the global boundaries of the project.</p><ol><li><p><br><strong>Arm_Count</strong>: This determines the symmetry. Standard snowflakes have 6 arms, but I left this open for you. 3 arms look like sci-fi symbols, while 12 arms create dense, star-like bursts.<br><strong>Diameter_mm</strong>: The target size. (Note: See the warnings below about how this can change!).<br><strong>Hanging_Loop</strong>: Keep this checked for ornaments. Uncheck it if you are making a coaster or a table decoration, so the surface remains flat.</p><p>&nbsp;</p></li></ol><h3><strong>Random Generator - 🎲 The Heart of the Machine</strong></h3><p><br>This is my favorite feature. If you don&#39;t have a specific blueprint in mind, let the math surprise you.</p><ol><li><br><strong>Enable_Random_Gen</strong>: Switch this <strong>ON </strong>to start the magic.<br><strong>Random_Seed</strong>: Think of this as a radio tuner. Every number generates a completely different, unique snowflake structure. I recommend scrolling through these numbers until you spot a shape that catches your eye.<br><strong>Random_Density_Base</strong>: This controls the overall &#34;business&#34; of the snowflake. Low values make it sparse and airy; high values make it dense and frozen.<br><strong>Random_Deviations</strong>: This adds &#34;Natural Chaos.&#34;<br>Off: The snowflake is perfectly symmetrical (mathematically perfect).<br>On: The branches grow unevenly, like in nature. Warning: This can sometimes make the snowflake look lopsided!</li></ol><h3><strong>General Appearance - The DNA</strong></h3><p><br>Here, I define the fundamental style and &#34;texture&#34; of the snowflake.</p><p style=\"text-align: center\"><br><strong>⚠️ CRITICAL NOTE:</strong> When Enable_Random_Gen is switched ON, this entire section is disabled. The generator takes full control and automatically decides the Style, Complexity, and Twist based on your random seed. The sliders here will not affect the model until you turn Random Generation OFF.</p><ul><li><strong>Growth_Style</strong>: I included 5 distinct architectural styles (only active in Manual Mode):<br>0. <strong>Spiky</strong>: Classic, needle-like frost.<br>1. <strong>Crystal</strong>: Geometric plates and hexagons.<br>2. <strong>Fern</strong>: Organic, curved, plant-like shapes.<br>3. <strong>Techno</strong>: Square, digital, pixel-art vibes.<br>4. <strong>Brutalist</strong>: Constant width lines, very modern and sturdy.</li><li><strong>Complexity</strong>: How deep does the fractal go? 3 is the sweet spot for 3D printing. 4 creates incredible detail but might take longer to slice.</li><li><p><strong>Spiral_Twist</strong>: This swirls the main arms.<br>Tip: If you use the Hanging Loop, I recommend keeping this near 0. If the twist is too strong, the arms might curve away from the hook support, breaking the visual symmetry.</p><p>&nbsp;</p></li></ul><h3><strong>The Zones (1, 2, 3) - Fine-Tuning the Random</strong></h3><p><br>This is the most powerful part of the tool. I have split the snowflake anatomy into three zones. Even when Random Generation is ON, these sliders act as modifiers (offsets). This means you can take a random shape and &#34;nudge&#34; specific parts of it.</p><ul><li><strong>Zone 1:</strong> Inner (The Trunk): This affects the very center.<br>Use case: If the center looks too weak to hold the print together, increase Thickness or Density here without making the tips heavy.</li><li><strong>Zone 2:</strong> Middle (The Branches): The main body of the snowflake.<br>Use case: Changing the Angle here dramatically changes the silhouette of the snowflake.</li><li><strong>Zone 3:</strong> Outer (The Tips): The final details.<br>Use case: I often increase the Length here to make the snowflake look &#34;sharper&#34; and reach further out.</li></ul><h3><br>Coaster / Base Options - The Transformer ☕</h3><p><br>This is the feature I am most proud of. I wanted you to be able to use these beautiful patterns all year round. ANY snowflake you create can become a functional object.</p><ul><li><strong>Enable_Base: </strong>Check this box, and I will generate a solid floor underneath your pattern. Your ornament is now a coaster!</li><li><strong>Base_Scale:</strong> Controls the size of the floor plate.<br>1.0: The floor ends exactly where the snowflake ends.<br>&gt;1.0: Creates a margin (border) around the snowflake.</li><li><strong>Enable_Rim &amp; Rim_Height:</strong> Want a jewelry tray or a key bowl? Enable the Rim! It builds a wall around the base. You can control how high this wall is.</li><li><strong>Base_Rounding</strong>: This defines the shape of the coaster.<br>Slide Left: The base follows the hexagonal shape of the snowflake.<br>Slide Right (Max): The base becomes a perfect circle.</li></ul><h3><br>Thickness &amp; Hook - The Engineering</h3><p><br>Here I handle the technical printing aspects to ensure your print succeeds.</p><ul><li><strong>Auto_Thickness</strong>: I usually leave this ON. It calculates the perfect Z-height based on the diameter so the print is stiff enough.</li><li><strong>Hook Settings:</strong><br><strong>Stem_Width_Scale</strong>: If you see the snowflake&#39;s top arm blocking the hole or overlapping weirdly with the hook&#39;s support, lower this value (e.g., to 0.5). This makes the connector thinner and hides it inside the branch.</li></ul><h3><br>⚠️ My Pro-Tips &amp; Warnings</h3><p><br>I want your prints to be perfect, so here are a few technical things to keep in mind while you experiment:</p><ol><li><p><strong>Size Matters (and it changes!):</strong><br>Please be aware that when you use Random Generation and start modifying the lengths in the Zones, the final diameter of the snowflake might differ from what you set in Diameter_mm.<br>Why? </p><p>The generator builds the branches based on your rules. If you tell the tips in Zone 3 to be extra long, the snowflake will grow beyond the original boundary. I don&#39;t force-scale it back down because that would distort your custom proportions. Always check the size in your slicer if fit is critical.</p><p>&nbsp;</p></li><li><p><strong>The &#34;Open Hook&#34; Quirk:</strong><br>I added the option for an open &#34;C&#34; style hook, but geometry can be tricky. Sometimes, if a random branch lands exactly where the gap is supposed to be, the &#34;cutting&#34; function might struggle or leave artifacts.<br>The Fix: If the hook isn&#39;t cut cleanly, try changing the Hook_Gap_Angle to rotate the opening to a clear spot, or simply switch back to a standard closed loop.</p><p>&nbsp;</p></li><li><strong>Where the Real Fun Is:</strong><br>Technically, you can build a snowflake from scratch using just the &#34;General Appearance&#34; tab (Manual Mode), but... honestly? It&#39;s not as fun.<br>My Recommendation: I designed this tool to be an explorer. You will get the most stunning results by starting with a Random Seed to get a complex base, and then using the Zone tabs to refine it. That&#39;s how the magic happens!</li></ol><h3><br>🎓 My Quick Start Guide</h3><p><br>If this is your first time, here is exactly what I would do:</p><ol><li><strong>Find a Shape:</strong> Turn on Enable_Random_Gen. Scroll the Random_Seed until you see a cool pattern.</li><li><strong>Refine It:</strong> Does the center look empty? Go to Zone 1 and increase Density. Are the tips too short? Go to Zone 3 and increase Length.</li><li><strong>Choose Your Purpose:</strong><br>Ornaments: Keep Hanging_Loop ON, Enable_Base OFF.<br>Coasters: Turn Hanging_Loop OFF, turn Enable_Base ON. Set Base_Rounding to max for a circular coaster.</li><li><strong>Create</strong></li></ol><h3><br>Here are a few reference images showing some example creations.</h3><h3> </h3><figure class=\"image image_resized image-style-side\" style=\"width: 77.37%\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002076869/design/2025-12-04_8b3c5ad796b0b.png\"></figure><p><br>This type is one of the basic ones. I <strong>didn’t</strong> use the Random Gen function here; I only adjusted the snowflake zone parameters shown in the image. <u>The other parameters weren’t touched, which is why they aren’t visible in the screenshot.</u> <strong>The same rule applies to the next screenshots</strong>. As you can see, manipulating just this section can produce very satisfying results.<br> </p><h3> </h3><h3> </h3><h3> </h3><p>&nbsp;</p><figure class=\"image image_resized image-style-side\" style=\"width: 77.18%\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002076869/design/2025-12-04_36b60733cc874.png\"></figure><p>The second image is an example of a completely random generator run. No other parameters were changed except for the number of arms. In this case, the fractal branches are quite small but still printable. When the branches become <i>really</i> tiny, I recommend reducing the number of branches / increasing the snowflake’s diameter / increasing the thickness of the relevant branches. This may result in fewer details on the snowflake.</p><h3> </h3><h3> </h3><p>&nbsp;</p><p>&nbsp;</p><figure class=\"image image-style-side image_resized\" style=\"width: 77.15%\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002076869/design/2025-12-04_6272cecef0a31.png\"></figure><p>The third screenshot uses the same seed number as the second one. The only difference is the number of arms – 12. In this case, simply shortening the arm length in sections 2 and 3 was enough to get an interesting result. In some random snowflakes you’ll probably also need to slim down the arms (using Thickness Offset or Random Density Base for a global reduction) to achieve a satisfying outcome.</p><p>&nbsp;</p><p>&nbsp;</p><p>&nbsp;</p><p>&nbsp;</p><p>&nbsp;</p><p>&nbsp;</p><p>&nbsp;</p><p>&nbsp;</p><p>&nbsp;</p><h3> </h3><h3> </h3><h3> </h3><h3> </h3><h3> </h3><h3> </h3><h3><br>📸 I Want to See Your Creations!</h3><p><br>I built this tool, but you are the artist. Nothing makes me happier than seeing these snowflakes in the real world.<br>Please post photos of your printed snowflakes (and coasters!) in the comments below. I can&#39;t wait to see what you come up with! ❄️</p><p><br> </p><boostme><boosttitle>Boost Me</boosttitle><boostcontent>Working on this generator was a long and challenging road. It took a lot of hard work—mostly satisfying, though sometimes a little less so when the math fought back! 😅 If you have fun creating with this tool, I would be incredibly grateful for a Boost. I won&#39;t promise that I&#39;ll build another generator of this scale soon, but this was a truly interesting experiment. Thank you for your support!</boostcontent></boostme>",
+  "summaryTranslated": "",
+  "likeCount": 12,
+  "collectionCount": 21,
+  "shareCount": 0,
+  "printCount": 7,
+  "commentCount": 2,
+  "downloadCount": 11,
+  "rawModelFileDownloadCount": 1,
+  "readCount": 0,
+  "tags": [
+    "snowflake",
+    "Christmas",
+    "winter",
+    "xmas",
+    "holiday",
+    "ornament",
+    "decoration",
+    "tree",
+    "snow",
+    "bauble",
+    "seasonal",
+    "new year",
+    "festive",
+    "bowl",
+    "tray",
+    "dish",
+    "tableware",
+    "jewelry holder",
+    "soap dish",
+    "gift",
+    "home decor",
+    "kitchen",
+    "organizer",
+    "generator",
+    "customizable",
+    "parametric",
+    "OpenSCAD",
+    "random",
+    "procedural",
+    "fractal",
+    "geometry",
+    "math",
+    "unique",
+    "modern",
+    "geometric",
+    "abstract",
+    "mandala",
+    "Art",
+    "art",
+    "crystal",
+    "star",
+    "DIY",
+    "easy print"
+  ],
+  "tagsTranslated": [
+    "snowflake",
+    "Christmas",
+    "winter",
+    "xmas",
+    "holiday",
+    "ornament",
+    "decoration",
+    "tree",
+    "snow",
+    "bauble",
+    "seasonal",
+    "new year",
+    "festive",
+    "bowl",
+    "tray",
+    "dish",
+    "tableware",
+    "jewelry holder",
+    "soap dish",
+    "gift",
+    "home decor",
+    "kitchen",
+    "organizer",
+    "generator",
+    "customizable",
+    "parametric",
+    "OpenSCAD",
+    "random",
+    "procedural",
+    "fractal",
+    "geometry",
+    "math",
+    "unique",
+    "modern",
+    "geometric",
+    "abstract",
+    "mandala",
+    "Art",
+    "art",
+    "crystal",
+    "star",
+    "DIY",
+    "easy print"
+  ],
+  "designCreator": {
+    "uid": 1687742414,
+    "name": "Alpson",
+    "avatar": "https://public-cdn.bblmw.com/avatar/1687742414/2024-11-11_8ae0502942aa2.jpg",
+    "fanCount": 26,
+    "followCount": 0,
+    "isFollowed": false,
+    "isBlacklist": false,
+    "certificated": false,
+    "handle": "Alpson",
+    "level": 13,
+    "gradeType": 2,
+    "canBeSubscribed": false,
+    "availableCreatorMembershipLevelCnt": 0,
+    "gotoPersonalHomepage": true,
+    "socialPreferenceMainSwitch": 1,
+    "blockUserChat": 1,
+    "blockUserCommentOrRatingOnModelOrProfile": 0,
+    "blockUserCommentOnPost": 0,
+    "blockUserMentionMe": 0
+  },
+  "designCreatorCustomization": {
+    "designHeader": "",
+    "designHeaderTranslated": "",
+    "designFooter": "",
+    "designFooterTranslated": ""
+  },
+  "categories": [
+    {
+      "id": 401,
+      "name": "Decor",
+      "slug": "",
+      "picUrl": "",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    },
+    {
+      "id": 400,
+      "name": "Household",
+      "slug": "",
+      "picUrl": "https://public-cdn.bambulab.com/category/household.svg",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    }
+  ],
+  "modelId": "US4e02139082a01",
+  "hasLike": false,
+  "hasDislike": false,
+  "hasCollect": false,
+  "instances": [
+    {
+      "id": 2243774,
+      "profileId": 504058836,
+      "profile2dId": "",
+      "status": 1,
+      "title": "0.2mm layer, 4 walls, 10% infill",
+      "titleTranslated": "",
+      "summary": "",
+      "summaryTranslated": "",
+      "createTime": "2025-12-04T18:47:22Z",
+      "updateTime": "2025-12-07T21:59:27Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "2025-12-04_f1b6408bba8798.png",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US4e02139082a01/504058836/instance/2025-12-04_f1b6408bba8798.png",
+              "isRealLifePhoto": 1
+            },
+            {
+              "name": "20251204_172127.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US4e02139082a01/504058836/instance/2025-12-04_0f6097becc09e.jpg",
+              "isRealLifePhoto": 1
+            },
+            {
+              "name": "20251204_172131.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US4e02139082a01/504058836/instance/2025-12-04_1233da68c5e5e.jpg",
+              "isRealLifePhoto": 1
+            },
+            {
+              "name": "20251204_172146.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US4e02139082a01/504058836/instance/2025-12-04_633550fccc2708.jpg",
+              "isRealLifePhoto": 1
+            },
+            {
+              "name": "20251204_172150.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US4e02139082a01/504058836/instance/2025-12-04_31257a80479118.jpg",
+              "isRealLifePhoto": 1
+            },
+            {
+              "name": "20251204_172210.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US4e02139082a01/504058836/instance/2025-12-04_da0629102c54d.jpg",
+              "isRealLifePhoto": 1
+            },
+            {
+              "name": "20251204_172233.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US4e02139082a01/504058836/instance/2025-12-04_fd2d4c2c1cd43.jpg",
+              "isRealLifePhoto": 1
+            },
+            {
+              "name": "20251204_172310.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US4e02139082a01/504058836/instance/2025-12-04_4f5cbad0ef9888.jpg",
+              "isRealLifePhoto": 1
+            },
+            {
+              "name": "20251204_172316.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US4e02139082a01/504058836/instance/2025-12-04_2452eb2c4689f.jpg",
+              "isRealLifePhoto": 1
+            },
+            {
+              "name": "20251204_172346.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US4e02139082a01/504058836/instance/2025-12-04_efb2ad097992f.jpg",
+              "isRealLifePhoto": 1
+            },
+            {
+              "name": "20251204_172406.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US4e02139082a01/504058836/instance/2025-12-04_f47fc07f3fc72.jpg",
+              "isRealLifePhoto": 1
+            },
+            {
+              "name": "20251204_172639.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US4e02139082a01/504058836/instance/2025-12-04_82f1d932797338.jpg",
+              "isRealLifePhoto": 1
+            },
+            {
+              "name": "20251204_172644.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US4e02139082a01/504058836/instance/2025-12-04_aa9009b83c572.jpg",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "C12",
+            "devProductName": "P1S",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N2S",
+              "devProductName": "A1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US4e02139082a01/504058836/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 7877,
+              "weight": 42,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "13.76",
+                  "usedG": "42"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 7877,
+      "weight": 42,
+      "instanceCreator": {
+        "uid": 1687742414,
+        "name": "Alpson",
+        "avatar": "https://public-cdn.bblmw.com/avatar/1687742414/2024-11-11_8ae0502942aa2.jpg",
+        "fanCount": 26,
+        "followCount": 0,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "Alpson",
+        "level": 13,
+        "gradeType": 2,
+        "canBeSubscribed": false,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/US4e02139082a01/504058836/instance/2025-12-04_f1b6408bba8798.png",
+      "materialCnt": 1,
+      "isDefault": false,
+      "materialColorCnt": 1,
+      "needAms": false,
+      "instanceFilaments": [
+        {
+          "type": "PLA",
+          "color": "#FFFFFF",
+          "usedM": "13.76",
+          "usedG": "42"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-04T18:47:19Z",
+      "downloadCount": 11,
+      "printCount": 6,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "2025-12-04_f1b6408bba8798.png",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US4e02139082a01/504058836/instance/2025-12-04_f1b6408bba8798.png",
+          "isRealLifePhoto": 1
+        },
+        {
+          "name": "20251204_172127.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US4e02139082a01/504058836/instance/2025-12-04_0f6097becc09e.jpg",
+          "isRealLifePhoto": 1
+        },
+        {
+          "name": "20251204_172131.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US4e02139082a01/504058836/instance/2025-12-04_1233da68c5e5e.jpg",
+          "isRealLifePhoto": 1
+        },
+        {
+          "name": "20251204_172146.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US4e02139082a01/504058836/instance/2025-12-04_633550fccc2708.jpg",
+          "isRealLifePhoto": 1
+        },
+        {
+          "name": "20251204_172150.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US4e02139082a01/504058836/instance/2025-12-04_31257a80479118.jpg",
+          "isRealLifePhoto": 1
+        },
+        {
+          "name": "20251204_172210.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US4e02139082a01/504058836/instance/2025-12-04_da0629102c54d.jpg",
+          "isRealLifePhoto": 1
+        },
+        {
+          "name": "20251204_172233.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US4e02139082a01/504058836/instance/2025-12-04_fd2d4c2c1cd43.jpg",
+          "isRealLifePhoto": 1
+        },
+        {
+          "name": "20251204_172310.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US4e02139082a01/504058836/instance/2025-12-04_4f5cbad0ef9888.jpg",
+          "isRealLifePhoto": 1
+        },
+        {
+          "name": "20251204_172316.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US4e02139082a01/504058836/instance/2025-12-04_2452eb2c4689f.jpg",
+          "isRealLifePhoto": 1
+        },
+        {
+          "name": "20251204_172346.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US4e02139082a01/504058836/instance/2025-12-04_efb2ad097992f.jpg",
+          "isRealLifePhoto": 1
+        },
+        {
+          "name": "20251204_172406.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US4e02139082a01/504058836/instance/2025-12-04_f47fc07f3fc72.jpg",
+          "isRealLifePhoto": 1
+        },
+        {
+          "name": "20251204_172639.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US4e02139082a01/504058836/instance/2025-12-04_82f1d932797338.jpg",
+          "isRealLifePhoto": 1
+        },
+        {
+          "name": "20251204_172644.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US4e02139082a01/504058836/instance/2025-12-04_aa9009b83c572.jpg",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    }
+  ],
+  "license": "Standard Digital File License",
+  "allowReCreation": false,
+  "nsfw": false,
+  "originals": [],
+  "createTime": "2025-12-04T18:47:19Z",
+  "updateTime": "2025-12-07T21:59:27Z",
+  "modelSource": 1,
+  "designExtension": {
+    "design_setting": {
+      "allowOthersProfile": false,
+      "submitAsPrivate": false,
+      "designUpdateMsg": {
+        "noticeInstanceAuthor": false,
+        "noticeDownloadUser": false,
+        "content": "",
+        "images": null
+      },
+      "makerLab": "",
+      "makerLabVersion": ""
+    },
+    "design_pictures": [
+      {
+        "name": "cover",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US4e02139082a01/design/2025-12-04_f1b6408bba8798.png",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "20251204_172127.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US4e02139082a01/design/2025-12-04_2b979ba8442268.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "20251204_172131.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US4e02139082a01/design/2025-12-04_3e733437ce112.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "20251204_172146.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US4e02139082a01/design/2025-12-04_7dd6c2d064cf6.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "20251204_172150.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US4e02139082a01/design/2025-12-04_2d9eaadc76fbe8.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "20251204_172210.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US4e02139082a01/design/2025-12-04_a4a547e9da0f9.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "20251204_172233.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US4e02139082a01/design/2025-12-04_0344db14fee528.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "20251204_172310.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US4e02139082a01/design/2025-12-04_9dfc62743b5af.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "20251204_172316.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US4e02139082a01/design/2025-12-04_3a6da349aaaaa.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "20251204_172346.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US4e02139082a01/design/2025-12-04_833760494de56.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "20251204_172406.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US4e02139082a01/design/2025-12-04_27a4773dfdd16.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "20251204_172639.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US4e02139082a01/design/2025-12-04_d34c5cefbe33b.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "20251204_172644.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US4e02139082a01/design/2025-12-04_11a68fca9dbcb.jpg",
+        "isRealLifePhoto": 1
+      }
+    ],
+    "design_bom": [],
+    "design_guide": [],
+    "design_other": [],
+    "model_files": [
+      {
+        "thumbnailName": "znowflake gen 4.jpeg",
+        "thumbnailSize": 24234,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US4e02139082a01/msfile/2025-12-04_098a556dc70cc8.scad.jpeg?at=1765192978&exp=1765196578&key=d31dab4b2b44c8762d8aec6394fcd7e6&uid=0",
+        "modelName": "Snowflake gen 4 release 1.scad",
+        "modelSize": 26052,
+        "modelUrl": "",
+        "modelType": "scad",
+        "modelUpdateTime": "2025-12-04T17:05:58.054Z",
+        "modelFileName": "",
+        "scadStatus": 2,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": true,
+        "unikey": "68dcf125-d644-41b6-a482-9d4765e29bf6",
+        "children": null
+      }
+    ],
+    "instances_order": [],
+    "boms_needed": false,
+    "boms": [],
+    "boms_of_filaments": [],
+    "boms_of_materials": [],
+    "boms_v2": null,
+    "boms_of_filaments_v2": null,
+    "boms_of_materials_v2": null,
+    "boms_of_other_parts": "",
+    "boms_of_other_part_list": [],
+    "boms_links": [],
+    "preset": {
+      "type": "",
+      "filamentConfig": [],
+      "printerConfig": [],
+      "processConfig": [],
+      "printerSettings": [],
+      "file": {
+        "name": "",
+        "size": 0,
+        "url": ""
+      }
+    },
+    "bomsRegion": {
+      "name": "",
+      "icon": "",
+      "link": "",
+      "countries": null
+    }
+  },
+  "status": 1,
+  "defaultInstanceId": 2243774,
+  "isStaffPicked": false,
+  "pickReason": "",
+  "isPrintable": true,
+  "isOfficial": false,
+  "isPointRedeemable": false,
+  "pointRedeemDetail": {
+    "price": 0,
+    "sku": "",
+    "status": 0
+  },
+  "isAlreadyRedeemed": false,
+  "isExclusive": true,
+  "designCustomizeCount": 88,
+  "customizedByMakerLab": true,
+  "contest": {
+    "contestId": 120,
+    "rank": 0,
+    "status": 1,
+    "contestName": "Printmas 2025",
+    "contestStatus": 2,
+    "comment": ""
+  },
+  "categoryByMakerLab": "",
+  "boostInfo": {
+    "total": 0,
+    "boostDesignCnt": 0,
+    "boostDesignUserCnt": 0,
+    "canBoost": false,
+    "availableTotal": 0
+  },
+  "preset": {
+    "type": "",
+    "filamentConfig": [],
+    "printerConfig": [],
+    "processConfig": [],
+    "printerSettings": [],
+    "file": {
+      "name": "",
+      "size": 0,
+      "url": ""
+    }
+  },
+  "coverLandscape": "",
+  "coverPortrait": "https://makerworld.bblmw.com/makerworld/model/US4e02139082a01/design/2025-12-04_0e03b5cc2107e8.png",
+  "steps": [],
+  "cyberBrick": {
+    "cyberBrickNeeded": false,
+    "mainControlConfig": {
+      "name": "",
+      "size": 0,
+      "url": "",
+      "uniKey": "",
+      "configName": "",
+      "note": "",
+      "encodeKey": "",
+      "encodeHash": "",
+      "fileCover": "",
+      "fileCoverTitle": "",
+      "checkSumFile": "",
+      "checkSum0": ""
+    },
+    "controlConfig": null,
+    "motionConfig": null,
+    "microPython": null,
+    "microPythonType": "",
+    "isOfficialController": false,
+    "controllerCover": {
+      "isRealLifePhoto": 0
+    },
+    "switchCovers": null,
+    "cyberBrickFramework": "",
+    "firmwareVersion": "",
+    "creationProtection": "",
+    "originMicroPython": null
+  },
+  "cyberBrickNeeded": false,
+  "isFeaturedBoms": false,
+  "isFeaturedCyberBrick": false,
+  "paidSetting": {
+    "isPaid": false,
+    "crowdfunding": 0
+  },
+  "hasBacked": false,
+  "isAIGC": false,
+  "crowdfundingInfo": {
+    "projectId": 0,
+    "rewardItemId": 0,
+    "title": "",
+    "subtitle": "",
+    "image": "",
+    "slug": ""
+  },
+  "abTestVariations": {
+    "bomPositionAndPrice": 0
+  },
+  "relateDesignDetail": null,
+  "relateDesignInfo": null,
+  "licenseDescriptionInfo": {
+    "title": "This user content is licensed under a Standard Digital File License.",
+    "content": "You shall not share, sub-license, sell, rent, host, transfer, or distribute in any way the digital or 3D printed versions of this object, nor any other derivative work of this object in its digital or physical format (including - but not limited to - remixes of this object, and hosting on other digital platforms). The objects may not be used without permission in any way whatsoever in which you charge money, or collect fees."
+  },
+  "tagsOriginal": [
+    "snowflake",
+    "Christmas",
+    "winter",
+    "xmas",
+    "holiday",
+    "ornament",
+    "decoration",
+    "tree",
+    "snow",
+    "bauble",
+    "seasonal",
+    "new year",
+    "festive",
+    "bowl",
+    "tray",
+    "dish",
+    "tableware",
+    "jewelry holder",
+    "soap dish",
+    "gift",
+    "home decor",
+    "kitchen",
+    "organizer",
+    "generator",
+    "customizable",
+    "parametric",
+    "OpenSCAD",
+    "random",
+    "procedural",
+    "fractal",
+    "geometry",
+    "math",
+    "unique",
+    "modern",
+    "geometric",
+    "abstract",
+    "mandala",
+    "Art",
+    "art",
+    "crystal",
+    "star",
+    "DIY",
+    "easy print"
+  ]
+}

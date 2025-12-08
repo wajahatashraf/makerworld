@@ -1,0 +1,1055 @@
+{
+  "id": 2077878,
+  "designType": 0,
+  "title": "Pokemon - Journeys Ash Ketchum - Part Assembly",
+  "slug": "pokemon-journeys-ash-ketchum-part-assembly",
+  "titleTranslated": "Pokemon - Journeys Ash Ketchum - Part Assembly",
+  "coverUrl": "https://makerworld.bblmw.com/makerworld/model/USfde6b740ccebf2/design/2025-12-05_5027a972d1db78.jpg",
+  "summary": "<p>旅途篇小智，28厘米高。</p><p>分体眼睛很难装，建议打一体眼。</p><p>马甲上的黄色部分如果打印失败，就打第十盘有额外支撑的。</p>",
+  "summaryTranslated": "<p>Journeys Ash, 28cm tall.</p><p>The split eyes are difficult to install, it is recommended to print integrated eyes.</p><p>If the yellow part on the vest fails to print, print plate 10 with extra support.</p>",
+  "likeCount": 146,
+  "collectionCount": 248,
+  "shareCount": 0,
+  "printCount": 16,
+  "commentCount": 4,
+  "downloadCount": 115,
+  "rawModelFileDownloadCount": 0,
+  "readCount": 0,
+  "tags": [
+    "Pokemon",
+    "Pokemon",
+    "Ash",
+    "Pikachu",
+    "Ash Ketchum"
+  ],
+  "tagsTranslated": [
+    "Pokemon",
+    "Pokemon",
+    "Ash",
+    "Pikachu",
+    "Ash Ketchum"
+  ],
+  "designCreator": {
+    "uid": 57589123,
+    "name": "Anya Forger",
+    "avatar": "https://public-cdn.bblmw.com/avatar/57589123/2025-08-12_0521c75f29072.jpg",
+    "fanCount": 503,
+    "followCount": 24,
+    "isFollowed": false,
+    "isBlacklist": false,
+    "certificated": false,
+    "handle": "Hatake_Kakashi",
+    "level": 13,
+    "gradeType": 2,
+    "canBeSubscribed": false,
+    "availableCreatorMembershipLevelCnt": 0,
+    "gotoPersonalHomepage": true,
+    "socialPreferenceMainSwitch": 1,
+    "blockUserChat": 1,
+    "blockUserCommentOrRatingOnModelOrProfile": 0,
+    "blockUserCommentOnPost": 0,
+    "blockUserMentionMe": 0
+  },
+  "designCreatorCustomization": {
+    "designHeader": "",
+    "designHeaderTranslated": "",
+    "designFooter": "",
+    "designFooterTranslated": ""
+  },
+  "categories": [
+    {
+      "id": 801,
+      "name": "Characters",
+      "slug": "",
+      "picUrl": "",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    },
+    {
+      "id": 800,
+      "name": "Toys & Games",
+      "slug": "",
+      "picUrl": "https://public-cdn.bambulab.com/category/toygames.svg",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    }
+  ],
+  "modelId": "USfde6b740ccebf2",
+  "hasLike": false,
+  "hasDislike": false,
+  "hasCollect": false,
+  "instances": [
+    {
+      "id": 2245019,
+      "profileId": 504471731,
+      "profile2dId": "",
+      "status": 1,
+      "title": "Ash - 28cm",
+      "titleTranslated": "Ash - 28cm",
+      "summary": "",
+      "summaryTranslated": "",
+      "createTime": "2025-12-05T00:40:22Z",
+      "updateTime": "2025-12-08T11:02:42Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "2025-12-05_5027a972d1db78.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/USfde6b740ccebf2/504471731/instance/2025-12-05_5027a972d1db78.jpg",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "N1",
+            "devProductName": "A1 mini",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "C12",
+              "devProductName": "P1S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N2S",
+              "devProductName": "A1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "01-白色",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USfde6b740ccebf2/504471731/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 9225,
+              "weight": 42,
+              "filaments": [
+                {
+                  "id": "2",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "13.64",
+                  "usedG": "42"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 2,
+              "name": "02-肤色",
+              "thumbnail": {
+                "name": "plate_2.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USfde6b740ccebf2/504471731/instance/plate_2.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 10442,
+              "weight": 38,
+              "filaments": [
+                {
+                  "id": "6",
+                  "type": "PLA",
+                  "color": "#F4CAAE",
+                  "usedM": "12.44",
+                  "usedG": "38"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 3,
+              "name": "03-裤子-深蓝",
+              "thumbnail": {
+                "name": "plate_3.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USfde6b740ccebf2/504471731/instance/plate_3.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 8133,
+              "weight": 36,
+              "filaments": [
+                {
+                  "id": "8",
+                  "type": "PLA",
+                  "color": "#0000A0",
+                  "usedM": "11.85",
+                  "usedG": "36"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 4,
+              "name": "04-浅蓝",
+              "thumbnail": {
+                "name": "plate_4.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USfde6b740ccebf2/504471731/instance/plate_4.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 7026,
+              "weight": 28,
+              "filaments": [
+                {
+                  "id": "9",
+                  "type": "PLA",
+                  "color": "#38A7E9",
+                  "usedM": "9.12",
+                  "usedG": "28"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 5,
+              "name": "05-黑色",
+              "thumbnail": {
+                "name": "plate_5.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USfde6b740ccebf2/504471731/instance/plate_5.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 10024,
+              "weight": 37,
+              "filaments": [
+                {
+                  "id": "5",
+                  "type": "PLA",
+                  "color": "#000000",
+                  "usedM": "12.03",
+                  "usedG": "37"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 6,
+              "name": "06-红色",
+              "thumbnail": {
+                "name": "plate_6.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USfde6b740ccebf2/504471731/instance/plate_6.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 3668,
+              "weight": 15,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#DE4343",
+                  "usedM": "4.85",
+                  "usedG": "15"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 7,
+              "name": "07-黄色",
+              "thumbnail": {
+                "name": "plate_7.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USfde6b740ccebf2/504471731/instance/plate_7.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 2881,
+              "weight": 4,
+              "filaments": [
+                {
+                  "id": "4",
+                  "type": "PLA",
+                  "color": "#FFFF00",
+                  "usedM": "1.17",
+                  "usedG": "4"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 8,
+              "name": "08-眼睛-棕色",
+              "thumbnail": {
+                "name": "plate_8.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USfde6b740ccebf2/504471731/instance/plate_8.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 610,
+              "weight": 1,
+              "filaments": [
+                {
+                  "id": "7",
+                  "type": "PLA",
+                  "color": "#400000",
+                  "usedM": "0.06",
+                  "usedG": "1"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 9,
+              "name": "09-绿色",
+              "thumbnail": {
+                "name": "plate_9.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USfde6b740ccebf2/504471731/instance/plate_9.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 598,
+              "weight": 1,
+              "filaments": [
+                {
+                  "id": "3",
+                  "type": "PLA",
+                  "color": "#008040",
+                  "usedM": "0.06",
+                  "usedG": "1"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 10,
+              "name": "10-黄色-备用",
+              "thumbnail": {
+                "name": "plate_10.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USfde6b740ccebf2/504471731/instance/plate_10.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 6359,
+              "weight": 24,
+              "filaments": [
+                {
+                  "id": "4",
+                  "type": "PLA",
+                  "color": "#FFFF00",
+                  "usedM": "7.81",
+                  "usedG": "24"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 58966,
+      "weight": 226,
+      "instanceCreator": {
+        "uid": 57589123,
+        "name": "Anya Forger",
+        "avatar": "https://public-cdn.bblmw.com/avatar/57589123/2025-08-12_0521c75f29072.jpg",
+        "fanCount": 503,
+        "followCount": 24,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "Hatake_Kakashi",
+        "level": 13,
+        "gradeType": 2,
+        "canBeSubscribed": false,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/USfde6b740ccebf2/504471731/instance/2025-12-05_5027a972d1db78.jpg",
+      "materialCnt": 9,
+      "isDefault": false,
+      "materialColorCnt": 9,
+      "needAms": false,
+      "instanceFilaments": [
+        {
+          "type": "PLA",
+          "color": "#FFFFFF",
+          "usedM": "13.64",
+          "usedG": "42"
+        },
+        {
+          "type": "PLA",
+          "color": "#F4CAAE",
+          "usedM": "12.44",
+          "usedG": "38"
+        },
+        {
+          "type": "PLA",
+          "color": "#0000A0",
+          "usedM": "11.85",
+          "usedG": "36"
+        },
+        {
+          "type": "PLA",
+          "color": "#38A7E9",
+          "usedM": "9.12",
+          "usedG": "28"
+        },
+        {
+          "type": "PLA",
+          "color": "#000000",
+          "usedM": "12.03",
+          "usedG": "37"
+        },
+        {
+          "type": "PLA",
+          "color": "#DE4343",
+          "usedM": "4.85",
+          "usedG": "15"
+        },
+        {
+          "type": "PLA",
+          "color": "#FFFF00",
+          "usedM": "8.98",
+          "usedG": "28"
+        },
+        {
+          "type": "PLA",
+          "color": "#400000",
+          "usedM": "0.06",
+          "usedG": "1"
+        },
+        {
+          "type": "PLA",
+          "color": "#008040",
+          "usedM": "0.06",
+          "usedG": "1"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-05T00:40:22Z",
+      "downloadCount": 108,
+      "printCount": 16,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "2025-12-05_5027a972d1db78.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/USfde6b740ccebf2/504471731/instance/2025-12-05_5027a972d1db78.jpg",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    },
+    {
+      "id": 2245029,
+      "profileId": 504478054,
+      "profile2dId": "",
+      "status": 1,
+      "title": "Multicolor Eyes",
+      "titleTranslated": "Multicolor Eyes",
+      "summary": "",
+      "summaryTranslated": "",
+      "createTime": "2025-12-05T00:46:03Z",
+      "updateTime": "2025-12-08T02:28:23Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "IMG_6947.JPG",
+              "url": "https://makerworld.bblmw.com/makerworld/model/USfde6b740ccebf2/504478054/instance/2025-12-05_1fad036c8cf9e8.jpg",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "N1",
+            "devProductName": "A1 mini",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C12",
+              "devProductName": "P1S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N2S",
+              "devProductName": "A1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USfde6b740ccebf2/504478054/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 7083,
+              "weight": 24,
+              "filaments": [
+                {
+                  "id": "2",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "3.35",
+                  "usedG": "11"
+                },
+                {
+                  "id": "5",
+                  "type": "PLA",
+                  "color": "#000000",
+                  "usedM": "0.91",
+                  "usedG": "3"
+                },
+                {
+                  "id": "7",
+                  "type": "PLA",
+                  "color": "#9D432C",
+                  "usedM": "2.97",
+                  "usedG": "10"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 7083,
+      "weight": 24,
+      "instanceCreator": {
+        "uid": 57589123,
+        "name": "Anya Forger",
+        "avatar": "https://public-cdn.bblmw.com/avatar/57589123/2025-08-12_0521c75f29072.jpg",
+        "fanCount": 503,
+        "followCount": 24,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "Hatake_Kakashi",
+        "level": 13,
+        "gradeType": 2,
+        "canBeSubscribed": false,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/USfde6b740ccebf2/504478054/instance/2025-12-05_1fad036c8cf9e8.jpg",
+      "materialCnt": 3,
+      "isDefault": false,
+      "materialColorCnt": 3,
+      "needAms": true,
+      "instanceFilaments": [
+        {
+          "type": "PLA",
+          "color": "#FFFFFF",
+          "usedM": "3.35",
+          "usedG": "11"
+        },
+        {
+          "type": "PLA",
+          "color": "#000000",
+          "usedM": "0.91",
+          "usedG": "3"
+        },
+        {
+          "type": "PLA",
+          "color": "#9D432C",
+          "usedM": "2.97",
+          "usedG": "10"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-05T00:46:03Z",
+      "downloadCount": 12,
+      "printCount": 0,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "IMG_6947.JPG",
+          "url": "https://makerworld.bblmw.com/makerworld/model/USfde6b740ccebf2/504478054/instance/2025-12-05_1fad036c8cf9e8.jpg",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    }
+  ],
+  "license": "Standard Digital File License",
+  "allowReCreation": false,
+  "nsfw": false,
+  "originals": [],
+  "createTime": "2025-12-05T00:40:21Z",
+  "updateTime": "2025-12-08T11:02:42Z",
+  "modelSource": 1,
+  "designExtension": {
+    "design_setting": {
+      "allowOthersProfile": false,
+      "submitAsPrivate": false,
+      "designUpdateMsg": {
+        "noticeInstanceAuthor": false,
+        "noticeDownloadUser": false,
+        "content": "",
+        "images": null
+      },
+      "makerLab": "",
+      "makerLabVersion": ""
+    },
+    "design_pictures": [
+      {
+        "name": "cover",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USfde6b740ccebf2/design/2025-12-05_5027a972d1db78.jpg",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "IMG_6947.JPG",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USfde6b740ccebf2/design/2025-12-05_060733f9a9a4e8.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "IMG_6948.JPG",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USfde6b740ccebf2/design/2025-12-05_0a92714cc242e.jpg",
+        "isRealLifePhoto": 1
+      }
+    ],
+    "design_bom": [],
+    "design_guide": [],
+    "design_other": [],
+    "model_files": [],
+    "instances_order": [],
+    "boms_needed": false,
+    "boms": [],
+    "boms_of_filaments": [],
+    "boms_of_materials": [],
+    "boms_v2": null,
+    "boms_of_filaments_v2": null,
+    "boms_of_materials_v2": null,
+    "boms_of_other_parts": "",
+    "boms_of_other_part_list": [],
+    "boms_links": [],
+    "preset": {
+      "type": "",
+      "filamentConfig": [],
+      "printerConfig": [],
+      "processConfig": [],
+      "printerSettings": [],
+      "file": {
+        "name": "",
+        "size": 0,
+        "url": ""
+      }
+    },
+    "bomsRegion": {
+      "name": "",
+      "icon": "",
+      "link": "",
+      "countries": null
+    }
+  },
+  "status": 1,
+  "defaultInstanceId": 2245019,
+  "isStaffPicked": false,
+  "pickReason": "",
+  "isPrintable": true,
+  "isOfficial": false,
+  "isPointRedeemable": false,
+  "pointRedeemDetail": {
+    "price": 0,
+    "sku": "",
+    "status": 0
+  },
+  "isAlreadyRedeemed": false,
+  "isExclusive": true,
+  "designCustomizeCount": 0,
+  "customizedByMakerLab": false,
+  "contest": {
+    "contestId": 0,
+    "rank": 0,
+    "status": 0,
+    "contestName": "",
+    "contestStatus": 0,
+    "comment": ""
+  },
+  "categoryByMakerLab": "",
+  "boostInfo": {
+    "total": 5,
+    "boostDesignCnt": 0,
+    "boostDesignUserCnt": 0,
+    "canBoost": false,
+    "availableTotal": 0
+  },
+  "preset": {
+    "type": "",
+    "filamentConfig": [],
+    "printerConfig": [],
+    "processConfig": [],
+    "printerSettings": [],
+    "file": {
+      "name": "",
+      "size": 0,
+      "url": ""
+    }
+  },
+  "coverLandscape": "",
+  "coverPortrait": "https://makerworld.bblmw.com/makerworld/model/USfde6b740ccebf2/design/2025-12-05_aaf435be0ab53.jpg",
+  "steps": [],
+  "cyberBrick": {
+    "cyberBrickNeeded": false,
+    "mainControlConfig": {
+      "name": "",
+      "size": 0,
+      "url": "",
+      "uniKey": "",
+      "configName": "",
+      "note": "",
+      "encodeKey": "",
+      "encodeHash": "",
+      "fileCover": "",
+      "fileCoverTitle": "",
+      "checkSumFile": "",
+      "checkSum0": ""
+    },
+    "controlConfig": null,
+    "motionConfig": null,
+    "microPython": null,
+    "microPythonType": "",
+    "isOfficialController": false,
+    "controllerCover": {
+      "isRealLifePhoto": 0
+    },
+    "switchCovers": null,
+    "cyberBrickFramework": "",
+    "firmwareVersion": "",
+    "creationProtection": "",
+    "originMicroPython": null
+  },
+  "cyberBrickNeeded": false,
+  "isFeaturedBoms": false,
+  "isFeaturedCyberBrick": false,
+  "paidSetting": {
+    "isPaid": false,
+    "crowdfunding": 0
+  },
+  "hasBacked": false,
+  "isAIGC": false,
+  "crowdfundingInfo": {
+    "projectId": 0,
+    "rewardItemId": 0,
+    "title": "",
+    "subtitle": "",
+    "image": "",
+    "slug": ""
+  },
+  "abTestVariations": {
+    "bomPositionAndPrice": 0
+  },
+  "relateDesignDetail": null,
+  "relateDesignInfo": null,
+  "licenseDescriptionInfo": {
+    "title": "This user content is licensed under a Standard Digital File License.",
+    "content": "You shall not share, sub-license, sell, rent, host, transfer, or distribute in any way the digital or 3D printed versions of this object, nor any other derivative work of this object in its digital or physical format (including - but not limited to - remixes of this object, and hosting on other digital platforms). The objects may not be used without permission in any way whatsoever in which you charge money, or collect fees."
+  },
+  "tagsOriginal": [
+    "宝可梦",
+    "Pokemon",
+    "Ash",
+    "Pikachu",
+    "小智"
+  ]
+}

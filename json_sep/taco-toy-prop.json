@@ -1,0 +1,564 @@
+{
+  "id": 2065999,
+  "designType": 0,
+  "title": "Taco Toy / Prop",
+  "slug": "taco-toy-prop",
+  "titleTranslated": "",
+  "coverUrl": "https://makerworld.bblmw.com/makerworld/model/USf01d48eb0138f/design/2025-12-01_2172303b154958.jpeg",
+  "summary": "<p>I designed this for a specific project (as a spinning topper, thus the hole) but figured I would upload it for any use you have for it. I think it turned out pretty good with the fuzzy skin function being used to create the tortilla shell texture.<br><br><span style=\"color: #000000\">This is my original model, and I’m making it <strong>free to download</strong> because I’d love to rack up some downloads, boosts, and followers. If you’d like to support my work,you can send a tip here:</span><br><span style=\"color: #000000\"> </span></p><p><span style=\"color: #000000\">💰</span><a target=\"_blank\" rel=\"noopener noreferrer ugc\" href=\"https://www.paypal.com/donate/?hosted_button_id=NHVF2JN9JA2EN\"><span style=\"color: #000000\"><u> </u></span><span style=\"color: #1155cc\"><u>PayPal</u></span></a><br><span style=\"color: #000000\">💰</span><a target=\"_blank\" rel=\"noopener noreferrer ugc\" href=\"https://www.patreon.com/animuL67/shop/donation-for-3d-modeling-services-861016?utm_medium=clipboard_copy&amp;utm_source=copyLink&amp;utm_campaign=productshare_creator&amp;utm_content=join_link\"><span style=\"color: #000000\"><u> </u></span><span style=\"color: #1155cc\"><u>Patreon</u></span></a><br><span style=\"color: #000000\"> </span></p><p><span style=\"color: #000000\">Feel free to share the link but please don’t resell or redistribute the file so I can keep my uploads <i>exclusive</i>. Also, be sure to follow me and check out my other models.</span><br><span style=\"color: #000000\"> </span></p><p><span style=\"color: #000000\">Enjoy, and happy printing!</span></p>",
+  "summaryTranslated": "",
+  "likeCount": 17,
+  "collectionCount": 32,
+  "shareCount": 0,
+  "printCount": 5,
+  "commentCount": 0,
+  "downloadCount": 7,
+  "rawModelFileDownloadCount": 0,
+  "readCount": 0,
+  "tags": [
+    "taco",
+    "prop",
+    "kitchen",
+    "cook",
+    "food",
+    "toy",
+    "game",
+    "burrito",
+    "Mexico",
+    "Mexican",
+    "mini",
+    "fun",
+    "gift",
+    "funny"
+  ],
+  "tagsTranslated": [
+    "taco",
+    "prop",
+    "kitchen",
+    "cook",
+    "food",
+    "toy",
+    "game",
+    "burrito",
+    "Mexico",
+    "Mexican",
+    "mini",
+    "fun",
+    "gift",
+    "funny"
+  ],
+  "designCreator": {
+    "uid": 763798529,
+    "name": "animuL67",
+    "avatar": "https://public-cdn.bblmw.com/avatar/763798529/2024-09-13_76e8a8ff3c619.png",
+    "fanCount": 5318,
+    "followCount": 1,
+    "isFollowed": false,
+    "isBlacklist": false,
+    "certificated": false,
+    "handle": "animuL67",
+    "level": 30,
+    "gradeType": 4,
+    "canBeSubscribed": false,
+    "availableCreatorMembershipLevelCnt": 0,
+    "gotoPersonalHomepage": true,
+    "socialPreferenceMainSwitch": 1,
+    "blockUserChat": 1,
+    "blockUserCommentOrRatingOnModelOrProfile": 0,
+    "blockUserCommentOnPost": 0,
+    "blockUserMentionMe": 0
+  },
+  "designCreatorCustomization": {
+    "designHeader": "",
+    "designHeaderTranslated": "",
+    "designFooter": "",
+    "designFooterTranslated": ""
+  },
+  "categories": [
+    {
+      "id": 805,
+      "name": "Other Toys & Games",
+      "slug": "",
+      "picUrl": "",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    },
+    {
+      "id": 800,
+      "name": "Toys & Games",
+      "slug": "",
+      "picUrl": "https://public-cdn.bambulab.com/category/toygames.svg",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    }
+  ],
+  "modelId": "USf01d48eb0138f",
+  "hasLike": false,
+  "hasDislike": false,
+  "hasCollect": false,
+  "instances": [
+    {
+      "id": 2231064,
+      "profileId": 499868504,
+      "profile2dId": "",
+      "status": 1,
+      "title": "Original",
+      "titleTranslated": "",
+      "summary": "<p>Parts press fit, no glue needed.</p>",
+      "summaryTranslated": "",
+      "createTime": "2025-12-01T22:35:09Z",
+      "updateTime": "2025-12-06T15:24:16Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "2025-12-01_2172303b154958.jpeg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/USf01d48eb0138f/499868504/instance/2025-12-01_2172303b154958.jpeg",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "N2S",
+            "devProductName": "A1",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "C12",
+              "devProductName": "P1S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N1",
+              "devProductName": "A1 mini",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USf01d48eb0138f/499868504/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 10587,
+              "weight": 60,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#FEC600",
+                  "usedM": "8.37",
+                  "usedG": "26"
+                },
+                {
+                  "id": "2",
+                  "type": "PLA",
+                  "color": "#4D3324",
+                  "usedM": "4.20",
+                  "usedG": "14"
+                },
+                {
+                  "id": "3",
+                  "type": "PLA",
+                  "color": "#C12E1F",
+                  "usedM": "1.69",
+                  "usedG": "6"
+                },
+                {
+                  "id": "4",
+                  "type": "PLA",
+                  "color": "#00AE42",
+                  "usedM": "4.37",
+                  "usedG": "14"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 2,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_2.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USf01d48eb0138f/499868504/instance/plate_2.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 2213,
+              "weight": 9,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#FEC600",
+                  "usedM": "2.68",
+                  "usedG": "9"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 12800,
+      "weight": 69,
+      "instanceCreator": {
+        "uid": 763798529,
+        "name": "animuL67",
+        "avatar": "https://public-cdn.bblmw.com/avatar/763798529/2024-09-13_76e8a8ff3c619.png",
+        "fanCount": 5318,
+        "followCount": 1,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "animuL67",
+        "level": 30,
+        "gradeType": 4,
+        "canBeSubscribed": false,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/USf01d48eb0138f/499868504/instance/2025-12-01_2172303b154958.jpeg",
+      "materialCnt": 4,
+      "isDefault": false,
+      "materialColorCnt": 4,
+      "needAms": true,
+      "instanceFilaments": [
+        {
+          "type": "PLA",
+          "color": "#FEC600",
+          "usedM": "11.05",
+          "usedG": "35"
+        },
+        {
+          "type": "PLA",
+          "color": "#4D3324",
+          "usedM": "4.20",
+          "usedG": "14"
+        },
+        {
+          "type": "PLA",
+          "color": "#C12E1F",
+          "usedM": "1.69",
+          "usedG": "6"
+        },
+        {
+          "type": "PLA",
+          "color": "#00AE42",
+          "usedM": "4.37",
+          "usedG": "14"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-01T22:35:09Z",
+      "downloadCount": 7,
+      "printCount": 5,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "2025-12-01_2172303b154958.jpeg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/USf01d48eb0138f/499868504/instance/2025-12-01_2172303b154958.jpeg",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    }
+  ],
+  "license": "BY-SA",
+  "allowReCreation": true,
+  "nsfw": false,
+  "originals": [],
+  "createTime": "2025-12-01T22:35:08Z",
+  "updateTime": "2025-12-07T20:52:38Z",
+  "modelSource": 1,
+  "designExtension": {
+    "design_setting": {
+      "allowOthersProfile": false,
+      "submitAsPrivate": false,
+      "designUpdateMsg": {
+        "noticeInstanceAuthor": false,
+        "noticeDownloadUser": false,
+        "content": "",
+        "images": null
+      },
+      "makerLab": "",
+      "makerLabVersion": ""
+    },
+    "design_pictures": [
+      {
+        "name": "cover",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USf01d48eb0138f/design/2025-12-01_2172303b154958.jpeg",
+        "isRealLifePhoto": 0
+      }
+    ],
+    "design_bom": [],
+    "design_guide": [],
+    "design_other": [],
+    "model_files": [],
+    "instances_order": [],
+    "boms_needed": false,
+    "boms": [],
+    "boms_of_filaments": [],
+    "boms_of_materials": [],
+    "boms_v2": null,
+    "boms_of_filaments_v2": null,
+    "boms_of_materials_v2": null,
+    "boms_of_other_parts": "",
+    "boms_of_other_part_list": [],
+    "boms_links": [],
+    "preset": {
+      "type": "",
+      "filamentConfig": [],
+      "printerConfig": [],
+      "processConfig": [],
+      "printerSettings": [],
+      "file": {
+        "name": "",
+        "size": 0,
+        "url": ""
+      }
+    },
+    "bomsRegion": {
+      "name": "",
+      "icon": "",
+      "link": "",
+      "countries": null
+    }
+  },
+  "status": 1,
+  "defaultInstanceId": 2231064,
+  "isStaffPicked": false,
+  "pickReason": "",
+  "isPrintable": true,
+  "isOfficial": false,
+  "isPointRedeemable": false,
+  "pointRedeemDetail": {
+    "price": 0,
+    "sku": "",
+    "status": 0
+  },
+  "isAlreadyRedeemed": false,
+  "isExclusive": false,
+  "designCustomizeCount": 0,
+  "customizedByMakerLab": false,
+  "contest": {
+    "contestId": 0,
+    "rank": 0,
+    "status": 0,
+    "contestName": "",
+    "contestStatus": 0,
+    "comment": ""
+  },
+  "categoryByMakerLab": "",
+  "boostInfo": {
+    "total": 0,
+    "boostDesignCnt": 0,
+    "boostDesignUserCnt": 0,
+    "canBoost": false,
+    "availableTotal": 0
+  },
+  "preset": {
+    "type": "",
+    "filamentConfig": [],
+    "printerConfig": [],
+    "processConfig": [],
+    "printerSettings": [],
+    "file": {
+      "name": "",
+      "size": 0,
+      "url": ""
+    }
+  },
+  "coverLandscape": "",
+  "coverPortrait": "https://makerworld.bblmw.com/makerworld/model/USf01d48eb0138f/design/2025-12-01_7105f40f3c2318.jpeg",
+  "steps": [],
+  "cyberBrick": {
+    "cyberBrickNeeded": false,
+    "mainControlConfig": {
+      "name": "",
+      "size": 0,
+      "url": "",
+      "uniKey": "",
+      "configName": "",
+      "note": "",
+      "encodeKey": "",
+      "encodeHash": "",
+      "fileCover": "",
+      "fileCoverTitle": "",
+      "checkSumFile": "",
+      "checkSum0": ""
+    },
+    "controlConfig": null,
+    "motionConfig": null,
+    "microPython": null,
+    "microPythonType": "",
+    "isOfficialController": false,
+    "controllerCover": {
+      "isRealLifePhoto": 0
+    },
+    "switchCovers": null,
+    "cyberBrickFramework": "",
+    "firmwareVersion": "",
+    "creationProtection": "",
+    "originMicroPython": null
+  },
+  "cyberBrickNeeded": false,
+  "isFeaturedBoms": false,
+  "isFeaturedCyberBrick": false,
+  "paidSetting": {
+    "isPaid": false,
+    "crowdfunding": 0
+  },
+  "hasBacked": false,
+  "isAIGC": false,
+  "crowdfundingInfo": {
+    "projectId": 0,
+    "rewardItemId": 0,
+    "title": "",
+    "subtitle": "",
+    "image": "",
+    "slug": ""
+  },
+  "abTestVariations": {
+    "bomPositionAndPrice": 0
+  },
+  "relateDesignDetail": null,
+  "relateDesignInfo": null,
+  "licenseDescriptionInfo": {
+    "title": "",
+    "content": ""
+  },
+  "tagsOriginal": [
+    "taco",
+    "prop",
+    "kitchen",
+    "cook",
+    "food",
+    "toy",
+    "game",
+    "burrito",
+    "mexico",
+    "mexican",
+    "mini",
+    "fun",
+    "gift",
+    "funny"
+  ]
+}

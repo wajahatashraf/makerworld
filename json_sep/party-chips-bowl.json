@@ -1,0 +1,533 @@
+{
+  "id": 2082955,
+  "designType": 0,
+  "title": "Party chips bowl",
+  "slug": "party-chips-bowl",
+  "titleTranslated": "",
+  "coverUrl": "https://makerworld.bblmw.com/makerworld/model/USa7e39a37e83f75/design/2025-12-06_5227111dc6ea4.jpg",
+  "summary": "<p><strong>Spice Up Your Snack Game with These 3D Printed Party Bowls!</strong></p><p>Tired of boring snack presentations? Elevate your entertaining with these stylish and functional 3D printed party bowls! Designed to add a touch of modern flair to any gathering, these bowls are perfect for chips, nuts, candies, and all your favorite party snacks.</p><p><strong>Why You&#39;ll Love These Bowls:</strong></p><ul><li><strong>Unique Design:</strong> Inspired by organic forms, their segmented, ripple-like texture creates a visually appealing and modern aesthetic that stands out.</li><li><strong>Perfect for Parties:</strong> With their generous size, they&#39;re ideal for holding a variety of snacks, keeping your guests happy and your table looking great.</li><li><strong>Customizable Colors:</strong> Print them in any color to match your decor, party theme, or personal style! Imagine a vibrant rainbow of snack bowls for a festive occasion.</li><li>Suitable for chips, tortilla, cashew nuts, you name it</li><li><p><strong>Easy and fast to print </strong></p><p>&nbsp;</p></li></ul><p><strong>Enjoy the bowls for a movie night, a party or to bring the to a barbeque!</strong></p><boostme><boosttitle>Boost Me</boosttitle><boostcontent>If you enjoyed the print you can support me by pressing the boost button:)<br>Thank you for your support. Happy printing</boostcontent></boostme>",
+  "summaryTranslated": "",
+  "likeCount": 2,
+  "collectionCount": 2,
+  "shareCount": 0,
+  "printCount": 0,
+  "commentCount": 3,
+  "downloadCount": 1,
+  "rawModelFileDownloadCount": 1,
+  "readCount": 0,
+  "tags": [
+    "chips",
+    "bowl",
+    "Party",
+    "House",
+    "household",
+    "party",
+    "snack",
+    "snack accessory",
+    "decor",
+    "fun"
+  ],
+  "tagsTranslated": [
+    "chips",
+    "bowl",
+    "Party",
+    "House",
+    "household",
+    "party",
+    "snack",
+    "snack accessory",
+    "decor",
+    "fun"
+  ],
+  "designCreator": {
+    "uid": 436654237,
+    "name": "Telur",
+    "avatar": "https://public-cdn.bblmw.com/avatar/93c08c20-fa72-11ef-846f-114b23a4dbe2.jpg",
+    "fanCount": 13,
+    "followCount": 0,
+    "isFollowed": false,
+    "isBlacklist": false,
+    "certificated": false,
+    "handle": "Telur_36",
+    "level": 15,
+    "gradeType": 2,
+    "canBeSubscribed": false,
+    "availableCreatorMembershipLevelCnt": 0,
+    "gotoPersonalHomepage": true,
+    "socialPreferenceMainSwitch": 1,
+    "blockUserChat": 1,
+    "blockUserCommentOrRatingOnModelOrProfile": 0,
+    "blockUserCommentOnPost": 0,
+    "blockUserMentionMe": 0
+  },
+  "designCreatorCustomization": {
+    "designHeader": "",
+    "designHeaderTranslated": "",
+    "designFooter": "",
+    "designFooterTranslated": ""
+  },
+  "categories": [
+    {
+      "id": 406,
+      "name": "Other House Models",
+      "slug": "",
+      "picUrl": "",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    },
+    {
+      "id": 400,
+      "name": "Household",
+      "slug": "",
+      "picUrl": "https://public-cdn.bambulab.com/category/household.svg",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    }
+  ],
+  "modelId": "USa7e39a37e83f75",
+  "hasLike": false,
+  "hasDislike": false,
+  "hasCollect": false,
+  "instances": [
+    {
+      "id": 2251040,
+      "profileId": 506490833,
+      "profile2dId": "",
+      "status": 1,
+      "title": "0.2mm layer, 2 walls, 15% infill",
+      "titleTranslated": "",
+      "summary": "",
+      "summaryTranslated": "",
+      "createTime": "2025-12-06T12:10:09Z",
+      "updateTime": "2025-12-06T12:10:10Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "2025-12-06_5227111dc6ea4.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/USa7e39a37e83f75/506490833/instance/2025-12-06_5227111dc6ea4.jpg",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "C11",
+            "devProductName": "P1P",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N2S",
+              "devProductName": "A1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C12",
+              "devProductName": "P1S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N1",
+              "devProductName": "A1 mini",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USa7e39a37e83f75/506490833/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 8538,
+              "weight": 56,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#F7F3F0",
+                  "usedM": "18.26",
+                  "usedG": "56"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "Make My Vase",
+          "makerLabVersion": "V1.1.0"
+        }
+      },
+      "prediction": 8538,
+      "weight": 56,
+      "instanceCreator": {
+        "uid": 436654237,
+        "name": "Telur",
+        "avatar": "https://public-cdn.bblmw.com/avatar/93c08c20-fa72-11ef-846f-114b23a4dbe2.jpg",
+        "fanCount": 13,
+        "followCount": 0,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "Telur_36",
+        "level": 15,
+        "gradeType": 2,
+        "canBeSubscribed": false,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/USa7e39a37e83f75/506490833/instance/2025-12-06_5227111dc6ea4.jpg",
+      "materialCnt": 1,
+      "isDefault": false,
+      "materialColorCnt": 1,
+      "needAms": false,
+      "instanceFilaments": [
+        {
+          "type": "PLA",
+          "color": "#F7F3F0",
+          "usedM": "18.26",
+          "usedG": "56"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-06T12:10:08Z",
+      "downloadCount": 0,
+      "printCount": 0,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "2025-12-06_5227111dc6ea4.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/USa7e39a37e83f75/506490833/instance/2025-12-06_5227111dc6ea4.jpg",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    }
+  ],
+  "license": "BY-NC-SA",
+  "allowReCreation": true,
+  "nsfw": false,
+  "originals": [],
+  "createTime": "2025-12-06T12:10:07Z",
+  "updateTime": "2025-12-07T17:55:29Z",
+  "modelSource": 1,
+  "designExtension": {
+    "design_setting": {
+      "allowOthersProfile": false,
+      "submitAsPrivate": false,
+      "designUpdateMsg": {
+        "noticeInstanceAuthor": false,
+        "noticeDownloadUser": false,
+        "content": "",
+        "images": null
+      },
+      "makerLab": "",
+      "makerLabVersion": ""
+    },
+    "design_pictures": [
+      {
+        "name": "cover",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USa7e39a37e83f75/design/2025-12-06_5227111dc6ea4.jpg",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "Bowl1.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USa7e39a37e83f75/design/2025-12-06_29d5063fb9c8d.jpg",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "Bowl3.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USa7e39a37e83f75/design/2025-12-06_33c08cd92c2e48.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "Bowl4.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USa7e39a37e83f75/design/2025-12-06_d2b734856805a.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "Bowl6.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USa7e39a37e83f75/design/2025-12-06_3a23df18bf7028.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "Bowl2.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USa7e39a37e83f75/design/2025-12-06_16b98882d70c08.jpg",
+        "isRealLifePhoto": 1
+      }
+    ],
+    "design_bom": [],
+    "design_guide": [],
+    "design_other": [],
+    "model_files": [
+      {
+        "thumbnailName": "Chips-bowl.jpeg",
+        "thumbnailSize": 0,
+        "thumbnailUrl": "",
+        "modelName": "Chips-bowl.3mf",
+        "modelSize": 3580479,
+        "modelUrl": "",
+        "modelType": "3mf",
+        "modelUpdateTime": "2025-12-06T11:53:20.075Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "1973a3b2-d1f3-4f87-80a5-6c2ddf1ce52b",
+        "children": null
+      }
+    ],
+    "instances_order": [],
+    "boms_needed": false,
+    "boms": [],
+    "boms_of_filaments": [],
+    "boms_of_materials": [],
+    "boms_v2": null,
+    "boms_of_filaments_v2": null,
+    "boms_of_materials_v2": null,
+    "boms_of_other_parts": "",
+    "boms_of_other_part_list": [],
+    "boms_links": [],
+    "preset": {
+      "type": "",
+      "filamentConfig": [],
+      "printerConfig": [],
+      "processConfig": [],
+      "printerSettings": [],
+      "file": {
+        "name": "",
+        "size": 0,
+        "url": ""
+      }
+    },
+    "bomsRegion": {
+      "name": "",
+      "icon": "",
+      "link": "",
+      "countries": null
+    }
+  },
+  "status": 1,
+  "defaultInstanceId": 2251040,
+  "isStaffPicked": false,
+  "pickReason": "",
+  "isPrintable": true,
+  "isOfficial": false,
+  "isPointRedeemable": false,
+  "pointRedeemDetail": {
+    "price": 0,
+    "sku": "",
+    "status": 0
+  },
+  "isAlreadyRedeemed": false,
+  "isExclusive": false,
+  "designCustomizeCount": 0,
+  "customizedByMakerLab": false,
+  "contest": {
+    "contestId": 0,
+    "rank": 0,
+    "status": 0,
+    "contestName": "",
+    "contestStatus": 0,
+    "comment": ""
+  },
+  "categoryByMakerLab": "Make My Vase",
+  "boostInfo": {
+    "total": 2,
+    "boostDesignCnt": 0,
+    "boostDesignUserCnt": 0,
+    "canBoost": false,
+    "availableTotal": 0
+  },
+  "preset": {
+    "type": "",
+    "filamentConfig": [],
+    "printerConfig": [],
+    "processConfig": [],
+    "printerSettings": [],
+    "file": {
+      "name": "",
+      "size": 0,
+      "url": ""
+    }
+  },
+  "coverLandscape": "",
+  "coverPortrait": "https://makerworld.bblmw.com/makerworld/model/USa7e39a37e83f75/design/2025-12-06_642ee8570a3318.jpg",
+  "steps": [],
+  "cyberBrick": {
+    "cyberBrickNeeded": false,
+    "mainControlConfig": {
+      "name": "",
+      "size": 0,
+      "url": "",
+      "uniKey": "",
+      "configName": "",
+      "note": "",
+      "encodeKey": "",
+      "encodeHash": "",
+      "fileCover": "",
+      "fileCoverTitle": "",
+      "checkSumFile": "",
+      "checkSum0": ""
+    },
+    "controlConfig": null,
+    "motionConfig": null,
+    "microPython": null,
+    "microPythonType": "",
+    "isOfficialController": false,
+    "controllerCover": {
+      "isRealLifePhoto": 0
+    },
+    "switchCovers": null,
+    "cyberBrickFramework": "",
+    "firmwareVersion": "",
+    "creationProtection": "",
+    "originMicroPython": null
+  },
+  "cyberBrickNeeded": false,
+  "isFeaturedBoms": false,
+  "isFeaturedCyberBrick": false,
+  "paidSetting": {
+    "isPaid": false,
+    "crowdfunding": 0
+  },
+  "hasBacked": false,
+  "isAIGC": false,
+  "crowdfundingInfo": {
+    "projectId": 0,
+    "rewardItemId": 0,
+    "title": "",
+    "subtitle": "",
+    "image": "",
+    "slug": ""
+  },
+  "abTestVariations": {
+    "bomPositionAndPrice": 0
+  },
+  "relateDesignDetail": null,
+  "relateDesignInfo": null,
+  "licenseDescriptionInfo": {
+    "title": "",
+    "content": ""
+  },
+  "tagsOriginal": [
+    "chips",
+    "bowl",
+    "Party",
+    "House",
+    "household",
+    "party",
+    "snack",
+    "snack accessory",
+    "decor",
+    "fun"
+  ]
+}

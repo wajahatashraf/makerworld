@@ -1,0 +1,568 @@
+{
+  "id": 2079611,
+  "designType": 0,
+  "title": "Star Fidget Toy",
+  "slug": "star-fidget-toy",
+  "titleTranslated": "",
+  "coverUrl": "https://makerworld.bblmw.com/makerworld/model/US62c3888a4281e6/design/2025-12-05_28106a04e5821.jpg",
+  "summary": "<p><strong>Boost me if you like my design! Thank you!</strong></p><p><span style=\"color: #E14747\"><strong>Use random seam position!</strong></span></p><boostme><boosttitle>Boost Me</boosttitle><boostcontent>Boost = 43 g of filament :)</boostcontent></boostme><commercialme><commercialtitle>Membership</commercialtitle><commercialcontent>Commercial Licence</commercialcontent></commercialme><p>A mesmerizing 12-point star fidget toy that’s both fun to handle and beautiful to display.</p><p><br>⭐ Press it, rotate it, slide it — endlessly satisfying to play with<br>🏠 Works great as a <strong>decorative piece</strong> or even a stylish <strong>coaster</strong><br>✨ Eye-catching geometry and layered structure make it a standout design</p><p>&nbsp;</p><p>A unique blend of relaxation and aesthetics for your desk or living space!</p>",
+  "summaryTranslated": "",
+  "likeCount": 33,
+  "collectionCount": 94,
+  "shareCount": 0,
+  "printCount": 56,
+  "commentCount": 0,
+  "downloadCount": 99,
+  "rawModelFileDownloadCount": 7,
+  "readCount": 0,
+  "tags": [
+    "star",
+    "fidget",
+    "toy",
+    "fidget toy",
+    "fidgettoy",
+    "toys",
+    "play",
+    "game",
+    "kid",
+    "kids",
+    "fun",
+    "funny",
+    "decor",
+    "decoration",
+    "decorative",
+    "home",
+    "office",
+    "desk",
+    "shelf",
+    "adult",
+    "sensory",
+    "stress relief",
+    "tactile",
+    "coaster",
+    "geometric"
+  ],
+  "tagsTranslated": [
+    "star",
+    "fidget",
+    "toy",
+    "fidget toy",
+    "fidgettoy",
+    "toys",
+    "play",
+    "game",
+    "kid",
+    "kids",
+    "fun",
+    "funny",
+    "decor",
+    "decoration",
+    "decorative",
+    "home",
+    "office",
+    "desk",
+    "shelf",
+    "adult",
+    "sensory",
+    "stress relief",
+    "tactile",
+    "coaster",
+    "geometric"
+  ],
+  "designCreator": {
+    "uid": 114078812,
+    "name": "fifindr",
+    "avatar": "https://public-cdn.bblmw.com/avatar/71ebf1f0-aa3d-11ef-b364-bf79cdd4aa1e.jpg",
+    "fanCount": 7623,
+    "followCount": 6,
+    "isFollowed": false,
+    "isBlacklist": false,
+    "certificated": false,
+    "handle": "fifindr",
+    "level": 30,
+    "gradeType": 4,
+    "canBeSubscribed": true,
+    "availableCreatorMembershipLevelCnt": 1,
+    "gotoPersonalHomepage": true,
+    "socialPreferenceMainSwitch": 1,
+    "blockUserChat": 1,
+    "blockUserCommentOrRatingOnModelOrProfile": 0,
+    "blockUserCommentOnPost": 0,
+    "blockUserMentionMe": 0
+  },
+  "designCreatorCustomization": {
+    "designHeader": "",
+    "designHeaderTranslated": "",
+    "designFooter": "",
+    "designFooterTranslated": ""
+  },
+  "categories": [
+    {
+      "id": 805,
+      "name": "Other Toys & Games",
+      "slug": "",
+      "picUrl": "",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    },
+    {
+      "id": 800,
+      "name": "Toys & Games",
+      "slug": "",
+      "picUrl": "https://public-cdn.bambulab.com/category/toygames.svg",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    }
+  ],
+  "modelId": "US62c3888a4281e6",
+  "hasLike": false,
+  "hasDislike": false,
+  "hasCollect": false,
+  "instances": [
+    {
+      "id": 2246965,
+      "profileId": 505160676,
+      "profile2dId": "",
+      "status": 1,
+      "title": "Star Fidget Toy - 0.2mm layer, 2 walls, 15% infill",
+      "titleTranslated": "",
+      "summary": "<p>No brim or supports, random seam position.</p>",
+      "summaryTranslated": "",
+      "createTime": "2025-12-05T14:05:24Z",
+      "updateTime": "2025-12-08T10:22:16Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "2025-12-05_28106a04e5821.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US62c3888a4281e6/505160676/instance/2025-12-05_28106a04e5821.jpg",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "C12",
+            "devProductName": "P1S",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N2S",
+              "devProductName": "A1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N1",
+              "devProductName": "A1 mini",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US62c3888a4281e6/505160676/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 6311,
+              "weight": 60,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#FEC600",
+                  "usedM": "19.64",
+                  "usedG": "60"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 6311,
+      "weight": 60,
+      "instanceCreator": {
+        "uid": 114078812,
+        "name": "fifindr",
+        "avatar": "https://public-cdn.bblmw.com/avatar/71ebf1f0-aa3d-11ef-b364-bf79cdd4aa1e.jpg",
+        "fanCount": 7623,
+        "followCount": 6,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "fifindr",
+        "level": 30,
+        "gradeType": 4,
+        "canBeSubscribed": true,
+        "availableCreatorMembershipLevelCnt": 1,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/US62c3888a4281e6/505160676/instance/2025-12-05_28106a04e5821.jpg",
+      "materialCnt": 1,
+      "isDefault": false,
+      "materialColorCnt": 1,
+      "needAms": false,
+      "instanceFilaments": [
+        {
+          "type": "PLA",
+          "color": "#FEC600",
+          "usedM": "19.64",
+          "usedG": "60"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-05T14:05:12Z",
+      "downloadCount": 92,
+      "printCount": 56,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "2025-12-05_28106a04e5821.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US62c3888a4281e6/505160676/instance/2025-12-05_28106a04e5821.jpg",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    }
+  ],
+  "license": "Standard Digital File License",
+  "allowReCreation": false,
+  "nsfw": false,
+  "originals": [],
+  "createTime": "2025-12-05T14:05:12Z",
+  "updateTime": "2025-12-08T10:22:16Z",
+  "modelSource": 1,
+  "designExtension": {
+    "design_setting": {
+      "allowOthersProfile": false,
+      "submitAsPrivate": false,
+      "designUpdateMsg": {
+        "noticeInstanceAuthor": false,
+        "noticeDownloadUser": false,
+        "content": "",
+        "images": null
+      },
+      "makerLab": "",
+      "makerLabVersion": ""
+    },
+    "design_pictures": [
+      {
+        "name": "cover",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US62c3888a4281e6/design/2025-12-05_28106a04e5821.jpg",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "20251205_112928247_iOS.gif",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US62c3888a4281e6/design/2025-12-05_8083a58cfd392.gif",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "20251205_105750485_iOS.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US62c3888a4281e6/design/2025-12-05_44016d213b1e98.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "20251205_105652887_iOS.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US62c3888a4281e6/design/2025-12-05_6616aa7cbdf368.jpg",
+        "isRealLifePhoto": 1
+      }
+    ],
+    "design_bom": [],
+    "design_guide": [],
+    "design_other": [],
+    "model_files": [
+      {
+        "thumbnailName": "StarFidgetToy.jpeg",
+        "thumbnailSize": 27434,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US62c3888a4281e6/msfile/2025-12-05_7a0a2628fb95.stl.jpeg?at=1765192716&exp=1765196316&key=8712eeadbe6c989285ff6311c88011a0&uid=0",
+        "modelName": "StarFidgetToy.stl",
+        "modelSize": 672884,
+        "modelUrl": "",
+        "modelType": "stl",
+        "modelUpdateTime": "2025-12-05T13:55:54.993Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "d7fc6074-9507-42d0-98d6-984c3846a22c",
+        "children": null
+      }
+    ],
+    "instances_order": [],
+    "boms_needed": false,
+    "boms": [],
+    "boms_of_filaments": [],
+    "boms_of_materials": [],
+    "boms_v2": null,
+    "boms_of_filaments_v2": null,
+    "boms_of_materials_v2": null,
+    "boms_of_other_parts": "",
+    "boms_of_other_part_list": [],
+    "boms_links": [],
+    "preset": {
+      "type": "",
+      "filamentConfig": [],
+      "printerConfig": [],
+      "processConfig": [],
+      "printerSettings": [],
+      "file": {
+        "name": "",
+        "size": 0,
+        "url": ""
+      }
+    },
+    "bomsRegion": {
+      "name": "",
+      "icon": "",
+      "link": "",
+      "countries": null
+    }
+  },
+  "status": 1,
+  "defaultInstanceId": 2246965,
+  "isStaffPicked": false,
+  "pickReason": "",
+  "isPrintable": true,
+  "isOfficial": false,
+  "isPointRedeemable": false,
+  "pointRedeemDetail": {
+    "price": 0,
+    "sku": "",
+    "status": 0
+  },
+  "isAlreadyRedeemed": false,
+  "isExclusive": false,
+  "designCustomizeCount": 0,
+  "customizedByMakerLab": false,
+  "contest": {
+    "contestId": 0,
+    "rank": 0,
+    "status": 0,
+    "contestName": "",
+    "contestStatus": 0,
+    "comment": ""
+  },
+  "categoryByMakerLab": "",
+  "boostInfo": {
+    "total": 2,
+    "boostDesignCnt": 0,
+    "boostDesignUserCnt": 0,
+    "canBoost": false,
+    "availableTotal": 0
+  },
+  "preset": {
+    "type": "",
+    "filamentConfig": [],
+    "printerConfig": [],
+    "processConfig": [],
+    "printerSettings": [],
+    "file": {
+      "name": "",
+      "size": 0,
+      "url": ""
+    }
+  },
+  "coverLandscape": "",
+  "coverPortrait": "https://makerworld.bblmw.com/makerworld/model/US62c3888a4281e6/design/2025-12-05_6eed707c7c69f.jpg",
+  "steps": [],
+  "cyberBrick": {
+    "cyberBrickNeeded": false,
+    "mainControlConfig": {
+      "name": "",
+      "size": 0,
+      "url": "",
+      "uniKey": "",
+      "configName": "",
+      "note": "",
+      "encodeKey": "",
+      "encodeHash": "",
+      "fileCover": "",
+      "fileCoverTitle": "",
+      "checkSumFile": "",
+      "checkSum0": ""
+    },
+    "controlConfig": null,
+    "motionConfig": null,
+    "microPython": null,
+    "microPythonType": "",
+    "isOfficialController": false,
+    "controllerCover": {
+      "isRealLifePhoto": 0
+    },
+    "switchCovers": null,
+    "cyberBrickFramework": "",
+    "firmwareVersion": "",
+    "creationProtection": "",
+    "originMicroPython": null
+  },
+  "cyberBrickNeeded": false,
+  "isFeaturedBoms": false,
+  "isFeaturedCyberBrick": false,
+  "paidSetting": {
+    "isPaid": false,
+    "crowdfunding": 0
+  },
+  "hasBacked": false,
+  "isAIGC": false,
+  "crowdfundingInfo": {
+    "projectId": 0,
+    "rewardItemId": 0,
+    "title": "",
+    "subtitle": "",
+    "image": "",
+    "slug": ""
+  },
+  "abTestVariations": {
+    "bomPositionAndPrice": 0
+  },
+  "relateDesignDetail": null,
+  "relateDesignInfo": null,
+  "licenseDescriptionInfo": {
+    "title": "This user content is licensed under a Standard Digital File License.",
+    "content": "You shall not share, sub-license, sell, rent, host, transfer, or distribute in any way the digital or 3D printed versions of this object, nor any other derivative work of this object in its digital or physical format (including - but not limited to - remixes of this object, and hosting on other digital platforms). The objects may not be used without permission in any way whatsoever in which you charge money, or collect fees."
+  },
+  "tagsOriginal": [
+    "star",
+    "fidget",
+    "toy",
+    "fidget toy",
+    "fidgettoy",
+    "toys",
+    "play",
+    "game",
+    "kid",
+    "kids",
+    "fun",
+    "funny",
+    "decor",
+    "decoration",
+    "decorative",
+    "home",
+    "office",
+    "desk",
+    "shelf",
+    "adult",
+    "sensory",
+    "stress relief",
+    "tactile",
+    "coaster",
+    "geometric"
+  ]
+}

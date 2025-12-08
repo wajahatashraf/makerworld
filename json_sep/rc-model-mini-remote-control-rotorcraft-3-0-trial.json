@@ -1,0 +1,926 @@
+{
+  "id": 2082616,
+  "designType": 0,
+  "title": "[RC Model] Mini Remote Control Rotorcraft 3.0 Trial Version (Standard + Pre-rotation Component)",
+  "slug": "rc-model-mini-remote-control-rotorcraft-3-0-trial",
+  "titleTranslated": "[RC Model] Mini Remote Control Rotorcraft 3.0 Trial Version (Standard + Pre-rotation Component)",
+  "coverUrl": "https://makerworld.bblmw.com/makerworld/model/US5b3e6895a7dfd5/design/2025-12-06_81d3b98526f7a8.jpg",
+  "summary": "<p>   这个项目原本是今年开源系列的首款作品，在五月底即已完成首版实体飞行测试，结果各种问题始终没能顺利飞起来，从长计议，才有了六月份的透明纸飞机以及后续作品。如今已经改进到了4.0版本，依然没有彻底解决问题，4.0设计完善但已超出250克安全规格，明年的无人机新规全面限制，留给我的时间不多了、。。</p><p>&nbsp;</p><p><img class=\"image_resized\" style=\"width: 26.76%\" src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002082616/design/2025-12-06_7175c51457a9.jpg\"><img class=\"image_resized\" style=\"width: 71.5%\" src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002082616/design/2025-12-06_fe42ddb941c33.jpg\"><img class=\"image_resized\" style=\"width: 97.81%\" src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002082616/design/2025-12-06_b420e37e92979.jpg\"></p><p>&nbsp;</p><figure class=\"image\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002082616/design/2025-12-06_b12d098b88f87.jpg\"></figure><figure class=\"image\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002082616/design/2025-12-06_c0ae4e5fd6913.jpg\"></figure><figure class=\"image\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002082616/design/2025-12-06_b8c68f47ce543.jpg\"></figure><p><img class=\"image_resized\" style=\"width: 23.87%\" src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002082616/design/2025-12-06_db670ccae783f.jpg\"><img class=\"image_resized\" style=\"width: 75.25%\" src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002082616/design/2025-12-06_9c3de4fc6b283.jpg\"></p><figure class=\"image\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002082616/design/2025-12-06_ce140cf7bd4578.jpg\"></figure><figure class=\"image\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002082616/design/2025-12-06_eeafd749ad3c.jpg\"></figure><p>   于是本人决定换一个思路，直接开源3.0的mini版本，当初没有加辅助飞控，纯手动遥控导致起飞就摔，这是鄙人的一大失误。作为最有可能飞起来且轻量化的一款，希望能够借助各位玩家的力量，将这款设计进一步的测试优化，根据各位的反馈情况考虑后续5.0的完全体设计。（当然如果各位老师能玩好3.0版本，那也就没有进一步的必要了。时日不多，我还需要进一步探索其他的设计）</p><figure class=\"media\"><oembed url=\"https://www.bilibili.com/video/BV1QS2XBQESe/\"></oembed></figure><figure class=\"image\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002082616/design/2025-12-06_845950ae2e1f18.jpg\"></figure><p>&nbsp;</p><p>&nbsp;</p><p>期待各位反馈！感谢！</p><boostme><boosttitle>为我助力</boosttitle></boostme><p>3.0版本推荐配置：</p><p>*1202、1303无刷电机</p><p>*20-30A 无刷电调</p><p>*3S180-300mah锂电池</p><p>*4.3克舵机x3</p><p>*与电机配套的两寸螺旋桨</p><p>*轻量化陀螺仪主控（选配）</p><p>*遥控设备及接收机</p><p>*0.8mm钢丝</p><p>*1.2mm热缩管</p><p><i>*轴承（2*</i>5*2.5mm）x2</p><p>*2mm碳杆</p><p>*螺丝+螺母组合（ M3、M2，8-30mm常见规格皆需要x2）</p><p>&nbsp;</p><p><i>*预旋组件选配（8520空心杯电机，40*</i>3橡胶圈）</p><p>&nbsp;</p><p>&nbsp;</p><p>&nbsp;</p>",
+  "summaryTranslated": "<p> This project was originally the first work in this year's open-source series The first physical flight test was completed by the end of May, but various problems always prevented it from flying smoothly After much deliberation, the transparent paper airplane in June and subsequent works were created It has now been improved to version 4.0, but the problems have still not been completely solved The 4.0 design is complete but already exceeds the 250-gram safety specification Next year's new drone regulations will impose comprehensive restrictions, and time is running out for me</p><p> </p><p><img class=\"image_resized\" style=\"width: 26.76%\" src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002082616/design/2025-12-06_7175c51457a9.jpg\"><img class=\"image_resized\" style=\"width: 71.5%\" src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002082616/design/2025-12-06_fe42ddb941c33.jpg\"><img class=\"image_resized\" style=\"width: 97.81%\" src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002082616/design/2025-12-06_b420e37e92979.jpg\"></p><p> </p><figure class=\"image\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002082616/design/2025-12-06_b12d098b88f87.jpg\"></figure><figure class=\"image\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002082616/design/2025-12-06_c0ae4e5fd6913.jpg\"></figure><figure class=\"image\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002082616/design/2025-12-06_b8c68f47ce543.jpg\"></figure><p><img class=\"image_resized\" style=\"width: 23.87%\" src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002082616/design/2025-12-06_db670ccae783f.jpg\"><img class=\"image_resized\" style=\"width: 75.25%\" src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002082616/design/2025-12-06_9c3de4fc6b283.jpg\"></p><figure class=\"image\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002082616/design/2025-12-06_ce140cf7bd4578.jpg\"></figure><figure class=\"image\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002082616/design/2025-12-06_eeafd749ad3c.jpg\"></figure><p> So I decided to change my approach and directly open-source the mini version of 3.0 Back then, I didn't add auxiliary flight control, and pure manual remote control led to crashes upon takeoff, which was a major mistake on my part As the most likely to fly and lightweight version, I hope to leverage the power of all players to further test and optimize this design, and consider the full 5.0 design based on your feedback (Of course, if you all can master version 3.0, then there will be no further need Time is short, and I need to further explore other designs)</p><figure class=\"media\"><oembed url=\"https://www.bilibili.com/video/BV1QS2XBQESe/\"></oembed></figure><figure class=\"image\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002082616/design/2025-12-06_845950ae2e1f18.jpg\"></figure><p> </p><p> </p><p>Looking forward to your feedback! Thanks!</p><boostme><boosttitle>Boost Me</boosttitle></boostme><p>3.0 version recommended configuration:</p><p>*1202, 1303 brushless motors</p><p>*20-30A brushless ESC</p><p>*3S180-300mah lithium battery</p><p>*4.3 gram servo x3</p><p>*Two-inch propeller matching the motor</p><p>*Lightweight gyroscope main control (optional)</p><p>*Remote control equipment and receiver</p><p>*0.8mm steel wire</p><p>*1.2mm heat shrink tubing</p><p><i>*Bearings (2*</i>5*2.5mm) x2</p><p>*2mm carbon rod</p><p>*Screw + nut combination (M3, M2, common specifications from 8-30mm all require x2)</p><p> </p><p><i>*Pre-rotation component optional (8520 coreless motor, 40*</i>3 rubber band)</p><p> </p><p> </p><p> </p>",
+  "likeCount": 6,
+  "collectionCount": 10,
+  "shareCount": 0,
+  "printCount": 0,
+  "commentCount": 0,
+  "downloadCount": 12,
+  "rawModelFileDownloadCount": 3,
+  "readCount": 0,
+  "tags": [
+    "RC Airplane",
+    "Drone",
+    "Rotorcraft",
+    "Model",
+    "Aviation",
+    "Airplane",
+    "Remote Control"
+  ],
+  "tagsTranslated": [
+    "RC Airplane",
+    "Drone",
+    "Rotorcraft",
+    "Model",
+    "Aviation",
+    "Airplane",
+    "Remote Control"
+  ],
+  "designCreator": {
+    "uid": 1985405166,
+    "name": "极尘悦",
+    "avatar": "https://public-cdn.bblmw.com/avatar/1985405166/2025-06-20_dc5959e474b2b.jpeg",
+    "fanCount": 103,
+    "followCount": 0,
+    "isFollowed": false,
+    "isBlacklist": false,
+    "certificated": false,
+    "handle": "jysysyn",
+    "level": 9,
+    "gradeType": 1,
+    "canBeSubscribed": false,
+    "availableCreatorMembershipLevelCnt": 0,
+    "gotoPersonalHomepage": true,
+    "socialPreferenceMainSwitch": 1,
+    "blockUserChat": 1,
+    "blockUserCommentOrRatingOnModelOrProfile": 0,
+    "blockUserCommentOnPost": 0,
+    "blockUserMentionMe": 0
+  },
+  "designCreatorCustomization": {
+    "designHeader": "",
+    "designHeaderTranslated": "",
+    "designFooter": "",
+    "designFooterTranslated": ""
+  },
+  "categories": [
+    {
+      "id": 307,
+      "name": "Other Hobby & DIY",
+      "slug": "",
+      "picUrl": "",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    },
+    {
+      "id": 300,
+      "name": "Hobby & DIY",
+      "slug": "",
+      "picUrl": "https://public-cdn.bambulab.com/category/hobbydiy.svg",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    }
+  ],
+  "modelId": "US5b3e6895a7dfd5",
+  "hasLike": false,
+  "hasDislike": false,
+  "hasCollect": false,
+  "instances": [
+    {
+      "id": 2250675,
+      "profileId": 506415876,
+      "profile2dId": "",
+      "status": 1,
+      "title": "0.2mm layer height, 1 wall, 5% infill",
+      "titleTranslated": "0.2mm layer height, 1 wall, 5% infill",
+      "summary": "",
+      "summaryTranslated": "",
+      "createTime": "2025-12-06T10:41:09Z",
+      "updateTime": "2025-12-06T10:41:09Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "2025-12-06_56bc304bf86908.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US5b3e6895a7dfd5/506415876/instance/2025-12-06_56bc304bf86908.jpg",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "N1",
+            "devProductName": "A1 mini",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C12",
+              "devProductName": "P1S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N2S",
+              "devProductName": "A1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "1主体",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US5b3e6895a7dfd5/506415876/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 14930,
+              "weight": 55,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PETG",
+                  "color": "#80FF00",
+                  "usedM": "18.07",
+                  "usedG": "55"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 2,
+              "name": "2舱罩",
+              "thumbnail": {
+                "name": "plate_2.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US5b3e6895a7dfd5/506415876/instance/plate_2.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 3818,
+              "weight": 4,
+              "filaments": [
+                {
+                  "id": "2",
+                  "type": "PETG",
+                  "color": "#7F7E83",
+                  "usedM": "1.14",
+                  "usedG": "4"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 3,
+              "name": "3主旋翼",
+              "thumbnail": {
+                "name": "plate_3.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US5b3e6895a7dfd5/506415876/instance/plate_3.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 2932,
+              "weight": 13,
+              "filaments": [
+                {
+                  "id": "4",
+                  "type": "PETG",
+                  "color": "#FFFFFF",
+                  "usedM": "4.31",
+                  "usedG": "13"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 4,
+              "name": "4旋翼头常规版本组件",
+              "thumbnail": {
+                "name": "plate_4.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US5b3e6895a7dfd5/506415876/instance/plate_4.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 1617,
+              "weight": 4,
+              "filaments": [
+                {
+                  "id": "2",
+                  "type": "PETG",
+                  "color": "#7F7E83",
+                  "usedM": "1.31",
+                  "usedG": "4"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 5,
+              "name": "4旋翼头预旋版本组件",
+              "thumbnail": {
+                "name": "plate_5.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US5b3e6895a7dfd5/506415876/instance/plate_5.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 2541,
+              "weight": 8,
+              "filaments": [
+                {
+                  "id": "2",
+                  "type": "PETG",
+                  "color": "#7F7E83",
+                  "usedM": "2.33",
+                  "usedG": "8"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 6,
+              "name": "5 tpu 90A 机轮",
+              "thumbnail": {
+                "name": "plate_6.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US5b3e6895a7dfd5/506415876/instance/plate_6.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 1779,
+              "weight": 4,
+              "filaments": [
+                {
+                  "id": "3",
+                  "type": "TPU",
+                  "color": "#000000",
+                  "usedM": "1.26",
+                  "usedG": "4"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 27617,
+      "weight": 88,
+      "instanceCreator": {
+        "uid": 1985405166,
+        "name": "极尘悦",
+        "avatar": "https://public-cdn.bblmw.com/avatar/1985405166/2025-06-20_dc5959e474b2b.jpeg",
+        "fanCount": 103,
+        "followCount": 0,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "jysysyn",
+        "level": 9,
+        "gradeType": 1,
+        "canBeSubscribed": false,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/US5b3e6895a7dfd5/506415876/instance/2025-12-06_56bc304bf86908.jpg",
+      "materialCnt": 4,
+      "isDefault": false,
+      "materialColorCnt": 4,
+      "needAms": false,
+      "instanceFilaments": [
+        {
+          "type": "PETG",
+          "color": "#80FF00",
+          "usedM": "18.07",
+          "usedG": "55"
+        },
+        {
+          "type": "PETG",
+          "color": "#7F7E83",
+          "usedM": "4.78",
+          "usedG": "16"
+        },
+        {
+          "type": "PETG",
+          "color": "#FFFFFF",
+          "usedM": "4.31",
+          "usedG": "13"
+        },
+        {
+          "type": "TPU",
+          "color": "#000000",
+          "usedM": "1.26",
+          "usedG": "4"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-06T10:41:02Z",
+      "downloadCount": 9,
+      "printCount": 0,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "2025-12-06_56bc304bf86908.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US5b3e6895a7dfd5/506415876/instance/2025-12-06_56bc304bf86908.jpg",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    },
+    {
+      "id": 2254749,
+      "profileId": 507698008,
+      "profile2dId": "",
+      "status": 1,
+      "title": "Component 2 Hatch (if printing has a broken surface, this profile can be selected)",
+      "titleTranslated": "Component 2 Hatch (if printing has a broken surface, this profile can be selected)",
+      "summary": "",
+      "summaryTranslated": "",
+      "createTime": "2025-12-07T07:07:11Z",
+      "updateTime": "2025-12-07T07:07:34Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "IMG_20250609_180123.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US5b3e6895a7dfd5/507698008/instance/2025-12-07_fa3c4e7449b688.jpg",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "N1",
+            "devProductName": "A1 mini",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "C12",
+              "devProductName": "P1S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N2S",
+              "devProductName": "A1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US5b3e6895a7dfd5/507698008/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 3931,
+              "weight": 6,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PETG",
+                  "color": "#161616",
+                  "usedM": "1.88",
+                  "usedG": "6"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 3931,
+      "weight": 6,
+      "instanceCreator": {
+        "uid": 1985405166,
+        "name": "极尘悦",
+        "avatar": "https://public-cdn.bblmw.com/avatar/1985405166/2025-06-20_dc5959e474b2b.jpeg",
+        "fanCount": 103,
+        "followCount": 0,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "jysysyn",
+        "level": 9,
+        "gradeType": 1,
+        "canBeSubscribed": false,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/US5b3e6895a7dfd5/507698008/instance/2025-12-07_fa3c4e7449b688.jpg",
+      "materialCnt": 1,
+      "isDefault": false,
+      "materialColorCnt": 1,
+      "needAms": false,
+      "instanceFilaments": [
+        {
+          "type": "PETG",
+          "color": "#161616",
+          "usedM": "1.88",
+          "usedG": "6"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-07T07:07:12Z",
+      "downloadCount": 0,
+      "printCount": 0,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "IMG_20250609_180123.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US5b3e6895a7dfd5/507698008/instance/2025-12-07_fa3c4e7449b688.jpg",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    }
+  ],
+  "license": "Standard Digital File License",
+  "allowReCreation": false,
+  "nsfw": false,
+  "originals": [],
+  "createTime": "2025-12-06T10:41:02Z",
+  "updateTime": "2025-12-06T15:53:27Z",
+  "modelSource": 1,
+  "designExtension": {
+    "design_setting": {
+      "allowOthersProfile": false,
+      "submitAsPrivate": false,
+      "designUpdateMsg": {
+        "noticeInstanceAuthor": false,
+        "noticeDownloadUser": false,
+        "content": "",
+        "images": null
+      },
+      "makerLab": "",
+      "makerLabVersion": ""
+    },
+    "design_pictures": [
+      {
+        "name": "cover",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US5b3e6895a7dfd5/design/2025-12-06_81d3b98526f7a8.jpg",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "IMG_20250621_105642.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US5b3e6895a7dfd5/design/2025-12-06_5ee33aeb3a929.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "IMG_20250814_112210.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US5b3e6895a7dfd5/design/2025-12-06_61b40e5a3141a8.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "IMG_20250621_105649.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US5b3e6895a7dfd5/design/2025-12-06_742ed5805e86b8.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "IMG_20250609_175908.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US5b3e6895a7dfd5/design/2025-12-06_6518654ac70458.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "IMG_20250609_180123.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US5b3e6895a7dfd5/design/2025-12-06_bf9dbe01a8781.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "IMG_20250621_105608.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US5b3e6895a7dfd5/design/2025-12-06_fd099ed24c6188.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "IMG_20250609_175818.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US5b3e6895a7dfd5/design/2025-12-06_175888de1a00f8.jpg",
+        "isRealLifePhoto": 1
+      }
+    ],
+    "design_bom": [],
+    "design_guide": [],
+    "design_other": [],
+    "model_files": [
+      {
+        "thumbnailName": "2025.12旋翼机 - 试行.jpeg",
+        "thumbnailSize": 0,
+        "thumbnailUrl": "",
+        "modelName": "2025.12旋翼机 - 试行.3ds",
+        "modelSize": 45185920,
+        "modelUrl": "",
+        "modelType": "3ds",
+        "modelUpdateTime": "2025-12-06T09:11:19.632Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "489a803c-2043-47ed-b3d8-41f3bf0b98de",
+        "children": null
+      }
+    ],
+    "instances_order": [],
+    "boms_needed": false,
+    "boms": [],
+    "boms_of_filaments": [],
+    "boms_of_materials": [],
+    "boms_v2": null,
+    "boms_of_filaments_v2": null,
+    "boms_of_materials_v2": null,
+    "boms_of_other_parts": "",
+    "boms_of_other_part_list": [],
+    "boms_links": [],
+    "preset": {
+      "type": "",
+      "filamentConfig": [],
+      "printerConfig": [],
+      "processConfig": [],
+      "printerSettings": [],
+      "file": {
+        "name": "",
+        "size": 0,
+        "url": ""
+      }
+    },
+    "bomsRegion": {
+      "name": "",
+      "icon": "",
+      "link": "",
+      "countries": null
+    }
+  },
+  "status": 1,
+  "defaultInstanceId": 2250675,
+  "isStaffPicked": false,
+  "pickReason": "",
+  "isPrintable": true,
+  "isOfficial": false,
+  "isPointRedeemable": false,
+  "pointRedeemDetail": {
+    "price": 0,
+    "sku": "",
+    "status": 0
+  },
+  "isAlreadyRedeemed": false,
+  "isExclusive": true,
+  "designCustomizeCount": 0,
+  "customizedByMakerLab": false,
+  "contest": {
+    "contestId": 0,
+    "rank": 0,
+    "status": 0,
+    "contestName": "",
+    "contestStatus": 0,
+    "comment": ""
+  },
+  "categoryByMakerLab": "",
+  "boostInfo": {
+    "total": 2,
+    "boostDesignCnt": 0,
+    "boostDesignUserCnt": 0,
+    "canBoost": false,
+    "availableTotal": 0
+  },
+  "preset": {
+    "type": "",
+    "filamentConfig": [],
+    "printerConfig": [],
+    "processConfig": [],
+    "printerSettings": [],
+    "file": {
+      "name": "",
+      "size": 0,
+      "url": ""
+    }
+  },
+  "coverLandscape": "",
+  "coverPortrait": "https://makerworld.bblmw.com/makerworld/model/US5b3e6895a7dfd5/design/2025-12-06_91dbf4b89a41f8.jpg",
+  "steps": [],
+  "cyberBrick": {
+    "cyberBrickNeeded": false,
+    "mainControlConfig": {
+      "name": "",
+      "size": 0,
+      "url": "",
+      "uniKey": "",
+      "configName": "",
+      "note": "",
+      "encodeKey": "",
+      "encodeHash": "",
+      "fileCover": "",
+      "fileCoverTitle": "",
+      "checkSumFile": "",
+      "checkSum0": ""
+    },
+    "controlConfig": null,
+    "motionConfig": null,
+    "microPython": null,
+    "microPythonType": "",
+    "isOfficialController": false,
+    "controllerCover": {
+      "isRealLifePhoto": 0
+    },
+    "switchCovers": null,
+    "cyberBrickFramework": "",
+    "firmwareVersion": "",
+    "creationProtection": "",
+    "originMicroPython": null
+  },
+  "cyberBrickNeeded": false,
+  "isFeaturedBoms": false,
+  "isFeaturedCyberBrick": false,
+  "paidSetting": {
+    "isPaid": false,
+    "crowdfunding": 0
+  },
+  "hasBacked": false,
+  "isAIGC": false,
+  "crowdfundingInfo": {
+    "projectId": 0,
+    "rewardItemId": 0,
+    "title": "",
+    "subtitle": "",
+    "image": "",
+    "slug": ""
+  },
+  "abTestVariations": {
+    "bomPositionAndPrice": 0
+  },
+  "relateDesignDetail": null,
+  "relateDesignInfo": null,
+  "licenseDescriptionInfo": {
+    "title": "This user content is licensed under a Standard Digital File License.",
+    "content": "You shall not share, sub-license, sell, rent, host, transfer, or distribute in any way the digital or 3D printed versions of this object, nor any other derivative work of this object in its digital or physical format (including - but not limited to - remixes of this object, and hosting on other digital platforms). The objects may not be used without permission in any way whatsoever in which you charge money, or collect fees."
+  },
+  "tagsOriginal": [
+    "航模",
+    "无人机",
+    "旋翼机",
+    "模型",
+    "航空",
+    "飞机",
+    "遥控"
+  ]
+}

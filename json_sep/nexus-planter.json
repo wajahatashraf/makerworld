@@ -1,0 +1,883 @@
+{
+  "id": 2076166,
+  "designType": 0,
+  "title": "Nexus Planter",
+  "slug": "nexus-planter",
+  "titleTranslated": "",
+  "coverUrl": "https://makerworld.bblmw.com/makerworld/model/US1a04d0f9a45753/design/2025-12-04_85e86c65664cb.jpeg",
+  "summary": "<p>Nexus Ribbed Planter – a modern, minimalist way to display your plants. Raised ribs lend the planter a subtle texture, complemented by a smooth, understated drip tray that brings a sense of balance and refinement.</p><p>&nbsp;</p><p>Both models were printed in PLA Metal which introduces a refined shimmer that enhances the models contemporary lines, and sculptural clarity. The planter dimensions: 88.90 x 88.90 x 76.20 mm. Drip tray dimensions: 96.88 x 96.97 x 20.00 mm.</p><p>&nbsp;</p><p>Feel free to scale both models to your preference – just be sure to apply the same % across the X, Y, and Z to both models to ensure a proper fit if printing both the planter, and drip tray. </p><p>&nbsp;</p><p>I hope you enjoy the design – I&#39;d love to hear what you think!</p><boostme><boosttitle>Boost Me</boosttitle><boostcontent>I truly appreciate every bit of support. Thank you for helping me keep creating!</boostcontent></boostme>",
+  "summaryTranslated": "",
+  "likeCount": 8,
+  "collectionCount": 20,
+  "shareCount": 0,
+  "printCount": 0,
+  "commentCount": 0,
+  "downloadCount": 3,
+  "rawModelFileDownloadCount": 0,
+  "readCount": 0,
+  "tags": [
+    "planter",
+    "plant pot",
+    "pot",
+    "flower pot",
+    "pattern",
+    "modern",
+    "plant",
+    "succulent",
+    "decor",
+    "home decor",
+    "minimalist",
+    "design",
+    "spiral",
+    "ribbed"
+  ],
+  "tagsTranslated": [
+    "planter",
+    "plant pot",
+    "pot",
+    "flower pot",
+    "pattern",
+    "modern",
+    "plant",
+    "succulent",
+    "decor",
+    "home decor",
+    "minimalist",
+    "design",
+    "spiral",
+    "ribbed"
+  ],
+  "designCreator": {
+    "uid": 971048308,
+    "name": "Ole Dad Designs",
+    "avatar": "https://public-cdn.bblmw.com/avatar/5fa43080-70b6-11f0-b973-cb641ed989e4.jpg",
+    "fanCount": 30,
+    "followCount": 1,
+    "isFollowed": false,
+    "isBlacklist": false,
+    "certificated": false,
+    "handle": "OleDad",
+    "level": 14,
+    "gradeType": 2,
+    "canBeSubscribed": false,
+    "availableCreatorMembershipLevelCnt": 0,
+    "gotoPersonalHomepage": true,
+    "socialPreferenceMainSwitch": 1,
+    "blockUserChat": 1,
+    "blockUserCommentOrRatingOnModelOrProfile": 0,
+    "blockUserCommentOnPost": 0,
+    "blockUserMentionMe": 0
+  },
+  "designCreatorCustomization": {
+    "designHeader": "",
+    "designHeaderTranslated": "",
+    "designFooter": "",
+    "designFooterTranslated": ""
+  },
+  "categories": [
+    {
+      "id": 401,
+      "name": "Decor",
+      "slug": "",
+      "picUrl": "",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    },
+    {
+      "id": 400,
+      "name": "Household",
+      "slug": "",
+      "picUrl": "https://public-cdn.bambulab.com/category/household.svg",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    }
+  ],
+  "modelId": "US1a04d0f9a45753",
+  "hasLike": false,
+  "hasDislike": false,
+  "hasCollect": false,
+  "instances": [
+    {
+      "id": 2242896,
+      "profileId": 503764716,
+      "profile2dId": "",
+      "status": 1,
+      "title": "0.2mm layer, 2 walls, 10% infill",
+      "titleTranslated": "",
+      "summary": "",
+      "summaryTranslated": "",
+      "createTime": "2025-12-04T15:17:57Z",
+      "updateTime": "2025-12-08T01:20:28Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "2025-12-04_85e86c65664cb.jpeg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US1a04d0f9a45753/503764716/instance/2025-12-04_85e86c65664cb.jpeg",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "N7",
+            "devProductName": "P2S",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N2S",
+              "devProductName": "A1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C12",
+              "devProductName": "P1S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US1a04d0f9a45753/503764716/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 10330,
+              "weight": 93,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#1D7C6A",
+                  "usedM": "30.82",
+                  "usedG": "93"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 10330,
+      "weight": 93,
+      "instanceCreator": {
+        "uid": 971048308,
+        "name": "Ole Dad Designs",
+        "avatar": "https://public-cdn.bblmw.com/avatar/5fa43080-70b6-11f0-b973-cb641ed989e4.jpg",
+        "fanCount": 30,
+        "followCount": 1,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "OleDad",
+        "level": 14,
+        "gradeType": 2,
+        "canBeSubscribed": false,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/US1a04d0f9a45753/503764716/instance/2025-12-04_85e86c65664cb.jpeg",
+      "materialCnt": 1,
+      "isDefault": false,
+      "materialColorCnt": 1,
+      "needAms": false,
+      "instanceFilaments": [
+        {
+          "type": "PLA",
+          "color": "#1D7C6A",
+          "usedM": "30.82",
+          "usedG": "93"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-04T15:17:57Z",
+      "downloadCount": 3,
+      "printCount": 0,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "2025-12-04_85e86c65664cb.jpeg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US1a04d0f9a45753/503764716/instance/2025-12-04_85e86c65664cb.jpeg",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    }
+  ],
+  "license": "Standard Digital File License",
+  "allowReCreation": false,
+  "nsfw": false,
+  "originals": [],
+  "createTime": "2025-12-04T15:17:56Z",
+  "updateTime": "2025-12-08T03:33:59Z",
+  "modelSource": 1,
+  "designExtension": {
+    "design_setting": {
+      "allowOthersProfile": false,
+      "submitAsPrivate": false,
+      "designUpdateMsg": {
+        "noticeInstanceAuthor": false,
+        "noticeDownloadUser": false,
+        "content": "",
+        "images": null
+      },
+      "makerLab": "",
+      "makerLabVersion": ""
+    },
+    "design_pictures": [
+      {
+        "name": "cover",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US1a04d0f9a45753/design/2025-12-04_85e86c65664cb.jpeg",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "Nexus Drip Tray.jpeg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US1a04d0f9a45753/design/2025-12-04_c274fc6de5d57.jpeg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "Image 12-4-25 at 9.50 AM.jpeg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US1a04d0f9a45753/design/2025-12-04_e14ba868b1b06.jpeg",
+        "isRealLifePhoto": 0
+      }
+    ],
+    "design_bom": [],
+    "design_guide": [],
+    "design_other": [],
+    "model_files": [],
+    "instances_order": [],
+    "boms_needed": false,
+    "boms": [],
+    "boms_of_filaments": [],
+    "boms_of_materials": [],
+    "boms_v2": [],
+    "boms_of_filaments_v2": [
+      {
+        "sku": "a02-g2-1.75-1000-spl",
+        "spuName": "PLA Metal",
+        "handle": "pla-metal",
+        "quantity": 1,
+        "productProperyList": [
+          {
+            "key": "Color",
+            "keyId": "9329986699400",
+            "values": [
+              {
+                "value": "Cobalt Blue Metallic (13600)",
+                "valueId": "564681939272626182",
+                "colorImage": "https://store.bblcdn.com/s7/default/5a1c293d6bbf473bac96239b4a950aaa/8d1ec911a43946e1a97b442017261ccd.media"
+              },
+              {
+                "value": "Oxide Green Metallic (13500)",
+                "valueId": "564681939272626183",
+                "colorImage": "https://store.bblcdn.com/s7/default/e1dd1f1430bd46498622043231b443a6/a20693d2087846bba5d3afe4b8a77645.media"
+              },
+              {
+                "value": "Iridium Gold Metallic (13400)",
+                "valueId": "564681939272626184",
+                "colorImage": "https://store.bblcdn.com/s7/default/91f9280c4c8a4fd09d86df4196fda618/21b4435c285f410babb7d9ea128772fb.media"
+              },
+              {
+                "value": "Copper Brown Metallic (13800)",
+                "valueId": "564681939272626185",
+                "colorImage": "https://store.bblcdn.com/s7/default/487737a7808e49b2bed0614b83cea0cc/9f7141496119453cbae5a3907f091160.media"
+              },
+              {
+                "value": "Iron Gray Metallic (13100)",
+                "valueId": "564681939272626186",
+                "colorImage": "https://store.bblcdn.com/s7/default/d156449f644e4071af0874f63252f41f/6dab560f37444f11ba7aada8028a87ed.media"
+              }
+            ]
+          },
+          {
+            "key": "Type",
+            "keyId": "9329986633864",
+            "values": [
+              {
+                "value": "Filament with spool",
+                "valueId": "564681939272626187",
+                "colorImage": ""
+              }
+            ]
+          },
+          {
+            "key": "Size",
+            "keyId": "9329986666632",
+            "values": [
+              {
+                "value": "1 kg",
+                "valueId": "564681939272626188",
+                "colorImage": ""
+              }
+            ]
+          }
+        ],
+        "productSkuList": [
+          {
+            "sku": "a02-y1-1.75-1000-spl",
+            "skuId": "41002951737480",
+            "skuName": "Iridium Gold Metallic (13400) / Filament with spool / 1 kg",
+            "price": 24.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/0c79ba89e4e04353a6d26cf60184c5fe/PLA-Metal_Iridium-Gold-Metallic.png",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "9329986699400",
+                "value": "Iridium Gold Metallic (13400)",
+                "valueId": "564681939272626184"
+              },
+              {
+                "key": "Type",
+                "keyId": "9329986633864",
+                "value": "Filament with spool",
+                "valueId": "564681939272626187"
+              },
+              {
+                "key": "Size",
+                "keyId": "9329986666632",
+                "value": "1 kg",
+                "valueId": "564681939272626188"
+              }
+            ],
+            "priceStr": "$24.99 USD",
+            "promotionInfo": {
+              "price": 22.49,
+              "priceStr": "$22.49 USD",
+              "priceType": 2,
+              "priceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 10,
+                  "valueStr": "10",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 1,
+                  "valueStr": "1"
+                }
+              },
+              "priceDiscount": 10,
+              "lowestPrice": 19.99,
+              "lowestPriceStr": "$19.99",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 20,
+                  "valueStr": "20",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 4,
+                  "valueStr": "4"
+                }
+              }
+            }
+          },
+          {
+            "sku": "a02-b2-1.75-1000-spl",
+            "skuId": "41002951770248",
+            "skuName": "Cobalt Blue Metallic (13600) / Filament with spool / 1 kg",
+            "price": 24.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/5b1cc1cda03f45f5b00efa0685bda6a2/A02-B2-1.75-1000-spl.png",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "9329986699400",
+                "value": "Cobalt Blue Metallic (13600)",
+                "valueId": "564681939272626182"
+              },
+              {
+                "key": "Type",
+                "keyId": "9329986633864",
+                "value": "Filament with spool",
+                "valueId": "564681939272626187"
+              },
+              {
+                "key": "Size",
+                "keyId": "9329986666632",
+                "value": "1 kg",
+                "valueId": "564681939272626188"
+              }
+            ],
+            "priceStr": "$24.99 USD",
+            "promotionInfo": {
+              "price": 22.49,
+              "priceStr": "$22.49 USD",
+              "priceType": 2,
+              "priceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 10,
+                  "valueStr": "10",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 1,
+                  "valueStr": "1"
+                }
+              },
+              "priceDiscount": 10,
+              "lowestPrice": 19.99,
+              "lowestPriceStr": "$19.99",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 20,
+                  "valueStr": "20",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 4,
+                  "valueStr": "4"
+                }
+              }
+            }
+          },
+          {
+            "sku": "a02-g2-1.75-1000-spl",
+            "skuId": "41002960552072",
+            "skuName": "Oxide Green Metallic (13500) / Filament with spool / 1 kg",
+            "price": 24.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/551d9cdff334407d90849756f5f23239/PLA-Metal_Oxide-Green-Metallic.png",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "9329986699400",
+                "value": "Oxide Green Metallic (13500)",
+                "valueId": "564681939272626183"
+              },
+              {
+                "key": "Type",
+                "keyId": "9329986633864",
+                "value": "Filament with spool",
+                "valueId": "564681939272626187"
+              },
+              {
+                "key": "Size",
+                "keyId": "9329986666632",
+                "value": "1 kg",
+                "valueId": "564681939272626188"
+              }
+            ],
+            "priceStr": "$24.99 USD",
+            "promotionInfo": {
+              "price": 22.49,
+              "priceStr": "$22.49 USD",
+              "priceType": 2,
+              "priceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 10,
+                  "valueStr": "10",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 1,
+                  "valueStr": "1"
+                }
+              },
+              "priceDiscount": 10,
+              "lowestPrice": 19.99,
+              "lowestPriceStr": "$19.99",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 20,
+                  "valueStr": "20",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 4,
+                  "valueStr": "4"
+                }
+              }
+            }
+          },
+          {
+            "sku": "a02-n3-1.75-1000-spl",
+            "skuId": "41150855577736",
+            "skuName": "Copper Brown Metallic (13800) / Filament with spool / 1 kg",
+            "price": 24.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/6acfd79595b24fef825ef92a848388dd/PLAMetalcopperbrown.png",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "9329986699400",
+                "value": "Copper Brown Metallic (13800)",
+                "valueId": "564681939272626185"
+              },
+              {
+                "key": "Type",
+                "keyId": "9329986633864",
+                "value": "Filament with spool",
+                "valueId": "564681939272626187"
+              },
+              {
+                "key": "Size",
+                "keyId": "9329986666632",
+                "value": "1 kg",
+                "valueId": "564681939272626188"
+              }
+            ],
+            "priceStr": "$24.99 USD",
+            "promotionInfo": {
+              "price": 22.49,
+              "priceStr": "$22.49 USD",
+              "priceType": 2,
+              "priceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 10,
+                  "valueStr": "10",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 1,
+                  "valueStr": "1"
+                }
+              },
+              "priceDiscount": 10,
+              "lowestPrice": 19.99,
+              "lowestPriceStr": "$19.99",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 20,
+                  "valueStr": "20",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 4,
+                  "valueStr": "4"
+                }
+              }
+            }
+          },
+          {
+            "sku": "a02-d2-1.75-1000-spl",
+            "skuId": "41150855610504",
+            "skuName": "Iron Gray Metallic (13100) / Filament with spool / 1 kg",
+            "price": 24.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/ab8283e3f0d74864a2fb0957cba91b48/PLAMetalIrongray.png",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "9329986699400",
+                "value": "Iron Gray Metallic (13100)",
+                "valueId": "564681939272626186"
+              },
+              {
+                "key": "Type",
+                "keyId": "9329986633864",
+                "value": "Filament with spool",
+                "valueId": "564681939272626187"
+              },
+              {
+                "key": "Size",
+                "keyId": "9329986666632",
+                "value": "1 kg",
+                "valueId": "564681939272626188"
+              }
+            ],
+            "priceStr": "$24.99 USD",
+            "promotionInfo": {
+              "price": 22.49,
+              "priceStr": "$22.49 USD",
+              "priceType": 2,
+              "priceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 10,
+                  "valueStr": "10",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 1,
+                  "valueStr": "1"
+                }
+              },
+              "priceDiscount": 10,
+              "lowestPrice": 19.99,
+              "lowestPriceStr": "$19.99",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 20,
+                  "valueStr": "20",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 4,
+                  "valueStr": "4"
+                }
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "boms_of_materials_v2": [],
+    "boms_of_other_parts": "",
+    "boms_of_other_part_list": [],
+    "boms_links": [],
+    "preset": {
+      "type": "",
+      "filamentConfig": [],
+      "printerConfig": [],
+      "processConfig": [],
+      "printerSettings": [],
+      "file": {
+        "name": "",
+        "size": 0,
+        "url": ""
+      }
+    },
+    "bomsRegion": {
+      "name": "USA",
+      "icon": "https://makerworld.bblmw.com/makerworld/product/public/us.png",
+      "link": "https://us.store.bambulab.com/?skr=yes",
+      "countries": [
+        "United States"
+      ]
+    }
+  },
+  "status": 1,
+  "defaultInstanceId": 2242896,
+  "isStaffPicked": false,
+  "pickReason": "",
+  "isPrintable": true,
+  "isOfficial": false,
+  "isPointRedeemable": false,
+  "pointRedeemDetail": {
+    "price": 0,
+    "sku": "",
+    "status": 0
+  },
+  "isAlreadyRedeemed": false,
+  "isExclusive": true,
+  "designCustomizeCount": 0,
+  "customizedByMakerLab": false,
+  "contest": {
+    "contestId": 0,
+    "rank": 0,
+    "status": 0,
+    "contestName": "",
+    "contestStatus": 0,
+    "comment": ""
+  },
+  "categoryByMakerLab": "",
+  "boostInfo": {
+    "total": 0,
+    "boostDesignCnt": 0,
+    "boostDesignUserCnt": 0,
+    "canBoost": false,
+    "availableTotal": 0
+  },
+  "preset": {
+    "type": "",
+    "filamentConfig": [],
+    "printerConfig": [],
+    "processConfig": [],
+    "printerSettings": [],
+    "file": {
+      "name": "",
+      "size": 0,
+      "url": ""
+    }
+  },
+  "coverLandscape": "",
+  "coverPortrait": "https://makerworld.bblmw.com/makerworld/model/US1a04d0f9a45753/design/2025-12-04_6d1feab5eaf79.jpeg",
+  "steps": [],
+  "cyberBrick": {
+    "cyberBrickNeeded": false,
+    "mainControlConfig": {
+      "name": "",
+      "size": 0,
+      "url": "",
+      "uniKey": "",
+      "configName": "",
+      "note": "",
+      "encodeKey": "",
+      "encodeHash": "",
+      "fileCover": "",
+      "fileCoverTitle": "",
+      "checkSumFile": "",
+      "checkSum0": ""
+    },
+    "controlConfig": null,
+    "motionConfig": null,
+    "microPython": null,
+    "microPythonType": "",
+    "isOfficialController": false,
+    "controllerCover": {
+      "isRealLifePhoto": 0
+    },
+    "switchCovers": null,
+    "cyberBrickFramework": "",
+    "firmwareVersion": "",
+    "creationProtection": "",
+    "originMicroPython": null
+  },
+  "cyberBrickNeeded": false,
+  "isFeaturedBoms": false,
+  "isFeaturedCyberBrick": false,
+  "paidSetting": {
+    "isPaid": false,
+    "crowdfunding": 0
+  },
+  "hasBacked": false,
+  "isAIGC": false,
+  "crowdfundingInfo": {
+    "projectId": 0,
+    "rewardItemId": 0,
+    "title": "",
+    "subtitle": "",
+    "image": "",
+    "slug": ""
+  },
+  "abTestVariations": {
+    "bomPositionAndPrice": 0
+  },
+  "relateDesignDetail": null,
+  "relateDesignInfo": null,
+  "licenseDescriptionInfo": {
+    "title": "This user content is licensed under a Standard Digital File License.",
+    "content": "You shall not share, sub-license, sell, rent, host, transfer, or distribute in any way the digital or 3D printed versions of this object, nor any other derivative work of this object in its digital or physical format (including - but not limited to - remixes of this object, and hosting on other digital platforms). The objects may not be used without permission in any way whatsoever in which you charge money, or collect fees."
+  },
+  "tagsOriginal": [
+    "planter",
+    "plant pot",
+    "pot",
+    "flower pot",
+    "pattern",
+    "modern",
+    "plant",
+    "succulent",
+    "decor",
+    "home decor",
+    "minimalist",
+    "design",
+    "spiral",
+    "ribbed"
+  ]
+}

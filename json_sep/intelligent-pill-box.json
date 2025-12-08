@@ -1,0 +1,752 @@
+{
+  "id": 2076278,
+  "designType": 0,
+  "title": "Intelligent Pill Box",
+  "slug": "intelligent-pill-box",
+  "titleTranslated": "",
+  "coverUrl": "https://makerworld.bblmw.com/makerworld/model/USb925bbdb1480e3/design/2025-12-04_5a33194e316.png",
+  "summary": "<h2>🧠💊 Intelligent Pillbox – Never Forget Your Medication Again!</h2><p>Do you sometimes forget to take your medication? Or know someone who does? This smart pillbox is the perfect solution.<br><br>Besides working as a traditional pill organizer, it has built-in space for an <strong>Aqara T1 door sensor</strong>, allowing it to detect when the box has been opened and the pills have been taken.<br> </p><p>With your smart home setup — whether you use <strong>Home Assistant, Node-RED, or Apple Home</strong> — you can create an automation that sends a notification to your phone or even plays an audio reminder if the pills haven’t been taken before a specific time.<br> </p><p>I’ve included links for setup guides <strong>Node-RED</strong>, but you can easily integrate it into many other smart-home systems.<br><br>Just remember that the sensor needs a hub or another compatible way to connect to your smart-home network.<br> </p><p>Perfect for anyone who wants a simple, reliable reminder system — and a great 3D-printed upgrade for everyday health routines.<br><br><strong>Note:</strong> </p><ul><li>The new AQARA T1 sensor is different from the previous model. Please choose the correct size in the print profile.</li><li>The day labels are added in <strong>Bambu Studio</strong>, making them very easy to change from English to any language you prefer.</li><li>Consider using glue to make sure the magnet is securely fastened.</li><li>When you need to change batteries in the sensor, you can push it out from the hole in the bottom.</li></ul><p>Setup in Node Red: <a target=\"_blank\" rel=\"noopener noreferrer ugc\" href=\"https://pastebin.com/emJD7P6d\">https://pastebin.com/emJD7P6d</a> <br><br>This setup check if you have taken your pills between 4.30 - 10.35. If the pills are not taken at 07.25 on work days and 10.30 on week days, you will get a reminder on your phone using Home Assistant.<br><br> </p><boostme><boosttitle>Boost Me</boosttitle><boostcontent>Is this helpfull? Please consider giving me a boost</boostcontent></boostme>",
+  "summaryTranslated": "",
+  "likeCount": 21,
+  "collectionCount": 48,
+  "shareCount": 0,
+  "printCount": 4,
+  "commentCount": 1,
+  "downloadCount": 23,
+  "rawModelFileDownloadCount": 6,
+  "readCount": 0,
+  "tags": [
+    "pill",
+    "pill box",
+    "Home Assistant",
+    "automation",
+    "organise",
+    "medication",
+    "health",
+    "personal",
+    "care",
+    "Box"
+  ],
+  "tagsTranslated": [
+    "pill",
+    "pill box",
+    "Home Assistant",
+    "automation",
+    "organise",
+    "medication",
+    "health",
+    "personal",
+    "care",
+    "Box"
+  ],
+  "designCreator": {
+    "uid": 1582737843,
+    "name": "The Maker Dad",
+    "avatar": "https://public-cdn.bblmw.com/avatar/1582737843/2024-12-05_3969fc84ab2338.png",
+    "fanCount": 264,
+    "followCount": 3,
+    "isFollowed": false,
+    "isBlacklist": false,
+    "certificated": false,
+    "handle": "the_maker_dad",
+    "level": 22,
+    "gradeType": 3,
+    "canBeSubscribed": false,
+    "availableCreatorMembershipLevelCnt": 0,
+    "gotoPersonalHomepage": true,
+    "socialPreferenceMainSwitch": 1,
+    "blockUserChat": 1,
+    "blockUserCommentOrRatingOnModelOrProfile": 0,
+    "blockUserCommentOnPost": 0,
+    "blockUserMentionMe": 0
+  },
+  "designCreatorCustomization": {
+    "designHeader": "",
+    "designHeaderTranslated": "",
+    "designFooter": "",
+    "designFooterTranslated": ""
+  },
+  "categories": [
+    {
+      "id": 701,
+      "name": "Organizers",
+      "slug": "",
+      "picUrl": "",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    },
+    {
+      "id": 700,
+      "name": "Tools",
+      "slug": "",
+      "picUrl": "https://public-cdn.bambulab.com/category/tools.svg",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    }
+  ],
+  "modelId": "USb925bbdb1480e3",
+  "hasLike": false,
+  "hasDislike": false,
+  "hasCollect": false,
+  "instances": [
+    {
+      "id": 2243079,
+      "profileId": 505293629,
+      "profile2dId": "",
+      "status": 1,
+      "title": "Original Aqara T1 Sensor Size",
+      "titleTranslated": "",
+      "summary": "<ul><li>Customize the letters in the slicer</li><li>Prints wihtout support</li></ul>",
+      "summaryTranslated": "",
+      "createTime": "2025-12-04T15:56:53Z",
+      "updateTime": "2025-12-08T08:59:52Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "2025-12-04_5a33194e316.png",
+              "url": "https://makerworld.bblmw.com/makerworld/model/USb925bbdb1480e3/505293629/instance/2025-12-04_5a33194e316.png",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "N2S",
+            "devProductName": "A1",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C12",
+              "devProductName": "P1S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N1",
+              "devProductName": "A1 mini",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USb925bbdb1480e3/505293629/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 8520,
+              "weight": 91,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "29.81",
+                  "usedG": "91"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 8520,
+      "weight": 91,
+      "instanceCreator": {
+        "uid": 1582737843,
+        "name": "The Maker Dad",
+        "avatar": "https://public-cdn.bblmw.com/avatar/1582737843/2024-12-05_3969fc84ab2338.png",
+        "fanCount": 264,
+        "followCount": 3,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "the_maker_dad",
+        "level": 22,
+        "gradeType": 3,
+        "canBeSubscribed": false,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/USb925bbdb1480e3/505293629/instance/2025-12-04_5a33194e316.png",
+      "materialCnt": 1,
+      "isDefault": false,
+      "materialColorCnt": 1,
+      "needAms": false,
+      "instanceFilaments": [
+        {
+          "type": "PLA",
+          "color": "#FFFFFF",
+          "usedM": "29.81",
+          "usedG": "91"
+        }
+      ],
+      "ratingScoreTotal": 5,
+      "ratingCount": 1,
+      "score": 0.42647560559535996,
+      "publishTime": "2025-12-05T15:44:04Z",
+      "downloadCount": 12,
+      "printCount": 3,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "2025-12-04_5a33194e316.png",
+          "url": "https://makerworld.bblmw.com/makerworld/model/USb925bbdb1480e3/505293629/instance/2025-12-04_5a33194e316.png",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    },
+    {
+      "id": 2247744,
+      "profileId": 505428129,
+      "profile2dId": "",
+      "status": 1,
+      "title": "New Aqara T1 Sensor Size",
+      "titleTranslated": "",
+      "summary": "<ul><li>1 mm wider than the original T1 Sensor</li><li>Customize the letters in the slicer</li><li>Prints without support</li></ul>",
+      "summaryTranslated": "",
+      "createTime": "2025-12-05T17:19:14Z",
+      "updateTime": "2025-12-08T08:59:52Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "IMG_0388.JPEG",
+              "url": "https://makerworld.bblmw.com/makerworld/model/USb925bbdb1480e3/505428129/instance/2025-12-05_ae96005125f3e.jpeg",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "N7",
+            "devProductName": "P2S",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N2S",
+              "devProductName": "A1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C12",
+              "devProductName": "P1S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N1",
+              "devProductName": "A1 mini",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USb925bbdb1480e3/505428129/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 7733,
+              "weight": 91,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "29.73",
+                  "usedG": "91"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 7733,
+      "weight": 91,
+      "instanceCreator": {
+        "uid": 1582737843,
+        "name": "The Maker Dad",
+        "avatar": "https://public-cdn.bblmw.com/avatar/1582737843/2024-12-05_3969fc84ab2338.png",
+        "fanCount": 264,
+        "followCount": 3,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "the_maker_dad",
+        "level": 22,
+        "gradeType": 3,
+        "canBeSubscribed": false,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/USb925bbdb1480e3/505428129/instance/2025-12-05_23065343c96ce8.jpeg",
+      "materialCnt": 1,
+      "isDefault": false,
+      "materialColorCnt": 1,
+      "needAms": false,
+      "instanceFilaments": [
+        {
+          "type": "PLA",
+          "color": "#FFFFFF",
+          "usedM": "29.73",
+          "usedG": "91"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-05T17:21:24Z",
+      "downloadCount": 5,
+      "printCount": 1,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "IMG_0388.JPEG",
+          "url": "https://makerworld.bblmw.com/makerworld/model/USb925bbdb1480e3/505428129/instance/2025-12-05_ae96005125f3e.jpeg",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    }
+  ],
+  "license": "Standard Digital File License",
+  "allowReCreation": false,
+  "nsfw": false,
+  "originals": [],
+  "createTime": "2025-12-04T15:56:51Z",
+  "updateTime": "2025-12-08T09:00:12Z",
+  "modelSource": 1,
+  "designExtension": {
+    "design_setting": {
+      "allowOthersProfile": false,
+      "submitAsPrivate": false,
+      "designUpdateMsg": {
+        "noticeInstanceAuthor": false,
+        "noticeDownloadUser": false,
+        "content": "",
+        "images": null
+      },
+      "makerLab": "",
+      "makerLabVersion": ""
+    },
+    "design_pictures": [
+      {
+        "name": "cover",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USb925bbdb1480e3/design/2025-12-04_5a33194e316.png",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "IMG_0380.JPEG",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USb925bbdb1480e3/design/2025-12-04_599d6e0dab69c8.jpeg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "IMG_0383.JPEG",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USb925bbdb1480e3/design/2025-12-04_3ac5accc460148.jpeg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "IMG_0388.JPEG",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USb925bbdb1480e3/design/2025-12-04_5b82ea71b4322.jpeg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "IMG_0389.JPEG",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USb925bbdb1480e3/design/2025-12-04_84621048f7baa.jpeg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "IMG_0392.JPEG",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USb925bbdb1480e3/design/2025-12-04_b34fa9cba93058.jpeg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "GIF_0345253213.gif",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USb925bbdb1480e3/design/2025-12-04_c9b6d2802ecb5.gif",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "GIF_3313850647.gif",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USb925bbdb1480e3/design/2025-12-04_ce7052c76b01f.gif",
+        "isRealLifePhoto": 1
+      }
+    ],
+    "design_bom": [],
+    "design_guide": [],
+    "design_other": [],
+    "model_files": [
+      {
+        "thumbnailName": "Pill Box.jpeg",
+        "thumbnailSize": 0,
+        "thumbnailUrl": "",
+        "modelName": "Pill Box.3mf",
+        "modelSize": 1080102,
+        "modelUrl": "",
+        "modelType": "3mf",
+        "modelUpdateTime": "2025-12-04T06:24:37.717Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "2497f33f-75f3-4b36-8ff5-3b58c2bbf07b",
+        "children": null
+      }
+    ],
+    "instances_order": [],
+    "boms_needed": false,
+    "boms": [],
+    "boms_of_filaments": [],
+    "boms_of_materials": [],
+    "boms_v2": null,
+    "boms_of_filaments_v2": null,
+    "boms_of_materials_v2": null,
+    "boms_of_other_parts": "",
+    "boms_of_other_part_list": [],
+    "boms_links": [],
+    "preset": {
+      "type": "",
+      "filamentConfig": [],
+      "printerConfig": [],
+      "processConfig": [],
+      "printerSettings": [],
+      "file": {
+        "name": "",
+        "size": 0,
+        "url": ""
+      }
+    },
+    "bomsRegion": {
+      "name": "",
+      "icon": "",
+      "link": "",
+      "countries": null
+    }
+  },
+  "status": 1,
+  "defaultInstanceId": 2243079,
+  "isStaffPicked": false,
+  "pickReason": "",
+  "isPrintable": true,
+  "isOfficial": false,
+  "isPointRedeemable": false,
+  "pointRedeemDetail": {
+    "price": 0,
+    "sku": "",
+    "status": 0
+  },
+  "isAlreadyRedeemed": false,
+  "isExclusive": true,
+  "designCustomizeCount": 0,
+  "customizedByMakerLab": false,
+  "contest": {
+    "contestId": 0,
+    "rank": 0,
+    "status": 0,
+    "contestName": "",
+    "contestStatus": 0,
+    "comment": ""
+  },
+  "categoryByMakerLab": "",
+  "boostInfo": {
+    "total": 9,
+    "boostDesignCnt": 0,
+    "boostDesignUserCnt": 0,
+    "canBoost": false,
+    "availableTotal": 0
+  },
+  "preset": {
+    "type": "",
+    "filamentConfig": [],
+    "printerConfig": [],
+    "processConfig": [],
+    "printerSettings": [],
+    "file": {
+      "name": "",
+      "size": 0,
+      "url": ""
+    }
+  },
+  "coverLandscape": "",
+  "coverPortrait": "https://makerworld.bblmw.com/makerworld/model/USb925bbdb1480e3/design/2025-12-04_057bec020c8648.png",
+  "steps": [],
+  "cyberBrick": {
+    "cyberBrickNeeded": false,
+    "mainControlConfig": {
+      "name": "",
+      "size": 0,
+      "url": "",
+      "uniKey": "",
+      "configName": "",
+      "note": "",
+      "encodeKey": "",
+      "encodeHash": "",
+      "fileCover": "",
+      "fileCoverTitle": "",
+      "checkSumFile": "",
+      "checkSum0": ""
+    },
+    "controlConfig": null,
+    "motionConfig": null,
+    "microPython": null,
+    "microPythonType": "",
+    "isOfficialController": false,
+    "controllerCover": {
+      "isRealLifePhoto": 0
+    },
+    "switchCovers": null,
+    "cyberBrickFramework": "",
+    "firmwareVersion": "",
+    "creationProtection": "",
+    "originMicroPython": null
+  },
+  "cyberBrickNeeded": false,
+  "isFeaturedBoms": false,
+  "isFeaturedCyberBrick": false,
+  "paidSetting": {
+    "isPaid": false,
+    "crowdfunding": 0
+  },
+  "hasBacked": false,
+  "isAIGC": false,
+  "crowdfundingInfo": {
+    "projectId": 0,
+    "rewardItemId": 0,
+    "title": "",
+    "subtitle": "",
+    "image": "",
+    "slug": ""
+  },
+  "abTestVariations": {
+    "bomPositionAndPrice": 0
+  },
+  "relateDesignDetail": null,
+  "relateDesignInfo": null,
+  "licenseDescriptionInfo": {
+    "title": "This user content is licensed under a Standard Digital File License.",
+    "content": "You shall not share, sub-license, sell, rent, host, transfer, or distribute in any way the digital or 3D printed versions of this object, nor any other derivative work of this object in its digital or physical format (including - but not limited to - remixes of this object, and hosting on other digital platforms). The objects may not be used without permission in any way whatsoever in which you charge money, or collect fees."
+  },
+  "tagsOriginal": [
+    "pill",
+    "pill box",
+    "Home Assistant",
+    "automation",
+    "organise",
+    "medication",
+    "health",
+    "personal",
+    "care",
+    "Box"
+  ]
+}

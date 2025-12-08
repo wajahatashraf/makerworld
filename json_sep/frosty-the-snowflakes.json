@@ -1,0 +1,1182 @@
+{
+  "id": 2078015,
+  "designType": 0,
+  "title": "Frosty the Snowflakes",
+  "slug": "frosty-the-snowflakes",
+  "titleTranslated": "",
+  "coverUrl": "https://makerworld.bblmw.com/makerworld/model/USa38f6c74adba83/design/2025-12-04_74b3b7476fe88.jpg",
+  "summary": "<p><span style=\"background-color: rgb(255,255,255); color: rgb(51,51,51); font-size: 16px\">Frosty the Snowflakes are 3d printed reproductions of my interpretation of the snowflakes seen in the background credits for “Frosty the Snowman”. These 20+ snowflake variations make a great holiday decoration spread out on a table, hung as a tree ornament, or use translucent filament and make it a window hanging. Pre-painted .3MF Files for groups and individual designs in multiple scales, small, medium, and large. Designed to scale in 25% increments.</span></p>",
+  "summaryTranslated": "",
+  "likeCount": 15,
+  "collectionCount": 24,
+  "shareCount": 0,
+  "printCount": 4,
+  "commentCount": 0,
+  "downloadCount": 34,
+  "rawModelFileDownloadCount": 4,
+  "readCount": 0,
+  "tags": [
+    "Christmas",
+    "snowflake",
+    "snow",
+    "decoration",
+    "holiday",
+    "seasonal",
+    "present",
+    "geometric",
+    "ornament",
+    "snowflakes",
+    "gift",
+    "frosty the snowman",
+    "rankinbass"
+  ],
+  "tagsTranslated": [
+    "Christmas",
+    "snowflake",
+    "snow",
+    "decoration",
+    "holiday",
+    "seasonal",
+    "present",
+    "geometric",
+    "ornament",
+    "snowflakes",
+    "gift",
+    "frosty the snowman",
+    "rankinbass"
+  ],
+  "designCreator": {
+    "uid": 2420735095,
+    "name": "RetroMaker",
+    "avatar": "https://public-cdn.bblmw.com/avatar/2420735095/2024-02-08_3dfb541d71147.png",
+    "fanCount": 16,
+    "followCount": 18,
+    "isFollowed": false,
+    "isBlacklist": false,
+    "certificated": true,
+    "handle": "retromaker",
+    "level": 7,
+    "gradeType": 1,
+    "canBeSubscribed": false,
+    "availableCreatorMembershipLevelCnt": 0,
+    "gotoPersonalHomepage": true,
+    "socialPreferenceMainSwitch": 1,
+    "blockUserChat": 1,
+    "blockUserCommentOrRatingOnModelOrProfile": 0,
+    "blockUserCommentOnPost": 0,
+    "blockUserMentionMe": 0
+  },
+  "designCreatorCustomization": {
+    "designHeader": "",
+    "designHeaderTranslated": "",
+    "designFooter": "",
+    "designFooterTranslated": ""
+  },
+  "categories": [
+    {
+      "id": 403,
+      "name": "Festivities",
+      "slug": "",
+      "picUrl": "",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    },
+    {
+      "id": 400,
+      "name": "Household",
+      "slug": "",
+      "picUrl": "https://public-cdn.bambulab.com/category/household.svg",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    }
+  ],
+  "modelId": "USa38f6c74adba83",
+  "hasLike": false,
+  "hasDislike": false,
+  "hasCollect": false,
+  "instances": [
+    {
+      "id": 2245171,
+      "profileId": 504526318,
+      "profile2dId": "",
+      "status": 1,
+      "title": "0.2mm layer, 2 walls, 15% infill",
+      "titleTranslated": "",
+      "summary": "<p>0.2 layer height</p><p>0.4 nozzle</p><p>Let the build plate cool completely before gently removing smaller fragile snowflakes.</p><p>Pre-Painted 2-3 color 3MF files.</p>",
+      "summaryTranslated": "",
+      "createTime": "2025-12-05T01:39:37Z",
+      "updateTime": "2025-12-08T10:26:03Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "2025-12-04_74b3b7476fe88.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/USa38f6c74adba83/504526318/instance/2025-12-04_74b3b7476fe88.jpg",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "N2S",
+            "devProductName": "A1",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "C12",
+              "devProductName": "P1S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USa38f6c74adba83/504526318/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 6165,
+              "weight": 23,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "5.36",
+                  "usedG": "17"
+                },
+                {
+                  "id": "2",
+                  "type": "PLA",
+                  "color": "#00FFFF",
+                  "usedM": "1.58",
+                  "usedG": "6"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 6165,
+      "weight": 23,
+      "instanceCreator": {
+        "uid": 2420735095,
+        "name": "RetroMaker",
+        "avatar": "https://public-cdn.bblmw.com/avatar/2420735095/2024-02-08_3dfb541d71147.png",
+        "fanCount": 16,
+        "followCount": 18,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": true,
+        "handle": "retromaker",
+        "level": 7,
+        "gradeType": 1,
+        "canBeSubscribed": false,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/USa38f6c74adba83/504526318/instance/2025-12-04_74b3b7476fe88.jpg",
+      "materialCnt": 2,
+      "isDefault": false,
+      "materialColorCnt": 2,
+      "needAms": true,
+      "instanceFilaments": [
+        {
+          "type": "PLA",
+          "color": "#FFFFFF",
+          "usedM": "5.36",
+          "usedG": "17"
+        },
+        {
+          "type": "PLA",
+          "color": "#00FFFF",
+          "usedM": "1.58",
+          "usedG": "6"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-05T01:39:31Z",
+      "downloadCount": 31,
+      "printCount": 4,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "2025-12-04_74b3b7476fe88.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/USa38f6c74adba83/504526318/instance/2025-12-04_74b3b7476fe88.jpg",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    }
+  ],
+  "license": "Standard Digital File License",
+  "allowReCreation": false,
+  "nsfw": false,
+  "originals": [],
+  "createTime": "2025-12-05T01:39:31Z",
+  "updateTime": "2025-12-08T10:26:03Z",
+  "modelSource": 1,
+  "designExtension": {
+    "design_setting": {
+      "allowOthersProfile": false,
+      "submitAsPrivate": false,
+      "designUpdateMsg": {
+        "noticeInstanceAuthor": false,
+        "noticeDownloadUser": false,
+        "content": "",
+        "images": null
+      },
+      "makerLab": "",
+      "makerLabVersion": ""
+    },
+    "design_pictures": [
+      {
+        "name": "cover",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USa38f6c74adba83/design/2025-12-04_74b3b7476fe88.jpg",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "image1.jpeg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USa38f6c74adba83/design/2025-12-04_5a8d8cac75937.jpeg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "image2.jpeg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USa38f6c74adba83/design/2025-12-04_e9334d977448f8.jpeg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "image3.jpeg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USa38f6c74adba83/design/2025-12-04_26326b2b19e7e8.jpeg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "image4.jpeg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USa38f6c74adba83/design/2025-12-04_8af5568be82f78.jpeg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "image0.jpeg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USa38f6c74adba83/design/2025-12-04_a2164b0e74581.jpeg",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "image1_(1).jpeg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USa38f6c74adba83/design/2025-12-04_e6341808d4425.jpeg",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "frostysnowflakes.gif",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USa38f6c74adba83/design/2025-12-04_aeac19dd256dc8.gif",
+        "isRealLifePhoto": 0
+      }
+    ],
+    "design_bom": [],
+    "design_guide": [],
+    "design_other": [],
+    "model_files": [
+      {
+        "thumbnailName": "",
+        "thumbnailSize": 0,
+        "thumbnailUrl": "",
+        "modelName": "",
+        "modelSize": 0,
+        "modelUrl": "",
+        "modelType": "",
+        "modelUpdateTime": "",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": true,
+        "dirName": "ALL the 3MF Files",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "a68e0fe6-b1df-48e1-a05c-7a4962f9e49d",
+        "children": [
+          {
+            "thumbnailName": "FrostySnowflake10.jpeg",
+            "thumbnailSize": 0,
+            "thumbnailUrl": "",
+            "modelName": "FrostySnowflake10.3mf",
+            "modelSize": 160616,
+            "modelUrl": "",
+            "modelType": "3mf",
+            "modelUpdateTime": "2025-12-05T01:28:34.028Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "03e9f099-7fff-4f7e-a2ee-d44e91d9e9ca",
+            "children": null
+          },
+          {
+            "thumbnailName": "FrostySnowflake6.jpeg",
+            "thumbnailSize": 0,
+            "thumbnailUrl": "",
+            "modelName": "FrostySnowflake6.3mf",
+            "modelSize": 50321,
+            "modelUrl": "",
+            "modelType": "3mf",
+            "modelUpdateTime": "2025-12-05T01:28:34.028Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "1cdbab2a-ef6f-4859-b638-ba7d536d98f9",
+            "children": null
+          },
+          {
+            "thumbnailName": "FrostySnowflake1.jpeg",
+            "thumbnailSize": 0,
+            "thumbnailUrl": "",
+            "modelName": "FrostySnowflake1.3mf",
+            "modelSize": 164581,
+            "modelUrl": "",
+            "modelType": "3mf",
+            "modelUpdateTime": "2025-12-05T01:28:34.028Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "d7bcc8a7-dd6c-4660-8e47-61987ce1dcc7",
+            "children": null
+          },
+          {
+            "thumbnailName": "FrostySnowflake1a.jpeg",
+            "thumbnailSize": 0,
+            "thumbnailUrl": "",
+            "modelName": "FrostySnowflake1a.3mf",
+            "modelSize": 91609,
+            "modelUrl": "",
+            "modelType": "3mf",
+            "modelUpdateTime": "2025-12-05T01:28:34.028Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "e3cee6a1-ffef-4f4c-b2e4-f8444d82b792",
+            "children": null
+          },
+          {
+            "thumbnailName": "FrostySnowflake1ax.jpeg",
+            "thumbnailSize": 0,
+            "thumbnailUrl": "",
+            "modelName": "FrostySnowflake1ax.3mf",
+            "modelSize": 78389,
+            "modelUrl": "",
+            "modelType": "3mf",
+            "modelUpdateTime": "2025-12-05T01:28:34.028Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "73ad17a0-617c-4fb1-9cf8-5d038914a503",
+            "children": null
+          },
+          {
+            "thumbnailName": "FrostySnowflake1b.jpeg",
+            "thumbnailSize": 0,
+            "thumbnailUrl": "",
+            "modelName": "FrostySnowflake1b.3mf",
+            "modelSize": 94516,
+            "modelUrl": "",
+            "modelType": "3mf",
+            "modelUpdateTime": "2025-12-05T01:28:34.028Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "d209135f-185c-4daa-9b32-931581275ed0",
+            "children": null
+          },
+          {
+            "thumbnailName": "FrostySnowflake1bx.jpeg",
+            "thumbnailSize": 0,
+            "thumbnailUrl": "",
+            "modelName": "FrostySnowflake1bx.3mf",
+            "modelSize": 82050,
+            "modelUrl": "",
+            "modelType": "3mf",
+            "modelUpdateTime": "2025-12-05T01:28:34.028Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "8f897bba-0f99-47dd-b671-1695daa56e97",
+            "children": null
+          },
+          {
+            "thumbnailName": "FrostySnowflake1c.jpeg",
+            "thumbnailSize": 0,
+            "thumbnailUrl": "",
+            "modelName": "FrostySnowflake1c.3mf",
+            "modelSize": 97236,
+            "modelUrl": "",
+            "modelType": "3mf",
+            "modelUpdateTime": "2025-12-05T01:28:34.028Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "1fb7149c-bd8d-4719-97d3-512972e90bb2",
+            "children": null
+          },
+          {
+            "thumbnailName": "FrostySnowflake2.jpeg",
+            "thumbnailSize": 0,
+            "thumbnailUrl": "",
+            "modelName": "FrostySnowflake2.3mf",
+            "modelSize": 166984,
+            "modelUrl": "",
+            "modelType": "3mf",
+            "modelUpdateTime": "2025-12-05T01:28:34.028Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "f7e193c1-9202-4e55-8e12-1476533089f8",
+            "children": null
+          },
+          {
+            "thumbnailName": "FrostySnowflake2a.jpeg",
+            "thumbnailSize": 0,
+            "thumbnailUrl": "",
+            "modelName": "FrostySnowflake2a.3mf",
+            "modelSize": 76041,
+            "modelUrl": "",
+            "modelType": "3mf",
+            "modelUpdateTime": "2025-12-05T01:28:34.028Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "3811b991-16b1-4147-bdb9-ca1ef10da5a4",
+            "children": null
+          },
+          {
+            "thumbnailName": "FrostySnowflake2ax.jpeg",
+            "thumbnailSize": 0,
+            "thumbnailUrl": "",
+            "modelName": "FrostySnowflake2ax.3mf",
+            "modelSize": 58739,
+            "modelUrl": "",
+            "modelType": "3mf",
+            "modelUpdateTime": "2025-12-05T01:28:34.028Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "4a2d96ec-5fc0-496a-abb5-9e111839b592",
+            "children": null
+          },
+          {
+            "thumbnailName": "FrostySnowflake2b.jpeg",
+            "thumbnailSize": 0,
+            "thumbnailUrl": "",
+            "modelName": "FrostySnowflake2b.3mf",
+            "modelSize": 70570,
+            "modelUrl": "",
+            "modelType": "3mf",
+            "modelUpdateTime": "2025-12-05T01:28:34.028Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "649ec4a0-bb42-413c-830e-2faae26ab447",
+            "children": null
+          },
+          {
+            "thumbnailName": "FrostySnowflake2bx.jpeg",
+            "thumbnailSize": 0,
+            "thumbnailUrl": "",
+            "modelName": "FrostySnowflake2bx.3mf",
+            "modelSize": 62238,
+            "modelUrl": "",
+            "modelType": "3mf",
+            "modelUpdateTime": "2025-12-05T01:28:34.028Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "5d404236-ff95-4a3e-8e50-0d69bca5177d",
+            "children": null
+          },
+          {
+            "thumbnailName": "FrostySnowflake2c.jpeg",
+            "thumbnailSize": 0,
+            "thumbnailUrl": "",
+            "modelName": "FrostySnowflake2c.3mf",
+            "modelSize": 72564,
+            "modelUrl": "",
+            "modelType": "3mf",
+            "modelUpdateTime": "2025-12-05T01:28:34.028Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "f63f615c-467a-471b-9ee5-40faa29314ad",
+            "children": null
+          },
+          {
+            "thumbnailName": "FrostySnowflake3.jpeg",
+            "thumbnailSize": 0,
+            "thumbnailUrl": "",
+            "modelName": "FrostySnowflake3.3mf",
+            "modelSize": 372014,
+            "modelUrl": "",
+            "modelType": "3mf",
+            "modelUpdateTime": "2025-12-05T01:28:34.028Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "388a80e7-d422-481f-bd67-05ae5c0e755d",
+            "children": null
+          },
+          {
+            "thumbnailName": "FrostySnowflake3a.jpeg",
+            "thumbnailSize": 0,
+            "thumbnailUrl": "",
+            "modelName": "FrostySnowflake3a.3mf",
+            "modelSize": 151142,
+            "modelUrl": "",
+            "modelType": "3mf",
+            "modelUpdateTime": "2025-12-05T01:28:34.028Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "aff54854-afea-4409-b89d-f1f1e0ad27fa",
+            "children": null
+          },
+          {
+            "thumbnailName": "FrostySnowflake3ax.jpeg",
+            "thumbnailSize": 0,
+            "thumbnailUrl": "",
+            "modelName": "FrostySnowflake3ax.3mf",
+            "modelSize": 122134,
+            "modelUrl": "",
+            "modelType": "3mf",
+            "modelUpdateTime": "2025-12-05T01:28:34.028Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "f8030a61-8183-448a-91a7-255825626173",
+            "children": null
+          },
+          {
+            "thumbnailName": "FrostySnowflake3b.jpeg",
+            "thumbnailSize": 0,
+            "thumbnailUrl": "",
+            "modelName": "FrostySnowflake3b.3mf",
+            "modelSize": 134427,
+            "modelUrl": "",
+            "modelType": "3mf",
+            "modelUpdateTime": "2025-12-05T01:28:34.028Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "9540b126-46b1-45c5-99c5-8a4f4dedbc27",
+            "children": null
+          },
+          {
+            "thumbnailName": "FrostySnowflake3bx.jpeg",
+            "thumbnailSize": 0,
+            "thumbnailUrl": "",
+            "modelName": "FrostySnowflake3bx.3mf",
+            "modelSize": 101577,
+            "modelUrl": "",
+            "modelType": "3mf",
+            "modelUpdateTime": "2025-12-05T01:28:34.028Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "2a3a2392-44ec-4204-9945-ebd46d08bdf0",
+            "children": null
+          },
+          {
+            "thumbnailName": "FrostySnowflake4.jpeg",
+            "thumbnailSize": 0,
+            "thumbnailUrl": "",
+            "modelName": "FrostySnowflake4.3mf",
+            "modelSize": 51614,
+            "modelUrl": "",
+            "modelType": "3mf",
+            "modelUpdateTime": "2025-12-05T01:28:34.028Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "cd83a323-f7e3-4035-a760-907772ab65fe",
+            "children": null
+          },
+          {
+            "thumbnailName": "FrostySnowflake4x.jpeg",
+            "thumbnailSize": 0,
+            "thumbnailUrl": "",
+            "modelName": "FrostySnowflake4x.3mf",
+            "modelSize": 47961,
+            "modelUrl": "",
+            "modelType": "3mf",
+            "modelUpdateTime": "2025-12-05T01:28:34.028Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "378b1c8f-0ad8-4bc7-b229-1b9b1ec1ce7a",
+            "children": null
+          },
+          {
+            "thumbnailName": "FrostySnowflake5.jpeg",
+            "thumbnailSize": 0,
+            "thumbnailUrl": "",
+            "modelName": "FrostySnowflake5.3mf",
+            "modelSize": 69779,
+            "modelUrl": "",
+            "modelType": "3mf",
+            "modelUpdateTime": "2025-12-05T01:28:34.028Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "5890ea8e-d1ff-4510-b869-124d3fdfeae2",
+            "children": null
+          },
+          {
+            "thumbnailName": "FrostySnowflake5x.jpeg",
+            "thumbnailSize": 0,
+            "thumbnailUrl": "",
+            "modelName": "FrostySnowflake5x.3mf",
+            "modelSize": 50334,
+            "modelUrl": "",
+            "modelType": "3mf",
+            "modelUpdateTime": "2025-12-05T01:28:34.028Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "9ff5c363-87f8-49b6-bb73-bca52c89cad5",
+            "children": null
+          }
+        ]
+      }
+    ],
+    "instances_order": [],
+    "boms_needed": false,
+    "boms": [],
+    "boms_of_filaments": [],
+    "boms_of_materials": [],
+    "boms_v2": null,
+    "boms_of_filaments_v2": null,
+    "boms_of_materials_v2": null,
+    "boms_of_other_parts": "",
+    "boms_of_other_part_list": [],
+    "boms_links": [],
+    "preset": {
+      "type": "",
+      "filamentConfig": [],
+      "printerConfig": [],
+      "processConfig": [],
+      "printerSettings": [],
+      "file": {
+        "name": "",
+        "size": 0,
+        "url": ""
+      }
+    },
+    "bomsRegion": {
+      "name": "",
+      "icon": "",
+      "link": "",
+      "countries": null
+    }
+  },
+  "status": 1,
+  "defaultInstanceId": 2245171,
+  "isStaffPicked": false,
+  "pickReason": "",
+  "isPrintable": true,
+  "isOfficial": false,
+  "isPointRedeemable": false,
+  "pointRedeemDetail": {
+    "price": 0,
+    "sku": "",
+    "status": 0
+  },
+  "isAlreadyRedeemed": false,
+  "isExclusive": false,
+  "designCustomizeCount": 0,
+  "customizedByMakerLab": false,
+  "contest": {
+    "contestId": 120,
+    "rank": 0,
+    "status": 1,
+    "contestName": "Printmas 2025",
+    "contestStatus": 2,
+    "comment": ""
+  },
+  "categoryByMakerLab": "",
+  "boostInfo": {
+    "total": 0,
+    "boostDesignCnt": 0,
+    "boostDesignUserCnt": 0,
+    "canBoost": false,
+    "availableTotal": 0
+  },
+  "preset": {
+    "type": "",
+    "filamentConfig": [],
+    "printerConfig": [],
+    "processConfig": [],
+    "printerSettings": [],
+    "file": {
+      "name": "",
+      "size": 0,
+      "url": ""
+    }
+  },
+  "coverLandscape": "",
+  "coverPortrait": "https://makerworld.bblmw.com/makerworld/model/USa38f6c74adba83/design/2025-12-04_7804f417afcc4.jpeg",
+  "steps": [],
+  "cyberBrick": {
+    "cyberBrickNeeded": false,
+    "mainControlConfig": {
+      "name": "",
+      "size": 0,
+      "url": "",
+      "uniKey": "",
+      "configName": "",
+      "note": "",
+      "encodeKey": "",
+      "encodeHash": "",
+      "fileCover": "",
+      "fileCoverTitle": "",
+      "checkSumFile": "",
+      "checkSum0": ""
+    },
+    "controlConfig": null,
+    "motionConfig": null,
+    "microPython": null,
+    "microPythonType": "",
+    "isOfficialController": false,
+    "controllerCover": {
+      "isRealLifePhoto": 0
+    },
+    "switchCovers": null,
+    "cyberBrickFramework": "",
+    "firmwareVersion": "",
+    "creationProtection": "",
+    "originMicroPython": null
+  },
+  "cyberBrickNeeded": false,
+  "isFeaturedBoms": false,
+  "isFeaturedCyberBrick": false,
+  "paidSetting": {
+    "isPaid": false,
+    "crowdfunding": 0
+  },
+  "hasBacked": false,
+  "isAIGC": false,
+  "crowdfundingInfo": {
+    "projectId": 0,
+    "rewardItemId": 0,
+    "title": "",
+    "subtitle": "",
+    "image": "",
+    "slug": ""
+  },
+  "abTestVariations": {
+    "bomPositionAndPrice": 0
+  },
+  "relateDesignDetail": null,
+  "relateDesignInfo": null,
+  "licenseDescriptionInfo": {
+    "title": "This user content is licensed under a Standard Digital File License.",
+    "content": "You shall not share, sub-license, sell, rent, host, transfer, or distribute in any way the digital or 3D printed versions of this object, nor any other derivative work of this object in its digital or physical format (including - but not limited to - remixes of this object, and hosting on other digital platforms). The objects may not be used without permission in any way whatsoever in which you charge money, or collect fees."
+  },
+  "tagsOriginal": [
+    "Christmas",
+    "snowflake",
+    "snow",
+    "decoration",
+    "holiday",
+    "seasonal",
+    "present",
+    "geometric",
+    "ornament",
+    "snowflakes",
+    "gift",
+    "frosty the snowman",
+    "rankinbass"
+  ]
+}

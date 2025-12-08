@@ -1,0 +1,2597 @@
+{
+  "id": 2086052,
+  "designType": 0,
+  "title": "Festive Christmas Tree Sculpture Lamp",
+  "slug": "festive-christmas-tree-sculpture-lamp",
+  "titleTranslated": "",
+  "coverUrl": "https://makerworld.bblmw.com/makerworld/model/USa7ec27ef50cd9b/design/2025-12-06_86ab1263e26f28.jpg",
+  "summary": "<h2><strong>Christmas Tree Lamp Sculpture </strong></h2><figure class=\"image\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002086052/design/2025-12-07_fe327144b4c028.jpg\"></figure><p>It’s that time of year when I’m desperately trying to distract my idle brain from anything economically useful, while also briefly imagining that maybe, just <i>maybe</i>, this year I can recapture some of the Christmas magic that is truly and unequivocally gone. I suppose spending hours and hours in Fusion 360 and wasting my money on roll after roll of filament is marginally more productive than buying loved ones junk they don’t need.</p><p>&nbsp;</p><p>What we have here is a Christmas Tree Lamp Sculpture that I designed. Makes your instagram look like you have yourself together. You get to build it yourself. It’s fun…ish to assemble. Just challenging enough that it feels like you actually did something, not so challenging that it’s frustrating (citation needed). No glue or screws; everything snaps together.</p><p>&nbsp;</p><p>It was designed with the Bambu Labs Lamp Kit in mind, but it fits most similar fixtures that are less than 75mm in diameter. It also looks nice without a light at all.</p><p>&nbsp;</p><p>It works great as a conversation piece to redirect your uncle away from whatever inane new conspiracy theory he brought to Christmas Eve dinner. “Wow, uncle Mitch, no I hadn’t heard about that YouTube crypto bro unmasking a ring of ferret hide counterfeiters — hey look at that, doesn’t this remind you of the model airplanes you used to make when you were a kid?” Trust me, it’ll work like sorcery.</p><p>&nbsp;</p><p>Three versions of the model are available:</p><ul><li>Plain Tree (No AMS required)</li><li>Snow tipped branches</li><li>Branches with Christmas Ornaments</li></ul><p>It can be topped with or without a star. Uses around 200g of filament in total.</p><h3><strong>Printed Part Requirements</strong></h3><figure class=\"image\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002086052/design/2025-12-06_aed14f581424c.jpg\"></figure><h4>Core:</h4><ul><li><i><strong>Notched ribs</strong></i> - 8 pieces; hold the branches</li><li><i><strong>Bottom base</strong></i> - Joins the ribs at the bottom</li><li><i><strong>Top hub</strong></i> - Joins the ribs at the top</li></ul><h4>Branches (Any Style)</h4><ul><li><i><strong>Large branches</strong></i> - 16 total; located on the bottom notches</li><li><i><strong>Medium branches</strong></i> - 12 total; located in the lower-middle notches</li><li><i><strong>Small branches</strong></i> - 16 total; located in the upper-middle notches</li><li><i><strong>Extra small branches</strong></i> - 8 total; located at the very top</li></ul><h4>Finishing Parts:</h4><ul><li><i><strong>Shroud</strong> -</i> Use the closed or open shroud depending on whether you are printing a star (allows some light to pass through an illuminate the star).</li><li><i><strong>Peak</strong> - </i>Two variants, for the star and without the star; star variant has openings to allow some light through to shine on the star — must be used with the open shroud to work.</li><li><i><strong>Coupling Rod</strong></i> - Small rod helps fasten the peak to the hub.</li><li><i><strong>Star</strong></i> - Self explanatory.</li><li><i><strong>Lamp Housing</strong> - </i>If you&#39;re using the Bambu Labs lamp kit, this will help keep it tidy and centered at the bottom. Entirely optional and works just fin without it.</li></ul><h3><strong>How To Print</strong></h3><p><i><strong>Print one of the core profiles</strong></i> — there are unique profiles for A1, and P/X/H-series printers in a (possibly futile) attempt to address tolerance variations between these models. These profiles will include all the structural parts, as well as the top shroud and optional star ornament. Tolerance is tight on purpose, but if insertion is impossible or you repeatedly break parts trying to get ribs installed, even with the special printer-specific profile, let me know and I&#39;ll try creating specific base and hub models for the A1 machine.</p><p>&nbsp;</p><p><strong>Print one of the branch profiles</strong> — these are universal profiles since the Z-tolerance is near identical across machines.</p><p>&nbsp;</p><p><i>*For A1 Mini users: the ribs just barely fit on the bed in software — 1 rib at a time — but I have no way to know if this will actually print successfully because I do not have a machine to test it on. Therefore, cannot confirm whether it will work or not. For this reason I have not included an A1 Mini compatible profile. If you want to try it, let me know how it goes and feel free to publish the profile yourself.</i></p><h3><strong>Assembly</strong></h3><figure class=\"media\"><oembed url=\"https://youtu.be/yl8ZrhfHiw8\"></oembed></figure><ol><li><p><i><strong>Build the core frame</strong></i> - There are 8 identical ribs, each with 13 notches. First insert all 8 ribs into the top hub, then bend them slightly to insert them into the bottom base. Try to grip close to the insertion point to avoid snapping the rib.</p><p>&nbsp;</p></li><li><p><i><strong>Install the branches</strong></i> - Once the core structure is complete, start at the bottom and install branches into alternating notches by gripping the rib near the back of the notch and pressing firmly until you feel it click in. Work your way around the tree, one ring of branches at a time, moving the tree through the large, medium, small, and extra small branches. <i>Deal with tight notches (gently)</i> - If the notch is slightly too tight for the branch, use a screw driver or a knife to ever ever <i>ever</i> so slightly pry the notch open. You’re just giving it a bit of flex, not carving a doorway.</p><p>&nbsp;</p></li><li><p><i><strong>Finish the top</strong></i> - Gently, but firmly press the shroud into the top hub, then the coupling rod, then the peak, and finally the star at the top if that’s the version you’re going with.</p><p>&nbsp;</p></li><li><p><i><strong>Mount to the lamp</strong></i> - Install the Lamp Kit into the lamp housing, then press the bottom base into the lamp housing so the whole structure seats neatly over the light.</p><p>&nbsp;</p></li><li><i><strong>Enjoy the fleeting moment</strong></i> - Enjoy feeling festive for a moment until you remember that this didn’t actually bring back the magic.</li></ol><h3><strong>Possible Issues</strong></h3><p><i><strong>The notches in the ribs are too tight</strong></i></p><p>You have two options. 1) Use a knife or screw driver and just barely pry them open. 2) Adjust contour compensation in Bambu Studio about 0.1mm and reprint. Prying them open the tiniest bit will probably work though. Try that first.</p><figure class=\"image image_resized\" style=\"width: 50.08%\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002086052/design/2025-12-06_3384f6103724d8.jpeg\"><figcaption>Gentle, and I mean really gentle. It&#39;ll take next to nothing to open it up enough to fit.</figcaption></figure><p>&nbsp;</p><p><i><strong>The ribs don’t fit into the hub or the base</strong></i></p><p>You might have printed with the wrong profile for your machine, or might’ve just gotten unlucky in the dimensional accuracy of your particular machine. Reprint the hub and base with 0.1–0.2mm hole compensation.</p><p>&nbsp;</p><p><i><strong>Everyone seems so happy but I keep crying in the shower</strong></i></p><p>That’s normal. You can’t spend 8–12 formative years of childhood experiencing escalating dopamine rushes every Christmas and then finally get to adulthood and feel okay. That drug isn’t going to keep hitting the same way. What you are feeling is an emotional void — grief — so go ahead and just cry in the shower.</p><h3><strong>Printing Notes</strong></h3><p>You’ll need to print 1 plate of extra-small branches, 1 plate of small branches, 2 plates of medium branches, and 2 plates of large branches.</p><p>&nbsp;</p><p>Branches are 1mm thick and translucent filament will have a very different effect from a more solid filament. Feel free to experiment, but I found the shadows of the ribs too noticeable through translucent filament and it disrupted the visual noise of the branches too much. Photo for reference.</p><p>&nbsp;</p><p>Prints best on X/P/H-series printers; A-series printers may have hole tolerance issues; use the provided A1 and A1 mini profiles which have 0.15mm hole compensation. If printing on an A-Series printer, I strongly recommend printing the base, hub, 1 rib and 1 branch to test the fit before continuing with the full parts list. You can adjust the hole tolerance slightly using hole/contour compensation in Bambu Studio on the computer (Link to Bambu Labs guide to hole/contour compensation settings).</p><h2>Please clap</h2><p>This model took a ton of work and burned a lot of filament. If you think it&#39;s cool, or you want to remind me that there&#39;s still joy and cheer in this world, throw me a boost.</p><p>&nbsp;</p><boostme><boosttitle>Boost Me</boosttitle><boostcontent>Tell me I&#39;m on the nice list this year. 🥺</boostcontent></boostme>",
+  "summaryTranslated": "",
+  "likeCount": 21,
+  "collectionCount": 44,
+  "shareCount": 0,
+  "printCount": 1,
+  "commentCount": 0,
+  "downloadCount": 11,
+  "rawModelFileDownloadCount": 0,
+  "readCount": 0,
+  "tags": [
+    "Christmas",
+    "decor",
+    "decoratative",
+    "holiday",
+    "christmas tree",
+    "tree",
+    "Art",
+    "sculpture",
+    "Model",
+    "Assemble",
+    "modelkit",
+    "Lamp",
+    "nightlight",
+    "nightlightdecor",
+    "christmasdecoaration",
+    "christmasdecor",
+    "art",
+    "winter",
+    "winterdecor",
+    "holidaydecor",
+    "holidaydecoration",
+    "tabletop",
+    "centerpiece",
+    "homeaccent",
+    "ornament",
+    "seasonaldecor",
+    "festive",
+    "cozy",
+    "christmas decor",
+    "holiday decor",
+    "christmas lamp",
+    "seasonal decor",
+    "christmas decoration",
+    "winter decor",
+    "winter decoration",
+    "cozy decor",
+    "christmas ornament",
+    "christmas light",
+    "night light",
+    "christmas",
+    "Christmas\\",
+    "holiday decoration",
+    "christmas tree 2025",
+    "christmas tree 2026",
+    "christmas tree decoration",
+    "holiday tree",
+    "home accent",
+    "home accents",
+    "home decoration",
+    "lamp"
+  ],
+  "tagsTranslated": [
+    "Christmas",
+    "decor",
+    "decoratative",
+    "holiday",
+    "christmas tree",
+    "tree",
+    "Art",
+    "sculpture",
+    "Model",
+    "Assemble",
+    "modelkit",
+    "Lamp",
+    "nightlight",
+    "nightlightdecor",
+    "christmasdecoaration",
+    "christmasdecor",
+    "art",
+    "winter",
+    "winterdecor",
+    "holidaydecor",
+    "holidaydecoration",
+    "tabletop",
+    "centerpiece",
+    "homeaccent",
+    "ornament",
+    "seasonaldecor",
+    "festive",
+    "cozy",
+    "christmas decor",
+    "holiday decor",
+    "christmas lamp",
+    "seasonal decor",
+    "christmas decoration",
+    "winter decor",
+    "winter decoration",
+    "cozy decor",
+    "christmas ornament",
+    "christmas light",
+    "night light",
+    "christmas",
+    "Christmas\\",
+    "holiday decoration",
+    "christmas tree 2025",
+    "christmas tree 2026",
+    "christmas tree decoration",
+    "holiday tree",
+    "home accent",
+    "home accents",
+    "home decoration",
+    "lamp"
+  ],
+  "designCreator": {
+    "uid": 402575910,
+    "name": "William",
+    "avatar": "https://public-cdn.bblmw.com/avatar/402575910/2024-02-18_535e30aa0a337.jpeg",
+    "fanCount": 286,
+    "followCount": 6,
+    "isFollowed": false,
+    "isBlacklist": false,
+    "certificated": false,
+    "handle": "plymouthvan",
+    "level": 20,
+    "gradeType": 3,
+    "canBeSubscribed": false,
+    "availableCreatorMembershipLevelCnt": 0,
+    "gotoPersonalHomepage": true,
+    "socialPreferenceMainSwitch": 1,
+    "blockUserChat": 1,
+    "blockUserCommentOrRatingOnModelOrProfile": 0,
+    "blockUserCommentOnPost": 0,
+    "blockUserMentionMe": 0
+  },
+  "designCreatorCustomization": {
+    "designHeader": "",
+    "designHeaderTranslated": "",
+    "designFooter": "",
+    "designFooterTranslated": ""
+  },
+  "categories": [
+    {
+      "id": 401,
+      "name": "Decor",
+      "slug": "",
+      "picUrl": "",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    },
+    {
+      "id": 400,
+      "name": "Household",
+      "slug": "",
+      "picUrl": "https://public-cdn.bambulab.com/category/household.svg",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    }
+  ],
+  "modelId": "USa7ec27ef50cd9b",
+  "hasLike": false,
+  "hasDislike": false,
+  "hasCollect": false,
+  "instances": [
+    {
+      "id": 2254601,
+      "profileId": 507656223,
+      "profile2dId": "",
+      "status": 1,
+      "title": "Core Structure - P/X/H Series Printers",
+      "titleTranslated": "",
+      "summary": "<p>This is the core structure for the X/P/H series printers. This profile includes only the core components:</p><ul><li>Bottom Base</li><li>Top Hub</li><li>Ribs</li><li>Lamp-Kit Housing (Optional)</li></ul><p>After you print this, choose one of the branch style profiles to print the branches.</p>",
+      "summaryTranslated": "",
+      "createTime": "2025-12-07T05:58:31Z",
+      "updateTime": "2025-12-08T08:23:19Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "Gemini_Generated_Image_as057ias057ias05.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/USa7ec27ef50cd9b/507656223/instance/2025-12-07_c55a9c6044e3b8.jpg",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "BL-P001",
+            "devProductName": "X1 Carbon",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C12",
+              "devProductName": "P1S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "Hub & Base",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USa7ec27ef50cd9b/507656223/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 2613,
+              "weight": 18,
+              "filaments": [
+                {
+                  "id": "5",
+                  "type": "PLA",
+                  "color": "#057748",
+                  "usedM": "5.93",
+                  "usedG": "18"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 2,
+              "name": "Ribs",
+              "thumbnail": {
+                "name": "plate_2.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USa7ec27ef50cd9b/507656223/instance/plate_2.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 6193,
+              "weight": 42,
+              "filaments": [
+                {
+                  "id": "5",
+                  "type": "PLA",
+                  "color": "#057748",
+                  "usedM": "13.89",
+                  "usedG": "42"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 3,
+              "name": "Lamp Housing",
+              "thumbnail": {
+                "name": "plate_3.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USa7ec27ef50cd9b/507656223/instance/plate_3.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 3590,
+              "weight": 28,
+              "filaments": [
+                {
+                  "id": "5",
+                  "type": "PLA",
+                  "color": "#057748",
+                  "usedM": "9.20",
+                  "usedG": "28"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 12396,
+      "weight": 88,
+      "instanceCreator": {
+        "uid": 402575910,
+        "name": "William",
+        "avatar": "https://public-cdn.bblmw.com/avatar/402575910/2024-02-18_535e30aa0a337.jpeg",
+        "fanCount": 286,
+        "followCount": 6,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "plymouthvan",
+        "level": 20,
+        "gradeType": 3,
+        "canBeSubscribed": false,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/USa7ec27ef50cd9b/507656223/instance/2025-12-07_c55a9c6044e3b8.jpg",
+      "materialCnt": 1,
+      "isDefault": false,
+      "materialColorCnt": 1,
+      "needAms": false,
+      "instanceFilaments": [
+        {
+          "type": "PLA",
+          "color": "#057748",
+          "usedM": "29.02",
+          "usedG": "88"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-07T05:58:29Z",
+      "downloadCount": 7,
+      "printCount": 0,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "Gemini_Generated_Image_as057ias057ias05.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/USa7ec27ef50cd9b/507656223/instance/2025-12-07_c55a9c6044e3b8.jpg",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    },
+    {
+      "id": 2254624,
+      "profileId": 507661234,
+      "profile2dId": "",
+      "status": 1,
+      "title": "Core Structure - A1 Printer",
+      "titleTranslated": "",
+      "summary": "<p>This is the core structure for the A1 printer. This is largely an experimental profile since the tolerance on these printers is less precise. If you I suggest printing minimal parts first to test the fit. If you have trouble with the fit after using this profile, let me know and I will look into tuning a model specifically for this printer.</p><p>&nbsp;</p><p>This profile includes only the core components:</p><ul><li>Bottom Base</li><li>Top Hub</li><li>Ribs</li><li>Lamp-Kit Housing (Optional)</li></ul><p>After you print this, choose one of the branch style profiles to print the branches.</p>",
+      "summaryTranslated": "",
+      "createTime": "2025-12-07T06:06:48Z",
+      "updateTime": "2025-12-07T08:27:53Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "Core-Structure.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/USa7ec27ef50cd9b/507661234/instance/2025-12-07_f2e49e24ca939.jpg",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "N2S",
+            "devProductName": "A1",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [],
+          "plates": [
+            {
+              "index": 1,
+              "name": "Hub & Base",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USa7ec27ef50cd9b/507661234/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 2790,
+              "weight": 18,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#118040",
+                  "usedM": "5.80",
+                  "usedG": "18"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 2,
+              "name": "Ribs",
+              "thumbnail": {
+                "name": "plate_2.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USa7ec27ef50cd9b/507661234/instance/plate_2.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 6570,
+              "weight": 41,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#118040",
+                  "usedM": "13.43",
+                  "usedG": "41"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 3,
+              "name": "Lamp Housing",
+              "thumbnail": {
+                "name": "plate_3.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USa7ec27ef50cd9b/507661234/instance/plate_3.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 3918,
+              "weight": 27,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#118040",
+                  "usedM": "9.05",
+                  "usedG": "27"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 13278,
+      "weight": 86,
+      "instanceCreator": {
+        "uid": 402575910,
+        "name": "William",
+        "avatar": "https://public-cdn.bblmw.com/avatar/402575910/2024-02-18_535e30aa0a337.jpeg",
+        "fanCount": 286,
+        "followCount": 6,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "plymouthvan",
+        "level": 20,
+        "gradeType": 3,
+        "canBeSubscribed": false,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/USa7ec27ef50cd9b/507661234/instance/2025-12-07_f2e49e24ca939.jpg",
+      "materialCnt": 1,
+      "isDefault": false,
+      "materialColorCnt": 1,
+      "needAms": false,
+      "instanceFilaments": [
+        {
+          "type": "PLA",
+          "color": "#118040",
+          "usedM": "28.28",
+          "usedG": "86"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-07T06:06:48Z",
+      "downloadCount": 1,
+      "printCount": 0,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "Core-Structure.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/USa7ec27ef50cd9b/507661234/instance/2025-12-07_f2e49e24ca939.jpg",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    },
+    {
+      "id": 2254646,
+      "profileId": 507666945,
+      "profile2dId": "",
+      "status": 1,
+      "title": "Ornament Branches + Star Peak",
+      "titleTranslated": "",
+      "summary": "<p>This profile includes the ornament covered branch theme and includes the open shroud and star peak.</p><ul><li>Plate 1: Large Branches (Print Twice; 16 total)</li><li>Plate 2: Medium Branches (Print Twice; 12 total)</li><li>Plate 3: Small Branches (Print Once; 16 total)</li><li>Plate 4: Shroud and Peak</li></ul>",
+      "summaryTranslated": "",
+      "createTime": "2025-12-07T06:16:33Z",
+      "updateTime": "2025-12-07T19:15:09Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "12-06-25_234442.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/USa7ec27ef50cd9b/507666945/instance/2025-12-07_29cb1e808c9b18.jpg",
+              "isRealLifePhoto": 1
+            },
+            {
+              "name": "12-06-25_234844.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/USa7ec27ef50cd9b/507666945/instance/2025-12-07_d4b3be11541ea.jpg",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "BL-P001",
+            "devProductName": "X1 Carbon",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C12",
+              "devProductName": "P1S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N2S",
+              "devProductName": "A1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "Large Branches (Print Twice)",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USa7ec27ef50cd9b/507666945/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 5213,
+              "weight": 36,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#0F80FF",
+                  "usedM": "0.23",
+                  "usedG": "1"
+                },
+                {
+                  "id": "4",
+                  "type": "PLA",
+                  "color": "#FB0207",
+                  "usedM": "0.17",
+                  "usedG": "1"
+                },
+                {
+                  "id": "5",
+                  "type": "PLA",
+                  "color": "#057748",
+                  "usedM": "11.05",
+                  "usedG": "33"
+                },
+                {
+                  "id": "6",
+                  "type": "PLA",
+                  "color": "#FECC66",
+                  "usedM": "0.30",
+                  "usedG": "1"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 2,
+              "name": "Medium Branches (Print Twice)",
+              "thumbnail": {
+                "name": "plate_2.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USa7ec27ef50cd9b/507666945/instance/plate_2.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 3585,
+              "weight": 24,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#0F80FF",
+                  "usedM": "0.21",
+                  "usedG": "1"
+                },
+                {
+                  "id": "4",
+                  "type": "PLA",
+                  "color": "#FB0207",
+                  "usedM": "0.18",
+                  "usedG": "1"
+                },
+                {
+                  "id": "5",
+                  "type": "PLA",
+                  "color": "#057748",
+                  "usedM": "6.74",
+                  "usedG": "21"
+                },
+                {
+                  "id": "6",
+                  "type": "PLA",
+                  "color": "#FECC66",
+                  "usedM": "0.27",
+                  "usedG": "1"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 3,
+              "name": "Small Branches (Print Once)",
+              "thumbnail": {
+                "name": "plate_3.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USa7ec27ef50cd9b/507666945/instance/plate_3.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 6004,
+              "weight": 37,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#0F80FF",
+                  "usedM": "0.23",
+                  "usedG": "1"
+                },
+                {
+                  "id": "4",
+                  "type": "PLA",
+                  "color": "#FB0207",
+                  "usedM": "0.22",
+                  "usedG": "1"
+                },
+                {
+                  "id": "5",
+                  "type": "PLA",
+                  "color": "#057748",
+                  "usedM": "11.32",
+                  "usedG": "34"
+                },
+                {
+                  "id": "6",
+                  "type": "PLA",
+                  "color": "#FECC66",
+                  "usedM": "0.28",
+                  "usedG": "1"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 4,
+              "name": "Extra Small Branches (Print Once)",
+              "thumbnail": {
+                "name": "plate_4.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USa7ec27ef50cd9b/507666945/instance/plate_4.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 2884,
+              "weight": 16,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#0F80FF",
+                  "usedM": "0.21",
+                  "usedG": "1"
+                },
+                {
+                  "id": "4",
+                  "type": "PLA",
+                  "color": "#FB0207",
+                  "usedM": "0.17",
+                  "usedG": "1"
+                },
+                {
+                  "id": "5",
+                  "type": "PLA",
+                  "color": "#057748",
+                  "usedM": "4.08",
+                  "usedG": "13"
+                },
+                {
+                  "id": "6",
+                  "type": "PLA",
+                  "color": "#FECC66",
+                  "usedM": "0.27",
+                  "usedG": "1"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 5,
+              "name": "Star Ornament",
+              "thumbnail": {
+                "name": "plate_5.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USa7ec27ef50cd9b/507666945/instance/plate_5.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 1172,
+              "weight": 3,
+              "filaments": [
+                {
+                  "id": "6",
+                  "type": "PLA",
+                  "color": "#FECC66",
+                  "usedM": "0.94",
+                  "usedG": "3"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 6,
+              "name": "Shroud & Peak",
+              "thumbnail": {
+                "name": "plate_6.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USa7ec27ef50cd9b/507666945/instance/plate_6.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 2736,
+              "weight": 13,
+              "filaments": [
+                {
+                  "id": "5",
+                  "type": "PLA",
+                  "color": "#057748",
+                  "usedM": "4.03",
+                  "usedG": "13"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 21594,
+      "weight": 129,
+      "instanceCreator": {
+        "uid": 402575910,
+        "name": "William",
+        "avatar": "https://public-cdn.bblmw.com/avatar/402575910/2024-02-18_535e30aa0a337.jpeg",
+        "fanCount": 286,
+        "followCount": 6,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "plymouthvan",
+        "level": 20,
+        "gradeType": 3,
+        "canBeSubscribed": false,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/USa7ec27ef50cd9b/507666945/instance/2025-12-07_29cb1e808c9b18.jpg",
+      "materialCnt": 4,
+      "isDefault": false,
+      "materialColorCnt": 4,
+      "needAms": true,
+      "instanceFilaments": [
+        {
+          "type": "PLA",
+          "color": "#0F80FF",
+          "usedM": "0.88",
+          "usedG": "4"
+        },
+        {
+          "type": "PLA",
+          "color": "#FB0207",
+          "usedM": "0.74",
+          "usedG": "4"
+        },
+        {
+          "type": "PLA",
+          "color": "#057748",
+          "usedM": "37.22",
+          "usedG": "114"
+        },
+        {
+          "type": "PLA",
+          "color": "#FECC66",
+          "usedM": "2.06",
+          "usedG": "7"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-07T06:16:34Z",
+      "downloadCount": 1,
+      "printCount": 0,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "12-06-25_234442.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/USa7ec27ef50cd9b/507666945/instance/2025-12-07_29cb1e808c9b18.jpg",
+          "isRealLifePhoto": 1
+        },
+        {
+          "name": "12-06-25_234844.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/USa7ec27ef50cd9b/507666945/instance/2025-12-07_d4b3be11541ea.jpg",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    },
+    {
+      "id": 2254660,
+      "profileId": 507669607,
+      "profile2dId": "",
+      "status": 1,
+      "title": "Standard Branches",
+      "titleTranslated": "",
+      "summary": "<p>This profile includes the standard, un-adorned branch theme.</p><p>&nbsp;</p><ul><li>Plate 1: Large Branches (Print Twice; 16 total)</li><li>Plate 2: Medium Branches (Print Twice; 12 total)</li><li>Plate 3: Small Branches (Print Once; 16 total)</li><li>Plate 4: Shroud and Peak</li></ul>",
+      "summaryTranslated": "",
+      "createTime": "2025-12-07T06:21:05Z",
+      "updateTime": "2025-12-07T06:23:16Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "12-06-25_234739.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/USa7ec27ef50cd9b/507669607/instance/2025-12-07_279a6904bb7c98.jpg",
+              "isRealLifePhoto": 1
+            },
+            {
+              "name": "12-06-25_234617.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/USa7ec27ef50cd9b/507669607/instance/2025-12-07_1337019a5a858.jpg",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "BL-P001",
+            "devProductName": "X1 Carbon",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "C12",
+              "devProductName": "P1S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N2S",
+              "devProductName": "A1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "Large Branches (Print Twice)",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USa7ec27ef50cd9b/507669607/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 4518,
+              "weight": 35,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#118040",
+                  "usedM": "11.58",
+                  "usedG": "35"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 2,
+              "name": "Medium Branches (Print Twice)",
+              "thumbnail": {
+                "name": "plate_2.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USa7ec27ef50cd9b/507669607/instance/plate_2.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 2959,
+              "weight": 22,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#118040",
+                  "usedM": "7.12",
+                  "usedG": "22"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 3,
+              "name": "Small Branches (Print Once)",
+              "thumbnail": {
+                "name": "plate_3.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USa7ec27ef50cd9b/507669607/instance/plate_3.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 5184,
+              "weight": 37,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#118040",
+                  "usedM": "12.09",
+                  "usedG": "37"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 4,
+              "name": "Extra Small Branches (Print Once)",
+              "thumbnail": {
+                "name": "plate_4.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USa7ec27ef50cd9b/507669607/instance/plate_4.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 2299,
+              "weight": 14,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#118040",
+                  "usedM": "4.38",
+                  "usedG": "14"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 5,
+              "name": "Peak & Shroud",
+              "thumbnail": {
+                "name": "plate_5.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USa7ec27ef50cd9b/507669607/instance/plate_5.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 2567,
+              "weight": 13,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#118040",
+                  "usedM": "4.25",
+                  "usedG": "13"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 17527,
+      "weight": 121,
+      "instanceCreator": {
+        "uid": 402575910,
+        "name": "William",
+        "avatar": "https://public-cdn.bblmw.com/avatar/402575910/2024-02-18_535e30aa0a337.jpeg",
+        "fanCount": 286,
+        "followCount": 6,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "plymouthvan",
+        "level": 20,
+        "gradeType": 3,
+        "canBeSubscribed": false,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/USa7ec27ef50cd9b/507669607/instance/2025-12-07_279a6904bb7c98.jpg",
+      "materialCnt": 1,
+      "isDefault": false,
+      "materialColorCnt": 1,
+      "needAms": false,
+      "instanceFilaments": [
+        {
+          "type": "PLA",
+          "color": "#118040",
+          "usedM": "39.42",
+          "usedG": "121"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-07T06:21:06Z",
+      "downloadCount": 0,
+      "printCount": 0,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "12-06-25_234739.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/USa7ec27ef50cd9b/507669607/instance/2025-12-07_279a6904bb7c98.jpg",
+          "isRealLifePhoto": 1
+        },
+        {
+          "name": "12-06-25_234617.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/USa7ec27ef50cd9b/507669607/instance/2025-12-07_1337019a5a858.jpg",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    },
+    {
+      "id": 2254663,
+      "profileId": 507670183,
+      "profile2dId": "",
+      "status": 1,
+      "title": "Snow Tipped Branches",
+      "titleTranslated": "",
+      "summary": "<p>This profile includes the snow tipped branch theme.</p><ul><li>Plate 1: Large Branches (Print Twice; 16 total)</li><li>Plate 2: Medium Branches (Print Twice; 12 total)</li><li>Plate 3: Small Branches (Print Once; 16 total)</li><li>Plate 4: Shroud and Peak</li></ul>",
+      "summaryTranslated": "",
+      "createTime": "2025-12-07T06:22:03Z",
+      "updateTime": "2025-12-08T10:29:21Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "12-06-25_234152.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/USa7ec27ef50cd9b/507670183/instance/2025-12-07_52d98c8f6b9f6.jpg",
+              "isRealLifePhoto": 1
+            },
+            {
+              "name": "12-06-25_234350.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/USa7ec27ef50cd9b/507670183/instance/2025-12-07_f28e6990a61df8.jpg",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "BL-P001",
+            "devProductName": "X1 Carbon",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N2S",
+              "devProductName": "A1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C12",
+              "devProductName": "P1S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "Large Branches (Print Twice)",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USa7ec27ef50cd9b/507670183/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 6006,
+              "weight": 39,
+              "filaments": [
+                {
+                  "id": "5",
+                  "type": "PLA",
+                  "color": "#057748",
+                  "usedM": "8.55",
+                  "usedG": "26"
+                },
+                {
+                  "id": "7",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "4.30",
+                  "usedG": "13"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 2,
+              "name": "Medium Branches (Print Twice)",
+              "thumbnail": {
+                "name": "plate_2.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USa7ec27ef50cd9b/507670183/instance/plate_2.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 4098,
+              "weight": 26,
+              "filaments": [
+                {
+                  "id": "5",
+                  "type": "PLA",
+                  "color": "#057748",
+                  "usedM": "6.18",
+                  "usedG": "19"
+                },
+                {
+                  "id": "7",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "2.19",
+                  "usedG": "7"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 3,
+              "name": "Small Branches (Print Once)",
+              "thumbnail": {
+                "name": "plate_3.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USa7ec27ef50cd9b/507670183/instance/plate_3.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 6726,
+              "weight": 41,
+              "filaments": [
+                {
+                  "id": "5",
+                  "type": "PLA",
+                  "color": "#057748",
+                  "usedM": "9.86",
+                  "usedG": "30"
+                },
+                {
+                  "id": "7",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "3.49",
+                  "usedG": "11"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 4,
+              "name": "Extra Small Branches (Print Once)",
+              "thumbnail": {
+                "name": "plate_4.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USa7ec27ef50cd9b/507670183/instance/plate_4.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 3426,
+              "weight": 18,
+              "filaments": [
+                {
+                  "id": "5",
+                  "type": "PLA",
+                  "color": "#057748",
+                  "usedM": "3.84",
+                  "usedG": "12"
+                },
+                {
+                  "id": "7",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "1.79",
+                  "usedG": "6"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 5,
+              "name": "Shroud & Peak (Print Once)",
+              "thumbnail": {
+                "name": "plate_5.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USa7ec27ef50cd9b/507670183/instance/plate_5.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 2567,
+              "weight": 13,
+              "filaments": [
+                {
+                  "id": "7",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "4.21",
+                  "usedG": "13"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 22823,
+      "weight": 137,
+      "instanceCreator": {
+        "uid": 402575910,
+        "name": "William",
+        "avatar": "https://public-cdn.bblmw.com/avatar/402575910/2024-02-18_535e30aa0a337.jpeg",
+        "fanCount": 286,
+        "followCount": 6,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "plymouthvan",
+        "level": 20,
+        "gradeType": 3,
+        "canBeSubscribed": false,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/USa7ec27ef50cd9b/507670183/instance/2025-12-07_52d98c8f6b9f6.jpg",
+      "materialCnt": 2,
+      "isDefault": false,
+      "materialColorCnt": 2,
+      "needAms": true,
+      "instanceFilaments": [
+        {
+          "type": "PLA",
+          "color": "#057748",
+          "usedM": "28.43",
+          "usedG": "87"
+        },
+        {
+          "type": "PLA",
+          "color": "#FFFFFF",
+          "usedM": "15.98",
+          "usedG": "50"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-07T06:22:03Z",
+      "downloadCount": 2,
+      "printCount": 1,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "12-06-25_234152.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/USa7ec27ef50cd9b/507670183/instance/2025-12-07_52d98c8f6b9f6.jpg",
+          "isRealLifePhoto": 1
+        },
+        {
+          "name": "12-06-25_234350.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/USa7ec27ef50cd9b/507670183/instance/2025-12-07_f28e6990a61df8.jpg",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    }
+  ],
+  "license": "MakerWorld Exclusive License",
+  "allowReCreation": true,
+  "nsfw": false,
+  "originals": [],
+  "createTime": "2025-12-07T05:58:28Z",
+  "updateTime": "2025-12-08T10:35:49Z",
+  "modelSource": 1,
+  "designExtension": {
+    "design_setting": {
+      "allowOthersProfile": false,
+      "submitAsPrivate": false,
+      "designUpdateMsg": {
+        "noticeInstanceAuthor": false,
+        "noticeDownloadUser": false,
+        "content": "",
+        "images": null
+      },
+      "makerLab": "",
+      "makerLabVersion": ""
+    },
+    "design_pictures": [
+      {
+        "name": "cover",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USa7ec27ef50cd9b/design/2025-12-06_86ab1263e26f28.jpg",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "12-07-25_002220.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USa7ec27ef50cd9b/design/2025-12-06_0bfe90a2bc8358.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "12-06-25_235138.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USa7ec27ef50cd9b/design/2025-12-06_7eb215ac875b5.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "12-06-25_234505.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USa7ec27ef50cd9b/design/2025-12-06_bddbbac1aed138.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "12-06-25_234442.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USa7ec27ef50cd9b/design/2025-12-06_352b1589b93db.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "12-06-25_234152.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USa7ec27ef50cd9b/design/2025-12-06_31b71bf948dca.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "12-06-25_234350.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USa7ec27ef50cd9b/design/2025-12-06_188b98df78d318.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "12-06-25_234617.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USa7ec27ef50cd9b/design/2025-12-06_fb2844ade426b.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "12-06-25_234739.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USa7ec27ef50cd9b/design/2025-12-06_1cee584350f798.jpg",
+        "isRealLifePhoto": 1
+      }
+    ],
+    "design_bom": [],
+    "design_guide": [],
+    "design_other": [],
+    "model_files": [],
+    "instances_order": [],
+    "boms_needed": true,
+    "boms": [],
+    "boms_of_filaments": [],
+    "boms_of_materials": [],
+    "boms_v2": [
+      {
+        "sku": "mh001",
+        "spuName": "LED Lamp Kit Collection",
+        "handle": "led-lamp-kit-001",
+        "quantity": 1,
+        "productProperyList": [
+          {
+            "key": "Type",
+            "keyId": "10355429507208",
+            "values": [
+              {
+                "value": "LED Lamp Kit (1pcs) - MH001",
+                "valueId": "564681859731845128",
+                "colorImage": ""
+              },
+              {
+                "value": "Arc Reactor MK1 for LED Lamp Kit - HK001",
+                "valueId": "564681859731845129",
+                "colorImage": ""
+              },
+              {
+                "value": "Moon Globe for LED Lamp Kit - HK002",
+                "valueId": "564681859731845130",
+                "colorImage": ""
+              },
+              {
+                "value": "Lampshade for LED Lamp Kit - HK003",
+                "valueId": "564681859731845131",
+                "colorImage": ""
+              },
+              {
+                "value": "Easter Bunny Egg Lamp for LED Lamp Kit - HK004",
+                "valueId": "564681859731845132",
+                "colorImage": ""
+              },
+              {
+                "value": "Cozy Minecraft Lantern for LED Lamp Kit - HK005",
+                "valueId": "564681859731845133",
+                "colorImage": ""
+              },
+              {
+                "value": "Japanese Kumiko Large Lamp for LED Kit - ZH068",
+                "valueId": "598268936981520385",
+                "colorImage": ""
+              },
+              {
+                "value": "BellSprout Lamp for LED Kit - ZH069",
+                "valueId": "598268936981520386",
+                "colorImage": ""
+              }
+            ]
+          }
+        ],
+        "productSkuList": [
+          {
+            "sku": "mh001",
+            "skuId": "41806987395208",
+            "skuName": "LED Lamp Kit (1pcs) - MH001",
+            "price": 13,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/eb503d8d5bb548cfaf2bb7b6ccce1d38/LEDLamp_1.png",
+            "productProperties": [
+              {
+                "key": "Type",
+                "keyId": "10355429507208",
+                "value": "LED Lamp Kit (1pcs) - MH001",
+                "valueId": "564681859731845128"
+              }
+            ],
+            "priceStr": "$13.00 USD",
+            "promotionInfo": {
+              "price": 10.4,
+              "priceStr": "$10.40 USD",
+              "priceType": 2,
+              "priceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 20,
+                  "valueStr": "20",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 1,
+                  "valueStr": "1"
+                }
+              },
+              "priceDiscount": 20,
+              "lowestPrice": 7.8,
+              "lowestPriceStr": "$7.80",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 5,
+                  "valueStr": "5"
+                }
+              }
+            }
+          },
+          {
+            "sku": "b-hk001",
+            "skuId": "43160606146696",
+            "skuName": "Arc Reactor MK1 for LED Lamp Kit - HK001",
+            "price": 13,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/cc2ada140feb4a8bb61f58224ac42697/Frame_1123861650_800x800_4d768bb7-1858-40f7-8c26-03505d66fc30.webp",
+            "productProperties": [
+              {
+                "key": "Type",
+                "keyId": "10355429507208",
+                "value": "Arc Reactor MK1 for LED Lamp Kit - HK001",
+                "valueId": "564681859731845129"
+              }
+            ],
+            "priceStr": "$13.00 USD",
+            "promotionInfo": {
+              "price": 10.4,
+              "priceStr": "$10.40 USD",
+              "priceType": 2,
+              "priceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 20,
+                  "valueStr": "20",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 1,
+                  "valueStr": "1"
+                }
+              },
+              "priceDiscount": 20,
+              "lowestPrice": 7.8,
+              "lowestPriceStr": "$7.80",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 5,
+                  "valueStr": "5"
+                }
+              }
+            }
+          },
+          {
+            "sku": "b-hk002",
+            "skuId": "43160606179464",
+            "skuName": "Moon Globe for LED Lamp Kit - HK002",
+            "price": 13,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/4909a767b2cf4030b1179525cad00177/TREE2_800x800_10e66b9e-f0e0-45f9-ae55-0a7e5757e98e.webp",
+            "productProperties": [
+              {
+                "key": "Type",
+                "keyId": "10355429507208",
+                "value": "Moon Globe for LED Lamp Kit - HK002",
+                "valueId": "564681859731845130"
+              }
+            ],
+            "priceStr": "$13.00 USD",
+            "promotionInfo": {
+              "price": 10.4,
+              "priceStr": "$10.40 USD",
+              "priceType": 2,
+              "priceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 20,
+                  "valueStr": "20",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 1,
+                  "valueStr": "1"
+                }
+              },
+              "priceDiscount": 20,
+              "lowestPrice": 7.8,
+              "lowestPriceStr": "$7.80",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 5,
+                  "valueStr": "5"
+                }
+              }
+            }
+          },
+          {
+            "sku": "b-hk003",
+            "skuId": "43160606212232",
+            "skuName": "Lampshade for LED Lamp Kit - HK003",
+            "price": 13,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/35cdcedd70294c93bd75b18ae820e535/Frame_1123861647_800x800_002736d3-5a6b-49d1-9346-8e19fb0e73a7.webp",
+            "productProperties": [
+              {
+                "key": "Type",
+                "keyId": "10355429507208",
+                "value": "Lampshade for LED Lamp Kit - HK003",
+                "valueId": "564681859731845131"
+              }
+            ],
+            "priceStr": "$13.00 USD",
+            "promotionInfo": {
+              "price": 10.4,
+              "priceStr": "$10.40 USD",
+              "priceType": 2,
+              "priceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 20,
+                  "valueStr": "20",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 1,
+                  "valueStr": "1"
+                }
+              },
+              "priceDiscount": 20,
+              "lowestPrice": 7.8,
+              "lowestPriceStr": "$7.80",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 5,
+                  "valueStr": "5"
+                }
+              }
+            }
+          },
+          {
+            "sku": "b-hk004",
+            "skuId": "43160606245000",
+            "skuName": "Easter Bunny Egg Lamp for LED Lamp Kit - HK004",
+            "price": 13,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/fa96405fa81c4241bdcb3f70c426ac8a/Frame_1123861648_800x800_733c7ae6-9166-4e90-9fe9-d79965f58136.webp",
+            "productProperties": [
+              {
+                "key": "Type",
+                "keyId": "10355429507208",
+                "value": "Easter Bunny Egg Lamp for LED Lamp Kit - HK004",
+                "valueId": "564681859731845132"
+              }
+            ],
+            "priceStr": "$13.00 USD",
+            "promotionInfo": {
+              "price": 10.4,
+              "priceStr": "$10.40 USD",
+              "priceType": 2,
+              "priceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 20,
+                  "valueStr": "20",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 1,
+                  "valueStr": "1"
+                }
+              },
+              "priceDiscount": 20,
+              "lowestPrice": 7.8,
+              "lowestPriceStr": "$7.80",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 5,
+                  "valueStr": "5"
+                }
+              }
+            }
+          },
+          {
+            "sku": "b-hk005",
+            "skuId": "43160606277768",
+            "skuName": "Cozy Minecraft Lantern for LED Lamp Kit - HK005",
+            "price": 13,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/e2914016f26e4e5daf8b527f0f57a30b/MC_800x800_7a5b2967-cc1f-41e7-9547-5df597cca625.webp",
+            "productProperties": [
+              {
+                "key": "Type",
+                "keyId": "10355429507208",
+                "value": "Cozy Minecraft Lantern for LED Lamp Kit - HK005",
+                "valueId": "564681859731845133"
+              }
+            ],
+            "priceStr": "$13.00 USD",
+            "promotionInfo": {
+              "price": 10.4,
+              "priceStr": "$10.40 USD",
+              "priceType": 2,
+              "priceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 20,
+                  "valueStr": "20",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 1,
+                  "valueStr": "1"
+                }
+              },
+              "priceDiscount": 20,
+              "lowestPrice": 7.8,
+              "lowestPriceStr": "$7.80",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 5,
+                  "valueStr": "5"
+                }
+              }
+            }
+          },
+          {
+            "sku": "b-zh068",
+            "skuId": "598268936981520387",
+            "skuName": "Japanese Kumiko Large Lamp for LED Kit - ZH068",
+            "price": 13,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/85d4613a30c042a4b900cc636046bf61/B-ZH068.png",
+            "productProperties": [
+              {
+                "key": "Type",
+                "keyId": "10355429507208",
+                "value": "Japanese Kumiko Large Lamp for LED Kit - ZH068",
+                "valueId": "598268936981520385"
+              }
+            ],
+            "priceStr": "$13.00 USD",
+            "promotionInfo": {
+              "price": 10.4,
+              "priceStr": "$10.40 USD",
+              "priceType": 2,
+              "priceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 20,
+                  "valueStr": "20",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 1,
+                  "valueStr": "1"
+                }
+              },
+              "priceDiscount": 20,
+              "lowestPrice": 7.8,
+              "lowestPriceStr": "$7.80",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 5,
+                  "valueStr": "5"
+                }
+              }
+            }
+          },
+          {
+            "sku": "b-zh069",
+            "skuId": "598268936981520391",
+            "skuName": "BellSprout Lamp for LED Kit - ZH069",
+            "price": 13,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/7a6ef8dc98014cc099f4e1332d9d692f/B-ZH069.png",
+            "productProperties": [
+              {
+                "key": "Type",
+                "keyId": "10355429507208",
+                "value": "BellSprout Lamp for LED Kit - ZH069",
+                "valueId": "598268936981520386"
+              }
+            ],
+            "priceStr": "$13.00 USD",
+            "promotionInfo": {
+              "price": 10.4,
+              "priceStr": "$10.40 USD",
+              "priceType": 2,
+              "priceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 20,
+                  "valueStr": "20",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 1,
+                  "valueStr": "1"
+                }
+              },
+              "priceDiscount": 20,
+              "lowestPrice": 7.8,
+              "lowestPriceStr": "$7.80",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 5,
+                  "valueStr": "5"
+                }
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "boms_of_filaments_v2": [],
+    "boms_of_materials_v2": [],
+    "boms_of_other_parts": "",
+    "boms_of_other_part_list": [],
+    "boms_links": [],
+    "preset": {
+      "type": "",
+      "filamentConfig": [],
+      "printerConfig": [],
+      "processConfig": [],
+      "printerSettings": [],
+      "file": {
+        "name": "",
+        "size": 0,
+        "url": ""
+      }
+    },
+    "bomsRegion": {
+      "name": "USA",
+      "icon": "https://makerworld.bblmw.com/makerworld/product/public/us.png",
+      "link": "https://us.store.bambulab.com/?skr=yes",
+      "countries": [
+        "United States"
+      ]
+    }
+  },
+  "status": 1,
+  "defaultInstanceId": 2254601,
+  "isStaffPicked": false,
+  "pickReason": "",
+  "isPrintable": true,
+  "isOfficial": false,
+  "isPointRedeemable": false,
+  "pointRedeemDetail": {
+    "price": 0,
+    "sku": "",
+    "status": 0
+  },
+  "isAlreadyRedeemed": false,
+  "isExclusive": true,
+  "designCustomizeCount": 0,
+  "customizedByMakerLab": false,
+  "contest": {
+    "contestId": 120,
+    "rank": 0,
+    "status": 1,
+    "contestName": "Printmas 2025",
+    "contestStatus": 2,
+    "comment": ""
+  },
+  "categoryByMakerLab": "",
+  "boostInfo": {
+    "total": 0,
+    "boostDesignCnt": 0,
+    "boostDesignUserCnt": 0,
+    "canBoost": false,
+    "availableTotal": 0
+  },
+  "preset": {
+    "type": "",
+    "filamentConfig": [],
+    "printerConfig": [],
+    "processConfig": [],
+    "printerSettings": [],
+    "file": {
+      "name": "",
+      "size": 0,
+      "url": ""
+    }
+  },
+  "coverLandscape": "",
+  "coverPortrait": "https://makerworld.bblmw.com/makerworld/model/USa7ec27ef50cd9b/design/2025-12-06_92cdee13296e58.jpg",
+  "steps": [],
+  "cyberBrick": {
+    "cyberBrickNeeded": false,
+    "mainControlConfig": {
+      "name": "",
+      "size": 0,
+      "url": "",
+      "uniKey": "",
+      "configName": "",
+      "note": "",
+      "encodeKey": "",
+      "encodeHash": "",
+      "fileCover": "",
+      "fileCoverTitle": "",
+      "checkSumFile": "",
+      "checkSum0": ""
+    },
+    "controlConfig": null,
+    "motionConfig": null,
+    "microPython": null,
+    "microPythonType": "",
+    "isOfficialController": false,
+    "controllerCover": {
+      "isRealLifePhoto": 0
+    },
+    "switchCovers": null,
+    "cyberBrickFramework": "",
+    "firmwareVersion": "",
+    "creationProtection": "",
+    "originMicroPython": null
+  },
+  "cyberBrickNeeded": false,
+  "isFeaturedBoms": false,
+  "isFeaturedCyberBrick": false,
+  "paidSetting": {
+    "isPaid": false,
+    "crowdfunding": 0
+  },
+  "hasBacked": false,
+  "isAIGC": false,
+  "crowdfundingInfo": {
+    "projectId": 0,
+    "rewardItemId": 0,
+    "title": "",
+    "subtitle": "",
+    "image": "",
+    "slug": ""
+  },
+  "abTestVariations": {
+    "bomPositionAndPrice": 0
+  },
+  "relateDesignDetail": null,
+  "relateDesignInfo": null,
+  "licenseDescriptionInfo": {
+    "title": "This user content is licensed under the MakerWorld Exclusive License.",
+    "content": "You may create derivative works based on this object, provided that all such derivative works are published exclusively on the MakerWorld platform and include proper attribution to the original creator. You may not share, upload, host, distribute, or publish this object—or any derivative work of this object—on any other digital platform, marketplace, or distribution channel. Commercial use of this object and any derivative works is strictly prohibited. This includes, but is not limited to, selling, renting, sublicensing, or using the object in any context in which you receive monetary compensation or other financial benefits."
+  },
+  "tagsOriginal": [
+    "Christmas",
+    "decor",
+    "decoratative",
+    "holiday",
+    "christmas tree",
+    "tree",
+    "Art",
+    "sculpture",
+    "Model",
+    "assemble",
+    "modelkit",
+    "Lamp",
+    "nightlight",
+    "nightlightdecor",
+    "christmasdecoaration",
+    "christmasdecor",
+    "art",
+    "winter",
+    "winterdecor",
+    "holidaydecor",
+    "holidaydecoration",
+    "tabletop",
+    "centerpiece",
+    "homeaccent",
+    "ornament",
+    "seasonaldecor",
+    "festive",
+    "cozy",
+    "christmas decor",
+    "holiday decor",
+    "christmas lamp",
+    "seasonal decor",
+    "christmas decoration",
+    "winter decor",
+    "winter decoration",
+    "cozy decor",
+    "christmas ornament",
+    "christmas light",
+    "night light",
+    "christmas",
+    "Christmas\\",
+    "holiday decoration",
+    "christmas tree 2025",
+    "christmas tree 2026",
+    "christmas tree decoration",
+    "holiday tree",
+    "home accent",
+    "home accents",
+    "home decoration",
+    "lamp"
+  ]
+}

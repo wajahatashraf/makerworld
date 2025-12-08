@@ -1,0 +1,533 @@
+{
+  "id": 2075685,
+  "designType": 0,
+  "title": "Blue Vortex Planter",
+  "slug": "blue-vortex-planter",
+  "titleTranslated": "",
+  "coverUrl": "https://makerworld.bblmw.com/makerworld/model/US18fa4717152982/design/2025-12-04_ceb08ed803007.png",
+  "summary": "<p>Elevate your space with the striking elegance of the Blue Vortex Planter, a modern decorative piece designed to captivate from every angle. Its deep blue finish and sculpted vortex-inspired pattern create a sense of motion and fluidity, making it an eye-catching centerpiece for any room.</p><p>&nbsp;</p><p>Crafted with precision, ideal for showcasing small indoor plants, succulents, or decorative arrangements. The textured surface adds depth and sophistication, while the rounded silhouette provides a soft, contemporary touch.<br><br><strong>Important recommendations:</strong></p><p>&nbsp;</p><ul style=\"list-style-type: disc\"><li>The build plate must be clean to avoid adhesion issues. Wash it with soap and water.</li><li>The filament must be dry and calibrated. Dry it for 8 hours and run the Bambu Studio calibration tests.</li></ul><p><br><strong>Dimensions:</strong></p><p><br>Pot 146x146x70 mm</p>",
+  "summaryTranslated": "",
+  "likeCount": 24,
+  "collectionCount": 64,
+  "shareCount": 0,
+  "printCount": 5,
+  "commentCount": 0,
+  "downloadCount": 22,
+  "rawModelFileDownloadCount": 0,
+  "readCount": 0,
+  "tags": [
+    "planter",
+    "plant pot",
+    "succulents plant"
+  ],
+  "tagsTranslated": [
+    "planter",
+    "plant pot",
+    "succulents plant"
+  ],
+  "designCreator": {
+    "uid": 2476874641,
+    "name": "ALMC",
+    "avatar": "https://public-cdn.bblmw.com/avatar/2476874641/2024-11-10_7f48f0baf593f.jpeg",
+    "fanCount": 707,
+    "followCount": 6,
+    "isFollowed": false,
+    "isBlacklist": false,
+    "certificated": false,
+    "handle": "almc",
+    "level": 21,
+    "gradeType": 3,
+    "canBeSubscribed": true,
+    "availableCreatorMembershipLevelCnt": 2,
+    "gotoPersonalHomepage": true,
+    "socialPreferenceMainSwitch": 1,
+    "blockUserChat": 0,
+    "blockUserCommentOrRatingOnModelOrProfile": 0,
+    "blockUserCommentOnPost": 0,
+    "blockUserMentionMe": 0
+  },
+  "designCreatorCustomization": {
+    "designHeader": "",
+    "designHeaderTranslated": "",
+    "designFooter": "<commercialme><commercialtitle>Membership</commercialtitle><commercialcontent>Join commercial license right here on makerworld!</commercialcontent></commercialme>",
+    "designFooterTranslated": ""
+  },
+  "categories": [
+    {
+      "id": 401,
+      "name": "Decor",
+      "slug": "",
+      "picUrl": "",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    },
+    {
+      "id": 400,
+      "name": "Household",
+      "slug": "",
+      "picUrl": "https://public-cdn.bambulab.com/category/household.svg",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    }
+  ],
+  "modelId": "US18fa4717152982",
+  "hasLike": false,
+  "hasDislike": false,
+  "hasCollect": false,
+  "instances": [
+    {
+      "id": 2242293,
+      "profileId": 503560786,
+      "profile2dId": "",
+      "status": 1,
+      "title": "0.16mm layer, 2 walls, 10% infill",
+      "titleTranslated": "",
+      "summary": "<ul><li>0,16 layer</li><li>2 walls</li><li>10% infill</li><li>No supports</li></ul>",
+      "summaryTranslated": "",
+      "createTime": "2025-12-04T12:31:55Z",
+      "updateTime": "2025-12-08T05:34:25Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "2025-12-04_ceb08ed803007.png",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US18fa4717152982/503560786/instance/2025-12-04_ceb08ed803007.png",
+              "isRealLifePhoto": 1
+            },
+            {
+              "name": "IMG_1555.JPEG",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US18fa4717152982/503560786/instance/2025-12-04_68cf02a43edbc.jpeg",
+              "isRealLifePhoto": 1
+            },
+            {
+              "name": "IMG_15551.JPEG",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US18fa4717152982/503560786/instance/2025-12-04_6f5069e2726478.jpeg",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "N1",
+            "devProductName": "A1 mini",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C12",
+              "devProductName": "P1S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N2S",
+              "devProductName": "A1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US18fa4717152982/503560786/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 22623,
+              "weight": 115,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#39699E",
+                  "usedM": "38.00",
+                  "usedG": "115"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 2,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_2.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US18fa4717152982/503560786/instance/plate_2.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 7597,
+              "weight": 54,
+              "filaments": [
+                {
+                  "id": "2",
+                  "type": "PLA",
+                  "color": "#00007D",
+                  "usedM": "18.34",
+                  "usedG": "54"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 30220,
+      "weight": 169,
+      "instanceCreator": {
+        "uid": 2476874641,
+        "name": "ALMC",
+        "avatar": "https://public-cdn.bblmw.com/avatar/2476874641/2024-11-10_7f48f0baf593f.jpeg",
+        "fanCount": 707,
+        "followCount": 6,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "almc",
+        "level": 21,
+        "gradeType": 3,
+        "canBeSubscribed": true,
+        "availableCreatorMembershipLevelCnt": 2,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 0,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/US18fa4717152982/503560786/instance/2025-12-04_ceb08ed803007.png",
+      "materialCnt": 2,
+      "isDefault": false,
+      "materialColorCnt": 2,
+      "needAms": false,
+      "instanceFilaments": [
+        {
+          "type": "PLA",
+          "color": "#39699E",
+          "usedM": "38.00",
+          "usedG": "115"
+        },
+        {
+          "type": "PLA",
+          "color": "#00007D",
+          "usedM": "18.34",
+          "usedG": "54"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-04T12:31:46Z",
+      "downloadCount": 23,
+      "printCount": 5,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "2025-12-04_ceb08ed803007.png",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US18fa4717152982/503560786/instance/2025-12-04_ceb08ed803007.png",
+          "isRealLifePhoto": 1
+        },
+        {
+          "name": "IMG_1555.JPEG",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US18fa4717152982/503560786/instance/2025-12-04_68cf02a43edbc.jpeg",
+          "isRealLifePhoto": 1
+        },
+        {
+          "name": "IMG_15551.JPEG",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US18fa4717152982/503560786/instance/2025-12-04_6f5069e2726478.jpeg",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    }
+  ],
+  "license": "Standard Digital File License",
+  "allowReCreation": false,
+  "nsfw": false,
+  "originals": [],
+  "createTime": "2025-12-04T12:31:45Z",
+  "updateTime": "2025-12-08T05:34:25Z",
+  "modelSource": 1,
+  "designExtension": {
+    "design_setting": {
+      "allowOthersProfile": false,
+      "submitAsPrivate": false,
+      "designUpdateMsg": {
+        "noticeInstanceAuthor": false,
+        "noticeDownloadUser": false,
+        "content": "",
+        "images": null
+      },
+      "makerLab": "",
+      "makerLabVersion": ""
+    },
+    "design_pictures": [
+      {
+        "name": "cover",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US18fa4717152982/design/2025-12-04_ceb08ed803007.png",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "IMG_1555.JPEG",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US18fa4717152982/design/2025-12-04_9a4b93f992d94.jpeg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "IMG_15551.JPEG",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US18fa4717152982/design/2025-12-04_2ba286f29e16e8.jpeg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "Blue vortex planter.png",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US18fa4717152982/design/2025-12-04_1448acbb7c0b5.png",
+        "isRealLifePhoto": 1
+      }
+    ],
+    "design_bom": [],
+    "design_guide": [],
+    "design_other": [],
+    "model_files": [],
+    "instances_order": [],
+    "boms_needed": false,
+    "boms": [],
+    "boms_of_filaments": [],
+    "boms_of_materials": [],
+    "boms_v2": null,
+    "boms_of_filaments_v2": null,
+    "boms_of_materials_v2": null,
+    "boms_of_other_parts": "",
+    "boms_of_other_part_list": [],
+    "boms_links": [],
+    "preset": {
+      "type": "",
+      "filamentConfig": [],
+      "printerConfig": [],
+      "processConfig": [],
+      "printerSettings": [],
+      "file": {
+        "name": "",
+        "size": 0,
+        "url": ""
+      }
+    },
+    "bomsRegion": {
+      "name": "",
+      "icon": "",
+      "link": "",
+      "countries": null
+    }
+  },
+  "status": 1,
+  "defaultInstanceId": 2242293,
+  "isStaffPicked": false,
+  "pickReason": "",
+  "isPrintable": true,
+  "isOfficial": false,
+  "isPointRedeemable": false,
+  "pointRedeemDetail": {
+    "price": 0,
+    "sku": "",
+    "status": 0
+  },
+  "isAlreadyRedeemed": false,
+  "isExclusive": true,
+  "designCustomizeCount": 0,
+  "customizedByMakerLab": false,
+  "contest": {
+    "contestId": 0,
+    "rank": 0,
+    "status": 0,
+    "contestName": "",
+    "contestStatus": 0,
+    "comment": ""
+  },
+  "categoryByMakerLab": "",
+  "boostInfo": {
+    "total": 0,
+    "boostDesignCnt": 0,
+    "boostDesignUserCnt": 0,
+    "canBoost": false,
+    "availableTotal": 0
+  },
+  "preset": {
+    "type": "",
+    "filamentConfig": [],
+    "printerConfig": [],
+    "processConfig": [],
+    "printerSettings": [],
+    "file": {
+      "name": "",
+      "size": 0,
+      "url": ""
+    }
+  },
+  "coverLandscape": "",
+  "coverPortrait": "",
+  "steps": [],
+  "cyberBrick": {
+    "cyberBrickNeeded": false,
+    "mainControlConfig": {
+      "name": "",
+      "size": 0,
+      "url": "",
+      "uniKey": "",
+      "configName": "",
+      "note": "",
+      "encodeKey": "",
+      "encodeHash": "",
+      "fileCover": "",
+      "fileCoverTitle": "",
+      "checkSumFile": "",
+      "checkSum0": ""
+    },
+    "controlConfig": null,
+    "motionConfig": null,
+    "microPython": null,
+    "microPythonType": "",
+    "isOfficialController": false,
+    "controllerCover": {
+      "isRealLifePhoto": 0
+    },
+    "switchCovers": null,
+    "cyberBrickFramework": "",
+    "firmwareVersion": "",
+    "creationProtection": "",
+    "originMicroPython": null
+  },
+  "cyberBrickNeeded": false,
+  "isFeaturedBoms": false,
+  "isFeaturedCyberBrick": false,
+  "paidSetting": {
+    "isPaid": false,
+    "crowdfunding": 0
+  },
+  "hasBacked": false,
+  "isAIGC": false,
+  "crowdfundingInfo": {
+    "projectId": 0,
+    "rewardItemId": 0,
+    "title": "",
+    "subtitle": "",
+    "image": "",
+    "slug": ""
+  },
+  "abTestVariations": {
+    "bomPositionAndPrice": 0
+  },
+  "relateDesignDetail": null,
+  "relateDesignInfo": null,
+  "licenseDescriptionInfo": {
+    "title": "This user content is licensed under a Standard Digital File License.",
+    "content": "You shall not share, sub-license, sell, rent, host, transfer, or distribute in any way the digital or 3D printed versions of this object, nor any other derivative work of this object in its digital or physical format (including - but not limited to - remixes of this object, and hosting on other digital platforms). The objects may not be used without permission in any way whatsoever in which you charge money, or collect fees."
+  },
+  "tagsOriginal": [
+    "planter",
+    "plant pot",
+    "succulents plant"
+  ]
+}

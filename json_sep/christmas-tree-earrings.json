@@ -1,0 +1,537 @@
+{
+  "id": 2083768,
+  "designType": 0,
+  "title": "Christmas tree earrings",
+  "slug": "christmas-tree-earrings",
+  "titleTranslated": "Christmas tree earrings",
+  "coverUrl": "https://makerworld.bblmw.com/makerworld/model/US91eec3702e9973/design/2025-12-06_9c3cddf9ac9ce8.jpg",
+  "summary": "<commercialme><commercialtitle>Membership</commercialtitle><commercialcontent>¿Te gustan mis diseños? 🙌 Si te suscribes, puedes descargar todos los archivos STL que subo y usarlos para vender tus propios aretes físicos. Es decir, los imprimes, los ensamblas y los vendes donde quieras. 🛍 Solo una cosa: los archivos STL no se pueden revender ni compartir, ¡pero lo que hagas con ellos es cosa tuya! Tu apoyo me ayuda a seguir creando y compartiendo nuevos diseños. ¡Gracias por estar aquí! 💖</commercialcontent></commercialme><boostme><boosttitle>Boost Me</boosttitle><boostcontent>¡Hola! Si te gustó este artículo y crees que aporta valor, considera apoyarme con un BoostMe 🔥.<br>Tu apoyo me ayuda a seguir creando contenido, mejorando mi trabajo y creciendo en MakerLab.<br>¡Cada impulso cuenta! Gracias por formar parte de esta comunidad que construimos juntos. 🙌<br><br>🛠 Este proyecto es solo el principio, y con tu ayuda, puedo llevarlo más lejos.</boostcontent></boostme>",
+  "summaryTranslated": "<commercialme><commercialtitle>Membership</commercialtitle><commercialcontent>Do you like my designs? 🙌 If you subscribe, you can download all the STL files I upload and use them to sell your own physical earrings. That is, you print them, assemble them, and sell them wherever you want. 🛍 Just one thing: the STL files cannot be resold or shared, but what you do with them is up to you! Your support helps me continue creating and sharing new designs. Thank you for being here! 💖</commercialcontent></commercialme><boostme><boosttitle>Boost Me</boosttitle><commercialcontent>Hello! If you liked this item and think it adds value, consider supporting me with a BoostMe 🔥.<br>Your support helps me continue creating content, improving my work, and growing on MakerLab.<br>Every boost counts! Thank you for being part of this community we've built together. 🙌<br><br>🛠 This project is just the beginning, and with your help, I can take it further.</boostcontent></boostme>",
+  "likeCount": 6,
+  "collectionCount": 19,
+  "shareCount": 0,
+  "printCount": 1,
+  "commentCount": 0,
+  "downloadCount": 2,
+  "rawModelFileDownloadCount": 0,
+  "readCount": 0,
+  "tags": [
+    "earrings",
+    "aretes",
+    "Christmas earrings",
+    "Christmas",
+    "tree",
+    "Christmas tree"
+  ],
+  "tagsTranslated": [
+    "earrings",
+    "aretes",
+    "Christmas earrings",
+    "Christmas",
+    "tree",
+    "Christmas tree"
+  ],
+  "designCreator": {
+    "uid": 1595208210,
+    "name": "Xtu3d",
+    "avatar": "https://public-cdn.bblmw.com/avatar/25bc1a30-bbf9-11ef-9ab1-57b066f82395.jpg",
+    "fanCount": 776,
+    "followCount": 34,
+    "isFollowed": false,
+    "isBlacklist": false,
+    "certificated": false,
+    "handle": "xtu3d",
+    "level": 30,
+    "gradeType": 4,
+    "canBeSubscribed": true,
+    "availableCreatorMembershipLevelCnt": 1,
+    "gotoPersonalHomepage": true,
+    "socialPreferenceMainSwitch": 1,
+    "blockUserChat": 1,
+    "blockUserCommentOrRatingOnModelOrProfile": 0,
+    "blockUserCommentOnPost": 0,
+    "blockUserMentionMe": 0
+  },
+  "designCreatorCustomization": {
+    "designHeader": "",
+    "designHeaderTranslated": "",
+    "designFooter": "",
+    "designFooterTranslated": ""
+  },
+  "categories": [
+    {
+      "id": 206,
+      "name": "Earrings",
+      "slug": "",
+      "picUrl": "",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    },
+    {
+      "id": 200,
+      "name": "Fashion",
+      "slug": "",
+      "picUrl": "https://public-cdn.bambulab.com/category/fashion.svg",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    }
+  ],
+  "modelId": "US91eec3702e9973",
+  "hasLike": false,
+  "hasDislike": false,
+  "hasCollect": false,
+  "instances": [
+    {
+      "id": 2251987,
+      "profileId": 506794505,
+      "profile2dId": "",
+      "status": 1,
+      "title": "0.2mm layer, 2 walls, 15% infill",
+      "titleTranslated": "",
+      "summary": "",
+      "summaryTranslated": "",
+      "createTime": "2025-12-06T16:12:04Z",
+      "updateTime": "2025-12-08T00:38:58Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "2025-12-06_9c3cddf9ac9ce8.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US91eec3702e9973/506794505/instance/2025-12-06_9c3cddf9ac9ce8.jpg",
+              "isRealLifePhoto": 1
+            },
+            {
+              "name": "IMG-20251206-WA0002.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US91eec3702e9973/506794505/instance/2025-12-06_424887e548b55.jpg",
+              "isRealLifePhoto": -1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "N2S",
+            "devProductName": "A1",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C12",
+              "devProductName": "P1S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N1",
+              "devProductName": "A1 mini",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US91eec3702e9973/506794505/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 11428,
+              "weight": 45,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "4.36",
+                  "usedG": "14"
+                },
+                {
+                  "id": "3",
+                  "type": "PLA",
+                  "color": "#008000",
+                  "usedM": "5.59",
+                  "usedG": "17"
+                },
+                {
+                  "id": "5",
+                  "type": "PLA",
+                  "color": "#FF0000",
+                  "usedM": "4.34",
+                  "usedG": "14"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 11428,
+      "weight": 45,
+      "instanceCreator": {
+        "uid": 1595208210,
+        "name": "Xtu3d",
+        "avatar": "https://public-cdn.bblmw.com/avatar/25bc1a30-bbf9-11ef-9ab1-57b066f82395.jpg",
+        "fanCount": 776,
+        "followCount": 34,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "xtu3d",
+        "level": 30,
+        "gradeType": 4,
+        "canBeSubscribed": true,
+        "availableCreatorMembershipLevelCnt": 1,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/US91eec3702e9973/506794505/instance/2025-12-06_9c3cddf9ac9ce8.jpg",
+      "materialCnt": 3,
+      "isDefault": false,
+      "materialColorCnt": 3,
+      "needAms": true,
+      "instanceFilaments": [
+        {
+          "type": "PLA",
+          "color": "#FFFFFF",
+          "usedM": "4.36",
+          "usedG": "14"
+        },
+        {
+          "type": "PLA",
+          "color": "#008000",
+          "usedM": "5.59",
+          "usedG": "17"
+        },
+        {
+          "type": "PLA",
+          "color": "#FF0000",
+          "usedM": "4.34",
+          "usedG": "14"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-06T16:11:56Z",
+      "downloadCount": 2,
+      "printCount": 1,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "2025-12-06_9c3cddf9ac9ce8.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US91eec3702e9973/506794505/instance/2025-12-06_9c3cddf9ac9ce8.jpg",
+          "isRealLifePhoto": 1
+        },
+        {
+          "name": "IMG-20251206-WA0002.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US91eec3702e9973/506794505/instance/2025-12-06_424887e548b55.jpg",
+          "isRealLifePhoto": -1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    }
+  ],
+  "license": "Standard Digital File License",
+  "allowReCreation": false,
+  "nsfw": false,
+  "originals": [],
+  "createTime": "2025-12-06T16:11:56Z",
+  "updateTime": "2025-12-08T10:18:45Z",
+  "modelSource": 1,
+  "designExtension": {
+    "design_setting": {
+      "allowOthersProfile": false,
+      "submitAsPrivate": false,
+      "designUpdateMsg": {
+        "noticeInstanceAuthor": false,
+        "noticeDownloadUser": false,
+        "content": "",
+        "images": null
+      },
+      "makerLab": "",
+      "makerLabVersion": ""
+    },
+    "design_pictures": [
+      {
+        "name": "cover",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US91eec3702e9973/design/2025-12-06_9c3cddf9ac9ce8.jpg",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "IMG-20251206-WA0002.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US91eec3702e9973/design/2025-12-06_13e15dff2114f.jpg",
+        "isRealLifePhoto": 1
+      }
+    ],
+    "design_bom": [],
+    "design_guide": [],
+    "design_other": [],
+    "model_files": [
+      {
+        "thumbnailName": "PENDIENTES ARBOL NAVIDAD.jpeg",
+        "thumbnailSize": 13972,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US91eec3702e9973/msfile/2025-12-06_7275c81223782.stl.jpeg?at=1765192978&exp=1765196578&key=d31dab4b2b44c8762d8aec6394fcd7e6&uid=0",
+        "modelName": "PENDIENTES ARBOL NAVIDAD.stl",
+        "modelSize": 35710884,
+        "modelUrl": "",
+        "modelType": "stl",
+        "modelUpdateTime": "2025-12-06T16:07:46.146Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "60a95f6a-ffd7-4aeb-a40e-d20663496853",
+        "children": null
+      }
+    ],
+    "instances_order": [],
+    "boms_needed": false,
+    "boms": [],
+    "boms_of_filaments": [],
+    "boms_of_materials": [],
+    "boms_v2": null,
+    "boms_of_filaments_v2": null,
+    "boms_of_materials_v2": null,
+    "boms_of_other_parts": "",
+    "boms_of_other_part_list": [],
+    "boms_links": [],
+    "preset": {
+      "type": "",
+      "filamentConfig": [],
+      "printerConfig": [],
+      "processConfig": [],
+      "printerSettings": [],
+      "file": {
+        "name": "",
+        "size": 0,
+        "url": ""
+      }
+    },
+    "bomsRegion": {
+      "name": "",
+      "icon": "",
+      "link": "",
+      "countries": null
+    }
+  },
+  "status": 1,
+  "defaultInstanceId": 2251987,
+  "isStaffPicked": false,
+  "pickReason": "",
+  "isPrintable": true,
+  "isOfficial": false,
+  "isPointRedeemable": false,
+  "pointRedeemDetail": {
+    "price": 0,
+    "sku": "",
+    "status": 0
+  },
+  "isAlreadyRedeemed": false,
+  "isExclusive": false,
+  "designCustomizeCount": 0,
+  "customizedByMakerLab": false,
+  "contest": {
+    "contestId": 0,
+    "rank": 0,
+    "status": 0,
+    "contestName": "",
+    "contestStatus": 0,
+    "comment": ""
+  },
+  "categoryByMakerLab": "",
+  "boostInfo": {
+    "total": 0,
+    "boostDesignCnt": 0,
+    "boostDesignUserCnt": 0,
+    "canBoost": false,
+    "availableTotal": 0
+  },
+  "preset": {
+    "type": "",
+    "filamentConfig": [],
+    "printerConfig": [],
+    "processConfig": [],
+    "printerSettings": [],
+    "file": {
+      "name": "",
+      "size": 0,
+      "url": ""
+    }
+  },
+  "coverLandscape": "",
+  "coverPortrait": "https://makerworld.bblmw.com/makerworld/model/US91eec3702e9973/design/2025-12-06_704d7c5ba5147.jpg",
+  "steps": [],
+  "cyberBrick": {
+    "cyberBrickNeeded": false,
+    "mainControlConfig": {
+      "name": "",
+      "size": 0,
+      "url": "",
+      "uniKey": "",
+      "configName": "",
+      "note": "",
+      "encodeKey": "",
+      "encodeHash": "",
+      "fileCover": "",
+      "fileCoverTitle": "",
+      "checkSumFile": "",
+      "checkSum0": ""
+    },
+    "controlConfig": null,
+    "motionConfig": null,
+    "microPython": null,
+    "microPythonType": "",
+    "isOfficialController": false,
+    "controllerCover": {
+      "isRealLifePhoto": 0
+    },
+    "switchCovers": null,
+    "cyberBrickFramework": "",
+    "firmwareVersion": "",
+    "creationProtection": "",
+    "originMicroPython": null
+  },
+  "cyberBrickNeeded": false,
+  "isFeaturedBoms": false,
+  "isFeaturedCyberBrick": false,
+  "paidSetting": {
+    "isPaid": false,
+    "crowdfunding": 0
+  },
+  "hasBacked": false,
+  "isAIGC": false,
+  "crowdfundingInfo": {
+    "projectId": 0,
+    "rewardItemId": 0,
+    "title": "",
+    "subtitle": "",
+    "image": "",
+    "slug": ""
+  },
+  "abTestVariations": {
+    "bomPositionAndPrice": 0
+  },
+  "relateDesignDetail": null,
+  "relateDesignInfo": null,
+  "licenseDescriptionInfo": {
+    "title": "This user content is licensed under a Standard Digital File License.",
+    "content": "You shall not share, sub-license, sell, rent, host, transfer, or distribute in any way the digital or 3D printed versions of this object, nor any other derivative work of this object in its digital or physical format (including - but not limited to - remixes of this object, and hosting on other digital platforms). The objects may not be used without permission in any way whatsoever in which you charge money, or collect fees."
+  },
+  "tagsOriginal": [
+    "pendientes",
+    "aretes",
+    "pendientes navidad",
+    "navidad",
+    "arbol",
+    "arbol navidad"
+  ]
+}

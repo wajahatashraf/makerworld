@@ -1,0 +1,794 @@
+{
+  "id": 2081695,
+  "designType": 0,
+  "title": "Coat Hook for U-Line Lockers",
+  "slug": "coat-hook-for-u-line-lockers",
+  "titleTranslated": "",
+  "coverUrl": "https://makerworld.bblmw.com/makerworld/model/US98b9787d95d3e/design/2025-12-06_69b9e7dd77071.jpg",
+  "summary": "<p>UDATED Coat-Hook v3 - Steeper angle to make the surface finish better, integral support piece for the one overhang that detaches easily.</p><p>&nbsp;</p><p>This is a coat-hook designed for the punched diamond cutouts in U-line lockers, designed so that it slips into place without fasteners or any assembly.<br><br>it comfortably holds 30lbs when printed in PETG with 3 walls, and takes about 11g of filament. <br><br>It can be printed without supports as long as it is oriented with the small front face down. </p>",
+  "summaryTranslated": "",
+  "likeCount": 6,
+  "collectionCount": 6,
+  "shareCount": 0,
+  "printCount": 2,
+  "commentCount": 2,
+  "downloadCount": 6,
+  "rawModelFileDownloadCount": 3,
+  "readCount": 0,
+  "tags": [
+    "locker",
+    "uline",
+    "coathook",
+    "coat hook",
+    "towel hook"
+  ],
+  "tagsTranslated": [
+    "locker",
+    "uline",
+    "coathook",
+    "coat hook",
+    "towel hook"
+  ],
+  "designCreator": {
+    "uid": 741300383,
+    "name": "t.rothbart",
+    "avatar": "https://public-cdn.bblmw.com/avatar/1a461300-961e-11ef-89ce-c96570887324.jpg",
+    "fanCount": 0,
+    "followCount": 0,
+    "isFollowed": false,
+    "isBlacklist": false,
+    "certificated": false,
+    "handle": "t.rothbart",
+    "level": 6,
+    "gradeType": 0,
+    "canBeSubscribed": false,
+    "availableCreatorMembershipLevelCnt": 0,
+    "gotoPersonalHomepage": true,
+    "socialPreferenceMainSwitch": 1,
+    "blockUserChat": 1,
+    "blockUserCommentOrRatingOnModelOrProfile": 0,
+    "blockUserCommentOnPost": 0,
+    "blockUserMentionMe": 0
+  },
+  "designCreatorCustomization": {
+    "designHeader": "",
+    "designHeaderTranslated": "",
+    "designFooter": "",
+    "designFooterTranslated": ""
+  },
+  "categories": [
+    {
+      "id": 401,
+      "name": "Decor",
+      "slug": "",
+      "picUrl": "",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    },
+    {
+      "id": 400,
+      "name": "Household",
+      "slug": "",
+      "picUrl": "https://public-cdn.bambulab.com/category/household.svg",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    }
+  ],
+  "modelId": "US98b9787d95d3e",
+  "hasLike": false,
+  "hasDislike": false,
+  "hasCollect": false,
+  "instances": [
+    {
+      "id": 2249482,
+      "profileId": 507462401,
+      "profile2dId": "",
+      "status": 1,
+      "title": "*v1* 0.16mm layer, 3 walls, 15% infill",
+      "titleTranslated": "",
+      "summary": "<p>0.16 layer height, PETG, no supports, 3 walls.</p>",
+      "summaryTranslated": "",
+      "createTime": "2025-12-06T02:09:26Z",
+      "updateTime": "2025-12-07T01:29:51Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "Coat Hook Front.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US98b9787d95d3e/507462401/instance/2025-12-05_2b45b731989028.jpg",
+              "isRealLifePhoto": 1
+            },
+            {
+              "name": "2025-12-05_9c49030f862f78.png",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US98b9787d95d3e/507462401/instance/2025-12-05_9c49030f862f78.png",
+              "isRealLifePhoto": -1
+            },
+            {
+              "name": "Coat Hook back.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US98b9787d95d3e/507462401/instance/2025-12-05_c9f3e4144c71b8.jpg",
+              "isRealLifePhoto": 1
+            },
+            {
+              "name": "Coat Hook Side.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US98b9787d95d3e/507462401/instance/2025-12-05_4d86b95e61365.jpg",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "N1",
+            "devProductName": "A1 mini",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "C12",
+              "devProductName": "P1S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N2S",
+              "devProductName": "A1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US98b9787d95d3e/507462401/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 2967,
+              "weight": 11,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PETG",
+                  "color": "#A3D8E1",
+                  "usedM": "3.38",
+                  "usedG": "11"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 2967,
+      "weight": 11,
+      "instanceCreator": {
+        "uid": 741300383,
+        "name": "t.rothbart",
+        "avatar": "https://public-cdn.bblmw.com/avatar/1a461300-961e-11ef-89ce-c96570887324.jpg",
+        "fanCount": 0,
+        "followCount": 0,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "t.rothbart",
+        "level": 6,
+        "gradeType": 0,
+        "canBeSubscribed": false,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/US98b9787d95d3e/507462401/instance/2025-12-05_2b45b731989028.jpg",
+      "materialCnt": 1,
+      "isDefault": false,
+      "materialColorCnt": 1,
+      "needAms": false,
+      "instanceFilaments": [
+        {
+          "type": "PETG",
+          "color": "#A3D8E1",
+          "usedM": "3.38",
+          "usedG": "11"
+        }
+      ],
+      "ratingScoreTotal": 5,
+      "ratingCount": 1,
+      "score": 0.42647560559535996,
+      "publishTime": "2025-12-07T01:29:36Z",
+      "downloadCount": 1,
+      "printCount": 1,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "Coat Hook Front.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US98b9787d95d3e/507462401/instance/2025-12-05_2b45b731989028.jpg",
+          "isRealLifePhoto": 1
+        },
+        {
+          "name": "2025-12-05_9c49030f862f78.png",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US98b9787d95d3e/507462401/instance/2025-12-05_9c49030f862f78.png",
+          "isRealLifePhoto": -1
+        },
+        {
+          "name": "Coat Hook back.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US98b9787d95d3e/507462401/instance/2025-12-05_c9f3e4144c71b8.jpg",
+          "isRealLifePhoto": 1
+        },
+        {
+          "name": "Coat Hook Side.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US98b9787d95d3e/507462401/instance/2025-12-05_4d86b95e61365.jpg",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    },
+    {
+      "id": 2253920,
+      "profileId": 507456709,
+      "profile2dId": "",
+      "status": 1,
+      "title": "*v3* 0.16mm layer, 3 walls, 20% infill - rectilinear, brim",
+      "titleTranslated": "",
+      "summary": "<p>Includes brim due to smaller contact patch on v3</p>",
+      "summaryTranslated": "",
+      "createTime": "2025-12-07T01:17:09Z",
+      "updateTime": "2025-12-07T20:50:14Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "Hook v3 back.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US98b9787d95d3e/507456709/instance/2025-12-06_af9a58a6b800d.jpg",
+              "isRealLifePhoto": -1
+            },
+            {
+              "name": "Hook v3.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US98b9787d95d3e/507456709/instance/2025-12-06_21c9c8664901a8.jpg",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "N1",
+            "devProductName": "A1 mini",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N2S",
+              "devProductName": "A1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C12",
+              "devProductName": "P1S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US98b9787d95d3e/507456709/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 3203,
+              "weight": 12,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PETG",
+                  "color": "#A3D8E1",
+                  "usedM": "3.79",
+                  "usedG": "12"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 3203,
+      "weight": 12,
+      "instanceCreator": {
+        "uid": 741300383,
+        "name": "t.rothbart",
+        "avatar": "https://public-cdn.bblmw.com/avatar/1a461300-961e-11ef-89ce-c96570887324.jpg",
+        "fanCount": 0,
+        "followCount": 0,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "t.rothbart",
+        "level": 6,
+        "gradeType": 0,
+        "canBeSubscribed": false,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/US98b9787d95d3e/507456709/instance/2025-12-06_af9a58a6b800d.jpg",
+      "materialCnt": 1,
+      "isDefault": false,
+      "materialColorCnt": 1,
+      "needAms": false,
+      "instanceFilaments": [
+        {
+          "type": "PETG",
+          "color": "#A3D8E1",
+          "usedM": "3.79",
+          "usedG": "12"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-07T01:23:01Z",
+      "downloadCount": 2,
+      "printCount": 1,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "Hook v3 back.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US98b9787d95d3e/507456709/instance/2025-12-06_af9a58a6b800d.jpg",
+          "isRealLifePhoto": -1
+        },
+        {
+          "name": "Hook v3.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US98b9787d95d3e/507456709/instance/2025-12-06_21c9c8664901a8.jpg",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    }
+  ],
+  "license": "BY-NC-SA",
+  "allowReCreation": true,
+  "nsfw": false,
+  "originals": [],
+  "createTime": "2025-12-06T02:09:24Z",
+  "updateTime": "2025-12-07T20:50:14Z",
+  "modelSource": 1,
+  "designExtension": {
+    "design_setting": {
+      "allowOthersProfile": false,
+      "submitAsPrivate": false,
+      "designUpdateMsg": {
+        "noticeInstanceAuthor": false,
+        "noticeDownloadUser": false,
+        "content": "",
+        "images": null
+      },
+      "makerLab": "",
+      "makerLabVersion": ""
+    },
+    "design_pictures": [
+      {
+        "name": "cover",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US98b9787d95d3e/design/2025-12-06_69b9e7dd77071.jpg",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "Hook v3.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US98b9787d95d3e/design/2025-12-06_76d3c51a5c131.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "Hook v3 back.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US98b9787d95d3e/design/2025-12-06_db0e07609c2bb8.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "Screenshot 2025-12-06 170557.png",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US98b9787d95d3e/design/2025-12-06_bc40ad63b3abb8.png",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "Screenshot 2025-12-05 180053.png",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US98b9787d95d3e/design/2025-12-05_25f7ea69b2c148.png",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "Screenshot 2025-12-06 170528.png",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US98b9787d95d3e/design/2025-12-06_e6143cec33e058.png",
+        "isRealLifePhoto": 0
+      }
+    ],
+    "design_bom": [],
+    "design_guide": [],
+    "design_other": [],
+    "model_files": [
+      {
+        "thumbnailName": "U-Line Coat Hook v3.jpeg",
+        "thumbnailSize": 0,
+        "thumbnailUrl": "",
+        "modelName": "U-Line Coat Hook v3.3mf",
+        "modelSize": 339046,
+        "modelUrl": "",
+        "modelType": "3mf",
+        "modelUpdateTime": "2025-12-07T01:03:12.385Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "3a7c9f2d-5905-46be-a10a-76fbeef7a885",
+        "children": null
+      },
+      {
+        "thumbnailName": "U-Line Coat Hook.jpeg",
+        "thumbnailSize": 0,
+        "thumbnailUrl": "",
+        "modelName": "U-Line Coat Hook.3mf",
+        "modelSize": 248918,
+        "modelUrl": "",
+        "modelType": "3mf",
+        "modelUpdateTime": "2025-12-06T01:57:04.930Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "cdb318ab-6752-4b50-836a-4853ab59f80f",
+        "children": null
+      }
+    ],
+    "instances_order": [],
+    "boms_needed": false,
+    "boms": [],
+    "boms_of_filaments": [],
+    "boms_of_materials": [],
+    "boms_v2": null,
+    "boms_of_filaments_v2": null,
+    "boms_of_materials_v2": null,
+    "boms_of_other_parts": "",
+    "boms_of_other_part_list": [],
+    "boms_links": [],
+    "preset": {
+      "type": "",
+      "filamentConfig": [],
+      "printerConfig": [],
+      "processConfig": [],
+      "printerSettings": [],
+      "file": {
+        "name": "",
+        "size": 0,
+        "url": ""
+      }
+    },
+    "bomsRegion": {
+      "name": "",
+      "icon": "",
+      "link": "",
+      "countries": null
+    }
+  },
+  "status": 1,
+  "defaultInstanceId": 2249482,
+  "isStaffPicked": false,
+  "pickReason": "",
+  "isPrintable": true,
+  "isOfficial": false,
+  "isPointRedeemable": false,
+  "pointRedeemDetail": {
+    "price": 0,
+    "sku": "",
+    "status": 0
+  },
+  "isAlreadyRedeemed": false,
+  "isExclusive": false,
+  "designCustomizeCount": 0,
+  "customizedByMakerLab": false,
+  "contest": {
+    "contestId": 0,
+    "rank": 0,
+    "status": 0,
+    "contestName": "",
+    "contestStatus": 0,
+    "comment": ""
+  },
+  "categoryByMakerLab": "",
+  "boostInfo": {
+    "total": 3,
+    "boostDesignCnt": 0,
+    "boostDesignUserCnt": 0,
+    "canBoost": false,
+    "availableTotal": 0
+  },
+  "preset": {
+    "type": "",
+    "filamentConfig": [],
+    "printerConfig": [],
+    "processConfig": [],
+    "printerSettings": [],
+    "file": {
+      "name": "",
+      "size": 0,
+      "url": ""
+    }
+  },
+  "coverLandscape": "",
+  "coverPortrait": "https://makerworld.bblmw.com/makerworld/model/US98b9787d95d3e/design/2025-12-06_a65a1e16a2d548.jpg",
+  "steps": [],
+  "cyberBrick": {
+    "cyberBrickNeeded": false,
+    "mainControlConfig": {
+      "name": "",
+      "size": 0,
+      "url": "",
+      "uniKey": "",
+      "configName": "",
+      "note": "",
+      "encodeKey": "",
+      "encodeHash": "",
+      "fileCover": "",
+      "fileCoverTitle": "",
+      "checkSumFile": "",
+      "checkSum0": ""
+    },
+    "controlConfig": null,
+    "motionConfig": null,
+    "microPython": null,
+    "microPythonType": "",
+    "isOfficialController": false,
+    "controllerCover": {
+      "isRealLifePhoto": 0
+    },
+    "switchCovers": null,
+    "cyberBrickFramework": "",
+    "firmwareVersion": "",
+    "creationProtection": "",
+    "originMicroPython": null
+  },
+  "cyberBrickNeeded": false,
+  "isFeaturedBoms": false,
+  "isFeaturedCyberBrick": false,
+  "paidSetting": {
+    "isPaid": false,
+    "crowdfunding": 0
+  },
+  "hasBacked": false,
+  "isAIGC": false,
+  "crowdfundingInfo": {
+    "projectId": 0,
+    "rewardItemId": 0,
+    "title": "",
+    "subtitle": "",
+    "image": "",
+    "slug": ""
+  },
+  "abTestVariations": {
+    "bomPositionAndPrice": 0
+  },
+  "relateDesignDetail": null,
+  "relateDesignInfo": null,
+  "licenseDescriptionInfo": {
+    "title": "",
+    "content": ""
+  },
+  "tagsOriginal": [
+    "locker",
+    "uline",
+    "coathook",
+    "coat hook",
+    "towel hook"
+  ]
+}

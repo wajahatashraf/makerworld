@@ -1,0 +1,650 @@
+{
+  "id": 2087802,
+  "designType": 0,
+  "title": "Egg Shaker Instrument - Print in Place Available",
+  "slug": "egg-shaker-instrument-print-in-place-available",
+  "titleTranslated": "",
+  "coverUrl": "https://makerworld.bblmw.com/makerworld/model/US993f4dd59e6bbe/design/2025-12-07_6203f8bf49bc2.jpeg",
+  "summary": "<p>Egg Shaker/Maraca musical instrument/toy. Super easy print coming in at around 50 minutes if using fuzzy skin - if using STL&#39;s ensure the model is in contact with the plate. PLA friendly, no supports needed with an interactive print profile available. I would recommend printing with<i> </i>fuzzy skin <strong>on</strong> as it helps with hiding some of the layer lines etc.</p><p>&nbsp;</p><p>Shaker can be filled with printer purge/poop to make use of the waste! The egg can be filled with rice (gentle sound), lentils (medium hard) or beans/BB&#39;s (hard sound). I would recommend filling to about a 1/3rd of the way up.</p><p>&nbsp;</p><p>Variations available, both with the option of smooth surface or fuzzy skin:</p><ul><li>Print in place (built in pause, add shakers, resume print)</li><li>Pre cut (Add shakers post print and fix with super glue</li><li>Hollowed egg and split version available as STL&#39;s</li></ul><p>Print on a 0.4 nozzle at 0.2mm layer height, 0% infill, 3 wall loops, 5 top and bottom shell, </p>",
+  "summaryTranslated": "",
+  "likeCount": 4,
+  "collectionCount": 7,
+  "shareCount": 0,
+  "printCount": 1,
+  "commentCount": 0,
+  "downloadCount": 4,
+  "rawModelFileDownloadCount": 1,
+  "readCount": 0,
+  "tags": [
+    "instrument",
+    "Toy",
+    "Fidget",
+    "fidget",
+    "printin place",
+    "A1MINI",
+    "music",
+    "kids",
+    "Easy"
+  ],
+  "tagsTranslated": [
+    "instrument",
+    "Toy",
+    "Fidget",
+    "fidget",
+    "printin place",
+    "A1MINI",
+    "music",
+    "kids",
+    "Easy"
+  ],
+  "designCreator": {
+    "uid": 4177117460,
+    "name": "RadjelOG",
+    "avatar": "https://public-cdn.bblmw.com/avatar/b3fae060-9e2f-11f0-ada9-25fb2e94a733.jpg",
+    "fanCount": 0,
+    "followCount": 1,
+    "isFollowed": false,
+    "isBlacklist": false,
+    "certificated": false,
+    "handle": "RadjelOG",
+    "level": 8,
+    "gradeType": 1,
+    "canBeSubscribed": false,
+    "availableCreatorMembershipLevelCnt": 0,
+    "gotoPersonalHomepage": true,
+    "socialPreferenceMainSwitch": 1,
+    "blockUserChat": 1,
+    "blockUserCommentOrRatingOnModelOrProfile": 0,
+    "blockUserCommentOnPost": 0,
+    "blockUserMentionMe": 0
+  },
+  "designCreatorCustomization": {
+    "designHeader": "",
+    "designHeaderTranslated": "",
+    "designFooter": "",
+    "designFooterTranslated": ""
+  },
+  "categories": [
+    {
+      "id": 303,
+      "name": "Music",
+      "slug": "",
+      "picUrl": "",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    },
+    {
+      "id": 300,
+      "name": "Hobby & DIY",
+      "slug": "",
+      "picUrl": "https://public-cdn.bambulab.com/category/hobbydiy.svg",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    }
+  ],
+  "modelId": "US993f4dd59e6bbe",
+  "hasLike": false,
+  "hasDislike": false,
+  "hasCollect": false,
+  "instances": [
+    {
+      "id": 2256602,
+      "profileId": 508207981,
+      "profile2dId": "",
+      "status": 1,
+      "title": "0.2mm layer, 3 walls, 0% infill",
+      "titleTranslated": "",
+      "summary": "<ul><li>Profiles set at a 0.2mm layer height on a 0.4 nozzle, can use 0.16mm fine if printing the smooth finish.</li><li>FuzzySkin setting is recommended for ergonomic feel as well as helping with surface finish.</li><li>No support needed for either the print in place or the split model.</li><li>Brim included.</li><li>PLA friendly, orginally tested and printed on PLA Matte using the A1 Mini.</li></ul>",
+      "summaryTranslated": "",
+      "createTime": "2025-12-07T15:12:04Z",
+      "updateTime": "2025-12-08T04:58:26Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "2025-12-07_6203f8bf49bc2.jpeg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US993f4dd59e6bbe/508207981/instance/2025-12-07_6203f8bf49bc2.jpeg",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "N1",
+            "devProductName": "A1 mini",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N2S",
+              "devProductName": "A1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C12",
+              "devProductName": "P1S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US993f4dd59e6bbe/508207981/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 3421,
+              "weight": 17,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#A7A9AA",
+                  "usedM": "5.16",
+                  "usedG": "17"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 3421,
+      "weight": 17,
+      "instanceCreator": {
+        "uid": 4177117460,
+        "name": "RadjelOG",
+        "avatar": "https://public-cdn.bblmw.com/avatar/b3fae060-9e2f-11f0-ada9-25fb2e94a733.jpg",
+        "fanCount": 0,
+        "followCount": 1,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "RadjelOG",
+        "level": 8,
+        "gradeType": 1,
+        "canBeSubscribed": false,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/US993f4dd59e6bbe/508207981/instance/2025-12-07_6203f8bf49bc2.jpeg",
+      "materialCnt": 1,
+      "isDefault": false,
+      "materialColorCnt": 1,
+      "needAms": false,
+      "instanceFilaments": [
+        {
+          "type": "PLA",
+          "color": "#A7A9AA",
+          "usedM": "5.16",
+          "usedG": "17"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-07T15:11:59Z",
+      "downloadCount": 3,
+      "printCount": 1,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "2025-12-07_6203f8bf49bc2.jpeg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US993f4dd59e6bbe/508207981/instance/2025-12-07_6203f8bf49bc2.jpeg",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    }
+  ],
+  "license": "Standard Digital File License",
+  "allowReCreation": false,
+  "nsfw": false,
+  "originals": [],
+  "createTime": "2025-12-07T15:11:58Z",
+  "updateTime": "2025-12-08T10:28:01Z",
+  "modelSource": 1,
+  "designExtension": {
+    "design_setting": {
+      "allowOthersProfile": false,
+      "submitAsPrivate": false,
+      "designUpdateMsg": {
+        "noticeInstanceAuthor": false,
+        "noticeDownloadUser": false,
+        "content": "",
+        "images": null
+      },
+      "makerLab": "",
+      "makerLabVersion": ""
+    },
+    "design_pictures": [
+      {
+        "name": "cover",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US993f4dd59e6bbe/design/2025-12-07_6203f8bf49bc2.jpeg",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "IMG_7436.jpeg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US993f4dd59e6bbe/design/2025-12-07_1bd9534a137f5.jpeg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "IMG_7431.jpeg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US993f4dd59e6bbe/design/2025-12-07_4e8291b2526a68.jpeg",
+        "isRealLifePhoto": 1
+      }
+    ],
+    "design_bom": [],
+    "design_guide": [],
+    "design_other": [],
+    "model_files": [
+      {
+        "thumbnailName": "EggHollow.jpeg",
+        "thumbnailSize": 47893,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US993f4dd59e6bbe/msfile/2025-12-07_d84c54c5f3038.stl.jpeg?at=1765189898&exp=1765193498&key=ad776a971b6f18261462dd070345b6d1&uid=0",
+        "modelName": "Egg Hollow.stl",
+        "modelSize": 3026684,
+        "modelUrl": "",
+        "modelType": "stl",
+        "modelUpdateTime": "2025-12-07T14:10:28.012Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "A hollow shell to add own pause if required.",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "3a01bc3e-a978-4a1b-b9d8-9a095f8db931",
+        "children": null
+      },
+      {
+        "thumbnailName": "EggSplit.jpeg",
+        "thumbnailSize": 52500,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US993f4dd59e6bbe/msfile/2025-12-07_c06b480543a03.stl.jpeg?at=1765189898&exp=1765193498&key=ad776a971b6f18261462dd070345b6d1&uid=0",
+        "modelName": "Egg Split.stl",
+        "modelSize": 3174684,
+        "modelUrl": "",
+        "modelType": "stl",
+        "modelUpdateTime": "2025-12-07T14:10:28.018Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "Split so can be glued.",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "f2f59e9c-be46-4fb1-89cf-29b0d4e25737",
+        "children": null
+      },
+      {
+        "thumbnailName": "FuzzyEggShakerPause.jpeg",
+        "thumbnailSize": 0,
+        "thumbnailUrl": "",
+        "modelName": "Fuzzy Skin Print in Place.3mf",
+        "modelSize": 863356,
+        "modelUrl": "",
+        "modelType": "3mf",
+        "modelUpdateTime": "2025-12-07T14:10:28.018Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "Built in pause, just add your shaker material.",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "b14f08e6-49c6-40e8-93cc-eba2c0c746bb",
+        "children": null
+      },
+      {
+        "thumbnailName": "FuzzyEggSplit.jpeg",
+        "thumbnailSize": 0,
+        "thumbnailUrl": "",
+        "modelName": "Fuzzy Skin Split.3mf",
+        "modelSize": 796184,
+        "modelUrl": "",
+        "modelType": "3mf",
+        "modelUpdateTime": "2025-12-07T14:10:28.018Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "No pause, attach with glue,",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "fedc2067-7022-42b9-a82a-cae1e2b519c2",
+        "children": null
+      },
+      {
+        "thumbnailName": "SmoothEggShakerPause.jpeg",
+        "thumbnailSize": 0,
+        "thumbnailUrl": "",
+        "modelName": "Smooth Surface Print in Place.3mf",
+        "modelSize": 862971,
+        "modelUrl": "",
+        "modelType": "3mf",
+        "modelUpdateTime": "2025-12-07T14:10:28.018Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "Built in pause, just add your shaker material.",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "a9b78950-af3a-487e-8f4b-ae44843b1844",
+        "children": null
+      },
+      {
+        "thumbnailName": "SmoothEggSplit.jpeg",
+        "thumbnailSize": 0,
+        "thumbnailUrl": "",
+        "modelName": "Smooth Surface Split.3mf",
+        "modelSize": 796166,
+        "modelUrl": "",
+        "modelType": "3mf",
+        "modelUpdateTime": "2025-12-07T14:10:28.018Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "No pause, attach with glue,",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "9eedecdd-dd51-408a-b036-160e459f92e7",
+        "children": null
+      }
+    ],
+    "instances_order": [],
+    "boms_needed": false,
+    "boms": [],
+    "boms_of_filaments": [],
+    "boms_of_materials": [],
+    "boms_v2": null,
+    "boms_of_filaments_v2": null,
+    "boms_of_materials_v2": null,
+    "boms_of_other_parts": "",
+    "boms_of_other_part_list": [],
+    "boms_links": [],
+    "preset": {
+      "type": "",
+      "filamentConfig": [],
+      "printerConfig": [],
+      "processConfig": [],
+      "printerSettings": [],
+      "file": {
+        "name": "",
+        "size": 0,
+        "url": ""
+      }
+    },
+    "bomsRegion": {
+      "name": "",
+      "icon": "",
+      "link": "",
+      "countries": null
+    }
+  },
+  "status": 1,
+  "defaultInstanceId": 2256602,
+  "isStaffPicked": false,
+  "pickReason": "",
+  "isPrintable": true,
+  "isOfficial": false,
+  "isPointRedeemable": false,
+  "pointRedeemDetail": {
+    "price": 0,
+    "sku": "",
+    "status": 0
+  },
+  "isAlreadyRedeemed": false,
+  "isExclusive": false,
+  "designCustomizeCount": 0,
+  "customizedByMakerLab": false,
+  "contest": {
+    "contestId": 0,
+    "rank": 0,
+    "status": 0,
+    "contestName": "",
+    "contestStatus": 0,
+    "comment": ""
+  },
+  "categoryByMakerLab": "",
+  "boostInfo": {
+    "total": 0,
+    "boostDesignCnt": 0,
+    "boostDesignUserCnt": 0,
+    "canBoost": false,
+    "availableTotal": 0
+  },
+  "preset": {
+    "type": "",
+    "filamentConfig": [],
+    "printerConfig": [],
+    "processConfig": [],
+    "printerSettings": [],
+    "file": {
+      "name": "",
+      "size": 0,
+      "url": ""
+    }
+  },
+  "coverLandscape": "",
+  "coverPortrait": "https://makerworld.bblmw.com/makerworld/model/US993f4dd59e6bbe/design/2025-12-07_e2f9ed9d1f295.jpeg",
+  "steps": [],
+  "cyberBrick": {
+    "cyberBrickNeeded": false,
+    "mainControlConfig": {
+      "name": "",
+      "size": 0,
+      "url": "",
+      "uniKey": "",
+      "configName": "",
+      "note": "",
+      "encodeKey": "",
+      "encodeHash": "",
+      "fileCover": "",
+      "fileCoverTitle": "",
+      "checkSumFile": "",
+      "checkSum0": ""
+    },
+    "controlConfig": null,
+    "motionConfig": null,
+    "microPython": null,
+    "microPythonType": "",
+    "isOfficialController": false,
+    "controllerCover": {
+      "isRealLifePhoto": 0
+    },
+    "switchCovers": null,
+    "cyberBrickFramework": "",
+    "firmwareVersion": "",
+    "creationProtection": "",
+    "originMicroPython": null
+  },
+  "cyberBrickNeeded": false,
+  "isFeaturedBoms": false,
+  "isFeaturedCyberBrick": false,
+  "paidSetting": {
+    "isPaid": false,
+    "crowdfunding": 0
+  },
+  "hasBacked": false,
+  "isAIGC": false,
+  "crowdfundingInfo": {
+    "projectId": 0,
+    "rewardItemId": 0,
+    "title": "",
+    "subtitle": "",
+    "image": "",
+    "slug": ""
+  },
+  "abTestVariations": {
+    "bomPositionAndPrice": 0
+  },
+  "relateDesignDetail": null,
+  "relateDesignInfo": null,
+  "licenseDescriptionInfo": {
+    "title": "This user content is licensed under a Standard Digital File License.",
+    "content": "You shall not share, sub-license, sell, rent, host, transfer, or distribute in any way the digital or 3D printed versions of this object, nor any other derivative work of this object in its digital or physical format (including - but not limited to - remixes of this object, and hosting on other digital platforms). The objects may not be used without permission in any way whatsoever in which you charge money, or collect fees."
+  },
+  "tagsOriginal": [
+    "instrument",
+    "Toy",
+    "Fidget",
+    "fidget",
+    "printin place",
+    "A1MINI",
+    "music",
+    "kids",
+    "Easy"
+  ]
+}

@@ -1,0 +1,613 @@
+{
+  "id": 2078870,
+  "designType": 0,
+  "title": "Customizable Name Christmas Bauble",
+  "slug": "customizable-name-christmas-bauble",
+  "titleTranslated": "Customizable Name Christmas Bauble",
+  "coverUrl": "https://makerworld.bblmw.com/makerworld/model/US27731699974387/design/2025-12-05_9320c9ab60d16.jpeg",
+  "summary": "<p>Pallina con nome personalizzabile</p>",
+  "summaryTranslated": "<p>Customizable Ornament with Name</p>",
+  "likeCount": 2,
+  "collectionCount": 10,
+  "shareCount": 0,
+  "printCount": 0,
+  "commentCount": 0,
+  "downloadCount": 20,
+  "rawModelFileDownloadCount": 0,
+  "readCount": 0,
+  "tags": [
+    "Christmas",
+    "3D Christmas",
+    "christmas bauble",
+    "Christmas ornament",
+    "ball",
+    "cristhmas",
+    "tree",
+    "Name",
+    "3D name",
+    "personalisable christmas"
+  ],
+  "tagsTranslated": [
+    "Christmas",
+    "3D Christmas",
+    "christmas bauble",
+    "Christmas ornament",
+    "ball",
+    "cristhmas",
+    "tree",
+    "Name",
+    "3D name",
+    "personalisable christmas"
+  ],
+  "designCreator": {
+    "uid": 507561362,
+    "name": "F3DTech",
+    "avatar": "https://public-cdn.bblmw.com/avatar/507561362/2025-11-02_3ac0efd199cac.png",
+    "fanCount": 1,
+    "followCount": 1,
+    "isFollowed": false,
+    "isBlacklist": false,
+    "certificated": false,
+    "handle": "Fr3Nki",
+    "level": 8,
+    "gradeType": 1,
+    "canBeSubscribed": false,
+    "availableCreatorMembershipLevelCnt": 0,
+    "gotoPersonalHomepage": true,
+    "socialPreferenceMainSwitch": 1,
+    "blockUserChat": 1,
+    "blockUserCommentOrRatingOnModelOrProfile": 0,
+    "blockUserCommentOnPost": 0,
+    "blockUserMentionMe": 0
+  },
+  "designCreatorCustomization": {
+    "designHeader": "",
+    "designHeaderTranslated": "",
+    "designFooter": "",
+    "designFooterTranslated": ""
+  },
+  "categories": [
+    {
+      "id": 101,
+      "name": "2D Art",
+      "slug": "",
+      "picUrl": "",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    },
+    {
+      "id": 100,
+      "name": "Art",
+      "slug": "",
+      "picUrl": "https://public-cdn.bambulab.com/category/art.svg",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    }
+  ],
+  "modelId": "US27731699974387",
+  "hasLike": false,
+  "hasDislike": false,
+  "hasCollect": false,
+  "instances": [
+    {
+      "id": 2246097,
+      "profileId": 504897411,
+      "profile2dId": "",
+      "status": 1,
+      "title": "0.12mm layer, 2 walls, 15% infill",
+      "titleTranslated": "",
+      "summary": "",
+      "summaryTranslated": "",
+      "createTime": "2025-12-05T09:53:14Z",
+      "updateTime": "2025-12-08T10:22:08Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "2025-12-05_9320c9ab60d16.jpeg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US27731699974387/504897411/instance/2025-12-05_9320c9ab60d16.jpeg",
+              "isRealLifePhoto": 1
+            },
+            {
+              "name": "Pallina di Natale con Nome personalizzabile.png",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US27731699974387/504897411/instance/2025-12-05_d1f6bec5703d9.png",
+              "isRealLifePhoto": -1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "N2S",
+            "devProductName": "A1",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C12",
+              "devProductName": "P1S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N1",
+              "devProductName": "A1 mini",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US27731699974387/504897411/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 3786,
+              "weight": 13,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "1.55",
+                  "usedG": "5"
+                },
+                {
+                  "id": "3",
+                  "type": "PLA",
+                  "color": "#F72323",
+                  "usedM": "1.49",
+                  "usedG": "5"
+                },
+                {
+                  "id": "4",
+                  "type": "PLA",
+                  "color": "#00FF00",
+                  "usedM": "0.73",
+                  "usedG": "3"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 3786,
+      "weight": 13,
+      "instanceCreator": {
+        "uid": 507561362,
+        "name": "F3DTech",
+        "avatar": "https://public-cdn.bblmw.com/avatar/507561362/2025-11-02_3ac0efd199cac.png",
+        "fanCount": 1,
+        "followCount": 1,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "Fr3Nki",
+        "level": 8,
+        "gradeType": 1,
+        "canBeSubscribed": false,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/US27731699974387/504897411/instance/2025-12-05_9320c9ab60d16.jpeg",
+      "materialCnt": 3,
+      "isDefault": false,
+      "materialColorCnt": 3,
+      "needAms": true,
+      "instanceFilaments": [
+        {
+          "type": "PLA",
+          "color": "#FFFFFF",
+          "usedM": "1.55",
+          "usedG": "5"
+        },
+        {
+          "type": "PLA",
+          "color": "#F72323",
+          "usedM": "1.49",
+          "usedG": "5"
+        },
+        {
+          "type": "PLA",
+          "color": "#00FF00",
+          "usedM": "0.73",
+          "usedG": "3"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-05T09:53:12Z",
+      "downloadCount": 20,
+      "printCount": 0,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "2025-12-05_9320c9ab60d16.jpeg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US27731699974387/504897411/instance/2025-12-05_9320c9ab60d16.jpeg",
+          "isRealLifePhoto": 1
+        },
+        {
+          "name": "Pallina di Natale con Nome personalizzabile.png",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US27731699974387/504897411/instance/2025-12-05_d1f6bec5703d9.png",
+          "isRealLifePhoto": -1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    }
+  ],
+  "license": "Standard Digital File License",
+  "allowReCreation": false,
+  "nsfw": false,
+  "originals": [],
+  "createTime": "2025-12-05T09:53:11Z",
+  "updateTime": "2025-12-08T10:22:08Z",
+  "modelSource": 1,
+  "designExtension": {
+    "design_setting": {
+      "allowOthersProfile": false,
+      "submitAsPrivate": false,
+      "designUpdateMsg": {
+        "noticeInstanceAuthor": false,
+        "noticeDownloadUser": false,
+        "content": "",
+        "images": null
+      },
+      "makerLab": "",
+      "makerLabVersion": ""
+    },
+    "design_pictures": [
+      {
+        "name": "cover",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US27731699974387/design/2025-12-05_9320c9ab60d16.jpeg",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "IMG_3875.jpeg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US27731699974387/design/2025-12-05_f133033b9719c.jpeg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "Pallina di Natale con Nome personalizzabile.png",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US27731699974387/design/2025-12-05_70a130bdd3c88.png",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "Pallina di Natale con Nome personalizzabile2.png",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US27731699974387/design/2025-12-05_f01acfa25c215.png",
+        "isRealLifePhoto": 0
+      }
+    ],
+    "design_bom": [],
+    "design_guide": [],
+    "design_other": [],
+    "model_files": [
+      {
+        "thumbnailName": "Pallina di Natale Senza nome personalizzabile.jpeg",
+        "thumbnailSize": 0,
+        "thumbnailUrl": "",
+        "modelName": "Pallina di Natale Senza nome personalizzabile.3mf",
+        "modelSize": 624074,
+        "modelUrl": "",
+        "modelType": "3mf",
+        "modelUpdateTime": "2025-12-05T09:47:11.903Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "8ddabba6-8969-40ab-a4aa-0a2f5fa90fcd",
+        "children": null
+      },
+      {
+        "thumbnailName": "Pallina di Natale Senza nome.jpeg",
+        "thumbnailSize": 20327,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US27731699974387/msfile/2025-12-05_e34c92dcde813.stl.jpeg?at=1765189900&exp=1765193500&key=87c33515ad51e226325a9358f0b5773a&uid=0",
+        "modelName": "Pallina di Natale Senza nome.stl",
+        "modelSize": 1870184,
+        "modelUrl": "",
+        "modelType": "stl",
+        "modelUpdateTime": "2025-12-05T09:48:04.889Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "63e999b4-7ca1-4600-becf-531f094dc8be",
+        "children": null
+      },
+      {
+        "thumbnailName": "Pallina di Natale con Nome personalizzabile.jpeg",
+        "thumbnailSize": 0,
+        "thumbnailUrl": "",
+        "modelName": "Pallina di Natale con Nome personalizzabile.3mf",
+        "modelSize": 760338,
+        "modelUrl": "",
+        "modelType": "3mf",
+        "modelUpdateTime": "2025-12-05T09:48:32.962Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "9147b49a-8560-4304-83c0-fe4e0f3d4d99",
+        "children": null
+      }
+    ],
+    "instances_order": [],
+    "boms_needed": false,
+    "boms": [],
+    "boms_of_filaments": [],
+    "boms_of_materials": [],
+    "boms_v2": null,
+    "boms_of_filaments_v2": null,
+    "boms_of_materials_v2": null,
+    "boms_of_other_parts": "",
+    "boms_of_other_part_list": [],
+    "boms_links": [],
+    "preset": {
+      "type": "",
+      "filamentConfig": [],
+      "printerConfig": [],
+      "processConfig": [],
+      "printerSettings": [],
+      "file": {
+        "name": "",
+        "size": 0,
+        "url": ""
+      }
+    },
+    "bomsRegion": {
+      "name": "",
+      "icon": "",
+      "link": "",
+      "countries": null
+    }
+  },
+  "status": 1,
+  "defaultInstanceId": 2246097,
+  "isStaffPicked": false,
+  "pickReason": "",
+  "isPrintable": true,
+  "isOfficial": false,
+  "isPointRedeemable": false,
+  "pointRedeemDetail": {
+    "price": 0,
+    "sku": "",
+    "status": 0
+  },
+  "isAlreadyRedeemed": false,
+  "isExclusive": false,
+  "designCustomizeCount": 0,
+  "customizedByMakerLab": false,
+  "contest": {
+    "contestId": 0,
+    "rank": 0,
+    "status": 0,
+    "contestName": "",
+    "contestStatus": 0,
+    "comment": ""
+  },
+  "categoryByMakerLab": "",
+  "boostInfo": {
+    "total": 0,
+    "boostDesignCnt": 0,
+    "boostDesignUserCnt": 0,
+    "canBoost": false,
+    "availableTotal": 0
+  },
+  "preset": {
+    "type": "",
+    "filamentConfig": [],
+    "printerConfig": [],
+    "processConfig": [],
+    "printerSettings": [],
+    "file": {
+      "name": "",
+      "size": 0,
+      "url": ""
+    }
+  },
+  "coverLandscape": "",
+  "coverPortrait": "https://makerworld.bblmw.com/makerworld/model/US27731699974387/design/2025-12-05_67691cb9dbb91.jpeg",
+  "steps": [],
+  "cyberBrick": {
+    "cyberBrickNeeded": false,
+    "mainControlConfig": {
+      "name": "",
+      "size": 0,
+      "url": "",
+      "uniKey": "",
+      "configName": "",
+      "note": "",
+      "encodeKey": "",
+      "encodeHash": "",
+      "fileCover": "",
+      "fileCoverTitle": "",
+      "checkSumFile": "",
+      "checkSum0": ""
+    },
+    "controlConfig": null,
+    "motionConfig": null,
+    "microPython": null,
+    "microPythonType": "",
+    "isOfficialController": false,
+    "controllerCover": {
+      "isRealLifePhoto": 0
+    },
+    "switchCovers": null,
+    "cyberBrickFramework": "",
+    "firmwareVersion": "",
+    "creationProtection": "",
+    "originMicroPython": null
+  },
+  "cyberBrickNeeded": false,
+  "isFeaturedBoms": false,
+  "isFeaturedCyberBrick": false,
+  "paidSetting": {
+    "isPaid": false,
+    "crowdfunding": 0
+  },
+  "hasBacked": false,
+  "isAIGC": false,
+  "crowdfundingInfo": {
+    "projectId": 0,
+    "rewardItemId": 0,
+    "title": "",
+    "subtitle": "",
+    "image": "",
+    "slug": ""
+  },
+  "abTestVariations": {
+    "bomPositionAndPrice": 0
+  },
+  "relateDesignDetail": null,
+  "relateDesignInfo": null,
+  "licenseDescriptionInfo": {
+    "title": "This user content is licensed under a Standard Digital File License.",
+    "content": "You shall not share, sub-license, sell, rent, host, transfer, or distribute in any way the digital or 3D printed versions of this object, nor any other derivative work of this object in its digital or physical format (including - but not limited to - remixes of this object, and hosting on other digital platforms). The objects may not be used without permission in any way whatsoever in which you charge money, or collect fees."
+  },
+  "tagsOriginal": [
+    "natale",
+    "natale 3d",
+    "pallina di natala",
+    "pallina di natale",
+    "pallina",
+    "cristhmas",
+    "albero",
+    "nome",
+    "nome 3d",
+    "personalisable christmas"
+  ]
+}

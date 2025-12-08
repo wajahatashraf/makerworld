@@ -1,0 +1,490 @@
+{
+  "id": 2064889,
+  "designType": 0,
+  "title": "Hexagonal Wall Vase with Slide-Out Water Container",
+  "slug": "hexagonal-wall-vase-with-slide-out-water-container",
+  "titleTranslated": "",
+  "coverUrl": "https://makerworld.bblmw.com/makerworld/model/US15f6a3412fa24/design/2025-12-01_11c69490bd0d7.png",
+  "summary": "<ul><li>Hexagonal wall-mounted vase with a clean and minimalist design</li><li>Bottom water reservoir can be easily slid out for refilling and cleaning</li><li>Suitable for fresh flowers or small decorative plants</li><li>Designed for secure wall mounting</li><li>Simple geometric shape fits modern interior styles</li><li>Optimized for 3D printing and easy assembly</li><li>Can be combined with multiple units for a modular wall display</li></ul>",
+  "summaryTranslated": "",
+  "likeCount": 31,
+  "collectionCount": 55,
+  "shareCount": 0,
+  "printCount": 2,
+  "commentCount": 0,
+  "downloadCount": 9,
+  "rawModelFileDownloadCount": 0,
+  "readCount": 0,
+  "tags": [
+    "vase",
+    "vase 2025",
+    "planter",
+    "planter 3d model",
+    "planter 3d print",
+    "planter accessories",
+    "planter accessory",
+    "wall planter",
+    "wall mount",
+    "wall mount accessory",
+    "wall mount adapter",
+    "hexagon planter",
+    "hexagon planter box",
+    "hexagon",
+    "hexagon vase"
+  ],
+  "tagsTranslated": [
+    "vase",
+    "vase 2025",
+    "planter",
+    "planter 3d model",
+    "planter 3d print",
+    "planter accessories",
+    "planter accessory",
+    "wall planter",
+    "wall mount",
+    "wall mount accessory",
+    "wall mount adapter",
+    "hexagon planter",
+    "hexagon planter box",
+    "hexagon",
+    "hexagon vase"
+  ],
+  "designCreator": {
+    "uid": 3447697362,
+    "name": "Fabian",
+    "avatar": "https://public-cdn.bblmw.com/avatar/4c29d490-ed6e-11ef-bf86-3180978322d8.jpg",
+    "fanCount": 34,
+    "followCount": 2,
+    "isFollowed": false,
+    "isBlacklist": false,
+    "certificated": false,
+    "handle": "einFapi",
+    "level": 13,
+    "gradeType": 2,
+    "canBeSubscribed": false,
+    "availableCreatorMembershipLevelCnt": 0,
+    "gotoPersonalHomepage": true,
+    "socialPreferenceMainSwitch": 1,
+    "blockUserChat": 1,
+    "blockUserCommentOrRatingOnModelOrProfile": 0,
+    "blockUserCommentOnPost": 0,
+    "blockUserMentionMe": 0
+  },
+  "designCreatorCustomization": {
+    "designHeader": "",
+    "designHeaderTranslated": "",
+    "designFooter": "",
+    "designFooterTranslated": ""
+  },
+  "categories": [
+    {
+      "id": 401,
+      "name": "Decor",
+      "slug": "",
+      "picUrl": "",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    },
+    {
+      "id": 400,
+      "name": "Household",
+      "slug": "",
+      "picUrl": "https://public-cdn.bambulab.com/category/household.svg",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    }
+  ],
+  "modelId": "US15f6a3412fa24",
+  "hasLike": false,
+  "hasDislike": false,
+  "hasCollect": false,
+  "instances": [
+    {
+      "id": 2229761,
+      "profileId": 499479679,
+      "profile2dId": "",
+      "status": 1,
+      "title": "0.2mm layer, 2 walls, 3% infill",
+      "titleTranslated": "",
+      "summary": "",
+      "summaryTranslated": "",
+      "createTime": "2025-12-01T17:36:40Z",
+      "updateTime": "2025-12-06T23:32:06Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "2025-12-01_11c69490bd0d7.png",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US15f6a3412fa24/499479679/instance/2025-12-01_11c69490bd0d7.png",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "N2S",
+            "devProductName": "A1",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US15f6a3412fa24/499479679/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 22885,
+              "weight": 354,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#00AE42",
+                  "usedM": "118.62",
+                  "usedG": "354"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 22885,
+      "weight": 354,
+      "instanceCreator": {
+        "uid": 3447697362,
+        "name": "Fabian",
+        "avatar": "https://public-cdn.bblmw.com/avatar/4c29d490-ed6e-11ef-bf86-3180978322d8.jpg",
+        "fanCount": 34,
+        "followCount": 2,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "einFapi",
+        "level": 13,
+        "gradeType": 2,
+        "canBeSubscribed": false,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/US15f6a3412fa24/499479679/instance/2025-12-01_11c69490bd0d7.png",
+      "materialCnt": 1,
+      "isDefault": false,
+      "materialColorCnt": 1,
+      "needAms": false,
+      "instanceFilaments": [
+        {
+          "type": "PLA",
+          "color": "#00AE42",
+          "usedM": "118.62",
+          "usedG": "354"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-01T17:36:39Z",
+      "downloadCount": 9,
+      "printCount": 2,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "2025-12-01_11c69490bd0d7.png",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US15f6a3412fa24/499479679/instance/2025-12-01_11c69490bd0d7.png",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    }
+  ],
+  "license": "CC0",
+  "allowReCreation": true,
+  "nsfw": false,
+  "originals": [],
+  "createTime": "2025-12-01T17:36:39Z",
+  "updateTime": "2025-12-08T04:49:59Z",
+  "modelSource": 1,
+  "designExtension": {
+    "design_setting": {
+      "allowOthersProfile": false,
+      "submitAsPrivate": false,
+      "designUpdateMsg": {
+        "noticeInstanceAuthor": false,
+        "noticeDownloadUser": false,
+        "content": "",
+        "images": null
+      },
+      "makerLab": "",
+      "makerLabVersion": ""
+    },
+    "design_pictures": [
+      {
+        "name": "cover",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US15f6a3412fa24/design/2025-12-01_11c69490bd0d7.png",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "imadge.png",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US15f6a3412fa24/design/2025-12-01_43716a82a6b3b8.png",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "imaddge.png",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US15f6a3412fa24/design/2025-12-01_7360cc47ea5088.png",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "imagde.png",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US15f6a3412fa24/design/2025-12-01_79f12293c1388.png",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "image.png",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US15f6a3412fa24/design/2025-12-01_b5191b7f11e1f8.png",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "Image_jurltljurltljurl.png",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US15f6a3412fa24/design/2025-12-01_d88d148634e2a8.png",
+        "isRealLifePhoto": 1
+      }
+    ],
+    "design_bom": [],
+    "design_guide": [],
+    "design_other": [],
+    "model_files": [],
+    "instances_order": [],
+    "boms_needed": false,
+    "boms": [],
+    "boms_of_filaments": [],
+    "boms_of_materials": [],
+    "boms_v2": null,
+    "boms_of_filaments_v2": null,
+    "boms_of_materials_v2": null,
+    "boms_of_other_parts": "",
+    "boms_of_other_part_list": [],
+    "boms_links": [],
+    "preset": {
+      "type": "",
+      "filamentConfig": [],
+      "printerConfig": [],
+      "processConfig": [],
+      "printerSettings": [],
+      "file": {
+        "name": "",
+        "size": 0,
+        "url": ""
+      }
+    },
+    "bomsRegion": {
+      "name": "",
+      "icon": "",
+      "link": "",
+      "countries": null
+    }
+  },
+  "status": 1,
+  "defaultInstanceId": 2229761,
+  "isStaffPicked": false,
+  "pickReason": "",
+  "isPrintable": true,
+  "isOfficial": false,
+  "isPointRedeemable": false,
+  "pointRedeemDetail": {
+    "price": 0,
+    "sku": "",
+    "status": 0
+  },
+  "isAlreadyRedeemed": false,
+  "isExclusive": false,
+  "designCustomizeCount": 0,
+  "customizedByMakerLab": false,
+  "contest": {
+    "contestId": 0,
+    "rank": 0,
+    "status": 0,
+    "contestName": "",
+    "contestStatus": 0,
+    "comment": ""
+  },
+  "categoryByMakerLab": "",
+  "boostInfo": {
+    "total": 1,
+    "boostDesignCnt": 0,
+    "boostDesignUserCnt": 0,
+    "canBoost": false,
+    "availableTotal": 0
+  },
+  "preset": {
+    "type": "",
+    "filamentConfig": [],
+    "printerConfig": [],
+    "processConfig": [],
+    "printerSettings": [],
+    "file": {
+      "name": "",
+      "size": 0,
+      "url": ""
+    }
+  },
+  "coverLandscape": "",
+  "coverPortrait": "https://makerworld.bblmw.com/makerworld/model/US15f6a3412fa24/design/2025-12-01_13e4a6da9b3898.png",
+  "steps": [],
+  "cyberBrick": {
+    "cyberBrickNeeded": false,
+    "mainControlConfig": {
+      "name": "",
+      "size": 0,
+      "url": "",
+      "uniKey": "",
+      "configName": "",
+      "note": "",
+      "encodeKey": "",
+      "encodeHash": "",
+      "fileCover": "",
+      "fileCoverTitle": "",
+      "checkSumFile": "",
+      "checkSum0": ""
+    },
+    "controlConfig": null,
+    "motionConfig": null,
+    "microPython": null,
+    "microPythonType": "",
+    "isOfficialController": false,
+    "controllerCover": {
+      "isRealLifePhoto": 0
+    },
+    "switchCovers": null,
+    "cyberBrickFramework": "",
+    "firmwareVersion": "",
+    "creationProtection": "",
+    "originMicroPython": null
+  },
+  "cyberBrickNeeded": false,
+  "isFeaturedBoms": false,
+  "isFeaturedCyberBrick": false,
+  "paidSetting": {
+    "isPaid": false,
+    "crowdfunding": 0
+  },
+  "hasBacked": false,
+  "isAIGC": false,
+  "crowdfundingInfo": {
+    "projectId": 0,
+    "rewardItemId": 0,
+    "title": "",
+    "subtitle": "",
+    "image": "",
+    "slug": ""
+  },
+  "abTestVariations": {
+    "bomPositionAndPrice": 0
+  },
+  "relateDesignDetail": null,
+  "relateDesignInfo": null,
+  "licenseDescriptionInfo": {
+    "title": "",
+    "content": ""
+  },
+  "tagsOriginal": [
+    "vase",
+    "vase 2025",
+    "planter",
+    "planter 3d model",
+    "planter 3d print",
+    "planter accessories",
+    "planter accessory",
+    "wall planter",
+    "wall mount",
+    "wall mount accessory",
+    "wall mount adapter",
+    "hexagon planter",
+    "hexagon planter box",
+    "hexagon",
+    "hexagon vase"
+  ]
+}

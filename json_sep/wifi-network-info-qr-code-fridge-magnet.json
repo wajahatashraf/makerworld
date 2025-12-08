@@ -1,0 +1,2061 @@
+{
+  "id": 2086192,
+  "designType": 0,
+  "title": "WiFi Network Info QR Code Fridge Magnet",
+  "slug": "wifi-network-info-qr-code-fridge-magnet",
+  "titleTranslated": "",
+  "coverUrl": "https://makerworld.bblmw.com/makerworld/model/USe036ee0cf7b41e/design/2025-12-07_e4169cd71f8d98.jpg",
+  "summary": "<h2>Introduction</h2><p>I love having a QR Code to share my Wi-Fi Network Info, however many others don&#39;t have luck with the Openscad options out there, so I thought I&#39;d offer this version to make it easier for more people to get a magnet for their own fridge! I also like that the method I use uses a Data Redundant QR Code, so mis-reads (which are common with 3D printed QR codes) are FAR, FAR less common!</p><p>&nbsp;</p><boostme><boosttitle>Boost Me</boosttitle><boostcontent>Appreciate the effort to bring this model to you? Please consider giving me a boost! It helps my wife not get overly mad at me when I want to create more models!</boostcontent></boostme><h2>Hardware Needed</h2><p>Only four 12mm x 3mm disc magnets. These are available on Maker&#39;s Supply, and most big box stores/Amazon. I will do my best to make other sizes available if demand is there! The magnets are SNAP FIT. They pop in with a little pressure (not much), and are held in via a printed retaining ring. This allows us to skip glue, and also protects your fridge from a magnet scraping against it as it creates an air gap between the magnet and fridge! Double bonus!</p><p>&nbsp;</p><h2>The Customization Process (detailed instructions below)</h2><p>The 3MF Files are provided for three sizes, 60mm wide, 80mm wide, and 100mm wide. Not all printers can print the 60mm size reliably as the “pixels” of the QR code get quite small, so be aware of that. Once you determine size, you head over to QRCode2STL via the pre-configured links below (I&#39;m NOT affiliated in any way to QRCode2STL, however it is usable freely via <a target=\"_blank\" rel=\"noopener noreferrer ugc\" href=\"http://creativecommons.org/licenses/by-nc-sa/4.0/\">CC BY NC SA 4.0 licensing</a>, so a big shout out to them!) to generate your unique QR code and title which you will swap into the 3MF File (which has placeholders). Then ensure everything is aligned and you&#39;re printing just that easy! So let&#39;s dive in to this easy 5 step process and get you a Wi-Fi Info Sharing Magnet!</p><p>&nbsp;</p><h2>Detailed Instructions</h2><h4>Step 1: Determine Size</h4><p>Decide which size you want. Some want a small, unobtrusive design. Others want their friends to be able to quickly scan it from across the room. Some want an in between size. We like the 80mm version, personally.</p><p>&nbsp;</p><h4>Step 2: Generate your own STLs for your Network Info</h4><p>You&#39;ll need your SSID (your network name) and Password, and your security type (WEP, WPA, etc).</p><p>&nbsp;</p><p>The files are otherwise pre-configured for you based on the size you want:</p><figure class=\"table\"><table><tbody><tr><td><a target=\"_blank\" rel=\"noopener noreferrer ugc\" href=\"https://qrcode2stl.printer.tools/#shareQR-eyJhY3RpdmVUYWJJbmRleCI6MSwiZXJyb3JDb3JyZWN0aW9uTGV2ZWwiOiJIIiwidGV4dCI6Imh0dHBzOi8vbWFrZXJ3b3JsZC5jb20vZW4vQE9ic2Vzc2VkL3VwbG9hZCIsIndpZmkiOnsic3NpZCI6IkVudGVyIHlvdXIgU1NJRCBIZXJlISIsInBhc3N3b3JkIjoiRW50ZXIgeW91ciBQYXNzd29yZCBIZXJlISJ9LCJiYXNlIjp7IndpZHRoIjo2MCwiaGVpZ2h0Ijo2MCwiYm9yZGVyRGVwdGgiOjAuNiwiaGFzVGV4dCI6dHJ1ZSwidGV4dE1hcmdpbiI6MSwidGV4dFNpemUiOjUsInRleHRNZXNzYWdlIjoiLU9ic2Vzc2VkLSIsInRleHREZXB0aCI6MC42fSwiY29kZSI6eyJkZXB0aCI6MC42LCJpY29uTmFtZSI6IndpZmkiLCJpY29uU2hhcGVzIjpbeyJzaGFwZSI6eyJtZXRhZGF0YSI6eyJ2ZXJzaW9uIjo0LjcsInR5cGUiOiJDdXJ2ZSIsImdlbmVyYXRvciI6IkN1cnZlLnRvSlNPTiJ9LCJhcmNMZW5ndGhEaXZpc2lvbnMiOjIwMCwidHlwZSI6IlNoYXBlIiwiYXV0b0Nsb3NlIjpmYWxzZSwiY3VydmVzIjpbeyJtZXRhZGF0YSI6eyJ2ZXJzaW9uIjo0LjcsInR5cGUiOiJDdXJ2ZSIsImdlbmVyYXRvciI6IkN1cnZlLnRvSlNPTiJ9LCJhcmNMZW5ndGhEaXZpc2lvbnMiOjIwMCwidHlwZSI6IkN1YmljQmV6aWVyQ3VydmUiLCJ2MCI6WzYzNC45MSwxNTQuODhdLCJ2MSI6WzQ1Ny43NCwtOC45OV0sInYyIjpbMTgyLjE5LC04LjkzXSwidjMiOls1LjA5LDE1NC44OF19LHsibWV0YWRhdGEiOnsidmVyc2lvbiI6NC43LCJ0eXBlIjoiQ3VydmUiLCJnZW5lcmF0b3IiOiJDdXJ2ZS50b0pTT04ifSwiYXJjTGVuZ3RoRGl2aXNpb25zIjoyMDAsInR5cGUiOiJDdWJpY0JlemllckN1cnZlIiwidjAiOls1LjA5LDE1NC44OF0sInYxIjpbLTEuNTcwMDAwMDAwMDAwMDAwMywxNjEuMDRdLCJ2MiI6Wy0xLjcwMDAwMDAwMDAwMDAwMDIsMTcxLjQ3XSwidjMiOls0Ljc0LDE3Ny44NTk5OTk5OTk5OTk5OV19LHsibWV0YWRhdGEiOnsidmVyc2lvbiI6NC43LCJ0eXBlIjoiQ3VydmUiLCJnZW5lcmF0b3IiOiJDdXJ2ZS50b0pTT04ifSwiYXJjTGVuZ3RoRGl2aXNpb25zIjoyMDAsInR5cGUiOiJMaW5lQ3VydmUiLCJ2MSI6WzQuNzQsMTc3Ljg1OTk5OTk5OTk5OTk5XSwidjIiOlszOC45ODAwMDAwMDAwMDAwMDQsMjExLjgyOTk5OTk5OTk5OTk4XX0seyJtZXRhZGF0YSI6eyJ2ZXJzaW9uIjo0LjcsInR5cGUiOiJDdXJ2ZSIsImdlbmVyYXRvciI6IkN1cnZlLnRvSlNPTiJ9LCJhcmNMZW5ndGhEaXZpc2lvbnMiOjIwMCwidHlwZSI6IkN1YmljQmV6aWVyQ3VydmUiLCJ2MCI6WzM4Ljk4MDAwMDAwMDAwMDAwNCwyMTEuODI5OTk5OTk5OTk5OThdLCJ2MSI6WzQ1LjEyMDAwMDAwMDAwMDAwNSwyMTcuOTI5OTk5OTk5OTk5OThdLCJ2MiI6WzU1LDIxOC4wNTk5OTk5OTk5OTk5N10sInYzIjpbNjEuMzgsMjEyLjIwOTk5OTk5OTk5OTk4XX0seyJtZXRhZGF0YSI6eyJ2ZXJzaW9uIjo0LjcsInR5cGUiOiJDdXJ2ZSIsImdlbmVyYXRvciI6IkN1cnZlLnRvSlNPTiJ9LCJhcmNMZW5ndGhEaXZpc2lvbnMiOjIwMCwidHlwZSI6IkN1YmljQmV6aWVyQ3VydmUiLCJ2MCI6WzYxLjM4LDIxMi4yMDk5OTk5OTk5OTk5OF0sInYxIjpbMjA3LjI5OTk5OTk5OTk5OTk4LDc4LjUyOTk5OTk5OTk5OTk3XSwidjIiOls0MzIuNjgsNzguNDk5OTk5OTk5OTk5OTddLCJ2MyI6WzU3OC42MywyMTIuMjA5OTk5OTk5OTk5OThdfSx7Im1ldGFkYXRhIjp7InZlcnNpb24iOjQuNywidHlwZSI6IkN1cnZlIiwiZ2VuZXJhdG9yIjoiQ3VydmUudG9KU09OIn0sImFyY0xlbmd0aERpdmlzaW9ucyI6MjAwLCJ0eXBlIjoiQ3ViaWNCZXppZXJDdXJ2ZSIsInYwIjpbNTc4LjYzLDIxMi4yMDk5OTk5OTk5OTk5OF0sInYxIjpbNTg1LjAxLDIxOC4wNTk5OTk5OTk5OTk5N10sInYyIjpbNTk0Ljg5LDIxNy45Ml0sInYzIjpbNjAxLjAzLDIxMS44Mjk5OTk5OTk5OTk5OF19LHsibWV0YWRhdGEiOnsidmVyc2lvbiI6NC43LCJ0eXBlIjoiQ3VydmUiLCJnZW5lcmF0b3IiOiJDdXJ2ZS50b0pTT04ifSwiYXJjTGVuZ3RoRGl2aXNpb25zIjoyMDAsInR5cGUiOiJMaW5lQ3VydmUiLCJ2MSI6WzYwMS4wMywyMTEuODI5OTk5OTk5OTk5OThdLCJ2MiI6WzYzNS4yNywxNzcuODU5OTk5OTk5OTk5OTldfSx7Im1ldGFkYXRhIjp7InZlcnNpb24iOjQuNywidHlwZSI6IkN1cnZlIiwiZ2VuZXJhdG9yIjoiQ3VydmUudG9KU09OIn0sImFyY0xlbmd0aERpdmlzaW9ucyI6MjAwLCJ0eXBlIjoiQ3ViaWNCZXppZXJDdXJ2ZSIsInYwIjpbNjM1LjI3LDE3Ny44NTk5OTk5OTk5OTk5OV0sInYxIjpbNjQxLjY5OTk5OTk5OTk5OTksMTcxLjQ3XSwidjIiOls2NDEuNTY5OTk5OTk5OTk5OSwxNjEuMDRdLCJ2MyI6WzYzNC45MSwxNTQuODhdfV0sImN1cnJlbnRQb2ludCI6WzAsMF0sInV1aWQiOiIzOTdiNjQwMy00ZWNlLTQ2NGEtOTIyMS0wY2I5NzQ4OTNhOTciLCJob2xlcyI6W119LCJob2xlcyI6W119LHsic2hhcGUiOnsibWV0YWRhdGEiOnsidmVyc2lvbiI6NC43LCJ0eXBlIjoiQ3VydmUiLCJnZW5lcmF0b3IiOiJDdXJ2ZS50b0pTT04ifSwiYXJjTGVuZ3RoRGl2aXNpb25zIjoyMDAsInR5cGUiOiJTaGFwZSIsImF1dG9DbG9zZSI6ZmFsc2UsImN1cnZlcyI6W3sibWV0YWRhdGEiOnsidmVyc2lvbiI6NC43LCJ0eXBlIjoiQ3VydmUiLCJnZW5lcmF0b3IiOiJDdXJ2ZS50b0pTT04ifSwiYXJjTGVuZ3RoRGl2aXNpb25zIjoyMDAsInR5cGUiOiJDdWJpY0JlemllckN1cnZlIiwidjAiOlszMjAsMzUyXSwidjEiOlsyODQuNjUsMzUyXSwidjIiOlsyNTYsMzgwLjY1XSwidjMiOlsyNTYsNDE2XX0seyJtZXRhZGF0YSI6eyJ2ZXJzaW9uIjo0LjcsInR5cGUiOiJDdXJ2ZSIsImdlbmVyYXRvciI6IkN1cnZlLnRvSlNPTiJ9LCJhcmNMZW5ndGhEaXZpc2lvbnMiOjIwMCwidHlwZSI6IkN1YmljQmV6aWVyQ3VydmUiLCJ2MCI6WzI1Niw0MTZdLCJ2MSI6WzI1Niw0NTEuMzVdLCJ2MiI6WzI4NC42NSw0ODBdLCJ2MyI6WzMyMCw0ODBdfSx7Im1ldGFkYXRhIjp7InZlcnNpb24iOjQuNywidHlwZSI6IkN1cnZlIiwiZ2VuZXJhdG9yIjoiQ3VydmUudG9KU09OIn0sImFyY0xlbmd0aERpdmlzaW9ucyI6MjAwLCJ0eXBlIjoiQ3ViaWNCZXppZXJDdXJ2ZSIsInYwIjpbMzIwLDQ4MF0sInYxIjpbMzU1LjM1LDQ4MF0sInYyIjpbMzg0LDQ1MS4zNV0sInYzIjpbMzg0LDQxNl19LHsibWV0YWRhdGEiOnsidmVyc2lvbiI6NC43LCJ0eXBlIjoiQ3VydmUiLCJnZW5lcmF0b3IiOiJDdXJ2ZS50b0pTT04ifSwiYXJjTGVuZ3RoRGl2aXNpb25zIjoyMDAsInR5cGUiOiJDdWJpY0JlemllckN1cnZlIiwidjAiOlszODQsNDE2XSwidjEiOlszODQsMzgwLjY1XSwidjIiOlszNTUuMzUsMzUyXSwidjMiOlszMjAsMzUyXX1dLCJjdXJyZW50UG9pbnQiOlswLDBdLCJ1dWlkIjoiN2UwMzdiMTQtYzJkOC00YWI4LTg0MzEtYjA2NDFiN2NkMjUwIiwiaG9sZXMiOltdfSwiaG9sZXMiOltdfSx7InNoYXBlIjp7Im1ldGFkYXRhIjp7InZlcnNpb24iOjQuNywidHlwZSI6IkN1cnZlIiwiZ2VuZXJhdG9yIjoiQ3VydmUudG9KU09OIn0sImFyY0xlbmd0aERpdmlzaW9ucyI6MjAwLCJ0eXBlIjoiU2hhcGUiLCJhdXRvQ2xvc2UiOmZhbHNlLCJjdXJ2ZXMiOlt7Im1ldGFkYXRhIjp7InZlcnNpb24iOjQuNywidHlwZSI6IkN1cnZlIiwiZ2VuZXJhdG9yIjoiQ3VydmUudG9KU09OIn0sImFyY0xlbmd0aERpdmlzaW9ucyI6MjAwLCJ0eXBlIjoiQ3ViaWNCZXppZXJDdXJ2ZSIsInYwIjpbNTIyLjY3LDI2OC40MDk5OTk5OTk5OTk5N10sInYxIjpbNDA3LjQwOTk5OTk5OTk5OTk3LDE2Ni40Nzk5OTk5OTk5OTk5Nl0sInYyIjpbMjMyLjQ1OTk5OTk5OTk5OTk4LDE2Ni41ODk5OTk5OTk5OTk5N10sInYzIjpbMTE3LjMyOTk5OTk5OTk5OTk4LDI2OC40MDk5OTk5OTk5OTk5N119LHsibWV0YWRhdGEiOnsidmVyc2lvbiI6NC43LCJ0eXBlIjoiQ3VydmUiLCJnZW5lcmF0b3IiOiJDdXJ2ZS50b0pTT04ifSwiYXJjTGVuZ3RoRGl2aXNpb25zIjoyMDAsInR5cGUiOiJDdWJpY0JlemllckN1cnZlIiwidjAiOlsxMTcuMzI5OTk5OTk5OTk5OTgsMjY4LjQwOTk5OTk5OTk5OTk3XSwidjEiOlsxMTAuNDI5OTk5OTk5OTk5OTgsMjc0LjUxXSwidjIiOlsxMTAuMjA5OTk5OTk5OTk5OTgsMjg1LjA5OTk5OTk5OTk5OTk3XSwidjMiOlsxMTYuNzU5OTk5OTk5OTk5OTksMjkxLjU1OTk5OTk5OTk5OTk1XX0seyJtZXRhZGF0YSI6eyJ2ZXJzaW9uIjo0LjcsInR5cGUiOiJDdXJ2ZSIsImdlbmVyYXRvciI6IkN1cnZlLnRvSlNPTiJ9LCJhcmNMZW5ndGhEaXZpc2lvbnMiOjIwMCwidHlwZSI6IkxpbmVDdXJ2ZSIsInYxIjpbMTE2Ljc1OTk5OTk5OTk5OTk5LDI5MS41NTk5OTk5OTk5OTk5NV0sInYyIjpbMTUxLjIsMzI1LjU0OTk5OTk5OTk5OTk1XX0seyJtZXRhZGF0YSI6eyJ2ZXJzaW9uIjo0LjcsInR5cGUiOiJDdXJ2ZSIsImdlbmVyYXRvciI6IkN1cnZlLnRvSlNPTiJ9LCJhcmNMZW5ndGhEaXZpc2lvbnMiOjIwMCwidHlwZSI6IkN1YmljQmV6aWVyQ3VydmUiLCJ2MCI6WzE1MS4yLDMyNS41NDk5OTk5OTk5OTk5NV0sInYxIjpbMTU3LjIsMzMxLjQ2OTk5OTk5OTk5OTk3XSwidjIiOlsxNjYuODU5OTk5OTk5OTk5OTksMzMxLjg2OTk5OTk5OTk5OTk1XSwidjMiOlsxNzMuMjUsMzI2LjM0OTk5OTk5OTk5OTk3XX0seyJtZXRhZGF0YSI6eyJ2ZXJzaW9uIjo0LjcsInR5cGUiOiJDdXJ2ZSIsImdlbmVyYXRvciI6IkN1cnZlLnRvSlNPTiJ9LCJhcmNMZW5ndGhEaXZpc2lvbnMiOjIwMCwidHlwZSI6IkN1YmljQmV6aWVyQ3VydmUiLCJ2MCI6WzE3My4yNSwzMjYuMzQ5OTk5OTk5OTk5OTddLCJ2MSI6WzI1Ny4yLDI1My43Nzk5OTk5OTk5OTk5N10sInYyIjpbMzgyLjk5LDI1My45Mzk5OTk5OTk5OTk5N10sInYzIjpbNDY2Ljc0LDMyNi4zNDk5OTk5OTk5OTk5N119LHsibWV0YWRhdGEiOnsidmVyc2lvbiI6NC43LCJ0eXBlIjoiQ3VydmUiLCJnZW5lcmF0b3IiOiJDdXJ2ZS50b0pTT04ifSwiYXJjTGVuZ3RoRGl2aXNpb25zIjoyMDAsInR5cGUiOiJDdWJpY0JlemllckN1cnZlIiwidjAiOls0NjYuNzQsMzI2LjM0OTk5OTk5OTk5OTk3XSwidjEiOls0NzMuMTMsMzMxLjg2OTk5OTk5OTk5OTk1XSwidjIiOls0ODIuNzksMzMxLjQ3OTk5OTk5OTk5OTk2XSwidjMiOls0ODguNzksMzI1LjU0OTk5OTk5OTk5OTk1XX0seyJtZXRhZGF0YSI6eyJ2ZXJzaW9uIjo0LjcsInR5cGUiOiJDdXJ2ZSIsImdlbmVyYXRvciI6IkN1cnZlLnRvSlNPTiJ9LCJhcmNMZW5ndGhEaXZpc2lvbnMiOjIwMCwidHlwZSI6IkxpbmVDdXJ2ZSIsInYxIjpbNDg4Ljc5LDMyNS41NDk5OTk5OTk5OTk5NV0sInYyIjpbNTIzLjIzLDI5MS41NTk5OTk5OTk5OTk5NV19LHsibWV0YWRhdGEiOnsidmVyc2lvbiI6NC43LCJ0eXBlIjoiQ3VydmUiLCJnZW5lcmF0b3IiOiJDdXJ2ZS50b0pTT04ifSwiYXJjTGVuZ3RoRGl2aXNpb25zIjoyMDAsInR5cGUiOiJDdWJpY0JlemllckN1cnZlIiwidjAiOls1MjMuMjMsMjkxLjU1OTk5OTk5OTk5OTk1XSwidjEiOls1MjkuNzksMjg1LjA5OTk5OTk5OTk5OTk3XSwidjIiOls1MjkuNTYwMDAwMDAwMDAwMSwyNzQuNDk5OTk5OTk5OTk5OTRdLCJ2MyI6WzUyMi42NzAwMDAwMDAwMDAxLDI2OC40MDk5OTk5OTk5OTk5N119XSwiY3VycmVudFBvaW50IjpbMCwwXSwidXVpZCI6IjhiYTJjODI2LTVmNmQtNGNiYy1hODhjLWZkZDdjMGM1MjRlYyIsImhvbGVzIjpbXX0sImhvbGVzIjpbXX1dfX0=\">60mm Version</a></td><td><a target=\"_blank\" rel=\"noopener noreferrer ugc\" href=\"https://qrcode2stl.printer.tools/#shareQR-eyJhY3RpdmVUYWJJbmRleCI6MSwiZXJyb3JDb3JyZWN0aW9uTGV2ZWwiOiJIIiwidGV4dCI6Imh0dHBzOi8vbWFrZXJ3b3JsZC5jb20vZW4vQE9ic2Vzc2VkL3VwbG9hZCIsIndpZmkiOnsic3NpZCI6IkVudGVyIHlvdXIgU1NJRCBIZXJlISIsInBhc3N3b3JkIjoiRW50ZXIgeW91ciBQYXNzd29yZCBIZXJlISJ9LCJiYXNlIjp7IndpZHRoIjo4MCwiaGVpZ2h0Ijo4MCwiYm9yZGVyRGVwdGgiOjAuNiwiaGFzVGV4dCI6dHJ1ZSwidGV4dE1hcmdpbiI6NSwidGV4dFNpemUiOjgsInRleHRNZXNzYWdlIjoiLU9ic2Vzc2VkLSIsInRleHREZXB0aCI6MC42fSwiY29kZSI6eyJkZXB0aCI6MC42LCJpY29uTmFtZSI6IndpZmkiLCJpY29uU2hhcGVzIjpbeyJzaGFwZSI6eyJtZXRhZGF0YSI6eyJ2ZXJzaW9uIjo0LjcsInR5cGUiOiJDdXJ2ZSIsImdlbmVyYXRvciI6IkN1cnZlLnRvSlNPTiJ9LCJhcmNMZW5ndGhEaXZpc2lvbnMiOjIwMCwidHlwZSI6IlNoYXBlIiwiYXV0b0Nsb3NlIjpmYWxzZSwiY3VydmVzIjpbeyJtZXRhZGF0YSI6eyJ2ZXJzaW9uIjo0LjcsInR5cGUiOiJDdXJ2ZSIsImdlbmVyYXRvciI6IkN1cnZlLnRvSlNPTiJ9LCJhcmNMZW5ndGhEaXZpc2lvbnMiOjIwMCwidHlwZSI6IkN1YmljQmV6aWVyQ3VydmUiLCJ2MCI6WzYzNC45MSwxNTQuODhdLCJ2MSI6WzQ1Ny43NCwtOC45OV0sInYyIjpbMTgyLjE5LC04LjkzXSwidjMiOls1LjA5LDE1NC44OF19LHsibWV0YWRhdGEiOnsidmVyc2lvbiI6NC43LCJ0eXBlIjoiQ3VydmUiLCJnZW5lcmF0b3IiOiJDdXJ2ZS50b0pTT04ifSwiYXJjTGVuZ3RoRGl2aXNpb25zIjoyMDAsInR5cGUiOiJDdWJpY0JlemllckN1cnZlIiwidjAiOls1LjA5LDE1NC44OF0sInYxIjpbLTEuNTcwMDAwMDAwMDAwMDAwMywxNjEuMDRdLCJ2MiI6Wy0xLjcwMDAwMDAwMDAwMDAwMDIsMTcxLjQ3XSwidjMiOls0Ljc0LDE3Ny44NTk5OTk5OTk5OTk5OV19LHsibWV0YWRhdGEiOnsidmVyc2lvbiI6NC43LCJ0eXBlIjoiQ3VydmUiLCJnZW5lcmF0b3IiOiJDdXJ2ZS50b0pTT04ifSwiYXJjTGVuZ3RoRGl2aXNpb25zIjoyMDAsInR5cGUiOiJMaW5lQ3VydmUiLCJ2MSI6WzQuNzQsMTc3Ljg1OTk5OTk5OTk5OTk5XSwidjIiOlszOC45ODAwMDAwMDAwMDAwMDQsMjExLjgyOTk5OTk5OTk5OTk4XX0seyJtZXRhZGF0YSI6eyJ2ZXJzaW9uIjo0LjcsInR5cGUiOiJDdXJ2ZSIsImdlbmVyYXRvciI6IkN1cnZlLnRvSlNPTiJ9LCJhcmNMZW5ndGhEaXZpc2lvbnMiOjIwMCwidHlwZSI6IkN1YmljQmV6aWVyQ3VydmUiLCJ2MCI6WzM4Ljk4MDAwMDAwMDAwMDAwNCwyMTEuODI5OTk5OTk5OTk5OThdLCJ2MSI6WzQ1LjEyMDAwMDAwMDAwMDAwNSwyMTcuOTI5OTk5OTk5OTk5OThdLCJ2MiI6WzU1LDIxOC4wNTk5OTk5OTk5OTk5N10sInYzIjpbNjEuMzgsMjEyLjIwOTk5OTk5OTk5OTk4XX0seyJtZXRhZGF0YSI6eyJ2ZXJzaW9uIjo0LjcsInR5cGUiOiJDdXJ2ZSIsImdlbmVyYXRvciI6IkN1cnZlLnRvSlNPTiJ9LCJhcmNMZW5ndGhEaXZpc2lvbnMiOjIwMCwidHlwZSI6IkN1YmljQmV6aWVyQ3VydmUiLCJ2MCI6WzYxLjM4LDIxMi4yMDk5OTk5OTk5OTk5OF0sInYxIjpbMjA3LjI5OTk5OTk5OTk5OTk4LDc4LjUyOTk5OTk5OTk5OTk3XSwidjIiOls0MzIuNjgsNzguNDk5OTk5OTk5OTk5OTddLCJ2MyI6WzU3OC42MywyMTIuMjA5OTk5OTk5OTk5OThdfSx7Im1ldGFkYXRhIjp7InZlcnNpb24iOjQuNywidHlwZSI6IkN1cnZlIiwiZ2VuZXJhdG9yIjoiQ3VydmUudG9KU09OIn0sImFyY0xlbmd0aERpdmlzaW9ucyI6MjAwLCJ0eXBlIjoiQ3ViaWNCZXppZXJDdXJ2ZSIsInYwIjpbNTc4LjYzLDIxMi4yMDk5OTk5OTk5OTk5OF0sInYxIjpbNTg1LjAxLDIxOC4wNTk5OTk5OTk5OTk5N10sInYyIjpbNTk0Ljg5LDIxNy45Ml0sInYzIjpbNjAxLjAzLDIxMS44Mjk5OTk5OTk5OTk5OF19LHsibWV0YWRhdGEiOnsidmVyc2lvbiI6NC43LCJ0eXBlIjoiQ3VydmUiLCJnZW5lcmF0b3IiOiJDdXJ2ZS50b0pTT04ifSwiYXJjTGVuZ3RoRGl2aXNpb25zIjoyMDAsInR5cGUiOiJMaW5lQ3VydmUiLCJ2MSI6WzYwMS4wMywyMTEuODI5OTk5OTk5OTk5OThdLCJ2MiI6WzYzNS4yNywxNzcuODU5OTk5OTk5OTk5OTldfSx7Im1ldGFkYXRhIjp7InZlcnNpb24iOjQuNywidHlwZSI6IkN1cnZlIiwiZ2VuZXJhdG9yIjoiQ3VydmUudG9KU09OIn0sImFyY0xlbmd0aERpdmlzaW9ucyI6MjAwLCJ0eXBlIjoiQ3ViaWNCZXppZXJDdXJ2ZSIsInYwIjpbNjM1LjI3LDE3Ny44NTk5OTk5OTk5OTk5OV0sInYxIjpbNjQxLjY5OTk5OTk5OTk5OTksMTcxLjQ3XSwidjIiOls2NDEuNTY5OTk5OTk5OTk5OSwxNjEuMDRdLCJ2MyI6WzYzNC45MSwxNTQuODhdfV0sImN1cnJlbnRQb2ludCI6WzAsMF0sInV1aWQiOiI4NjZiYjYzYy1iOWY4LTQ4NjktYTFmZS0yZjc5ODFiNzNlYjAiLCJob2xlcyI6W119LCJob2xlcyI6W119LHsic2hhcGUiOnsibWV0YWRhdGEiOnsidmVyc2lvbiI6NC43LCJ0eXBlIjoiQ3VydmUiLCJnZW5lcmF0b3IiOiJDdXJ2ZS50b0pTT04ifSwiYXJjTGVuZ3RoRGl2aXNpb25zIjoyMDAsInR5cGUiOiJTaGFwZSIsImF1dG9DbG9zZSI6ZmFsc2UsImN1cnZlcyI6W3sibWV0YWRhdGEiOnsidmVyc2lvbiI6NC43LCJ0eXBlIjoiQ3VydmUiLCJnZW5lcmF0b3IiOiJDdXJ2ZS50b0pTT04ifSwiYXJjTGVuZ3RoRGl2aXNpb25zIjoyMDAsInR5cGUiOiJDdWJpY0JlemllckN1cnZlIiwidjAiOlszMjAsMzUyXSwidjEiOlsyODQuNjUsMzUyXSwidjIiOlsyNTYsMzgwLjY1XSwidjMiOlsyNTYsNDE2XX0seyJtZXRhZGF0YSI6eyJ2ZXJzaW9uIjo0LjcsInR5cGUiOiJDdXJ2ZSIsImdlbmVyYXRvciI6IkN1cnZlLnRvSlNPTiJ9LCJhcmNMZW5ndGhEaXZpc2lvbnMiOjIwMCwidHlwZSI6IkN1YmljQmV6aWVyQ3VydmUiLCJ2MCI6WzI1Niw0MTZdLCJ2MSI6WzI1Niw0NTEuMzVdLCJ2MiI6WzI4NC42NSw0ODBdLCJ2MyI6WzMyMCw0ODBdfSx7Im1ldGFkYXRhIjp7InZlcnNpb24iOjQuNywidHlwZSI6IkN1cnZlIiwiZ2VuZXJhdG9yIjoiQ3VydmUudG9KU09OIn0sImFyY0xlbmd0aERpdmlzaW9ucyI6MjAwLCJ0eXBlIjoiQ3ViaWNCZXppZXJDdXJ2ZSIsInYwIjpbMzIwLDQ4MF0sInYxIjpbMzU1LjM1LDQ4MF0sInYyIjpbMzg0LDQ1MS4zNV0sInYzIjpbMzg0LDQxNl19LHsibWV0YWRhdGEiOnsidmVyc2lvbiI6NC43LCJ0eXBlIjoiQ3VydmUiLCJnZW5lcmF0b3IiOiJDdXJ2ZS50b0pTT04ifSwiYXJjTGVuZ3RoRGl2aXNpb25zIjoyMDAsInR5cGUiOiJDdWJpY0JlemllckN1cnZlIiwidjAiOlszODQsNDE2XSwidjEiOlszODQsMzgwLjY1XSwidjIiOlszNTUuMzUsMzUyXSwidjMiOlszMjAsMzUyXX1dLCJjdXJyZW50UG9pbnQiOlswLDBdLCJ1dWlkIjoiN2FiYTYxODUtOGY1OC00MzE5LWFjZmYtOGE1MzMxOGVmZTk0IiwiaG9sZXMiOltdfSwiaG9sZXMiOltdfSx7InNoYXBlIjp7Im1ldGFkYXRhIjp7InZlcnNpb24iOjQuNywidHlwZSI6IkN1cnZlIiwiZ2VuZXJhdG9yIjoiQ3VydmUudG9KU09OIn0sImFyY0xlbmd0aERpdmlzaW9ucyI6MjAwLCJ0eXBlIjoiU2hhcGUiLCJhdXRvQ2xvc2UiOmZhbHNlLCJjdXJ2ZXMiOlt7Im1ldGFkYXRhIjp7InZlcnNpb24iOjQuNywidHlwZSI6IkN1cnZlIiwiZ2VuZXJhdG9yIjoiQ3VydmUudG9KU09OIn0sImFyY0xlbmd0aERpdmlzaW9ucyI6MjAwLCJ0eXBlIjoiQ3ViaWNCZXppZXJDdXJ2ZSIsInYwIjpbNTIyLjY3LDI2OC40MDk5OTk5OTk5OTk5N10sInYxIjpbNDA3LjQwOTk5OTk5OTk5OTk3LDE2Ni40Nzk5OTk5OTk5OTk5Nl0sInYyIjpbMjMyLjQ1OTk5OTk5OTk5OTk4LDE2Ni41ODk5OTk5OTk5OTk5N10sInYzIjpbMTE3LjMyOTk5OTk5OTk5OTk4LDI2OC40MDk5OTk5OTk5OTk5N119LHsibWV0YWRhdGEiOnsidmVyc2lvbiI6NC43LCJ0eXBlIjoiQ3VydmUiLCJnZW5lcmF0b3IiOiJDdXJ2ZS50b0pTT04ifSwiYXJjTGVuZ3RoRGl2aXNpb25zIjoyMDAsInR5cGUiOiJDdWJpY0JlemllckN1cnZlIiwidjAiOlsxMTcuMzI5OTk5OTk5OTk5OTgsMjY4LjQwOTk5OTk5OTk5OTk3XSwidjEiOlsxMTAuNDI5OTk5OTk5OTk5OTgsMjc0LjUxXSwidjIiOlsxMTAuMjA5OTk5OTk5OTk5OTgsMjg1LjA5OTk5OTk5OTk5OTk3XSwidjMiOlsxMTYuNzU5OTk5OTk5OTk5OTksMjkxLjU1OTk5OTk5OTk5OTk1XX0seyJtZXRhZGF0YSI6eyJ2ZXJzaW9uIjo0LjcsInR5cGUiOiJDdXJ2ZSIsImdlbmVyYXRvciI6IkN1cnZlLnRvSlNPTiJ9LCJhcmNMZW5ndGhEaXZpc2lvbnMiOjIwMCwidHlwZSI6IkxpbmVDdXJ2ZSIsInYxIjpbMTE2Ljc1OTk5OTk5OTk5OTk5LDI5MS41NTk5OTk5OTk5OTk5NV0sInYyIjpbMTUxLjIsMzI1LjU0OTk5OTk5OTk5OTk1XX0seyJtZXRhZGF0YSI6eyJ2ZXJzaW9uIjo0LjcsInR5cGUiOiJDdXJ2ZSIsImdlbmVyYXRvciI6IkN1cnZlLnRvSlNPTiJ9LCJhcmNMZW5ndGhEaXZpc2lvbnMiOjIwMCwidHlwZSI6IkN1YmljQmV6aWVyQ3VydmUiLCJ2MCI6WzE1MS4yLDMyNS41NDk5OTk5OTk5OTk5NV0sInYxIjpbMTU3LjIsMzMxLjQ2OTk5OTk5OTk5OTk3XSwidjIiOlsxNjYuODU5OTk5OTk5OTk5OTksMzMxLjg2OTk5OTk5OTk5OTk1XSwidjMiOlsxNzMuMjUsMzI2LjM0OTk5OTk5OTk5OTk3XX0seyJtZXRhZGF0YSI6eyJ2ZXJzaW9uIjo0LjcsInR5cGUiOiJDdXJ2ZSIsImdlbmVyYXRvciI6IkN1cnZlLnRvSlNPTiJ9LCJhcmNMZW5ndGhEaXZpc2lvbnMiOjIwMCwidHlwZSI6IkN1YmljQmV6aWVyQ3VydmUiLCJ2MCI6WzE3My4yNSwzMjYuMzQ5OTk5OTk5OTk5OTddLCJ2MSI6WzI1Ny4yLDI1My43Nzk5OTk5OTk5OTk5N10sInYyIjpbMzgyLjk5LDI1My45Mzk5OTk5OTk5OTk5N10sInYzIjpbNDY2Ljc0LDMyNi4zNDk5OTk5OTk5OTk5N119LHsibWV0YWRhdGEiOnsidmVyc2lvbiI6NC43LCJ0eXBlIjoiQ3VydmUiLCJnZW5lcmF0b3IiOiJDdXJ2ZS50b0pTT04ifSwiYXJjTGVuZ3RoRGl2aXNpb25zIjoyMDAsInR5cGUiOiJDdWJpY0JlemllckN1cnZlIiwidjAiOls0NjYuNzQsMzI2LjM0OTk5OTk5OTk5OTk3XSwidjEiOls0NzMuMTMsMzMxLjg2OTk5OTk5OTk5OTk1XSwidjIiOls0ODIuNzksMzMxLjQ3OTk5OTk5OTk5OTk2XSwidjMiOls0ODguNzksMzI1LjU0OTk5OTk5OTk5OTk1XX0seyJtZXRhZGF0YSI6eyJ2ZXJzaW9uIjo0LjcsInR5cGUiOiJDdXJ2ZSIsImdlbmVyYXRvciI6IkN1cnZlLnRvSlNPTiJ9LCJhcmNMZW5ndGhEaXZpc2lvbnMiOjIwMCwidHlwZSI6IkxpbmVDdXJ2ZSIsInYxIjpbNDg4Ljc5LDMyNS41NDk5OTk5OTk5OTk5NV0sInYyIjpbNTIzLjIzLDI5MS41NTk5OTk5OTk5OTk5NV19LHsibWV0YWRhdGEiOnsidmVyc2lvbiI6NC43LCJ0eXBlIjoiQ3VydmUiLCJnZW5lcmF0b3IiOiJDdXJ2ZS50b0pTT04ifSwiYXJjTGVuZ3RoRGl2aXNpb25zIjoyMDAsInR5cGUiOiJDdWJpY0JlemllckN1cnZlIiwidjAiOls1MjMuMjMsMjkxLjU1OTk5OTk5OTk5OTk1XSwidjEiOls1MjkuNzksMjg1LjA5OTk5OTk5OTk5OTk3XSwidjIiOls1MjkuNTYwMDAwMDAwMDAwMSwyNzQuNDk5OTk5OTk5OTk5OTRdLCJ2MyI6WzUyMi42NzAwMDAwMDAwMDAxLDI2OC40MDk5OTk5OTk5OTk5N119XSwiY3VycmVudFBvaW50IjpbMCwwXSwidXVpZCI6IjQyNzdjODk1LTUwZWMtNGQwOC04ZDliLWZhZDNhODE4Y2Y5NCIsImhvbGVzIjpbXX0sImhvbGVzIjpbXX1dfX0=\">80mm Version</a></td><td><a target=\"_blank\" rel=\"noopener noreferrer ugc\" href=\"https://qrcode2stl.printer.tools/#shareQR-eyJhY3RpdmVUYWJJbmRleCI6MSwiZXJyb3JDb3JyZWN0aW9uTGV2ZWwiOiJIIiwidGV4dCI6Imh0dHBzOi8vbWFrZXJ3b3JsZC5jb20vZW4vQE9ic2Vzc2VkL3VwbG9hZCIsIndpZmkiOnsic3NpZCI6IkVudGVyIHlvdXIgU1NJRCBIZXJlISIsInBhc3N3b3JkIjoiRW50ZXIgeW91ciBQYXNzd29yZCBIZXJlISJ9LCJiYXNlIjp7ImJvcmRlckRlcHRoIjowLjYsImhhc1RleHQiOnRydWUsInRleHRNZXNzYWdlIjoiLU9ic2Vzc2VkLSIsInRleHREZXB0aCI6MC42fSwiY29kZSI6eyJkZXB0aCI6MC42LCJpY29uTmFtZSI6IndpZmkiLCJpY29uU2hhcGVzIjpbeyJzaGFwZSI6eyJtZXRhZGF0YSI6eyJ2ZXJzaW9uIjo0LjcsInR5cGUiOiJDdXJ2ZSIsImdlbmVyYXRvciI6IkN1cnZlLnRvSlNPTiJ9LCJhcmNMZW5ndGhEaXZpc2lvbnMiOjIwMCwidHlwZSI6IlNoYXBlIiwiYXV0b0Nsb3NlIjpmYWxzZSwiY3VydmVzIjpbeyJtZXRhZGF0YSI6eyJ2ZXJzaW9uIjo0LjcsInR5cGUiOiJDdXJ2ZSIsImdlbmVyYXRvciI6IkN1cnZlLnRvSlNPTiJ9LCJhcmNMZW5ndGhEaXZpc2lvbnMiOjIwMCwidHlwZSI6IkN1YmljQmV6aWVyQ3VydmUiLCJ2MCI6WzYzNC45MSwxNTQuODhdLCJ2MSI6WzQ1Ny43NCwtOC45OV0sInYyIjpbMTgyLjE5LC04LjkzXSwidjMiOls1LjA5LDE1NC44OF19LHsibWV0YWRhdGEiOnsidmVyc2lvbiI6NC43LCJ0eXBlIjoiQ3VydmUiLCJnZW5lcmF0b3IiOiJDdXJ2ZS50b0pTT04ifSwiYXJjTGVuZ3RoRGl2aXNpb25zIjoyMDAsInR5cGUiOiJDdWJpY0JlemllckN1cnZlIiwidjAiOls1LjA5LDE1NC44OF0sInYxIjpbLTEuNTcwMDAwMDAwMDAwMDAwMywxNjEuMDRdLCJ2MiI6Wy0xLjcwMDAwMDAwMDAwMDAwMDIsMTcxLjQ3XSwidjMiOls0Ljc0LDE3Ny44NTk5OTk5OTk5OTk5OV19LHsibWV0YWRhdGEiOnsidmVyc2lvbiI6NC43LCJ0eXBlIjoiQ3VydmUiLCJnZW5lcmF0b3IiOiJDdXJ2ZS50b0pTT04ifSwiYXJjTGVuZ3RoRGl2aXNpb25zIjoyMDAsInR5cGUiOiJMaW5lQ3VydmUiLCJ2MSI6WzQuNzQsMTc3Ljg1OTk5OTk5OTk5OTk5XSwidjIiOlszOC45ODAwMDAwMDAwMDAwMDQsMjExLjgyOTk5OTk5OTk5OTk4XX0seyJtZXRhZGF0YSI6eyJ2ZXJzaW9uIjo0LjcsInR5cGUiOiJDdXJ2ZSIsImdlbmVyYXRvciI6IkN1cnZlLnRvSlNPTiJ9LCJhcmNMZW5ndGhEaXZpc2lvbnMiOjIwMCwidHlwZSI6IkN1YmljQmV6aWVyQ3VydmUiLCJ2MCI6WzM4Ljk4MDAwMDAwMDAwMDAwNCwyMTEuODI5OTk5OTk5OTk5OThdLCJ2MSI6WzQ1LjEyMDAwMDAwMDAwMDAwNSwyMTcuOTI5OTk5OTk5OTk5OThdLCJ2MiI6WzU1LDIxOC4wNTk5OTk5OTk5OTk5N10sInYzIjpbNjEuMzgsMjEyLjIwOTk5OTk5OTk5OTk4XX0seyJtZXRhZGF0YSI6eyJ2ZXJzaW9uIjo0LjcsInR5cGUiOiJDdXJ2ZSIsImdlbmVyYXRvciI6IkN1cnZlLnRvSlNPTiJ9LCJhcmNMZW5ndGhEaXZpc2lvbnMiOjIwMCwidHlwZSI6IkN1YmljQmV6aWVyQ3VydmUiLCJ2MCI6WzYxLjM4LDIxMi4yMDk5OTk5OTk5OTk5OF0sInYxIjpbMjA3LjI5OTk5OTk5OTk5OTk4LDc4LjUyOTk5OTk5OTk5OTk3XSwidjIiOls0MzIuNjgsNzguNDk5OTk5OTk5OTk5OTddLCJ2MyI6WzU3OC42MywyMTIuMjA5OTk5OTk5OTk5OThdfSx7Im1ldGFkYXRhIjp7InZlcnNpb24iOjQuNywidHlwZSI6IkN1cnZlIiwiZ2VuZXJhdG9yIjoiQ3VydmUudG9KU09OIn0sImFyY0xlbmd0aERpdmlzaW9ucyI6MjAwLCJ0eXBlIjoiQ3ViaWNCZXppZXJDdXJ2ZSIsInYwIjpbNTc4LjYzLDIxMi4yMDk5OTk5OTk5OTk5OF0sInYxIjpbNTg1LjAxLDIxOC4wNTk5OTk5OTk5OTk5N10sInYyIjpbNTk0Ljg5LDIxNy45Ml0sInYzIjpbNjAxLjAzLDIxMS44Mjk5OTk5OTk5OTk5OF19LHsibWV0YWRhdGEiOnsidmVyc2lvbiI6NC43LCJ0eXBlIjoiQ3VydmUiLCJnZW5lcmF0b3IiOiJDdXJ2ZS50b0pTT04ifSwiYXJjTGVuZ3RoRGl2aXNpb25zIjoyMDAsInR5cGUiOiJMaW5lQ3VydmUiLCJ2MSI6WzYwMS4wMywyMTEuODI5OTk5OTk5OTk5OThdLCJ2MiI6WzYzNS4yNywxNzcuODU5OTk5OTk5OTk5OTldfSx7Im1ldGFkYXRhIjp7InZlcnNpb24iOjQuNywidHlwZSI6IkN1cnZlIiwiZ2VuZXJhdG9yIjoiQ3VydmUudG9KU09OIn0sImFyY0xlbmd0aERpdmlzaW9ucyI6MjAwLCJ0eXBlIjoiQ3ViaWNCZXppZXJDdXJ2ZSIsInYwIjpbNjM1LjI3LDE3Ny44NTk5OTk5OTk5OTk5OV0sInYxIjpbNjQxLjY5OTk5OTk5OTk5OTksMTcxLjQ3XSwidjIiOls2NDEuNTY5OTk5OTk5OTk5OSwxNjEuMDRdLCJ2MyI6WzYzNC45MSwxNTQuODhdfV0sImN1cnJlbnRQb2ludCI6WzAsMF0sInV1aWQiOiJhZjQxZjRiOC05ODg3LTQ4ZGYtOGFjMC1jNTRlMWUwZDM3YzIiLCJob2xlcyI6W119LCJob2xlcyI6W119LHsic2hhcGUiOnsibWV0YWRhdGEiOnsidmVyc2lvbiI6NC43LCJ0eXBlIjoiQ3VydmUiLCJnZW5lcmF0b3IiOiJDdXJ2ZS50b0pTT04ifSwiYXJjTGVuZ3RoRGl2aXNpb25zIjoyMDAsInR5cGUiOiJTaGFwZSIsImF1dG9DbG9zZSI6ZmFsc2UsImN1cnZlcyI6W3sibWV0YWRhdGEiOnsidmVyc2lvbiI6NC43LCJ0eXBlIjoiQ3VydmUiLCJnZW5lcmF0b3IiOiJDdXJ2ZS50b0pTT04ifSwiYXJjTGVuZ3RoRGl2aXNpb25zIjoyMDAsInR5cGUiOiJDdWJpY0JlemllckN1cnZlIiwidjAiOlszMjAsMzUyXSwidjEiOlsyODQuNjUsMzUyXSwidjIiOlsyNTYsMzgwLjY1XSwidjMiOlsyNTYsNDE2XX0seyJtZXRhZGF0YSI6eyJ2ZXJzaW9uIjo0LjcsInR5cGUiOiJDdXJ2ZSIsImdlbmVyYXRvciI6IkN1cnZlLnRvSlNPTiJ9LCJhcmNMZW5ndGhEaXZpc2lvbnMiOjIwMCwidHlwZSI6IkN1YmljQmV6aWVyQ3VydmUiLCJ2MCI6WzI1Niw0MTZdLCJ2MSI6WzI1Niw0NTEuMzVdLCJ2MiI6WzI4NC42NSw0ODBdLCJ2MyI6WzMyMCw0ODBdfSx7Im1ldGFkYXRhIjp7InZlcnNpb24iOjQuNywidHlwZSI6IkN1cnZlIiwiZ2VuZXJhdG9yIjoiQ3VydmUudG9KU09OIn0sImFyY0xlbmd0aERpdmlzaW9ucyI6MjAwLCJ0eXBlIjoiQ3ViaWNCZXppZXJDdXJ2ZSIsInYwIjpbMzIwLDQ4MF0sInYxIjpbMzU1LjM1LDQ4MF0sInYyIjpbMzg0LDQ1MS4zNV0sInYzIjpbMzg0LDQxNl19LHsibWV0YWRhdGEiOnsidmVyc2lvbiI6NC43LCJ0eXBlIjoiQ3VydmUiLCJnZW5lcmF0b3IiOiJDdXJ2ZS50b0pTT04ifSwiYXJjTGVuZ3RoRGl2aXNpb25zIjoyMDAsInR5cGUiOiJDdWJpY0JlemllckN1cnZlIiwidjAiOlszODQsNDE2XSwidjEiOlszODQsMzgwLjY1XSwidjIiOlszNTUuMzUsMzUyXSwidjMiOlszMjAsMzUyXX1dLCJjdXJyZW50UG9pbnQiOlswLDBdLCJ1dWlkIjoiZWJjZWQzNDgtNjg4NS00YWZhLTk5ZTctZGY2YmZiZjY2MzA4IiwiaG9sZXMiOltdfSwiaG9sZXMiOltdfSx7InNoYXBlIjp7Im1ldGFkYXRhIjp7InZlcnNpb24iOjQuNywidHlwZSI6IkN1cnZlIiwiZ2VuZXJhdG9yIjoiQ3VydmUudG9KU09OIn0sImFyY0xlbmd0aERpdmlzaW9ucyI6MjAwLCJ0eXBlIjoiU2hhcGUiLCJhdXRvQ2xvc2UiOmZhbHNlLCJjdXJ2ZXMiOlt7Im1ldGFkYXRhIjp7InZlcnNpb24iOjQuNywidHlwZSI6IkN1cnZlIiwiZ2VuZXJhdG9yIjoiQ3VydmUudG9KU09OIn0sImFyY0xlbmd0aERpdmlzaW9ucyI6MjAwLCJ0eXBlIjoiQ3ViaWNCZXppZXJDdXJ2ZSIsInYwIjpbNTIyLjY3LDI2OC40MDk5OTk5OTk5OTk5N10sInYxIjpbNDA3LjQwOTk5OTk5OTk5OTk3LDE2Ni40Nzk5OTk5OTk5OTk5Nl0sInYyIjpbMjMyLjQ1OTk5OTk5OTk5OTk4LDE2Ni41ODk5OTk5OTk5OTk5N10sInYzIjpbMTE3LjMyOTk5OTk5OTk5OTk4LDI2OC40MDk5OTk5OTk5OTk5N119LHsibWV0YWRhdGEiOnsidmVyc2lvbiI6NC43LCJ0eXBlIjoiQ3VydmUiLCJnZW5lcmF0b3IiOiJDdXJ2ZS50b0pTT04ifSwiYXJjTGVuZ3RoRGl2aXNpb25zIjoyMDAsInR5cGUiOiJDdWJpY0JlemllckN1cnZlIiwidjAiOlsxMTcuMzI5OTk5OTk5OTk5OTgsMjY4LjQwOTk5OTk5OTk5OTk3XSwidjEiOlsxMTAuNDI5OTk5OTk5OTk5OTgsMjc0LjUxXSwidjIiOlsxMTAuMjA5OTk5OTk5OTk5OTgsMjg1LjA5OTk5OTk5OTk5OTk3XSwidjMiOlsxMTYuNzU5OTk5OTk5OTk5OTksMjkxLjU1OTk5OTk5OTk5OTk1XX0seyJtZXRhZGF0YSI6eyJ2ZXJzaW9uIjo0LjcsInR5cGUiOiJDdXJ2ZSIsImdlbmVyYXRvciI6IkN1cnZlLnRvSlNPTiJ9LCJhcmNMZW5ndGhEaXZpc2lvbnMiOjIwMCwidHlwZSI6IkxpbmVDdXJ2ZSIsInYxIjpbMTE2Ljc1OTk5OTk5OTk5OTk5LDI5MS41NTk5OTk5OTk5OTk5NV0sInYyIjpbMTUxLjIsMzI1LjU0OTk5OTk5OTk5OTk1XX0seyJtZXRhZGF0YSI6eyJ2ZXJzaW9uIjo0LjcsInR5cGUiOiJDdXJ2ZSIsImdlbmVyYXRvciI6IkN1cnZlLnRvSlNPTiJ9LCJhcmNMZW5ndGhEaXZpc2lvbnMiOjIwMCwidHlwZSI6IkN1YmljQmV6aWVyQ3VydmUiLCJ2MCI6WzE1MS4yLDMyNS41NDk5OTk5OTk5OTk5NV0sInYxIjpbMTU3LjIsMzMxLjQ2OTk5OTk5OTk5OTk3XSwidjIiOlsxNjYuODU5OTk5OTk5OTk5OTksMzMxLjg2OTk5OTk5OTk5OTk1XSwidjMiOlsxNzMuMjUsMzI2LjM0OTk5OTk5OTk5OTk3XX0seyJtZXRhZGF0YSI6eyJ2ZXJzaW9uIjo0LjcsInR5cGUiOiJDdXJ2ZSIsImdlbmVyYXRvciI6IkN1cnZlLnRvSlNPTiJ9LCJhcmNMZW5ndGhEaXZpc2lvbnMiOjIwMCwidHlwZSI6IkN1YmljQmV6aWVyQ3VydmUiLCJ2MCI6WzE3My4yNSwzMjYuMzQ5OTk5OTk5OTk5OTddLCJ2MSI6WzI1Ny4yLDI1My43Nzk5OTk5OTk5OTk5N10sInYyIjpbMzgyLjk5LDI1My45Mzk5OTk5OTk5OTk5N10sInYzIjpbNDY2Ljc0LDMyNi4zNDk5OTk5OTk5OTk5N119LHsibWV0YWRhdGEiOnsidmVyc2lvbiI6NC43LCJ0eXBlIjoiQ3VydmUiLCJnZW5lcmF0b3IiOiJDdXJ2ZS50b0pTT04ifSwiYXJjTGVuZ3RoRGl2aXNpb25zIjoyMDAsInR5cGUiOiJDdWJpY0JlemllckN1cnZlIiwidjAiOls0NjYuNzQsMzI2LjM0OTk5OTk5OTk5OTk3XSwidjEiOls0NzMuMTMsMzMxLjg2OTk5OTk5OTk5OTk1XSwidjIiOls0ODIuNzksMzMxLjQ3OTk5OTk5OTk5OTk2XSwidjMiOls0ODguNzksMzI1LjU0OTk5OTk5OTk5OTk1XX0seyJtZXRhZGF0YSI6eyJ2ZXJzaW9uIjo0LjcsInR5cGUiOiJDdXJ2ZSIsImdlbmVyYXRvciI6IkN1cnZlLnRvSlNPTiJ9LCJhcmNMZW5ndGhEaXZpc2lvbnMiOjIwMCwidHlwZSI6IkxpbmVDdXJ2ZSIsInYxIjpbNDg4Ljc5LDMyNS41NDk5OTk5OTk5OTk5NV0sInYyIjpbNTIzLjIzLDI5MS41NTk5OTk5OTk5OTk5NV19LHsibWV0YWRhdGEiOnsidmVyc2lvbiI6NC43LCJ0eXBlIjoiQ3VydmUiLCJnZW5lcmF0b3IiOiJDdXJ2ZS50b0pTT04ifSwiYXJjTGVuZ3RoRGl2aXNpb25zIjoyMDAsInR5cGUiOiJDdWJpY0JlemllckN1cnZlIiwidjAiOls1MjMuMjMsMjkxLjU1OTk5OTk5OTk5OTk1XSwidjEiOls1MjkuNzksMjg1LjA5OTk5OTk5OTk5OTk3XSwidjIiOls1MjkuNTYwMDAwMDAwMDAwMSwyNzQuNDk5OTk5OTk5OTk5OTRdLCJ2MyI6WzUyMi42NzAwMDAwMDAwMDAxLDI2OC40MDk5OTk5OTk5OTk5N119XSwiY3VycmVudFBvaW50IjpbMCwwXSwidXVpZCI6ImE0MmM0MmNmLWUwMjMtNDI0Yy04NjhjLWRhY2M2NDY4Mzk3MCIsImhvbGVzIjpbXX0sImhvbGVzIjpbXX1dfX0=\">100mm Version</a></td></tr></tbody></table></figure><p>&nbsp;</p><p>&nbsp;</p><p>&nbsp;</p><p>Enter your SSID, Password, and Security type on the left hand side:</p><p>&nbsp;</p><p><img class=\"image_resized\" style=\"width: 50.13%\" src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002086192/design/2025-12-07_e46c4577a0def8.jpg\"></p><p>&nbsp;</p><p>Enter the text you&#39;d like to show up at the bottom (network name, “Wifi Info” or anything else!:</p><p>&nbsp;</p><p><img class=\"image_resized\" style=\"width: 22.93%\" src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002086192/design/2025-12-07_ef39b121151558.jpg\"></p><p>&nbsp;</p><p>Generate your 3D Model by clicking the “Generate 3D Model” at the bottom of the page!</p><p>&nbsp;</p><p><img class=\"image_resized\" style=\"width: 40.49%\" src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002086192/design/2025-12-07_c6544cbf12fc2.jpg\"></p><p>&nbsp;</p><p>Note the text may look misaligned. Don&#39;t worry, we&#39;ll fix that in the slicer.</p><p>&nbsp;</p><p>Export the STLs. Make sure you select “Yes” Under Separate Parts! It doesn&#39;t let me save that drop down in the link!</p><p>&nbsp;</p><p><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002086192/design/2025-12-07_5b7eff72f2175.jpg\"></p><p>&nbsp;</p><p>Finally, confirm you have 5 STLs in your folder, they should be labeled (the 13-digit number is random and arbitrary):</p><p>&nbsp;</p><p>base-############# (Note, you can delete this, we won&#39;t use it)</p><p>border-############# (Note, you can delete this, we won&#39;t use it)</p><p>icon-############# (Note, you can delete this, we won&#39;t use it)</p><p>qrcode-############# (We WILL use this!)</p><p>text-############# (We WILL use this!)</p><p>&nbsp;</p><h4>Step 3: Open Corresponding 3MF File and Swap STLs</h4><p>Open the correct 3MF print profile for the size you selected.</p><p>&nbsp;</p><p>On the left, you&#39;ll notice there is a base (with four negative part modifiers, more on that in a sec), a border, an icon, a QR code, and a text STL:</p><p>&nbsp;</p><p><img class=\"image_resized\" style=\"width: 45.7%\" src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002086192/design/2025-12-07_1e503f3c41d118.jpg\"></p><p>&nbsp;</p><p>We need to replace the QR Code (in two spots, the negative modifier to allow room for it, and then the shape itself). Just right click the QR Code placeholder STL and select “replace STL” and select the STL you downloaded. Do that twice (the black object, and the negative modifier). Repeat for the Text STLs. You do NOT need to touch the base, border, or icon STLs!</p><p>&nbsp;</p><h4>Step 4: Ensure Alignment</h4><p>Once you have swapped them in, we need to ensure alignment. This seems to be hit or miss, so I provide these coordinates to help keep things aligned. Note these are WORLD coordinates. This ensures consistency. Object Coordinates sometimes give weird values for whatever reason. Click through each STL while the Move Object menu open, and ensure the values all are correct. Truly, you can move them around as you see fit, just ensure that the matched STLs are in the EXACT same spot (both the QR Code negative modifier as well as regular object STLs need to be in the EXACT same spot, for example). If you do NOT ensure this step, you may get a collision error! Please double check this!</p><p>&nbsp;</p><p><img class=\"image_resized\" style=\"width: 18.84%\" src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002086192/design/2025-12-07_0b36d7c296d1b.jpg\"></p><p>&nbsp;</p><h4>Step 5: Select Filaments, Slice, and Print!</h4><p>From here it&#39;s just like any other file, it should be straightforward from here! You did it!</p><p>&nbsp;</p><boostme><boosttitle>Boost Me</boosttitle><boostcontent>You did it! Congrats on never having to repeat your WiFi Network info a dozen times and then enter it yourself anyway ever again! Consider giving me a boost, It helps encourage me to keep doing this!</boostcontent></boostme><p>&nbsp;</p><p>&nbsp;</p>",
+  "summaryTranslated": "",
+  "likeCount": 14,
+  "collectionCount": 45,
+  "shareCount": 0,
+  "printCount": 6,
+  "commentCount": 0,
+  "downloadCount": 20,
+  "rawModelFileDownloadCount": 0,
+  "readCount": 0,
+  "tags": [
+    "wifi",
+    "network",
+    "magnet",
+    "fridge",
+    "sharing",
+    "qr code",
+    "customizable"
+  ],
+  "tagsTranslated": [
+    "wifi",
+    "network",
+    "magnet",
+    "fridge",
+    "sharing",
+    "qr code",
+    "customizable"
+  ],
+  "designCreator": {
+    "uid": 413382281,
+    "name": "-Obsessed-",
+    "avatar": "https://public-cdn.bblmw.com/avatar/a1d1c520-cd37-11f0-a534-890fd523bf69.jpg",
+    "fanCount": 18,
+    "followCount": 0,
+    "isFollowed": false,
+    "isBlacklist": false,
+    "certificated": false,
+    "handle": "Obsessed",
+    "level": 9,
+    "gradeType": 1,
+    "canBeSubscribed": false,
+    "availableCreatorMembershipLevelCnt": 0,
+    "gotoPersonalHomepage": true,
+    "socialPreferenceMainSwitch": 1,
+    "blockUserChat": 1,
+    "blockUserCommentOrRatingOnModelOrProfile": 0,
+    "blockUserCommentOnPost": 0,
+    "blockUserMentionMe": 0
+  },
+  "designCreatorCustomization": {
+    "designHeader": "",
+    "designHeaderTranslated": "",
+    "designFooter": "",
+    "designFooterTranslated": ""
+  },
+  "categories": [
+    {
+      "id": 404,
+      "name": "Office",
+      "slug": "",
+      "picUrl": "",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    },
+    {
+      "id": 400,
+      "name": "Household",
+      "slug": "",
+      "picUrl": "https://public-cdn.bambulab.com/category/household.svg",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    }
+  ],
+  "modelId": "USe036ee0cf7b41e",
+  "hasLike": false,
+  "hasDislike": false,
+  "hasCollect": false,
+  "instances": [
+    {
+      "id": 2254752,
+      "profileId": 507699162,
+      "profile2dId": "",
+      "status": 1,
+      "title": "60mm Version",
+      "titleTranslated": "",
+      "summary": "<p>Please see detailed instructions for how to swap in your QR Code and Text!</p>",
+      "summaryTranslated": "",
+      "createTime": "2025-12-07T07:09:02Z",
+      "updateTime": "2025-12-08T11:00:42Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "2025-12-07_e4169cd71f8d98.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/USe036ee0cf7b41e/507699162/instance/2025-12-07_e4169cd71f8d98.jpg",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "BL-P001",
+            "devProductName": "X1 Carbon",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N2S",
+              "devProductName": "A1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C12",
+              "devProductName": "P1S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N1",
+              "devProductName": "A1 mini",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "60mm - 12x3 Disc Magnets",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USe036ee0cf7b41e/507699162/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 2986,
+              "weight": 20,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#000000",
+                  "usedM": "0.67",
+                  "usedG": "3"
+                },
+                {
+                  "id": "2",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "5.60",
+                  "usedG": "17"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 2986,
+      "weight": 20,
+      "instanceCreator": {
+        "uid": 413382281,
+        "name": "-Obsessed-",
+        "avatar": "https://public-cdn.bblmw.com/avatar/a1d1c520-cd37-11f0-a534-890fd523bf69.jpg",
+        "fanCount": 18,
+        "followCount": 0,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "Obsessed",
+        "level": 9,
+        "gradeType": 1,
+        "canBeSubscribed": false,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/USe036ee0cf7b41e/507699162/instance/2025-12-07_e4169cd71f8d98.jpg",
+      "materialCnt": 2,
+      "isDefault": false,
+      "materialColorCnt": 2,
+      "needAms": true,
+      "instanceFilaments": [
+        {
+          "type": "PLA",
+          "color": "#000000",
+          "usedM": "0.67",
+          "usedG": "3"
+        },
+        {
+          "type": "PLA",
+          "color": "#FFFFFF",
+          "usedM": "5.60",
+          "usedG": "17"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-07T07:08:58Z",
+      "downloadCount": 13,
+      "printCount": 1,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "2025-12-07_e4169cd71f8d98.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/USe036ee0cf7b41e/507699162/instance/2025-12-07_e4169cd71f8d98.jpg",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    },
+    {
+      "id": 2254758,
+      "profileId": 507700143,
+      "profile2dId": "",
+      "status": 1,
+      "title": "80mm Version",
+      "titleTranslated": "",
+      "summary": "<p>Please see detailed instructions on how to swap in your QR Code and Text!</p>",
+      "summaryTranslated": "",
+      "createTime": "2025-12-07T07:10:29Z",
+      "updateTime": "2025-12-08T05:08:00Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "1.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/USe036ee0cf7b41e/507700143/instance/2025-12-07_e751a4b3cea328.jpg",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "BL-P001",
+            "devProductName": "X1 Carbon",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N2S",
+              "devProductName": "A1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C12",
+              "devProductName": "P1S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N1",
+              "devProductName": "A1 mini",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "80mm - 12x3 Disc Magnets",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USe036ee0cf7b41e/507700143/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 4410,
+              "weight": 36,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#000000",
+                  "usedM": "0.99",
+                  "usedG": "4"
+                },
+                {
+                  "id": "2",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "10.36",
+                  "usedG": "32"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 4410,
+      "weight": 36,
+      "instanceCreator": {
+        "uid": 413382281,
+        "name": "-Obsessed-",
+        "avatar": "https://public-cdn.bblmw.com/avatar/a1d1c520-cd37-11f0-a534-890fd523bf69.jpg",
+        "fanCount": 18,
+        "followCount": 0,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "Obsessed",
+        "level": 9,
+        "gradeType": 1,
+        "canBeSubscribed": false,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/USe036ee0cf7b41e/507700143/instance/2025-12-07_e751a4b3cea328.jpg",
+      "materialCnt": 2,
+      "isDefault": false,
+      "materialColorCnt": 2,
+      "needAms": true,
+      "instanceFilaments": [
+        {
+          "type": "PLA",
+          "color": "#000000",
+          "usedM": "0.99",
+          "usedG": "4"
+        },
+        {
+          "type": "PLA",
+          "color": "#FFFFFF",
+          "usedM": "10.36",
+          "usedG": "32"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-07T07:10:29Z",
+      "downloadCount": 3,
+      "printCount": 3,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "1.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/USe036ee0cf7b41e/507700143/instance/2025-12-07_e751a4b3cea328.jpg",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    },
+    {
+      "id": 2254762,
+      "profileId": 507702402,
+      "profile2dId": "",
+      "status": 1,
+      "title": "100mm Version",
+      "titleTranslated": "",
+      "summary": "<p>Please see detailed instructions on how to swap in your QR Code and Text!</p>",
+      "summaryTranslated": "",
+      "createTime": "2025-12-07T07:13:56Z",
+      "updateTime": "2025-12-08T10:35:15Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "1.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/USe036ee0cf7b41e/507702402/instance/2025-12-07_d55ff3f60a597.jpg",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "BL-P001",
+            "devProductName": "X1 Carbon",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N2S",
+              "devProductName": "A1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C12",
+              "devProductName": "P1S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N1",
+              "devProductName": "A1 mini",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "100mm - 12x3 Disc Magnets",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USe036ee0cf7b41e/507702402/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 5817,
+              "weight": 48,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#000000",
+                  "usedM": "1.40",
+                  "usedG": "5"
+                },
+                {
+                  "id": "2",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "13.98",
+                  "usedG": "43"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 5817,
+      "weight": 48,
+      "instanceCreator": {
+        "uid": 413382281,
+        "name": "-Obsessed-",
+        "avatar": "https://public-cdn.bblmw.com/avatar/a1d1c520-cd37-11f0-a534-890fd523bf69.jpg",
+        "fanCount": 18,
+        "followCount": 0,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "Obsessed",
+        "level": 9,
+        "gradeType": 1,
+        "canBeSubscribed": false,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/USe036ee0cf7b41e/507702402/instance/2025-12-07_d55ff3f60a597.jpg",
+      "materialCnt": 2,
+      "isDefault": false,
+      "materialColorCnt": 2,
+      "needAms": true,
+      "instanceFilaments": [
+        {
+          "type": "PLA",
+          "color": "#000000",
+          "usedM": "1.40",
+          "usedG": "5"
+        },
+        {
+          "type": "PLA",
+          "color": "#FFFFFF",
+          "usedM": "13.98",
+          "usedG": "43"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-07T07:13:56Z",
+      "downloadCount": 4,
+      "printCount": 2,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "1.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/USe036ee0cf7b41e/507702402/instance/2025-12-07_d55ff3f60a597.jpg",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    }
+  ],
+  "license": "Standard Digital File License",
+  "allowReCreation": false,
+  "nsfw": false,
+  "originals": [],
+  "createTime": "2025-12-07T07:08:57Z",
+  "updateTime": "2025-12-08T11:00:42Z",
+  "modelSource": 1,
+  "designExtension": {
+    "design_setting": {
+      "allowOthersProfile": false,
+      "submitAsPrivate": false,
+      "designUpdateMsg": {
+        "noticeInstanceAuthor": false,
+        "noticeDownloadUser": false,
+        "content": "",
+        "images": null
+      },
+      "makerLab": "",
+      "makerLabVersion": ""
+    },
+    "design_pictures": [
+      {
+        "name": "cover",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USe036ee0cf7b41e/design/2025-12-07_e4169cd71f8d98.jpg",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "2.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USe036ee0cf7b41e/design/2025-12-07_95b05424dbe07.jpg",
+        "isRealLifePhoto": 1
+      }
+    ],
+    "design_bom": [],
+    "design_guide": [],
+    "design_other": [],
+    "model_files": [
+      {
+        "thumbnailName": "60mm Base wMagnets.jpeg",
+        "thumbnailSize": 16447,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USe036ee0cf7b41e/msfile/2025-12-07_aba4825f12ad98.stl.jpeg?at=1765192760&exp=1765196360&key=4bd77a03d4256c5221208db357f5a516&uid=0",
+        "modelName": "60mm Base wMagnets.stl",
+        "modelSize": 1181884,
+        "modelUrl": "",
+        "modelType": "stl",
+        "modelUpdateTime": "2025-12-07T05:00:15.402Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "4b827a57-5b1d-4614-98c1-775754d73861",
+        "children": null
+      },
+      {
+        "thumbnailName": "border-60mm_version.jpeg",
+        "thumbnailSize": 17270,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USe036ee0cf7b41e/msfile/2025-12-07_0117309d9052f8.stl.jpeg?at=1765192760&exp=1765196360&key=4bd77a03d4256c5221208db357f5a516&uid=0",
+        "modelName": "border-60mm_version.stl",
+        "modelSize": 87884,
+        "modelUrl": "",
+        "modelType": "stl",
+        "modelUpdateTime": "2025-12-07T05:00:15.402Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "51e60046-fde3-4c1a-b563-23e36732990c",
+        "children": null
+      },
+      {
+        "thumbnailName": "icon-60mm_version.jpeg",
+        "thumbnailSize": 15716,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USe036ee0cf7b41e/msfile/2025-12-07_7505d29968961.stl.jpeg?at=1765192760&exp=1765196360&key=4bd77a03d4256c5221208db357f5a516&uid=0",
+        "modelName": "icon-60mm_version.stl",
+        "modelSize": 38684,
+        "modelUrl": "",
+        "modelType": "stl",
+        "modelUpdateTime": "2025-12-07T05:00:15.402Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "1ddf4004-88ce-4f72-9306-d0409b9de598",
+        "children": null
+      },
+      {
+        "thumbnailName": "qrcode-60mm_version.jpeg",
+        "thumbnailSize": 38710,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USe036ee0cf7b41e/msfile/2025-12-07_5609e81f961a2.stl.jpeg?at=1765192760&exp=1765196360&key=4bd77a03d4256c5221208db357f5a516&uid=0",
+        "modelName": "qrcode-60mm_version.stl",
+        "modelSize": 379284,
+        "modelUrl": "",
+        "modelType": "stl",
+        "modelUpdateTime": "2025-12-07T05:00:15.403Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "0b106844-4727-48fc-9e7a-5aec18df146f",
+        "children": null
+      },
+      {
+        "thumbnailName": "text-60mm_version.jpeg",
+        "thumbnailSize": 15526,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USe036ee0cf7b41e/msfile/2025-12-07_6ea66ee1b5e31.stl.jpeg?at=1765192760&exp=1765196360&key=4bd77a03d4256c5221208db357f5a516&uid=0",
+        "modelName": "text-60mm_version.stl",
+        "modelSize": 408284,
+        "modelUrl": "",
+        "modelType": "stl",
+        "modelUpdateTime": "2025-12-07T05:00:15.404Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "08d5b57e-8b7d-45f2-bd83-9cef11276dc8",
+        "children": null
+      },
+      {
+        "thumbnailName": "80mm Base wMagnets.jpeg",
+        "thumbnailSize": 15705,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USe036ee0cf7b41e/msfile/2025-12-07_20d89ad21e82a8.stl.jpeg?at=1765192760&exp=1765196360&key=4bd77a03d4256c5221208db357f5a516&uid=0",
+        "modelName": "80mm Base wMagnets.stl",
+        "modelSize": 1182084,
+        "modelUrl": "",
+        "modelType": "stl",
+        "modelUpdateTime": "2025-12-07T05:00:20.505Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "1fbc5c8b-f803-4c47-9034-7af924120e8e",
+        "children": null
+      },
+      {
+        "thumbnailName": "border-80mm_version.jpeg",
+        "thumbnailSize": 16932,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USe036ee0cf7b41e/msfile/2025-12-07_2a40e0cdececa8.stl.jpeg?at=1765192760&exp=1765196360&key=4bd77a03d4256c5221208db357f5a516&uid=0",
+        "modelName": "border-80mm_version.stl",
+        "modelSize": 87484,
+        "modelUrl": "",
+        "modelType": "stl",
+        "modelUpdateTime": "2025-12-07T05:00:20.508Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "58e058f7-57d7-4c24-bba3-0ca78bd701b2",
+        "children": null
+      },
+      {
+        "thumbnailName": "icon-80mm_version.jpeg",
+        "thumbnailSize": 15287,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USe036ee0cf7b41e/msfile/2025-12-07_ec6ed709e320a.stl.jpeg?at=1765192760&exp=1765196360&key=4bd77a03d4256c5221208db357f5a516&uid=0",
+        "modelName": "icon-80mm_version.stl",
+        "modelSize": 38684,
+        "modelUrl": "",
+        "modelType": "stl",
+        "modelUpdateTime": "2025-12-07T05:00:20.508Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "1eaf6075-8dba-434b-b135-552080da1c2e",
+        "children": null
+      },
+      {
+        "thumbnailName": "qrcode-80mm_version.jpeg",
+        "thumbnailSize": 38461,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USe036ee0cf7b41e/msfile/2025-12-07_0bd47ee0a3f218.stl.jpeg?at=1765192760&exp=1765196360&key=4bd77a03d4256c5221208db357f5a516&uid=0",
+        "modelName": "qrcode-80mm_version.stl",
+        "modelSize": 379284,
+        "modelUrl": "",
+        "modelType": "stl",
+        "modelUpdateTime": "2025-12-07T05:00:20.510Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "a816b4db-3783-4714-82a4-ebbbbf322f07",
+        "children": null
+      },
+      {
+        "thumbnailName": "text-80mm_version.jpeg",
+        "thumbnailSize": 15349,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USe036ee0cf7b41e/msfile/2025-12-07_a5ef959d9d113.stl.jpeg?at=1765192760&exp=1765196360&key=4bd77a03d4256c5221208db357f5a516&uid=0",
+        "modelName": "text-80mm_version.stl",
+        "modelSize": 408284,
+        "modelUrl": "",
+        "modelType": "stl",
+        "modelUpdateTime": "2025-12-07T05:00:20.511Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "907189ea-06a4-4cfd-b22b-66d154572c94",
+        "children": null
+      },
+      {
+        "thumbnailName": "100mm Base wMagnets.jpeg",
+        "thumbnailSize": 19166,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USe036ee0cf7b41e/msfile/2025-12-07_ed4d6c9f37d668.stl.jpeg?at=1765192760&exp=1765196360&key=4bd77a03d4256c5221208db357f5a516&uid=0",
+        "modelName": "100mm Base wMagnets.stl",
+        "modelSize": 1700084,
+        "modelUrl": "",
+        "modelType": "stl",
+        "modelUpdateTime": "2025-12-07T05:00:23.054Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "579a43f2-e0c6-4d3d-8dd7-7fb137d633c1",
+        "children": null
+      },
+      {
+        "thumbnailName": "border-100mm_version.jpeg",
+        "thumbnailSize": 16616,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USe036ee0cf7b41e/msfile/2025-12-07_bbc1e767df7388.stl.jpeg?at=1765192760&exp=1765196360&key=4bd77a03d4256c5221208db357f5a516&uid=0",
+        "modelName": "border-100mm_version.stl",
+        "modelSize": 87084,
+        "modelUrl": "",
+        "modelType": "stl",
+        "modelUpdateTime": "2025-12-07T05:00:23.055Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "ea617285-11c3-4393-b8cd-2823f598c684",
+        "children": null
+      },
+      {
+        "thumbnailName": "icon-100mm_version.jpeg",
+        "thumbnailSize": 15112,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USe036ee0cf7b41e/msfile/2025-12-07_8d87c16cb1c4e8.stl.jpeg?at=1765192760&exp=1765196360&key=4bd77a03d4256c5221208db357f5a516&uid=0",
+        "modelName": "icon-100mm_version.stl",
+        "modelSize": 38684,
+        "modelUrl": "",
+        "modelType": "stl",
+        "modelUpdateTime": "2025-12-07T05:00:23.056Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "a4e48707-1309-4ec8-9096-9bcb7b441658",
+        "children": null
+      },
+      {
+        "thumbnailName": "qrcode-100mm_version.jpeg",
+        "thumbnailSize": 38219,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USe036ee0cf7b41e/msfile/2025-12-07_cccccac9222a28.stl.jpeg?at=1765192760&exp=1765196360&key=4bd77a03d4256c5221208db357f5a516&uid=0",
+        "modelName": "qrcode-100mm_version.stl",
+        "modelSize": 379284,
+        "modelUrl": "",
+        "modelType": "stl",
+        "modelUpdateTime": "2025-12-07T05:00:23.057Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "4f91b237-5447-4b94-86c6-3ed29272c3d8",
+        "children": null
+      },
+      {
+        "thumbnailName": "text-100mm_version.jpeg",
+        "thumbnailSize": 15237,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USe036ee0cf7b41e/msfile/2025-12-07_9752746b24305.stl.jpeg?at=1765192760&exp=1765196360&key=4bd77a03d4256c5221208db357f5a516&uid=0",
+        "modelName": "text-100mm_version.stl",
+        "modelSize": 408284,
+        "modelUrl": "",
+        "modelType": "stl",
+        "modelUpdateTime": "2025-12-07T05:00:23.059Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "b06b7288-727c-466f-a34e-5002b0138846",
+        "children": null
+      }
+    ],
+    "instances_order": [],
+    "boms_needed": true,
+    "boms": [],
+    "boms_of_filaments": [],
+    "boms_of_materials": [],
+    "boms_v2": [
+      {
+        "sku": "b-ca010",
+        "spuName": "Round Magnet",
+        "handle": "round-magnet",
+        "quantity": 1,
+        "productProperyList": [
+          {
+            "key": "Size",
+            "keyId": "10544774480008",
+            "values": [
+              {
+                "value": "D3x1 mm Round Magnet (20PCS) - CA014",
+                "valueId": "564681941046816790",
+                "colorImage": ""
+              },
+              {
+                "value": "D2x2 mm Round Magnet (20PCS) - CA015",
+                "valueId": "564681941046816791",
+                "colorImage": ""
+              },
+              {
+                "value": "D4x2 mm Round Magnet (20PCS) - CA001",
+                "valueId": "564681941046816792",
+                "colorImage": ""
+              },
+              {
+                "value": "D5x1 mm Round Magnet (20PCS) - CA002",
+                "valueId": "564681941046816793",
+                "colorImage": ""
+              },
+              {
+                "value": "D5x2 mm Round Magnet (20PCS) - CA003",
+                "valueId": "564681941046816794",
+                "colorImage": ""
+              },
+              {
+                "value": "D5x3 mm Round Magnet (20PCS) - CA006",
+                "valueId": "564681941046816795",
+                "colorImage": ""
+              },
+              {
+                "value": "D6x2 mm Round Magnet (20PCS) - CA004",
+                "valueId": "564681941046816796",
+                "colorImage": ""
+              },
+              {
+                "value": "D6x3 mm Round Magnet (20PCS) - CA007",
+                "valueId": "564681941046816797",
+                "colorImage": ""
+              },
+              {
+                "value": "D6x4 mm Round Magnet (10PCS) - CA013",
+                "valueId": "564681941046816798",
+                "colorImage": ""
+              },
+              {
+                "value": "D8x2 mm Round Magnet (20PCS) - CA005",
+                "valueId": "564681941046816799",
+                "colorImage": ""
+              },
+              {
+                "value": "D8x3 mm Round Magnet (20PCS) - CA008",
+                "valueId": "564681941046816800",
+                "colorImage": ""
+              },
+              {
+                "value": "D10x2 mm Round Magnet (20PCS) - CA016",
+                "valueId": "564681941046816801",
+                "colorImage": ""
+              },
+              {
+                "value": "D10x3 mm Round Magnet (20PCS) - CA009",
+                "valueId": "564681941046816802",
+                "colorImage": ""
+              },
+              {
+                "value": "D12x2 mm Round Magnet (20PCS) - CA017",
+                "valueId": "564681941046816803",
+                "colorImage": ""
+              },
+              {
+                "value": "D12x3 mm Round Magnet (20PCS) - CA010",
+                "valueId": "564681941046816804",
+                "colorImage": ""
+              },
+              {
+                "value": "D15x2 mm Round Magnet (20PCS) - CA018",
+                "valueId": "564681941046816805",
+                "colorImage": ""
+              },
+              {
+                "value": "D15x3 mm Round Magnet (20PCS) - CA011",
+                "valueId": "564681941046816806",
+                "colorImage": ""
+              },
+              {
+                "value": "D20x2 mm Round Magnet (10PCS) - CA019",
+                "valueId": "564681941046816807",
+                "colorImage": ""
+              },
+              {
+                "value": "D20x3 mm Round Magnet (10PCS) - CA012",
+                "valueId": "564681941046816808",
+                "colorImage": ""
+              },
+              {
+                "value": "D25x2 mm Round Magnet (10PCS) - CA020",
+                "valueId": "564681941046816809",
+                "colorImage": ""
+              },
+              {
+                "value": "D25x3 mm Round Magnet (10PCS) - CA021",
+                "valueId": "564681941046816810",
+                "colorImage": ""
+              }
+            ]
+          }
+        ],
+        "productSkuList": [
+          {
+            "sku": "b-ca001",
+            "skuId": "42102911074440",
+            "skuName": "D4x2 mm Round Magnet (20PCS) - CA001",
+            "price": 2.19,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/a990e2fab39a45faaef61b6d930234c7/FAC036_9faab080-70b6-4158-9a91-dd94c6de7791.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10544774480008",
+                "value": "D4x2 mm Round Magnet (20PCS) - CA001",
+                "valueId": "564681941046816792"
+              }
+            ],
+            "priceStr": "$2.19 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 1.64,
+              "lowestPriceStr": "$1.64",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 25,
+                  "valueStr": "25",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 15,
+                  "valueStr": "15"
+                }
+              }
+            }
+          },
+          {
+            "sku": "b-ca002",
+            "skuId": "42424856281224",
+            "skuName": "D5x1 mm Round Magnet (20PCS) - CA002",
+            "price": 2.19,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/235f9479dc264257b5fdf80d227887d1/FAC036-1_d8db233b-bd6a-4b6d-b8bf-c989bad5aeaf.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10544774480008",
+                "value": "D5x1 mm Round Magnet (20PCS) - CA002",
+                "valueId": "564681941046816793"
+              }
+            ],
+            "priceStr": "$2.19 USD",
+            "promotionInfo": null
+          },
+          {
+            "sku": "b-ca003",
+            "skuId": "42424856313992",
+            "skuName": "D5x2 mm Round Magnet (20PCS) - CA003",
+            "price": 2.26,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/ef281de5f4b742a4979ad933e905a631/FAC036-7_bcfaf57c-7a57-472c-bd9a-9fbd98fed481.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10544774480008",
+                "value": "D5x2 mm Round Magnet (20PCS) - CA003",
+                "valueId": "564681941046816794"
+              }
+            ],
+            "priceStr": "$2.26 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 1.69,
+              "lowestPriceStr": "$1.69",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 25,
+                  "valueStr": "25",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 15,
+                  "valueStr": "15"
+                }
+              }
+            }
+          },
+          {
+            "sku": "b-ca006",
+            "skuId": "42424856346760",
+            "skuName": "D5x3 mm Round Magnet (20PCS) - CA006",
+            "price": 2.3,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/04924f22de464196b33b72ed4ae32bf9/FAC036-2_72d9dcee-5c72-4b26-881e-f1f446950846.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10544774480008",
+                "value": "D5x3 mm Round Magnet (20PCS) - CA006",
+                "valueId": "564681941046816795"
+              }
+            ],
+            "priceStr": "$2.30 USD",
+            "promotionInfo": null
+          },
+          {
+            "sku": "b-ca004",
+            "skuId": "42424856379528",
+            "skuName": "D6x2 mm Round Magnet (20PCS) - CA004",
+            "price": 2.29,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/9fe66553383f44268a0d89376eaabddf/FAC036-4_cd5d405f-7627-41fc-8e7e-9f980eee6ec6.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10544774480008",
+                "value": "D6x2 mm Round Magnet (20PCS) - CA004",
+                "valueId": "564681941046816796"
+              }
+            ],
+            "priceStr": "$2.29 USD",
+            "promotionInfo": null
+          },
+          {
+            "sku": "b-ca007",
+            "skuId": "42424856412296",
+            "skuName": "D6x3 mm Round Magnet (20PCS) - CA007",
+            "price": 2.57,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/24bb08ebbac742a983a9f2d7bd5513ce/FAC036-5_b89a76aa-25e6-4969-a8ec-a18e29c7827c.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10544774480008",
+                "value": "D6x3 mm Round Magnet (20PCS) - CA007",
+                "valueId": "564681941046816797"
+              }
+            ],
+            "priceStr": "$2.57 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 1.93,
+              "lowestPriceStr": "$1.93",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 25,
+                  "valueStr": "25",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 15,
+                  "valueStr": "15"
+                }
+              }
+            }
+          },
+          {
+            "sku": "b-ca013",
+            "skuId": "42424856445064",
+            "skuName": "D6x4 mm Round Magnet (10PCS) - CA013",
+            "price": 2.63,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/4b96cf2450814a74bffa7a1f1d570a45/444.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10544774480008",
+                "value": "D6x4 mm Round Magnet (10PCS) - CA013",
+                "valueId": "564681941046816798"
+              }
+            ],
+            "priceStr": "$2.63 USD",
+            "promotionInfo": null
+          },
+          {
+            "sku": "b-ca005",
+            "skuId": "42424856477832",
+            "skuName": "D8x2 mm Round Magnet (20PCS) - CA005",
+            "price": 2.85,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/354b20ef105246a894a333f2371cb468/FAC036-10_501c7729-d356-4598-bc58-269986e2b787.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10544774480008",
+                "value": "D8x2 mm Round Magnet (20PCS) - CA005",
+                "valueId": "564681941046816799"
+              }
+            ],
+            "priceStr": "$2.85 USD",
+            "promotionInfo": null
+          },
+          {
+            "sku": "b-ca008",
+            "skuId": "42424856510600",
+            "skuName": "D8x3 mm Round Magnet (20PCS) - CA008",
+            "price": 2.92,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/16cae7498504439e8307a9656bd6073f/FAC036-11_3ad9842f-8db7-4192-9056-aa268bc47547.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10544774480008",
+                "value": "D8x3 mm Round Magnet (20PCS) - CA008",
+                "valueId": "564681941046816800"
+              }
+            ],
+            "priceStr": "$2.92 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 2.19,
+              "lowestPriceStr": "$2.19",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 25,
+                  "valueStr": "25",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 15,
+                  "valueStr": "15"
+                }
+              }
+            }
+          },
+          {
+            "sku": "b-ca009",
+            "skuId": "42424856543368",
+            "skuName": "D10x3 mm Round Magnet (20PCS) - CA009",
+            "price": 3.84,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/fda9c2219f2540eda80fcf9e580ea4ed/FAC036-8.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10544774480008",
+                "value": "D10x3 mm Round Magnet (20PCS) - CA009",
+                "valueId": "564681941046816802"
+              }
+            ],
+            "priceStr": "$3.84 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 2.88,
+              "lowestPriceStr": "$2.88",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 25,
+                  "valueStr": "25",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 15,
+                  "valueStr": "15"
+                }
+              }
+            }
+          },
+          {
+            "sku": "b-ca010",
+            "skuId": "42424856576136",
+            "skuName": "D12x3 mm Round Magnet (20PCS) - CA010",
+            "price": 3.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/6bcb00130003400ca6d5f2fd87816da8/FAC036-3_d65d0295-4569-452c-abe8-56e0dc7e1262.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10544774480008",
+                "value": "D12x3 mm Round Magnet (20PCS) - CA010",
+                "valueId": "564681941046816804"
+              }
+            ],
+            "priceStr": "$3.99 USD",
+            "promotionInfo": null
+          },
+          {
+            "sku": "b-ca011",
+            "skuId": "42424856608904",
+            "skuName": "D15x3 mm Round Magnet (20PCS) - CA011",
+            "price": 6.15,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/142f6fe0a3ba47e6904154b03b3bc0c4/FAC036-6_0e18a55c-ce8f-419a-bdae-edec4c158329.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10544774480008",
+                "value": "D15x3 mm Round Magnet (20PCS) - CA011",
+                "valueId": "564681941046816806"
+              }
+            ],
+            "priceStr": "$6.15 USD",
+            "promotionInfo": null
+          },
+          {
+            "sku": "b-ca012",
+            "skuId": "42424856641672",
+            "skuName": "D20x3 mm Round Magnet (10PCS) - CA012",
+            "price": 5.49,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/df09eb0a7038473987368ed883c8f8cc/FAC036-12_bdb98dc0-fb52-4d04-b567-22da2c11bbe0.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10544774480008",
+                "value": "D20x3 mm Round Magnet (10PCS) - CA012",
+                "valueId": "564681941046816808"
+              }
+            ],
+            "priceStr": "$5.49 USD",
+            "promotionInfo": null
+          },
+          {
+            "sku": "b-ca014",
+            "skuId": "42844509962376",
+            "skuName": "D3x1 mm Round Magnet (20PCS) - CA014",
+            "price": 1.97,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/ccee0aa2fee445fb83d6124b50ae099e/CA014_46942cee-a392-47ee-a3d5-f63fa607dbe8.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10544774480008",
+                "value": "D3x1 mm Round Magnet (20PCS) - CA014",
+                "valueId": "564681941046816790"
+              }
+            ],
+            "priceStr": "$1.97 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 1.48,
+              "lowestPriceStr": "$1.48",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 25,
+                  "valueStr": "25",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 15,
+                  "valueStr": "15"
+                }
+              }
+            }
+          },
+          {
+            "sku": "b-ca015",
+            "skuId": "42844509995144",
+            "skuName": "D2x2 mm Round Magnet (20PCS) - CA015",
+            "price": 1.75,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/0e340d55667c49ea87488a08cc8bce6b/CA015_1c91f860-72cf-4a17-ac84-cd36f481b73d.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10544774480008",
+                "value": "D2x2 mm Round Magnet (20PCS) - CA015",
+                "valueId": "564681941046816791"
+              }
+            ],
+            "priceStr": "$1.75 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 1.31,
+              "lowestPriceStr": "$1.31",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 25,
+                  "valueStr": "25",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 15,
+                  "valueStr": "15"
+                }
+              }
+            }
+          },
+          {
+            "sku": "b-ca016",
+            "skuId": "42844510027912",
+            "skuName": "D10x2 mm Round Magnet (20PCS) - CA016",
+            "price": 3.29,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/d87578279e05403096681e1a51432946/CA016_6ec54fe8-f3b9-4c1f-b616-35c23404cf1a.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10544774480008",
+                "value": "D10x2 mm Round Magnet (20PCS) - CA016",
+                "valueId": "564681941046816801"
+              }
+            ],
+            "priceStr": "$3.29 USD",
+            "promotionInfo": null
+          },
+          {
+            "sku": "b-ca017",
+            "skuId": "42844510060680",
+            "skuName": "D12x2 mm Round Magnet (20PCS) - CA017",
+            "price": 3.95,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/8dd31860a4fd4e919090165238c22625/CA017_6acdabf7-68b8-4136-97a9-ff45418dd847.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10544774480008",
+                "value": "D12x2 mm Round Magnet (20PCS) - CA017",
+                "valueId": "564681941046816803"
+              }
+            ],
+            "priceStr": "$3.95 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 2.96,
+              "lowestPriceStr": "$2.96",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 25,
+                  "valueStr": "25",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 15,
+                  "valueStr": "15"
+                }
+              }
+            }
+          },
+          {
+            "sku": "b-ca018",
+            "skuId": "42844510093448",
+            "skuName": "D15x2 mm Round Magnet (20PCS) - CA018",
+            "price": 5.82,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/bb0ace9879a14ecd8a5b2db21292e5e1/CA018_78007dd5-094f-49f5-9ebb-bdf17c2f28df.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10544774480008",
+                "value": "D15x2 mm Round Magnet (20PCS) - CA018",
+                "valueId": "564681941046816805"
+              }
+            ],
+            "priceStr": "$5.82 USD",
+            "promotionInfo": null
+          },
+          {
+            "sku": "b-ca019",
+            "skuId": "42844510126216",
+            "skuName": "D20x2 mm Round Magnet (10PCS) - CA019",
+            "price": 5.05,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/7b2b68dff5e6435e9b399dbc556f2cce/CA019_9356fda4-5d64-4653-9423-e81b0687e545.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10544774480008",
+                "value": "D20x2 mm Round Magnet (10PCS) - CA019",
+                "valueId": "564681941046816807"
+              }
+            ],
+            "priceStr": "$5.05 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 3.79,
+              "lowestPriceStr": "$3.79",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 25,
+                  "valueStr": "25",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 15,
+                  "valueStr": "15"
+                }
+              }
+            }
+          },
+          {
+            "sku": "b-ca020",
+            "skuId": "42844510158984",
+            "skuName": "D25x2 mm Round Magnet (10PCS) - CA020",
+            "price": 6.15,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/9f25b493e8744390b2e802d904721451/CA020_f31d3ecf-d89c-40aa-9eee-2f827b6d9203.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10544774480008",
+                "value": "D25x2 mm Round Magnet (10PCS) - CA020",
+                "valueId": "564681941046816809"
+              }
+            ],
+            "priceStr": "$6.15 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 4.61,
+              "lowestPriceStr": "$4.61",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 25,
+                  "valueStr": "25",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 15,
+                  "valueStr": "15"
+                }
+              }
+            }
+          },
+          {
+            "sku": "b-ca021",
+            "skuId": "42844510191752",
+            "skuName": "D25x3 mm Round Magnet (10PCS) - CA021",
+            "price": 7.25,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/634ce30047784946bbea53dada31c03c/CA021_6e904c30-23fc-4e3b-8bf4-e725ae52d690.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10544774480008",
+                "value": "D25x3 mm Round Magnet (10PCS) - CA021",
+                "valueId": "564681941046816810"
+              }
+            ],
+            "priceStr": "$7.25 USD",
+            "promotionInfo": null
+          }
+        ]
+      }
+    ],
+    "boms_of_filaments_v2": [],
+    "boms_of_materials_v2": [],
+    "boms_of_other_parts": "",
+    "boms_of_other_part_list": [],
+    "boms_links": [],
+    "preset": {
+      "type": "",
+      "filamentConfig": [],
+      "printerConfig": [],
+      "processConfig": [],
+      "printerSettings": [],
+      "file": {
+        "name": "",
+        "size": 0,
+        "url": ""
+      }
+    },
+    "bomsRegion": {
+      "name": "USA",
+      "icon": "https://makerworld.bblmw.com/makerworld/product/public/us.png",
+      "link": "https://us.store.bambulab.com/?skr=yes",
+      "countries": [
+        "United States"
+      ]
+    }
+  },
+  "status": 1,
+  "defaultInstanceId": 2254752,
+  "isStaffPicked": false,
+  "pickReason": "",
+  "isPrintable": true,
+  "isOfficial": false,
+  "isPointRedeemable": false,
+  "pointRedeemDetail": {
+    "price": 0,
+    "sku": "",
+    "status": 0
+  },
+  "isAlreadyRedeemed": false,
+  "isExclusive": false,
+  "designCustomizeCount": 0,
+  "customizedByMakerLab": false,
+  "contest": {
+    "contestId": 0,
+    "rank": 0,
+    "status": 0,
+    "contestName": "",
+    "contestStatus": 0,
+    "comment": ""
+  },
+  "categoryByMakerLab": "",
+  "boostInfo": {
+    "total": 0,
+    "boostDesignCnt": 0,
+    "boostDesignUserCnt": 0,
+    "canBoost": false,
+    "availableTotal": 0
+  },
+  "preset": {
+    "type": "",
+    "filamentConfig": [],
+    "printerConfig": [],
+    "processConfig": [],
+    "printerSettings": [],
+    "file": {
+      "name": "",
+      "size": 0,
+      "url": ""
+    }
+  },
+  "coverLandscape": "",
+  "coverPortrait": "https://makerworld.bblmw.com/makerworld/model/USe036ee0cf7b41e/design/2025-12-07_3674388738afa.jpg",
+  "steps": [],
+  "cyberBrick": {
+    "cyberBrickNeeded": false,
+    "mainControlConfig": {
+      "name": "",
+      "size": 0,
+      "url": "",
+      "uniKey": "",
+      "configName": "",
+      "note": "",
+      "encodeKey": "",
+      "encodeHash": "",
+      "fileCover": "",
+      "fileCoverTitle": "",
+      "checkSumFile": "",
+      "checkSum0": ""
+    },
+    "controlConfig": null,
+    "motionConfig": null,
+    "microPython": null,
+    "microPythonType": "",
+    "isOfficialController": false,
+    "controllerCover": {
+      "isRealLifePhoto": 0
+    },
+    "switchCovers": null,
+    "cyberBrickFramework": "",
+    "firmwareVersion": "",
+    "creationProtection": "",
+    "originMicroPython": null
+  },
+  "cyberBrickNeeded": false,
+  "isFeaturedBoms": false,
+  "isFeaturedCyberBrick": false,
+  "paidSetting": {
+    "isPaid": false,
+    "crowdfunding": 0
+  },
+  "hasBacked": false,
+  "isAIGC": false,
+  "crowdfundingInfo": {
+    "projectId": 0,
+    "rewardItemId": 0,
+    "title": "",
+    "subtitle": "",
+    "image": "",
+    "slug": ""
+  },
+  "abTestVariations": {
+    "bomPositionAndPrice": 0
+  },
+  "relateDesignDetail": null,
+  "relateDesignInfo": null,
+  "licenseDescriptionInfo": {
+    "title": "This user content is licensed under a Standard Digital File License.",
+    "content": "You shall not share, sub-license, sell, rent, host, transfer, or distribute in any way the digital or 3D printed versions of this object, nor any other derivative work of this object in its digital or physical format (including - but not limited to - remixes of this object, and hosting on other digital platforms). The objects may not be used without permission in any way whatsoever in which you charge money, or collect fees."
+  },
+  "tagsOriginal": [
+    "wifi",
+    "network",
+    "magnet",
+    "fridge",
+    "sharing",
+    "qr code",
+    "customizable"
+  ]
+}

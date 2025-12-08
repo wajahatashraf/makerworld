@@ -1,0 +1,666 @@
+{
+  "id": 2085022,
+  "designType": 0,
+  "title": "Rey's Lightsaber",
+  "slug": "rey-s-lightsaber",
+  "titleTranslated": "",
+  "coverUrl": "https://makerworld.bblmw.com/makerworld/model/US521bd7303c8be4/design/2025-12-07_a42365bba9367.jpeg",
+  "summary": "<p style=\"text-align: center\">Rey&#39;s lightsaber!</p><p style=\"text-align: center\">Although just black with a wrapped grip, this model isn&#39;t short on details!</p><p style=\"text-align: center\">Prints without the need for supports or AMS and assembles without the need for glue!</p><p style=\"text-align: center\"> </p><p style=\"text-align: center\">The saber comes in at 280mm (11 inches) long</p><p style=\"text-align: center\"> </p><p style=\"text-align: center\">Filament used:</p><p style=\"text-align: center\">Basic black, brown and Light Khaki</p><p style=\"text-align: center\"> </p><p style=\"text-align: center\"><strong>Update: 12-7-25 Two color grip added</strong></p><figure class=\"image image_resized\" style=\"width: 25.6%\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002085022/design/2025-12-07_aa780c123777e.jpeg\"></figure><p style=\"text-align: center\"> </p><p style=\"text-align: center\">If you enjoy this model please check out my lightsaber collection and other great models!</p><p style=\"text-align: center\"><a target=\"_blank\" rel=\"noopener noreferrer ugc\" href=\"https://makerworld.com/en/collections/14478910-lightsabers\">https://makerworld.com/en/collections/14478910-lightsabers</a></p>",
+  "summaryTranslated": "",
+  "likeCount": 17,
+  "collectionCount": 18,
+  "shareCount": 0,
+  "printCount": 8,
+  "commentCount": 5,
+  "downloadCount": 12,
+  "rawModelFileDownloadCount": 0,
+  "readCount": 0,
+  "tags": [
+    "star wars",
+    "lightsaber",
+    "light saber",
+    "laser sword",
+    "saber",
+    "sword",
+    "no ams",
+    "rey",
+    "rey skywalker",
+    "skywalker",
+    "jedi",
+    "sith"
+  ],
+  "tagsTranslated": [
+    "star wars",
+    "lightsaber",
+    "light saber",
+    "laser sword",
+    "saber",
+    "sword",
+    "no ams",
+    "rey",
+    "rey skywalker",
+    "skywalker",
+    "jedi",
+    "sith"
+  ],
+  "designCreator": {
+    "uid": 985710114,
+    "name": "The Elemental Brick",
+    "avatar": "https://public-cdn.bblmw.com/avatar/230efb50-ce08-11f0-a935-c5717019b8cb.jpg",
+    "fanCount": 3112,
+    "followCount": 14,
+    "isFollowed": false,
+    "isBlacklist": false,
+    "certificated": false,
+    "handle": "matroth3",
+    "level": 27,
+    "gradeType": 4,
+    "canBeSubscribed": true,
+    "availableCreatorMembershipLevelCnt": 1,
+    "gotoPersonalHomepage": true,
+    "socialPreferenceMainSwitch": 1,
+    "blockUserChat": 1,
+    "blockUserCommentOrRatingOnModelOrProfile": 0,
+    "blockUserCommentOnPost": 0,
+    "blockUserMentionMe": 0
+  },
+  "designCreatorCustomization": {
+    "designHeader": "<boostme><boosttitle>Boost Me</boosttitle><boostcontent>If you like my models, please consider dropping me a boost, comment and rate the profile! Any of these things keeps me motivated to Keep going! Thank you!</boostcontent></boostme>",
+    "designHeaderTranslated": "",
+    "designFooter": "<commercialme><commercialtitle>Membership</commercialtitle><commercialcontent>Thank you for checking out my models. If you enjoy them or want to sell prints, please consider joining. Everything helps to continue to create new models!</commercialcontent></commercialme>",
+    "designFooterTranslated": ""
+  },
+  "categories": [
+    {
+      "id": 1002,
+      "name": "Cosplay Weapons",
+      "slug": "",
+      "picUrl": "",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    },
+    {
+      "id": 1000,
+      "name": "Props & Cosplays",
+      "slug": "",
+      "picUrl": "https://public-cdn.bambulab.com/category/propscosplays.svg",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    }
+  ],
+  "modelId": "US521bd7303c8be4",
+  "hasLike": false,
+  "hasDislike": false,
+  "hasCollect": false,
+  "instances": [
+    {
+      "id": 2253414,
+      "profileId": 509097188,
+      "profile2dId": "",
+      "status": 1,
+      "title": "0.2mm layer, 2 walls, 10% infill fuzzy skin on grip",
+      "titleTranslated": "",
+      "summary": "",
+      "summaryTranslated": "",
+      "createTime": "2025-12-06T22:02:55Z",
+      "updateTime": "2025-12-08T05:03:25Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "IMG_8989.jpeg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US521bd7303c8be4/509097188/instance/2025-12-07_0f6074eaf0197.jpeg",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "N2S",
+            "devProductName": "A1",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "C12",
+              "devProductName": "P1S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N1",
+              "devProductName": "A1 mini",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "black",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US521bd7303c8be4/509097188/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 11721,
+              "weight": 71,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#000000",
+                  "usedM": "23.32",
+                  "usedG": "71"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 2,
+              "name": "tan or bone white",
+              "thumbnail": {
+                "name": "plate_2.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US521bd7303c8be4/509097188/instance/plate_2.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 2678,
+              "weight": 13,
+              "filaments": [
+                {
+                  "id": "3",
+                  "type": "PLA",
+                  "color": "#E4BD68",
+                  "usedM": "4.18",
+                  "usedG": "13"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 3,
+              "name": "black",
+              "thumbnail": {
+                "name": "plate_3.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US521bd7303c8be4/509097188/instance/plate_3.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 4144,
+              "weight": 27,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#000000",
+                  "usedM": "8.61",
+                  "usedG": "27"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 4,
+              "name": "brown",
+              "thumbnail": {
+                "name": "plate_4.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US521bd7303c8be4/509097188/instance/plate_4.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 2794,
+              "weight": 12,
+              "filaments": [
+                {
+                  "id": "4",
+                  "type": "PLA",
+                  "color": "#9D432C",
+                  "usedM": "3.83",
+                  "usedG": "12"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 5,
+              "name": "optional hex tool",
+              "thumbnail": {
+                "name": "plate_5.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US521bd7303c8be4/509097188/instance/plate_5.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 1328,
+              "weight": 8,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#000000",
+                  "usedM": "2.63",
+                  "usedG": "8"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 22665,
+      "weight": 131,
+      "instanceCreator": {
+        "uid": 985710114,
+        "name": "The Elemental Brick",
+        "avatar": "https://public-cdn.bblmw.com/avatar/230efb50-ce08-11f0-a935-c5717019b8cb.jpg",
+        "fanCount": 3112,
+        "followCount": 14,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "matroth3",
+        "level": 27,
+        "gradeType": 4,
+        "canBeSubscribed": true,
+        "availableCreatorMembershipLevelCnt": 1,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/US521bd7303c8be4/509097188/instance/2025-12-07_0f6074eaf0197.jpeg",
+      "materialCnt": 3,
+      "isDefault": false,
+      "materialColorCnt": 3,
+      "needAms": false,
+      "instanceFilaments": [
+        {
+          "type": "PLA",
+          "color": "#000000",
+          "usedM": "34.56",
+          "usedG": "106"
+        },
+        {
+          "type": "PLA",
+          "color": "#E4BD68",
+          "usedM": "4.18",
+          "usedG": "13"
+        },
+        {
+          "type": "PLA",
+          "color": "#9D432C",
+          "usedM": "3.83",
+          "usedG": "12"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-08T02:59:54Z",
+      "downloadCount": 12,
+      "printCount": 8,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "IMG_8989.jpeg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US521bd7303c8be4/509097188/instance/2025-12-07_0f6074eaf0197.jpeg",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    }
+  ],
+  "license": "Standard Digital File License",
+  "allowReCreation": false,
+  "nsfw": false,
+  "originals": [],
+  "createTime": "2025-12-06T22:02:45Z",
+  "updateTime": "2025-12-08T09:02:44Z",
+  "modelSource": 1,
+  "designExtension": {
+    "design_setting": {
+      "allowOthersProfile": false,
+      "submitAsPrivate": false,
+      "designUpdateMsg": {
+        "noticeInstanceAuthor": false,
+        "noticeDownloadUser": false,
+        "content": "",
+        "images": null
+      },
+      "makerLab": "",
+      "makerLabVersion": ""
+    },
+    "design_pictures": [
+      {
+        "name": "cover",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US521bd7303c8be4/design/2025-12-07_a42365bba9367.jpeg",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "IMG_8958.jpeg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US521bd7303c8be4/design/2025-12-06_20d86a77e82d08.jpeg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "IMG_8944.jpeg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US521bd7303c8be4/design/2025-12-06_6b98d9234b0eb.jpeg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "IMG_8956.jpeg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US521bd7303c8be4/design/2025-12-06_8e22ffd8f1a78.jpeg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "IMG_8954.jpeg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US521bd7303c8be4/design/2025-12-06_90a2af1433fe68.jpeg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "IMG_8955.jpeg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US521bd7303c8be4/design/2025-12-06_020527629434e8.jpeg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "IMG_8957.jpeg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US521bd7303c8be4/design/2025-12-06_1155e50bc3ddd8.jpeg",
+        "isRealLifePhoto": 1
+      }
+    ],
+    "design_bom": [],
+    "design_guide": [
+      {
+        "name": "Reys lightsaber instrutions.pdf",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US521bd7303c8be4/design/2025-12-06_3b8086c584633.pdf",
+        "isRealLifePhoto": 0
+      }
+    ],
+    "design_other": [],
+    "model_files": [],
+    "instances_order": [],
+    "boms_needed": false,
+    "boms": [],
+    "boms_of_filaments": [],
+    "boms_of_materials": [],
+    "boms_v2": null,
+    "boms_of_filaments_v2": null,
+    "boms_of_materials_v2": null,
+    "boms_of_other_parts": "",
+    "boms_of_other_part_list": [],
+    "boms_links": [],
+    "preset": {
+      "type": "",
+      "filamentConfig": [],
+      "printerConfig": [],
+      "processConfig": [],
+      "printerSettings": [],
+      "file": {
+        "name": "",
+        "size": 0,
+        "url": ""
+      }
+    },
+    "bomsRegion": {
+      "name": "",
+      "icon": "",
+      "link": "",
+      "countries": null
+    }
+  },
+  "status": 1,
+  "defaultInstanceId": 2253414,
+  "isStaffPicked": false,
+  "pickReason": "",
+  "isPrintable": true,
+  "isOfficial": false,
+  "isPointRedeemable": false,
+  "pointRedeemDetail": {
+    "price": 0,
+    "sku": "",
+    "status": 0
+  },
+  "isAlreadyRedeemed": false,
+  "isExclusive": true,
+  "designCustomizeCount": 0,
+  "customizedByMakerLab": false,
+  "contest": {
+    "contestId": 0,
+    "rank": 0,
+    "status": 0,
+    "contestName": "",
+    "contestStatus": 0,
+    "comment": ""
+  },
+  "categoryByMakerLab": "",
+  "boostInfo": {
+    "total": 0,
+    "boostDesignCnt": 0,
+    "boostDesignUserCnt": 0,
+    "canBoost": false,
+    "availableTotal": 0
+  },
+  "preset": {
+    "type": "",
+    "filamentConfig": [],
+    "printerConfig": [],
+    "processConfig": [],
+    "printerSettings": [],
+    "file": {
+      "name": "",
+      "size": 0,
+      "url": ""
+    }
+  },
+  "coverLandscape": "",
+  "coverPortrait": "https://makerworld.bblmw.com/makerworld/model/US521bd7303c8be4/design/2025-12-07_e32dee7a8dc528.jpeg",
+  "steps": [],
+  "cyberBrick": {
+    "cyberBrickNeeded": false,
+    "mainControlConfig": {
+      "name": "",
+      "size": 0,
+      "url": "",
+      "uniKey": "",
+      "configName": "",
+      "note": "",
+      "encodeKey": "",
+      "encodeHash": "",
+      "fileCover": "",
+      "fileCoverTitle": "",
+      "checkSumFile": "",
+      "checkSum0": ""
+    },
+    "controlConfig": null,
+    "motionConfig": null,
+    "microPython": null,
+    "microPythonType": "",
+    "isOfficialController": false,
+    "controllerCover": {
+      "isRealLifePhoto": 0
+    },
+    "switchCovers": null,
+    "cyberBrickFramework": "",
+    "firmwareVersion": "",
+    "creationProtection": "",
+    "originMicroPython": null
+  },
+  "cyberBrickNeeded": false,
+  "isFeaturedBoms": false,
+  "isFeaturedCyberBrick": false,
+  "paidSetting": {
+    "isPaid": false,
+    "crowdfunding": 0
+  },
+  "hasBacked": false,
+  "isAIGC": false,
+  "crowdfundingInfo": {
+    "projectId": 0,
+    "rewardItemId": 0,
+    "title": "",
+    "subtitle": "",
+    "image": "",
+    "slug": ""
+  },
+  "abTestVariations": {
+    "bomPositionAndPrice": 0
+  },
+  "relateDesignDetail": null,
+  "relateDesignInfo": null,
+  "licenseDescriptionInfo": {
+    "title": "This user content is licensed under a Standard Digital File License.",
+    "content": "You shall not share, sub-license, sell, rent, host, transfer, or distribute in any way the digital or 3D printed versions of this object, nor any other derivative work of this object in its digital or physical format (including - but not limited to - remixes of this object, and hosting on other digital platforms). The objects may not be used without permission in any way whatsoever in which you charge money, or collect fees."
+  },
+  "tagsOriginal": [
+    "star wars",
+    "lightsaber",
+    "light saber",
+    "laser sword",
+    "saber",
+    "sword",
+    "no ams",
+    "rey",
+    "rey skywalker",
+    "skywalker",
+    "jedi",
+    "sith"
+  ]
+}

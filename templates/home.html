@@ -3,115 +3,427 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MakerWorld Models</title>
+    <title>MakerWorld Models Database</title>
+
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
     <style>
-        body {
-            font-family: Arial, sans-serif;
-            margin: 20px;
-            background: #f0f0f0;
+        :root {
+            --primary-color: #667eea;
+            --secondary-color: #764ba2;
+            --dark-bg: #0f172a;
+            --card-bg: #1e293b;
+            --text-light: #f8fafc;
+            --text-gray: #94a3b8;
         }
-        .container {
-            max-width: 1200px;
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: var(--dark-bg);
+            color: var(--text-light);
+            min-height: 100vh;
+        }
+
+        .hero-section {
+            background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+            padding: 3rem 0;
+            border-radius: 0 0 20px 20px;
+            margin-bottom: 3rem;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+
+        .hero-title {
+            font-weight: 800;
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .hero-subtitle {
+            font-size: 1.1rem;
+            opacity: 0.9;
+            max-width: 600px;
             margin: 0 auto;
         }
-        .header {
-            text-align: center;
-            margin-bottom: 30px;
+
+        .nav-card {
+            background: var(--card-bg);
+            border-radius: 15px;
+            padding: 1.5rem;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border: 1px solid rgba(255,255,255,0.1);
+            height: 100%;
         }
-        .header h1 {
-            color: #333;
+
+        .nav-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 35px rgba(0,0,0,0.3);
+            border-color: rgba(255,255,255,0.2);
         }
-        .nav-links {
-            margin: 20px 0;
-            text-align: center;
+
+        .nav-icon {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            color: var(--primary-color);
         }
-        .nav-links a {
-            margin: 0 10px;
-            padding: 10px 20px;
-            background: #667eea;
-            color: white;
-            text-decoration: none;
-            border-radius: 5px;
+
+        .nav-title {
+            font-weight: 600;
+            font-size: 1.2rem;
+            margin-bottom: 0.5rem;
         }
-        .models-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
-            gap: 20px;
-        }
-        .model-card {
-            background: white;
-            border-radius: 5px;
-            padding: 15px;
-            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
-        }
-        .model-card img {
-            width: 100%;
-            height: 150px;
-            object-fit: cover;
-            border-radius: 3px;
-        }
-        .model-title {
-            font-weight: bold;
-            margin: 10px 0;
-            font-size: 1.1rem;
-        }
-        .model-stats {
-            color: #666;
+
+        .nav-description {
+            color: var(--text-gray);
             font-size: 0.9rem;
-            margin: 10px 0;
+            margin-bottom: 1rem;
         }
-        .pagination {
-            margin-top: 30px;
+
+        .model-card {
+            background: var(--card-bg);
+            border-radius: 12px;
+            overflow: hidden;
+            transition: transform 0.3s ease;
+            border: 1px solid rgba(255,255,255,0.1);
+            height: 100%;
+        }
+
+        .model-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+            border-color: rgba(255,255,255,0.2);
+        }
+
+        .model-image {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+
+        .model-content {
+            padding: 1.25rem;
+        }
+
+        .model-title {
+            font-weight: 600;
+            font-size: 1rem;
+            margin-bottom: 0.75rem;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+            min-height: 2.5rem;
+        }
+
+        .model-stats {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            color: var(--text-gray);
+            font-size: 0.85rem;
+            margin-bottom: 1rem;
+        }
+
+        .stat-item {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .btn-view {
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            color: white;
+            border: none;
+            padding: 0.5rem 1rem;
+            border-radius: 8px;
+            font-weight: 500;
+            font-size: 0.9rem;
+            transition: opacity 0.3s ease;
+            width: 100%;
+        }
+
+        .btn-view:hover {
+            color: white;
+            opacity: 0.9;
+        }
+
+        .pagination-container {
+            background: var(--card-bg);
+            border-radius: 12px;
+            padding: 1.5rem;
+            margin-top: 3rem;
+        }
+
+        .page-link {
+            background: rgba(255,255,255,0.05);
+            border: 1px solid rgba(255,255,255,0.1);
+            color: var(--text-light);
+            padding: 0.5rem 1rem;
+            margin: 0 0.25rem;
+            border-radius: 8px;
+        }
+
+        .page-link:hover {
+            background: rgba(255,255,255,0.1);
+            color: var(--text-light);
+        }
+
+        .page-link.active {
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            border-color: transparent;
+        }
+
+        .stats-badge {
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            color: white;
+            padding: 0.25rem 0.75rem;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 500;
+        }
+
+        .footer {
+            margin-top: 3rem;
+            padding: 2rem 0;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            color: var(--text-gray);
             text-align: center;
         }
-        .pagination a {
-            margin: 0 5px;
-            padding: 5px 10px;
-            background: #667eea;
-            color: white;
-            text-decoration: none;
-            border-radius: 3px;
+
+        @media (max-width: 768px) {
+            .hero-title {
+                font-size: 2rem;
+            }
+
+            .model-image {
+                height: 150px;
+            }
         }
     </style>
 </head>
 <body>
-    <div class="container">
-        <div class="header">
-            <h1>MakerWorld Models Database</h1>
-            <div class="nav-links">
-                <a href="/">All Models</a>
-                <a href="/analysis">Analysis Tool</a>
+    <!-- Hero Section -->
+    <div class="hero-section">
+        <div class="container">
+            <div class="text-center text-white">
+                <h1 class="hero-title">MakerWorld Models Database</h1>
+                <p class="hero-subtitle">Browse, analyze, and manage thousands of 3D models from MakerWorld</p>
+
+                <!-- Quick Stats -->
+                <div class="d-flex justify-content-center gap-3 flex-wrap mt-4">
+                    <span class="stats-badge">
+                        <i class="fas fa-cube me-2"></i>{{ data|length }} Models
+                    </span>
+                    <span class="stats-badge">
+                        <i class="fas fa-database me-2"></i>{{ total_pages }} Pages
+                    </span>
+                    <span class="stats-badge">
+                        <i class="fas fa-chart-line me-2"></i>Real-time Data
+                    </span>
+                </div>
             </div>
         </div>
+    </div>
 
-        <div class="models-grid">
+    <!-- Navigation Cards -->
+    <div class="container mb-5">
+        <div class="row g-4">
+            <div class="col-md-4">
+                <a href="/" class="text-decoration-none">
+                    <div class="nav-card text-center">
+                        <div class="nav-icon">
+                            <i class="fas fa-cube"></i>
+                        </div>
+                        <div class="nav-title">Browse Models</div>
+                        <div class="nav-description">
+                            Explore all collected models with pagination and search
+                        </div>
+                        <div class="text-primary">
+                            <i class="fas fa-arrow-right"></i> View All
+                        </div>
+                    </div>
+                </a>
+            </div>
+
+            <div class="col-md-4">
+                <a href="/analysis" class="text-decoration-none">
+                    <div class="nav-card text-center">
+                        <div class="nav-icon">
+                            <i class="fas fa-chart-bar"></i>
+                        </div>
+                        <div class="nav-title">Analysis Tool</div>
+                        <div class="nav-description">
+                            Filter and analyze models with advanced metrics
+                        </div>
+                        <div class="text-primary">
+                            <i class="fas fa-arrow-right"></i> Analyze
+                        </div>
+                    </div>
+                </a>
+            </div>
+
+            <div class="col-md-4">
+                <a href="/scrape" class="text-decoration-none">
+                    <div class="nav-card text-center">
+                        <div class="nav-icon">
+                            <i class="fas fa-robot"></i>
+                        </div>
+                        <div class="nav-title">Scraper Dashboard</div>
+                        <div class="nav-description">
+                            Control and monitor the data collection process
+                        </div>
+                        <div class="text-primary">
+                            <i class="fas fa-arrow-right"></i> Launch Scraper
+                        </div>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Models Grid -->
+    <div class="container">
+        <h2 class="mb-4">Recent Models</h2>
+
+        {% if data %}
+        <div class="row g-4">
             {% for item in data %}
-            <div class="model-card">
-                {% if item.cover %}
-                <img src="{{ item.cover }}" alt="{{ item.title }}">
-                {% endif %}
-                <div class="model-title">{{ item.title }}</div>
-                <div class="model-stats">
-                    📥 {{ item.download_count }} downloads
+            <div class="col-lg-3 col-md-4 col-sm-6">
+                <div class="model-card">
+                    {% if item.cover %}
+                    <img src="{{ item.cover }}" alt="{{ item.title }}" class="model-image" loading="lazy">
+                    {% else %}
+                    <div class="model-image bg-dark d-flex align-items-center justify-content-center">
+                        <i class="fas fa-cube fa-3x text-muted"></i>
+                    </div>
+                    {% endif %}
+
+                    <div class="model-content">
+                        <div class="model-title">{{ item.title }}</div>
+
+                        <div class="model-stats">
+                            <div class="stat-item">
+                                <i class="fas fa-download text-primary"></i>
+                                <span>{{ item.download_count }}</span>
+                            </div>
+                            <div class="stat-item">
+                                <i class="fas fa-external-link-alt text-info"></i>
+                                <span>View</span>
+                            </div>
+                        </div>
+
+                        <div class="d-flex gap-2">
+                            <a href="/model/{{ item.slug }}" class="btn btn-view">
+                                <i class="fas fa-eye me-2"></i> Details
+                            </a>
+                            <a href="{{ item.model_url }}" target="_blank" class="btn btn-view" style="background: linear-gradient(135deg, #10b981, #059669);">
+                                <i class="fas fa-external-link-alt me-2"></i> Source
+                            </a>
+                        </div>
+                    </div>
                 </div>
-                <a href="/model/{{ item.slug }}">View Details</a>
             </div>
             {% endfor %}
         </div>
+        {% else %}
+        <div class="text-center py-5">
+            <i class="fas fa-cube fa-4x text-muted mb-3"></i>
+            <h3>No Models Found</h3>
+            <p class="text-muted">No models have been collected yet. Start the scraper to begin collecting data.</p>
+            <a href="/scrape" class="btn btn-primary">
+                <i class="fas fa-robot me-2"></i> Go to Scraper
+            </a>
+        </div>
+        {% endif %}
 
+        <!-- Pagination -->
         {% if total_pages > 1 %}
-        <div class="pagination">
-            {% if page > 1 %}
-            <a href="?page={{ page-1 }}">Previous</a>
-            {% endif %}
+        <div class="pagination-container">
+            <div class="d-flex justify-content-center align-items-center">
+                <!-- Previous Button -->
+                {% if page > 1 %}
+                <a href="?page={{ page-1 }}" class="page-link">
+                    <i class="fas fa-chevron-left"></i> Previous
+                </a>
+                {% endif %}
 
-            <span>Page {{ page }} of {{ total_pages }}</span>
+                <!-- Page Numbers -->
+                <div class="d-flex mx-3">
+                    {% for p in range(1, total_pages + 1) %}
+                        {% if p == page %}
+                        <span class="page-link active">{{ p }}</span>
+                        {% elif p >= page-2 and p <= page+2 %}
+                        <a href="?page={{ p }}" class="page-link">{{ p }}</a>
+                        {% endif %}
+                    {% endfor %}
+                </div>
 
-            {% if page < total_pages %}
-            <a href="?page={{ page+1 }}">Next</a>
-            {% endif %}
+                <!-- Next Button -->
+                {% if page < total_pages %}
+                <a href="?page={{ page+1 }}" class="page-link">
+                    Next <i class="fas fa-chevron-right"></i>
+                </a>
+                {% endif %}
+            </div>
+
+            <div class="text-center mt-3 text-muted">
+                Page {{ page }} of {{ total_pages }} • {{ (page-1)*20 + data|length if data else 0 }} items shown
+            </div>
         </div>
         {% endif %}
     </div>
+
+    <!-- Footer -->
+    <div class="footer">
+        <div class="container">
+            <p>MakerWorld Models Database • Powered by Flask</p>
+            <p class="small text-muted">
+                This tool is for educational and analysis purposes only.
+                All model data belongs to their respective creators on MakerWorld.
+            </p>
+
+            <div class="d-flex justify-content-center gap-3 mt-3">
+                <a href="/" class="text-decoration-none text-muted">
+                    <i class="fas fa-home me-1"></i> Home
+                </a>
+                <a href="/analysis" class="text-decoration-none text-muted">
+                    <i class="fas fa-chart-bar me-1"></i> Analysis
+                </a>
+                <a href="/scrape" class="text-decoration-none text-muted">
+                    <i class="fas fa-robot me-1"></i> Scraper
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+        // Add some interactivity
+        document.addEventListener('DOMContentLoaded', function() {
+            // Add click animation to cards
+            const cards = document.querySelectorAll('.model-card');
+            cards.forEach(card => {
+                card.addEventListener('click', function(e) {
+                    if (!e.target.closest('a')) {
+                        const link = this.querySelector('a[href^="/model/"]');
+                        if (link) {
+                            link.click();
+                        }
+                    }
+                });
+            });
+
+            // Add tooltips to external links
+            const externalLinks = document.querySelectorAll('a[target="_blank"]');
+            externalLinks.forEach(link => {
+                link.title = "Opens in new tab";
+            });
+        });
+    </script>
 </body>
 </html>

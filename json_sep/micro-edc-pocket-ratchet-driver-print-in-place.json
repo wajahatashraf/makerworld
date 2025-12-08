@@ -1,0 +1,1481 @@
+{
+  "id": 2078273,
+  "designType": 0,
+  "title": "Micro EDC Pocket Ratchet Driver - Print In Place",
+  "slug": "micro-edc-pocket-ratchet-driver-print-in-place",
+  "titleTranslated": "",
+  "coverUrl": "https://makerworld.bblmw.com/makerworld/model/USaf3a9d50e9ad7c/design/2025-12-07_07f6fa88fbaf48.jpg",
+  "summary": "<p><strong>⚙ Compact, no nonsense, super tough ratchet driver that just works</strong>. Accepts ¼&#34; bits. </p><p>&nbsp;</p><p><strong>⚙ </strong><a target=\"_blank\" rel=\"noopener noreferrer ugc\" href=\"https://makerworld.com/en/models/2081967-edc-micro-ratchet-case-magnetic-print-in-place#profileId-2249841\"><strong>Custom fit magnetic case available here</strong></a></p><p>&nbsp;</p><p><strong>⚙ </strong>Equally practical hand tool and satisfying fidget toy. A great stocking stuffer for the tool lover or EDC enthusiast in your life. </p><p>&nbsp;</p><p><strong>⚙ </strong>Print in place, no supports, no assembly. PETG works best, but PLA works too. Optionally, glue a 6x3mm magnet into the tail socket for better bit retention. </p><p>&nbsp;</p><p><strong>⚙ </strong>If you want more features and options, check out my larger <a target=\"_blank\" rel=\"noopener noreferrer ugc\" href=\"https://makerworld.com/en/models/1136500-pocket-ratchet-driver-r2-pro#profileId-1137840\">R2 Pro Driver</a>.</p>",
+  "summaryTranslated": "",
+  "likeCount": 689,
+  "collectionCount": 1602,
+  "shareCount": 0,
+  "printCount": 710,
+  "commentCount": 20,
+  "downloadCount": 1122,
+  "rawModelFileDownloadCount": 0,
+  "readCount": 0,
+  "tags": [
+    "Micro",
+    "tiny",
+    "EDC",
+    "edc",
+    "tool",
+    "tools",
+    "ratchet",
+    "driver",
+    "screwdriver",
+    "fidget",
+    "miniature",
+    "bit",
+    "every day carry",
+    "click",
+    "clicky",
+    "stocking stuffer",
+    "gift",
+    "accessory",
+    "print in place"
+  ],
+  "tagsTranslated": [
+    "Micro",
+    "tiny",
+    "EDC",
+    "edc",
+    "tool",
+    "tools",
+    "ratchet",
+    "driver",
+    "screwdriver",
+    "fidget",
+    "miniature",
+    "bit",
+    "every day carry",
+    "click",
+    "clicky",
+    "stocking stuffer",
+    "gift",
+    "accessory",
+    "print in place"
+  ],
+  "designCreator": {
+    "uid": 4085191082,
+    "name": "LNL3D",
+    "avatar": "https://public-cdn.bblmw.com/avatar/4085191082/2025-01-30_361eacfda214b.png",
+    "fanCount": 287,
+    "followCount": 9,
+    "isFollowed": false,
+    "isBlacklist": false,
+    "certificated": false,
+    "handle": "LNL3D",
+    "level": 15,
+    "gradeType": 2,
+    "canBeSubscribed": false,
+    "availableCreatorMembershipLevelCnt": 0,
+    "gotoPersonalHomepage": true,
+    "socialPreferenceMainSwitch": 1,
+    "blockUserChat": 1,
+    "blockUserCommentOrRatingOnModelOrProfile": 0,
+    "blockUserCommentOnPost": 0,
+    "blockUserMentionMe": 0
+  },
+  "designCreatorCustomization": {
+    "designHeader": "",
+    "designHeaderTranslated": "",
+    "designFooter": "",
+    "designFooterTranslated": ""
+  },
+  "categories": [
+    {
+      "id": 703,
+      "name": "Hand Tools",
+      "slug": "",
+      "picUrl": "",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    },
+    {
+      "id": 700,
+      "name": "Tools",
+      "slug": "",
+      "picUrl": "https://public-cdn.bambulab.com/category/tools.svg",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    }
+  ],
+  "modelId": "USaf3a9d50e9ad7c",
+  "hasLike": false,
+  "hasDislike": false,
+  "hasCollect": false,
+  "instances": [
+    {
+      "id": 2245483,
+      "profileId": 507579100,
+      "profile2dId": "",
+      "status": 1,
+      "title": "Single Color (No AMS)",
+      "titleTranslated": "",
+      "summary": "",
+      "summaryTranslated": "",
+      "createTime": "2025-12-05T03:54:15Z",
+      "updateTime": "2025-12-08T11:15:20Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "IMG_7604 crop.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/USaf3a9d50e9ad7c/507579100/instance/2025-12-06_20857aedca602.jpg",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "C12",
+            "devProductName": "P1S",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N1",
+              "devProductName": "A1 mini",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N2S",
+              "devProductName": "A1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USaf3a9d50e9ad7c/507579100/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 1531,
+              "weight": 6,
+              "filaments": [
+                {
+                  "id": "2",
+                  "type": "PETG",
+                  "color": "#ADB1B2",
+                  "usedM": "1.88",
+                  "usedG": "6"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 1531,
+      "weight": 6,
+      "instanceCreator": {
+        "uid": 4085191082,
+        "name": "LNL3D",
+        "avatar": "https://public-cdn.bblmw.com/avatar/4085191082/2025-01-30_361eacfda214b.png",
+        "fanCount": 287,
+        "followCount": 9,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "LNL3D",
+        "level": 15,
+        "gradeType": 2,
+        "canBeSubscribed": false,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/USaf3a9d50e9ad7c/507579100/instance/2025-12-06_20857aedca602.jpg",
+      "materialCnt": 1,
+      "isDefault": false,
+      "materialColorCnt": 1,
+      "needAms": false,
+      "instanceFilaments": [
+        {
+          "type": "PETG",
+          "color": "#ADB1B2",
+          "usedM": "1.88",
+          "usedG": "6"
+        }
+      ],
+      "ratingScoreTotal": 55,
+      "ratingCount": 11,
+      "score": 0.8910634437171927,
+      "publishTime": "2025-12-07T04:36:07Z",
+      "downloadCount": 1036,
+      "printCount": 657,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "IMG_7604 crop.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/USaf3a9d50e9ad7c/507579100/instance/2025-12-06_20857aedca602.jpg",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    },
+    {
+      "id": 2254295,
+      "profileId": 508341338,
+      "profile2dId": "",
+      "status": 1,
+      "title": "Multi Color (AMS)",
+      "titleTranslated": "",
+      "summary": "",
+      "summaryTranslated": "",
+      "createTime": "2025-12-07T03:52:30Z",
+      "updateTime": "2025-12-08T11:07:46Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "IMG_7620 1.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/USaf3a9d50e9ad7c/508341338/instance/2025-12-06_52634e03fca05.jpg",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "C12",
+            "devProductName": "P1S",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N1",
+              "devProductName": "A1 mini",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N2S",
+              "devProductName": "A1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USaf3a9d50e9ad7c/508341338/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 7956,
+              "weight": 31,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PETG",
+                  "color": "#BC0900",
+                  "usedM": "3.93",
+                  "usedG": "13"
+                },
+                {
+                  "id": "3",
+                  "type": "PETG",
+                  "color": "#515151",
+                  "usedM": "5.76",
+                  "usedG": "18"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 7956,
+      "weight": 31,
+      "instanceCreator": {
+        "uid": 4085191082,
+        "name": "LNL3D",
+        "avatar": "https://public-cdn.bblmw.com/avatar/4085191082/2025-01-30_361eacfda214b.png",
+        "fanCount": 287,
+        "followCount": 9,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "LNL3D",
+        "level": 15,
+        "gradeType": 2,
+        "canBeSubscribed": false,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/USaf3a9d50e9ad7c/508341338/instance/2025-12-06_52634e03fca05.jpg",
+      "materialCnt": 2,
+      "isDefault": false,
+      "materialColorCnt": 2,
+      "needAms": true,
+      "instanceFilaments": [
+        {
+          "type": "PETG",
+          "color": "#BC0900",
+          "usedM": "3.93",
+          "usedG": "13"
+        },
+        {
+          "type": "PETG",
+          "color": "#515151",
+          "usedM": "5.76",
+          "usedG": "18"
+        }
+      ],
+      "ratingScoreTotal": 5,
+      "ratingCount": 1,
+      "score": 0.42647560559535996,
+      "publishTime": "2025-12-07T16:41:08Z",
+      "downloadCount": 95,
+      "printCount": 53,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "IMG_7620 1.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/USaf3a9d50e9ad7c/508341338/instance/2025-12-06_52634e03fca05.jpg",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    }
+  ],
+  "license": "Standard Digital File License",
+  "allowReCreation": false,
+  "nsfw": false,
+  "originals": [],
+  "createTime": "2025-12-05T03:54:14Z",
+  "updateTime": "2025-12-08T11:15:20Z",
+  "modelSource": 1,
+  "designExtension": {
+    "design_setting": {
+      "allowOthersProfile": false,
+      "submitAsPrivate": false,
+      "designUpdateMsg": {
+        "noticeInstanceAuthor": false,
+        "noticeDownloadUser": false,
+        "content": "",
+        "images": null
+      },
+      "makerLab": "",
+      "makerLabVersion": ""
+    },
+    "design_pictures": [
+      {
+        "name": "cover",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USaf3a9d50e9ad7c/design/2025-12-07_07f6fa88fbaf48.jpg",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "tail socket_(1).jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USaf3a9d50e9ad7c/design/2025-12-07_5f9862ba2076b8.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "IMG_7626.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USaf3a9d50e9ad7c/design/2025-12-07_410b8a0464df5.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "IMG_7603 1.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USaf3a9d50e9ad7c/design/2025-12-04_e53795123ad2a.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "IMG_7627.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USaf3a9d50e9ad7c/design/2025-12-07_b1a745ed95d1d.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "IMG_7620.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USaf3a9d50e9ad7c/design/2025-12-07_880b1a9ec78ab.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "IMG_7621.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USaf3a9d50e9ad7c/design/2025-12-07_cd848e6680247.jpg",
+        "isRealLifePhoto": 1
+      }
+    ],
+    "design_bom": [],
+    "design_guide": [],
+    "design_other": [],
+    "model_files": [],
+    "instances_order": [],
+    "boms_needed": true,
+    "boms": [],
+    "boms_of_filaments": [],
+    "boms_of_materials": [],
+    "boms_v2": [
+      {
+        "sku": "b-ca007",
+        "spuName": "Round Magnet",
+        "handle": "round-magnet",
+        "quantity": 1,
+        "productProperyList": [
+          {
+            "key": "Size",
+            "keyId": "10544774480008",
+            "values": [
+              {
+                "value": "D3x1 mm Round Magnet (20PCS) - CA014",
+                "valueId": "564681941046816790",
+                "colorImage": ""
+              },
+              {
+                "value": "D2x2 mm Round Magnet (20PCS) - CA015",
+                "valueId": "564681941046816791",
+                "colorImage": ""
+              },
+              {
+                "value": "D4x2 mm Round Magnet (20PCS) - CA001",
+                "valueId": "564681941046816792",
+                "colorImage": ""
+              },
+              {
+                "value": "D5x1 mm Round Magnet (20PCS) - CA002",
+                "valueId": "564681941046816793",
+                "colorImage": ""
+              },
+              {
+                "value": "D5x2 mm Round Magnet (20PCS) - CA003",
+                "valueId": "564681941046816794",
+                "colorImage": ""
+              },
+              {
+                "value": "D5x3 mm Round Magnet (20PCS) - CA006",
+                "valueId": "564681941046816795",
+                "colorImage": ""
+              },
+              {
+                "value": "D6x2 mm Round Magnet (20PCS) - CA004",
+                "valueId": "564681941046816796",
+                "colorImage": ""
+              },
+              {
+                "value": "D6x3 mm Round Magnet (20PCS) - CA007",
+                "valueId": "564681941046816797",
+                "colorImage": ""
+              },
+              {
+                "value": "D6x4 mm Round Magnet (10PCS) - CA013",
+                "valueId": "564681941046816798",
+                "colorImage": ""
+              },
+              {
+                "value": "D8x2 mm Round Magnet (20PCS) - CA005",
+                "valueId": "564681941046816799",
+                "colorImage": ""
+              },
+              {
+                "value": "D8x3 mm Round Magnet (20PCS) - CA008",
+                "valueId": "564681941046816800",
+                "colorImage": ""
+              },
+              {
+                "value": "D10x2 mm Round Magnet (20PCS) - CA016",
+                "valueId": "564681941046816801",
+                "colorImage": ""
+              },
+              {
+                "value": "D10x3 mm Round Magnet (20PCS) - CA009",
+                "valueId": "564681941046816802",
+                "colorImage": ""
+              },
+              {
+                "value": "D12x2 mm Round Magnet (20PCS) - CA017",
+                "valueId": "564681941046816803",
+                "colorImage": ""
+              },
+              {
+                "value": "D12x3 mm Round Magnet (20PCS) - CA010",
+                "valueId": "564681941046816804",
+                "colorImage": ""
+              },
+              {
+                "value": "D15x2 mm Round Magnet (20PCS) - CA018",
+                "valueId": "564681941046816805",
+                "colorImage": ""
+              },
+              {
+                "value": "D15x3 mm Round Magnet (20PCS) - CA011",
+                "valueId": "564681941046816806",
+                "colorImage": ""
+              },
+              {
+                "value": "D20x2 mm Round Magnet (10PCS) - CA019",
+                "valueId": "564681941046816807",
+                "colorImage": ""
+              },
+              {
+                "value": "D20x3 mm Round Magnet (10PCS) - CA012",
+                "valueId": "564681941046816808",
+                "colorImage": ""
+              },
+              {
+                "value": "D25x2 mm Round Magnet (10PCS) - CA020",
+                "valueId": "564681941046816809",
+                "colorImage": ""
+              },
+              {
+                "value": "D25x3 mm Round Magnet (10PCS) - CA021",
+                "valueId": "564681941046816810",
+                "colorImage": ""
+              }
+            ]
+          }
+        ],
+        "productSkuList": [
+          {
+            "sku": "b-ca001",
+            "skuId": "42102911074440",
+            "skuName": "D4x2 mm Round Magnet (20PCS) - CA001",
+            "price": 2.19,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/a990e2fab39a45faaef61b6d930234c7/FAC036_9faab080-70b6-4158-9a91-dd94c6de7791.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10544774480008",
+                "value": "D4x2 mm Round Magnet (20PCS) - CA001",
+                "valueId": "564681941046816792"
+              }
+            ],
+            "priceStr": "$2.19 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 1.64,
+              "lowestPriceStr": "$1.64",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 25,
+                  "valueStr": "25",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 15,
+                  "valueStr": "15"
+                }
+              }
+            }
+          },
+          {
+            "sku": "b-ca002",
+            "skuId": "42424856281224",
+            "skuName": "D5x1 mm Round Magnet (20PCS) - CA002",
+            "price": 2.19,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/235f9479dc264257b5fdf80d227887d1/FAC036-1_d8db233b-bd6a-4b6d-b8bf-c989bad5aeaf.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10544774480008",
+                "value": "D5x1 mm Round Magnet (20PCS) - CA002",
+                "valueId": "564681941046816793"
+              }
+            ],
+            "priceStr": "$2.19 USD",
+            "promotionInfo": null
+          },
+          {
+            "sku": "b-ca003",
+            "skuId": "42424856313992",
+            "skuName": "D5x2 mm Round Magnet (20PCS) - CA003",
+            "price": 2.26,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/ef281de5f4b742a4979ad933e905a631/FAC036-7_bcfaf57c-7a57-472c-bd9a-9fbd98fed481.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10544774480008",
+                "value": "D5x2 mm Round Magnet (20PCS) - CA003",
+                "valueId": "564681941046816794"
+              }
+            ],
+            "priceStr": "$2.26 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 1.69,
+              "lowestPriceStr": "$1.69",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 25,
+                  "valueStr": "25",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 15,
+                  "valueStr": "15"
+                }
+              }
+            }
+          },
+          {
+            "sku": "b-ca006",
+            "skuId": "42424856346760",
+            "skuName": "D5x3 mm Round Magnet (20PCS) - CA006",
+            "price": 2.3,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/04924f22de464196b33b72ed4ae32bf9/FAC036-2_72d9dcee-5c72-4b26-881e-f1f446950846.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10544774480008",
+                "value": "D5x3 mm Round Magnet (20PCS) - CA006",
+                "valueId": "564681941046816795"
+              }
+            ],
+            "priceStr": "$2.30 USD",
+            "promotionInfo": null
+          },
+          {
+            "sku": "b-ca004",
+            "skuId": "42424856379528",
+            "skuName": "D6x2 mm Round Magnet (20PCS) - CA004",
+            "price": 2.29,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/9fe66553383f44268a0d89376eaabddf/FAC036-4_cd5d405f-7627-41fc-8e7e-9f980eee6ec6.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10544774480008",
+                "value": "D6x2 mm Round Magnet (20PCS) - CA004",
+                "valueId": "564681941046816796"
+              }
+            ],
+            "priceStr": "$2.29 USD",
+            "promotionInfo": null
+          },
+          {
+            "sku": "b-ca007",
+            "skuId": "42424856412296",
+            "skuName": "D6x3 mm Round Magnet (20PCS) - CA007",
+            "price": 2.57,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/24bb08ebbac742a983a9f2d7bd5513ce/FAC036-5_b89a76aa-25e6-4969-a8ec-a18e29c7827c.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10544774480008",
+                "value": "D6x3 mm Round Magnet (20PCS) - CA007",
+                "valueId": "564681941046816797"
+              }
+            ],
+            "priceStr": "$2.57 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 1.93,
+              "lowestPriceStr": "$1.93",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 25,
+                  "valueStr": "25",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 15,
+                  "valueStr": "15"
+                }
+              }
+            }
+          },
+          {
+            "sku": "b-ca013",
+            "skuId": "42424856445064",
+            "skuName": "D6x4 mm Round Magnet (10PCS) - CA013",
+            "price": 2.63,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/4b96cf2450814a74bffa7a1f1d570a45/444.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10544774480008",
+                "value": "D6x4 mm Round Magnet (10PCS) - CA013",
+                "valueId": "564681941046816798"
+              }
+            ],
+            "priceStr": "$2.63 USD",
+            "promotionInfo": null
+          },
+          {
+            "sku": "b-ca005",
+            "skuId": "42424856477832",
+            "skuName": "D8x2 mm Round Magnet (20PCS) - CA005",
+            "price": 2.85,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/354b20ef105246a894a333f2371cb468/FAC036-10_501c7729-d356-4598-bc58-269986e2b787.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10544774480008",
+                "value": "D8x2 mm Round Magnet (20PCS) - CA005",
+                "valueId": "564681941046816799"
+              }
+            ],
+            "priceStr": "$2.85 USD",
+            "promotionInfo": null
+          },
+          {
+            "sku": "b-ca008",
+            "skuId": "42424856510600",
+            "skuName": "D8x3 mm Round Magnet (20PCS) - CA008",
+            "price": 2.92,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/16cae7498504439e8307a9656bd6073f/FAC036-11_3ad9842f-8db7-4192-9056-aa268bc47547.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10544774480008",
+                "value": "D8x3 mm Round Magnet (20PCS) - CA008",
+                "valueId": "564681941046816800"
+              }
+            ],
+            "priceStr": "$2.92 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 2.19,
+              "lowestPriceStr": "$2.19",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 25,
+                  "valueStr": "25",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 15,
+                  "valueStr": "15"
+                }
+              }
+            }
+          },
+          {
+            "sku": "b-ca009",
+            "skuId": "42424856543368",
+            "skuName": "D10x3 mm Round Magnet (20PCS) - CA009",
+            "price": 3.84,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/fda9c2219f2540eda80fcf9e580ea4ed/FAC036-8.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10544774480008",
+                "value": "D10x3 mm Round Magnet (20PCS) - CA009",
+                "valueId": "564681941046816802"
+              }
+            ],
+            "priceStr": "$3.84 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 2.88,
+              "lowestPriceStr": "$2.88",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 25,
+                  "valueStr": "25",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 15,
+                  "valueStr": "15"
+                }
+              }
+            }
+          },
+          {
+            "sku": "b-ca010",
+            "skuId": "42424856576136",
+            "skuName": "D12x3 mm Round Magnet (20PCS) - CA010",
+            "price": 3.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/6bcb00130003400ca6d5f2fd87816da8/FAC036-3_d65d0295-4569-452c-abe8-56e0dc7e1262.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10544774480008",
+                "value": "D12x3 mm Round Magnet (20PCS) - CA010",
+                "valueId": "564681941046816804"
+              }
+            ],
+            "priceStr": "$3.99 USD",
+            "promotionInfo": null
+          },
+          {
+            "sku": "b-ca011",
+            "skuId": "42424856608904",
+            "skuName": "D15x3 mm Round Magnet (20PCS) - CA011",
+            "price": 6.15,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/142f6fe0a3ba47e6904154b03b3bc0c4/FAC036-6_0e18a55c-ce8f-419a-bdae-edec4c158329.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10544774480008",
+                "value": "D15x3 mm Round Magnet (20PCS) - CA011",
+                "valueId": "564681941046816806"
+              }
+            ],
+            "priceStr": "$6.15 USD",
+            "promotionInfo": null
+          },
+          {
+            "sku": "b-ca012",
+            "skuId": "42424856641672",
+            "skuName": "D20x3 mm Round Magnet (10PCS) - CA012",
+            "price": 5.49,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/df09eb0a7038473987368ed883c8f8cc/FAC036-12_bdb98dc0-fb52-4d04-b567-22da2c11bbe0.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10544774480008",
+                "value": "D20x3 mm Round Magnet (10PCS) - CA012",
+                "valueId": "564681941046816808"
+              }
+            ],
+            "priceStr": "$5.49 USD",
+            "promotionInfo": null
+          },
+          {
+            "sku": "b-ca014",
+            "skuId": "42844509962376",
+            "skuName": "D3x1 mm Round Magnet (20PCS) - CA014",
+            "price": 1.97,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/ccee0aa2fee445fb83d6124b50ae099e/CA014_46942cee-a392-47ee-a3d5-f63fa607dbe8.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10544774480008",
+                "value": "D3x1 mm Round Magnet (20PCS) - CA014",
+                "valueId": "564681941046816790"
+              }
+            ],
+            "priceStr": "$1.97 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 1.48,
+              "lowestPriceStr": "$1.48",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 25,
+                  "valueStr": "25",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 15,
+                  "valueStr": "15"
+                }
+              }
+            }
+          },
+          {
+            "sku": "b-ca015",
+            "skuId": "42844509995144",
+            "skuName": "D2x2 mm Round Magnet (20PCS) - CA015",
+            "price": 1.75,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/0e340d55667c49ea87488a08cc8bce6b/CA015_1c91f860-72cf-4a17-ac84-cd36f481b73d.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10544774480008",
+                "value": "D2x2 mm Round Magnet (20PCS) - CA015",
+                "valueId": "564681941046816791"
+              }
+            ],
+            "priceStr": "$1.75 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 1.31,
+              "lowestPriceStr": "$1.31",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 25,
+                  "valueStr": "25",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 15,
+                  "valueStr": "15"
+                }
+              }
+            }
+          },
+          {
+            "sku": "b-ca016",
+            "skuId": "42844510027912",
+            "skuName": "D10x2 mm Round Magnet (20PCS) - CA016",
+            "price": 3.29,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/d87578279e05403096681e1a51432946/CA016_6ec54fe8-f3b9-4c1f-b616-35c23404cf1a.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10544774480008",
+                "value": "D10x2 mm Round Magnet (20PCS) - CA016",
+                "valueId": "564681941046816801"
+              }
+            ],
+            "priceStr": "$3.29 USD",
+            "promotionInfo": null
+          },
+          {
+            "sku": "b-ca017",
+            "skuId": "42844510060680",
+            "skuName": "D12x2 mm Round Magnet (20PCS) - CA017",
+            "price": 3.95,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/8dd31860a4fd4e919090165238c22625/CA017_6acdabf7-68b8-4136-97a9-ff45418dd847.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10544774480008",
+                "value": "D12x2 mm Round Magnet (20PCS) - CA017",
+                "valueId": "564681941046816803"
+              }
+            ],
+            "priceStr": "$3.95 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 2.96,
+              "lowestPriceStr": "$2.96",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 25,
+                  "valueStr": "25",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 15,
+                  "valueStr": "15"
+                }
+              }
+            }
+          },
+          {
+            "sku": "b-ca018",
+            "skuId": "42844510093448",
+            "skuName": "D15x2 mm Round Magnet (20PCS) - CA018",
+            "price": 5.82,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/bb0ace9879a14ecd8a5b2db21292e5e1/CA018_78007dd5-094f-49f5-9ebb-bdf17c2f28df.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10544774480008",
+                "value": "D15x2 mm Round Magnet (20PCS) - CA018",
+                "valueId": "564681941046816805"
+              }
+            ],
+            "priceStr": "$5.82 USD",
+            "promotionInfo": null
+          },
+          {
+            "sku": "b-ca019",
+            "skuId": "42844510126216",
+            "skuName": "D20x2 mm Round Magnet (10PCS) - CA019",
+            "price": 5.05,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/7b2b68dff5e6435e9b399dbc556f2cce/CA019_9356fda4-5d64-4653-9423-e81b0687e545.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10544774480008",
+                "value": "D20x2 mm Round Magnet (10PCS) - CA019",
+                "valueId": "564681941046816807"
+              }
+            ],
+            "priceStr": "$5.05 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 3.79,
+              "lowestPriceStr": "$3.79",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 25,
+                  "valueStr": "25",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 15,
+                  "valueStr": "15"
+                }
+              }
+            }
+          },
+          {
+            "sku": "b-ca020",
+            "skuId": "42844510158984",
+            "skuName": "D25x2 mm Round Magnet (10PCS) - CA020",
+            "price": 6.15,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/9f25b493e8744390b2e802d904721451/CA020_f31d3ecf-d89c-40aa-9eee-2f827b6d9203.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10544774480008",
+                "value": "D25x2 mm Round Magnet (10PCS) - CA020",
+                "valueId": "564681941046816809"
+              }
+            ],
+            "priceStr": "$6.15 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 4.61,
+              "lowestPriceStr": "$4.61",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 25,
+                  "valueStr": "25",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 15,
+                  "valueStr": "15"
+                }
+              }
+            }
+          },
+          {
+            "sku": "b-ca021",
+            "skuId": "42844510191752",
+            "skuName": "D25x3 mm Round Magnet (10PCS) - CA021",
+            "price": 7.25,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/634ce30047784946bbea53dada31c03c/CA021_6e904c30-23fc-4e3b-8bf4-e725ae52d690.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10544774480008",
+                "value": "D25x3 mm Round Magnet (10PCS) - CA021",
+                "valueId": "564681941046816810"
+              }
+            ],
+            "priceStr": "$7.25 USD",
+            "promotionInfo": null
+          }
+        ]
+      }
+    ],
+    "boms_of_filaments_v2": [],
+    "boms_of_materials_v2": [],
+    "boms_of_other_parts": "",
+    "boms_of_other_part_list": [],
+    "boms_links": [],
+    "preset": {
+      "type": "",
+      "filamentConfig": [],
+      "printerConfig": [],
+      "processConfig": [],
+      "printerSettings": [],
+      "file": {
+        "name": "",
+        "size": 0,
+        "url": ""
+      }
+    },
+    "bomsRegion": {
+      "name": "USA",
+      "icon": "https://makerworld.bblmw.com/makerworld/product/public/us.png",
+      "link": "https://us.store.bambulab.com/?skr=yes",
+      "countries": [
+        "United States"
+      ]
+    }
+  },
+  "status": 1,
+  "defaultInstanceId": 2245483,
+  "isStaffPicked": false,
+  "pickReason": "",
+  "isPrintable": true,
+  "isOfficial": false,
+  "isPointRedeemable": false,
+  "pointRedeemDetail": {
+    "price": 0,
+    "sku": "",
+    "status": 0
+  },
+  "isAlreadyRedeemed": false,
+  "isExclusive": true,
+  "designCustomizeCount": 0,
+  "customizedByMakerLab": false,
+  "contest": {
+    "contestId": 0,
+    "rank": 0,
+    "status": 0,
+    "contestName": "",
+    "contestStatus": 0,
+    "comment": ""
+  },
+  "categoryByMakerLab": "",
+  "boostInfo": {
+    "total": 9,
+    "boostDesignCnt": 0,
+    "boostDesignUserCnt": 0,
+    "canBoost": false,
+    "availableTotal": 0
+  },
+  "preset": {
+    "type": "",
+    "filamentConfig": [],
+    "printerConfig": [],
+    "processConfig": [],
+    "printerSettings": [],
+    "file": {
+      "name": "",
+      "size": 0,
+      "url": ""
+    }
+  },
+  "coverLandscape": "",
+  "coverPortrait": "https://makerworld.bblmw.com/makerworld/model/USaf3a9d50e9ad7c/design/2025-12-07_057ea22bf0824.jpg",
+  "steps": [],
+  "cyberBrick": {
+    "cyberBrickNeeded": false,
+    "mainControlConfig": {
+      "name": "",
+      "size": 0,
+      "url": "",
+      "uniKey": "",
+      "configName": "",
+      "note": "",
+      "encodeKey": "",
+      "encodeHash": "",
+      "fileCover": "",
+      "fileCoverTitle": "",
+      "checkSumFile": "",
+      "checkSum0": ""
+    },
+    "controlConfig": null,
+    "motionConfig": null,
+    "microPython": null,
+    "microPythonType": "",
+    "isOfficialController": false,
+    "controllerCover": {
+      "isRealLifePhoto": 0
+    },
+    "switchCovers": null,
+    "cyberBrickFramework": "",
+    "firmwareVersion": "",
+    "creationProtection": "",
+    "originMicroPython": null
+  },
+  "cyberBrickNeeded": false,
+  "isFeaturedBoms": false,
+  "isFeaturedCyberBrick": false,
+  "paidSetting": {
+    "isPaid": false,
+    "crowdfunding": 0
+  },
+  "hasBacked": false,
+  "isAIGC": false,
+  "crowdfundingInfo": {
+    "projectId": 0,
+    "rewardItemId": 0,
+    "title": "",
+    "subtitle": "",
+    "image": "",
+    "slug": ""
+  },
+  "abTestVariations": {
+    "bomPositionAndPrice": 0
+  },
+  "relateDesignDetail": null,
+  "relateDesignInfo": null,
+  "licenseDescriptionInfo": {
+    "title": "This user content is licensed under a Standard Digital File License.",
+    "content": "You shall not share, sub-license, sell, rent, host, transfer, or distribute in any way the digital or 3D printed versions of this object, nor any other derivative work of this object in its digital or physical format (including - but not limited to - remixes of this object, and hosting on other digital platforms). The objects may not be used without permission in any way whatsoever in which you charge money, or collect fees."
+  },
+  "tagsOriginal": [
+    "Micro",
+    "tiny",
+    "EDC",
+    "edc",
+    "tool",
+    "tools",
+    "ratchet",
+    "driver",
+    "screwdriver",
+    "fidget",
+    "miniature",
+    "bit",
+    "every day carry",
+    "click",
+    "clicky",
+    "stocking stuffer",
+    "gift",
+    "accessory",
+    "print in place"
+  ]
+}

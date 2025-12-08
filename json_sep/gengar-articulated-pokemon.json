@@ -1,0 +1,1465 @@
+{
+  "id": 2085048,
+  "designType": 0,
+  "title": "GENGAR - ARTICULATED POKEMON",
+  "slug": "gengar-articulated-pokemon",
+  "titleTranslated": "",
+  "coverUrl": "https://makerworld.bblmw.com/makerworld/model/US7a48f2bdc8cf17/design/2025-12-06_0f9c88d87b207.jpg",
+  "summary": "<p>Here it comes! The second articulated pokemon I made and it is Gengar!</p><p><a target=\"_blank\" rel=\"noopener noreferrer ugc\" href=\"https://www.instagram.com/reel/DR45XLaDvWy/?igsh=MWUwbXI0MXR0Z3dyeQ==\">https://www.instagram.com/reel/DR45XLaDvWy/?igsh=MWUwbXI0MXR0Z3dyeQ==</a></p><p><a target=\"_blank\" rel=\"noopener noreferrer ugc\" href=\"https://b23.tv/3nYdeC4\">https://b23.tv/3nYdeC4</a></p><p>&nbsp;</p><p>Must use TPU for the joints. </p><p>I used 0.4*4.3*30 spring but it is too long and need to cut 10mm off (they are the same as ball pen spring and easy to find). 6MM steel ball could be replaced with 6mm BB. </p><p>Spring and 6mm steel ball are optional. They are for the clicking slide function. you can assemble it without them.</p><p>&nbsp;</p><p>Installation instructions:</p><p><a target=\"_blank\" rel=\"noopener noreferrer ugc\" href=\"https://www.instagram.com/reel/DR7RXsEjho4/?igsh=MTBycXVhbTF6bzI1\">https://www.instagram.com/reel/DR7RXsEjho4/?igsh=MTBycXVhbTF6bzI1</a></p><p><a target=\"_blank\" rel=\"noopener noreferrer ugc\" href=\"https://b23.tv/YMSBiWK\">https://b23.tv/YMSBiWK</a></p><p>&nbsp;</p><p>Any questions or suggestions please leave a comment. </p><p>Hope you enjoy the model! Let&#39;s print!</p><boostme><boosttitle>Boost Me</boosttitle><boostcontent>Your support is important. It helps me to make more and better designs!</boostcontent></boostme>",
+  "summaryTranslated": "",
+  "likeCount": 14,
+  "collectionCount": 25,
+  "shareCount": 0,
+  "printCount": 1,
+  "commentCount": 2,
+  "downloadCount": 6,
+  "rawModelFileDownloadCount": 0,
+  "readCount": 0,
+  "tags": [
+    "gengar",
+    "Pokemon",
+    "Pikachu",
+    "articualated",
+    "Pokemon",
+    "Gengar",
+    "Pikachu",
+    "Articulated joints",
+    "Articulated"
+  ],
+  "tagsTranslated": [
+    "gengar",
+    "Pokemon",
+    "Pikachu",
+    "articualated",
+    "Pokemon",
+    "Gengar",
+    "Pikachu",
+    "Articulated joints",
+    "Articulated"
+  ],
+  "designCreator": {
+    "uid": 2692972455,
+    "name": "AtnZ",
+    "avatar": "https://public-cdn.bblmw.com/avatar/add7e760-d1e1-11f0-bfc6-a71e3f1ca5ac.jpg",
+    "fanCount": 166,
+    "followCount": 51,
+    "isFollowed": false,
+    "isBlacklist": false,
+    "certificated": false,
+    "handle": "AtnZ",
+    "level": 23,
+    "gradeType": 3,
+    "canBeSubscribed": false,
+    "availableCreatorMembershipLevelCnt": 0,
+    "gotoPersonalHomepage": true,
+    "socialPreferenceMainSwitch": 1,
+    "blockUserChat": 1,
+    "blockUserCommentOrRatingOnModelOrProfile": 0,
+    "blockUserCommentOnPost": 0,
+    "blockUserMentionMe": 0
+  },
+  "designCreatorCustomization": {
+    "designHeader": "",
+    "designHeaderTranslated": "",
+    "designFooter": "",
+    "designFooterTranslated": ""
+  },
+  "categories": [
+    {
+      "id": 801,
+      "name": "Characters",
+      "slug": "",
+      "picUrl": "",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    },
+    {
+      "id": 800,
+      "name": "Toys & Games",
+      "slug": "",
+      "picUrl": "https://public-cdn.bambulab.com/category/toygames.svg",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    }
+  ],
+  "modelId": "US7a48f2bdc8cf17",
+  "hasLike": false,
+  "hasDislike": false,
+  "hasCollect": false,
+  "instances": [
+    {
+      "id": 2253451,
+      "profileId": 507274446,
+      "profile2dId": "",
+      "status": 1,
+      "title": "0.2mm layer, 2 walls, 15% infill",
+      "titleTranslated": "",
+      "summary": "",
+      "summaryTranslated": "",
+      "createTime": "2025-12-06T22:16:31Z",
+      "updateTime": "2025-12-08T00:47:34Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "2025-12-06_0f9c88d87b207.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US7a48f2bdc8cf17/507274446/instance/2025-12-06_0f9c88d87b207.jpg",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "N2S",
+            "devProductName": "A1",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [],
+          "plates": [
+            {
+              "index": 1,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US7a48f2bdc8cf17/507274446/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 16197,
+              "weight": 129,
+              "filaments": [
+                {
+                  "id": "2",
+                  "type": "PLA",
+                  "color": "#5E43B7",
+                  "usedM": "42.43",
+                  "usedG": "129"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 2,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_2.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US7a48f2bdc8cf17/507274446/instance/plate_2.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 8969,
+              "weight": 55,
+              "filaments": [
+                {
+                  "id": "2",
+                  "type": "PLA",
+                  "color": "#5E43B7",
+                  "usedM": "17.85",
+                  "usedG": "55"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 3,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_3.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US7a48f2bdc8cf17/507274446/instance/plate_3.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 9885,
+              "weight": 84,
+              "filaments": [
+                {
+                  "id": "2",
+                  "type": "PLA",
+                  "color": "#5E43B7",
+                  "usedM": "27.52",
+                  "usedG": "84"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 4,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_4.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US7a48f2bdc8cf17/507274446/instance/plate_4.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 1774,
+              "weight": 9,
+              "filaments": [
+                {
+                  "id": "4",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "2.86",
+                  "usedG": "9"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 5,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_5.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US7a48f2bdc8cf17/507274446/instance/plate_5.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 4871,
+              "weight": 16,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#C12E1F",
+                  "usedM": "3.07",
+                  "usedG": "10"
+                },
+                {
+                  "id": "3",
+                  "type": "PLA",
+                  "color": "#000000",
+                  "usedM": "0.92",
+                  "usedG": "3"
+                },
+                {
+                  "id": "4",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "0.87",
+                  "usedG": "3"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 6,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_6.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US7a48f2bdc8cf17/507274446/instance/plate_6.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 4476,
+              "weight": 22,
+              "filaments": [
+                {
+                  "id": "5",
+                  "type": "PLA",
+                  "color": "#FF8080",
+                  "usedM": "7.03",
+                  "usedG": "22"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 7,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_7.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US7a48f2bdc8cf17/507274446/instance/plate_7.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 3831,
+              "weight": 10,
+              "filaments": [
+                {
+                  "id": "6",
+                  "type": "TPU",
+                  "color": "#808080",
+                  "usedM": "3.13",
+                  "usedG": "10"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 50003,
+      "weight": 325,
+      "instanceCreator": {
+        "uid": 2692972455,
+        "name": "AtnZ",
+        "avatar": "https://public-cdn.bblmw.com/avatar/add7e760-d1e1-11f0-bfc6-a71e3f1ca5ac.jpg",
+        "fanCount": 166,
+        "followCount": 51,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "AtnZ",
+        "level": 23,
+        "gradeType": 3,
+        "canBeSubscribed": false,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/US7a48f2bdc8cf17/507274446/instance/2025-12-06_0f9c88d87b207.jpg",
+      "materialCnt": 6,
+      "isDefault": false,
+      "materialColorCnt": 6,
+      "needAms": true,
+      "instanceFilaments": [
+        {
+          "type": "PLA",
+          "color": "#5E43B7",
+          "usedM": "87.80",
+          "usedG": "268"
+        },
+        {
+          "type": "PLA",
+          "color": "#FFFFFF",
+          "usedM": "3.73",
+          "usedG": "12"
+        },
+        {
+          "type": "PLA",
+          "color": "#C12E1F",
+          "usedM": "3.07",
+          "usedG": "10"
+        },
+        {
+          "type": "PLA",
+          "color": "#000000",
+          "usedM": "0.92",
+          "usedG": "3"
+        },
+        {
+          "type": "PLA",
+          "color": "#FF8080",
+          "usedM": "7.03",
+          "usedG": "22"
+        },
+        {
+          "type": "TPU",
+          "color": "#808080",
+          "usedM": "3.13",
+          "usedG": "10"
+        }
+      ],
+      "ratingScoreTotal": 5,
+      "ratingCount": 1,
+      "score": 0.42647560559535996,
+      "publishTime": "2025-12-06T22:16:30Z",
+      "downloadCount": 6,
+      "printCount": 1,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "2025-12-06_0f9c88d87b207.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US7a48f2bdc8cf17/507274446/instance/2025-12-06_0f9c88d87b207.jpg",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    }
+  ],
+  "license": "Standard Digital File License",
+  "allowReCreation": false,
+  "nsfw": false,
+  "originals": [],
+  "createTime": "2025-12-06T22:16:30Z",
+  "updateTime": "2025-12-08T10:30:47Z",
+  "modelSource": 1,
+  "designExtension": {
+    "design_setting": {
+      "allowOthersProfile": false,
+      "submitAsPrivate": false,
+      "designUpdateMsg": {
+        "noticeInstanceAuthor": false,
+        "noticeDownloadUser": false,
+        "content": "",
+        "images": null
+      },
+      "makerLab": "",
+      "makerLabVersion": ""
+    },
+    "design_pictures": [
+      {
+        "name": "cover",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US7a48f2bdc8cf17/design/2025-12-06_0f9c88d87b207.jpg",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "1424ce1d1e5827ccc4e44b5d44a2960e.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US7a48f2bdc8cf17/design/2025-12-06_f9c7722d27995.jpg",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "9c32e863f9d0f07712c0d6de28e036e8.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US7a48f2bdc8cf17/design/2025-12-06_0c420689f434b.jpg",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "c85752b6eb6a3dca30a2187b4bd1e45a.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US7a48f2bdc8cf17/design/2025-12-06_cd65719d36d43.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "9a89adc20f042c0047fa8b8660594207.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US7a48f2bdc8cf17/design/2025-12-06_9192765395864.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "4a98b7c06af2a36870595d2caf366b28.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US7a48f2bdc8cf17/design/2025-12-06_4622aa35ab074.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "cde72793240401180c5766edc3e6ad96.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US7a48f2bdc8cf17/design/2025-12-06_1d2dc9953afc7.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "eb191928069435582fe06f7c2e961e5c.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US7a48f2bdc8cf17/design/2025-12-06_12c6829393996.jpg",
+        "isRealLifePhoto": 1
+      }
+    ],
+    "design_bom": [],
+    "design_guide": [],
+    "design_other": [],
+    "model_files": [],
+    "instances_order": [],
+    "boms_needed": true,
+    "boms": [],
+    "boms_of_filaments": [],
+    "boms_of_materials": [],
+    "boms_v2": [
+      {
+        "sku": "b-fa001",
+        "spuName": "Stainless Steel Balls",
+        "handle": "stainless-steel-balls",
+        "quantity": 1,
+        "productProperyList": [
+          {
+            "key": "Size",
+            "keyId": "10546957156488",
+            "values": [
+              {
+                "value": "3mm Stainless Steel Balls (10PCS) - FA002",
+                "valueId": "564681958444789768",
+                "colorImage": ""
+              },
+              {
+                "value": "4mm Stainless Steel Balls (10PCS) - FA003",
+                "valueId": "564681958444789769",
+                "colorImage": ""
+              },
+              {
+                "value": "5mm Stainless Steel Balls (10PCS) - FA004",
+                "valueId": "564681958444789770",
+                "colorImage": ""
+              },
+              {
+                "value": "6mm Stainless Steel Balls (10PCS) - FA001",
+                "valueId": "564681958444789771",
+                "colorImage": ""
+              },
+              {
+                "value": "8mm Stainless Steel Balls (10PCS) - FA005",
+                "valueId": "564681958444789772",
+                "colorImage": ""
+              },
+              {
+                "value": "10mm Stainless Steel Balls (10PCS) - FA006",
+                "valueId": "564681958444789773",
+                "colorImage": ""
+              },
+              {
+                "value": "12mm Stainless Steel Balls (10PCS) - FA007",
+                "valueId": "564681958444789774",
+                "colorImage": ""
+              }
+            ]
+          }
+        ],
+        "productSkuList": [
+          {
+            "sku": "b-fa001",
+            "skuId": "42106037600392",
+            "skuName": "6mm Stainless Steel Balls (10PCS) - FA001",
+            "price": 1.86,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/935c5f19e90a467bbbd0d147a9f18d61/FA001.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10546957156488",
+                "value": "6mm Stainless Steel Balls (10PCS) - FA001",
+                "valueId": "564681958444789771"
+              }
+            ],
+            "priceStr": "$1.86 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 1.4,
+              "lowestPriceStr": "$1.40",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 25,
+                  "valueStr": "25",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 15,
+                  "valueStr": "15"
+                }
+              }
+            }
+          },
+          {
+            "sku": "b-fa002",
+            "skuId": "42424697880712",
+            "skuName": "3mm Stainless Steel Balls (10PCS) - FA002",
+            "price": 1.64,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/0666e3574da84298bd078e4d006afd85/FAC036_5e163b0f-14e2-40f5-83f2-01e00aaa2153.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10546957156488",
+                "value": "3mm Stainless Steel Balls (10PCS) - FA002",
+                "valueId": "564681958444789768"
+              }
+            ],
+            "priceStr": "$1.64 USD",
+            "promotionInfo": null
+          },
+          {
+            "sku": "b-fa003",
+            "skuId": "42424697913480",
+            "skuName": "4mm Stainless Steel Balls (10PCS) - FA003",
+            "price": 1.64,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/9c9e36587ed54e71bd9ecb35d5fc709f/FAC036-1_8b297d56-2ea3-4265-a872-0e38e66b7e48.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10546957156488",
+                "value": "4mm Stainless Steel Balls (10PCS) - FA003",
+                "valueId": "564681958444789769"
+              }
+            ],
+            "priceStr": "$1.64 USD",
+            "promotionInfo": null
+          },
+          {
+            "sku": "b-fa004",
+            "skuId": "42424697946248",
+            "skuName": "5mm Stainless Steel Balls (10PCS) - FA004",
+            "price": 1.75,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/672c9f89035a4892998dea4d7df859ef/FAC036-2_16034c49-4076-4f53-a545-19b399b5920f.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10546957156488",
+                "value": "5mm Stainless Steel Balls (10PCS) - FA004",
+                "valueId": "564681958444789770"
+              }
+            ],
+            "priceStr": "$1.75 USD",
+            "promotionInfo": null
+          },
+          {
+            "sku": "b-fa005",
+            "skuId": "42424697979016",
+            "skuName": "8mm Stainless Steel Balls (10PCS) - FA005",
+            "price": 2.08,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/915e582aac9c4480af1a578133e26ac6/FAC036-3_2ef767f6-2108-4163-97e6-f7cc854486f9.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10546957156488",
+                "value": "8mm Stainless Steel Balls (10PCS) - FA005",
+                "valueId": "564681958444789772"
+              }
+            ],
+            "priceStr": "$2.08 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 1.56,
+              "lowestPriceStr": "$1.56",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 25,
+                  "valueStr": "25",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 15,
+                  "valueStr": "15"
+                }
+              }
+            }
+          },
+          {
+            "sku": "b-fa006",
+            "skuId": "42424698011784",
+            "skuName": "10mm Stainless Steel Balls (10PCS) - FA006",
+            "price": 2.19,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/25646fed0bed45b3bb28dddc4effc519/FAC036-4_4d1b3179-3b46-46b4-9401-b51573e14d4f.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10546957156488",
+                "value": "10mm Stainless Steel Balls (10PCS) - FA006",
+                "valueId": "564681958444789773"
+              }
+            ],
+            "priceStr": "$2.19 USD",
+            "promotionInfo": null
+          },
+          {
+            "sku": "b-fa007",
+            "skuId": "42424698044552",
+            "skuName": "12mm Stainless Steel Balls (10PCS) - FA007",
+            "price": 2.52,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/9e922e1e75c047d6b3d4e0c7cab90a93/FAC036-5.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10546957156488",
+                "value": "12mm Stainless Steel Balls (10PCS) - FA007",
+                "valueId": "564681958444789774"
+              }
+            ],
+            "priceStr": "$2.52 USD",
+            "promotionInfo": null
+          }
+        ]
+      },
+      {
+        "sku": "b-bb009",
+        "spuName": "Compression Spring",
+        "handle": "compression-spring",
+        "quantity": 1,
+        "productProperyList": [
+          {
+            "key": "Size",
+            "keyId": "10544762454152",
+            "values": [
+              {
+                "value": "0.6x12x70 mm (5PCS) - BB001",
+                "valueId": "564681830963114006",
+                "colorImage": ""
+              },
+              {
+                "value": "0.3x6x80 mm (5PCS) - BB002",
+                "valueId": "564681830963114007",
+                "colorImage": ""
+              },
+              {
+                "value": "0.3x3x10 mm (20PCS) - BB003",
+                "valueId": "564681830963114008",
+                "colorImage": ""
+              },
+              {
+                "value": "0.5x5x25 mm (5PCS) - BB004",
+                "valueId": "564681830963114009",
+                "colorImage": ""
+              },
+              {
+                "value": "0.5x7x12 mm (10PCS) - BB005",
+                "valueId": "564681830963114010",
+                "colorImage": ""
+              },
+              {
+                "value": "0.4x5x20 mm (10PCS) - BB006",
+                "valueId": "564681830963114011",
+                "colorImage": ""
+              },
+              {
+                "value": "0.5x5x20 mm (10PCS) - BB007",
+                "valueId": "564681830963114012",
+                "colorImage": ""
+              },
+              {
+                "value": "0.3x4x15 mm (20PCS) - BB008",
+                "valueId": "564681830963114013",
+                "colorImage": ""
+              },
+              {
+                "value": "0.3x4x20 mm (10PCS) - BB009",
+                "valueId": "564681830963114014",
+                "colorImage": ""
+              },
+              {
+                "value": "0.4x5x15 mm (10PCS) - BB010",
+                "valueId": "564681830963114015",
+                "colorImage": ""
+              },
+              {
+                "value": "0.4x5x25 mm (5PCS) - BB011",
+                "valueId": "564681830963114016",
+                "colorImage": ""
+              },
+              {
+                "value": "0.4x5x30 mm (5PCS) - BB012",
+                "valueId": "564681830963114017",
+                "colorImage": ""
+              },
+              {
+                "value": "0.4x5x40 mm (5PCS) - BB013",
+                "valueId": "564681830963114018",
+                "colorImage": ""
+              },
+              {
+                "value": "0.5x5x15 mm (10PCS) - BB014",
+                "valueId": "564681830963114019",
+                "colorImage": ""
+              },
+              {
+                "value": "0.5x5x30 mm (5PCS) - BB015",
+                "valueId": "564681830963114020",
+                "colorImage": ""
+              },
+              {
+                "value": "0.6x8x20 mm (5PCS) - BB016",
+                "valueId": "564681830963114021",
+                "colorImage": ""
+              },
+              {
+                "value": "0.6x8x40 mm (5PCS) - BB017",
+                "valueId": "564681830963114022",
+                "colorImage": ""
+              },
+              {
+                "value": "0.5x7x150 mm (5PCS) - BB018",
+                "valueId": "564681830963114023",
+                "colorImage": ""
+              },
+              {
+                "value": "0.6x8x80 mm (5PCS) - BB019",
+                "valueId": "564681830963114024",
+                "colorImage": ""
+              },
+              {
+                "value": "0.3x3x5 mm (20PCS) - BB020",
+                "valueId": "564681830963114025",
+                "colorImage": ""
+              },
+              {
+                "value": "1x18x15 mm (2PCS) - BB021",
+                "valueId": "564681830963114026",
+                "colorImage": ""
+              }
+            ]
+          }
+        ],
+        "productSkuList": [
+          {
+            "sku": "b-bb001",
+            "skuId": "42102898557064",
+            "skuName": "0.6x12x70 mm (5PCS) - BB001",
+            "price": 1.64,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/ceb526cf3d694aafbea4ca3306efa928/bb001_be9c3dcc-cd09-412b-add8-fbc1288edcfe.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10544762454152",
+                "value": "0.6x12x70 mm (5PCS) - BB001",
+                "valueId": "564681830963114006"
+              }
+            ],
+            "priceStr": "$1.64 USD",
+            "promotionInfo": null
+          },
+          {
+            "sku": "b-bb002",
+            "skuId": "42102898589832",
+            "skuName": "0.3x6x80 mm (5PCS) - BB002",
+            "price": 1.64,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/408ace82870542b098d046ff38b5760a/BB002.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10544762454152",
+                "value": "0.3x6x80 mm (5PCS) - BB002",
+                "valueId": "564681830963114007"
+              }
+            ],
+            "priceStr": "$1.64 USD",
+            "promotionInfo": null
+          },
+          {
+            "sku": "b-bb003",
+            "skuId": "42102898622600",
+            "skuName": "0.3x3x10 mm (20PCS) - BB003",
+            "price": 2.19,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/ba873f33f4314f9ebceda8850edfc771/bb003.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10544762454152",
+                "value": "0.3x3x10 mm (20PCS) - BB003",
+                "valueId": "564681830963114008"
+              }
+            ],
+            "priceStr": "$2.19 USD",
+            "promotionInfo": null
+          },
+          {
+            "sku": "b-bb004",
+            "skuId": "42102898655368",
+            "skuName": "0.5x5x25 mm (5PCS) - BB004",
+            "price": 1.09,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/9a101c2dccb042b7b6e52c5f083a3904/BB004_6622532f-e863-4b5d-9bd5-21c45cb7d560.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10544762454152",
+                "value": "0.5x5x25 mm (5PCS) - BB004",
+                "valueId": "564681830963114009"
+              }
+            ],
+            "priceStr": "$1.09 USD",
+            "promotionInfo": null
+          },
+          {
+            "sku": "b-bb005",
+            "skuId": "42102898688136",
+            "skuName": "0.5x7x12 mm (10PCS) - BB005",
+            "price": 1.64,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/bbed6f40db484b2ba099240a8582fd59/bb005.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10544762454152",
+                "value": "0.5x7x12 mm (10PCS) - BB005",
+                "valueId": "564681830963114010"
+              }
+            ],
+            "priceStr": "$1.64 USD",
+            "promotionInfo": null
+          },
+          {
+            "sku": "b-bb006",
+            "skuId": "42731083169928",
+            "skuName": "0.4x5x20 mm (10PCS) - BB006",
+            "price": 1.64,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/76caddeb7876449c963ce4793afc0557/Group1123861200.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10544762454152",
+                "value": "0.4x5x20 mm (10PCS) - BB006",
+                "valueId": "564681830963114011"
+              }
+            ],
+            "priceStr": "$1.64 USD",
+            "promotionInfo": null
+          },
+          {
+            "sku": "b-bb007",
+            "skuId": "42731083202696",
+            "skuName": "0.5x5x20 mm (10PCS) - BB007",
+            "price": 2.19,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/88947bf4acc84072812363213c87374b/Group1123861201.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10544762454152",
+                "value": "0.5x5x20 mm (10PCS) - BB007",
+                "valueId": "564681830963114012"
+              }
+            ],
+            "priceStr": "$2.19 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 1.64,
+              "lowestPriceStr": "$1.64",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 25,
+                  "valueStr": "25",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 15,
+                  "valueStr": "15"
+                }
+              }
+            }
+          },
+          {
+            "sku": "b-bb008",
+            "skuId": "42731083235464",
+            "skuName": "0.3x4x15 mm (20PCS) - BB008",
+            "price": 2.19,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/ccb6e54371ed4626832f4e459f41c672/Group1123861202.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10544762454152",
+                "value": "0.3x4x15 mm (20PCS) - BB008",
+                "valueId": "564681830963114013"
+              }
+            ],
+            "priceStr": "$2.19 USD",
+            "promotionInfo": null
+          },
+          {
+            "sku": "b-bb009",
+            "skuId": "42731083268232",
+            "skuName": "0.3x4x20 mm (10PCS) - BB009",
+            "price": 1.64,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/7567cadd9fac40edbd89227f8320c21e/Group1123861203.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10544762454152",
+                "value": "0.3x4x20 mm (10PCS) - BB009",
+                "valueId": "564681830963114014"
+              }
+            ],
+            "priceStr": "$1.64 USD",
+            "promotionInfo": null
+          },
+          {
+            "sku": "b-bb010",
+            "skuId": "42731083301000",
+            "skuName": "0.4x5x15 mm (10PCS) - BB010",
+            "price": 1.64,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/3f05f10dbb564764b3c35f6542c3b098/Group1123861204.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10544762454152",
+                "value": "0.4x5x15 mm (10PCS) - BB010",
+                "valueId": "564681830963114015"
+              }
+            ],
+            "priceStr": "$1.64 USD",
+            "promotionInfo": null
+          },
+          {
+            "sku": "b-bb011",
+            "skuId": "42731083333768",
+            "skuName": "0.4x5x25 mm (5PCS) - BB011",
+            "price": 1.42,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/2bb69af1647f44cd80bc7538c200875e/Group1123861205.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10544762454152",
+                "value": "0.4x5x25 mm (5PCS) - BB011",
+                "valueId": "564681830963114016"
+              }
+            ],
+            "priceStr": "$1.42 USD",
+            "promotionInfo": null
+          },
+          {
+            "sku": "b-bb012",
+            "skuId": "42731083366536",
+            "skuName": "0.4x5x30 mm (5PCS) - BB012",
+            "price": 1.42,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/bc033b2867b848af92dcda8414944141/Group1123861206.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10544762454152",
+                "value": "0.4x5x30 mm (5PCS) - BB012",
+                "valueId": "564681830963114017"
+              }
+            ],
+            "priceStr": "$1.42 USD",
+            "promotionInfo": null
+          },
+          {
+            "sku": "b-bb013",
+            "skuId": "42731083399304",
+            "skuName": "0.4x5x40 mm (5PCS) - BB013",
+            "price": 1.64,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/f017662eb3214bf9b3c2dce3ee3310a7/Group1123861207.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10544762454152",
+                "value": "0.4x5x40 mm (5PCS) - BB013",
+                "valueId": "564681830963114018"
+              }
+            ],
+            "priceStr": "$1.64 USD",
+            "promotionInfo": null
+          },
+          {
+            "sku": "b-bb014",
+            "skuId": "42731083432072",
+            "skuName": "0.5x5x15 mm (10PCS) - BB014",
+            "price": 1.64,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/41fdc90fe5034723bb43089282e6f8ed/Group1123861211.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10544762454152",
+                "value": "0.5x5x15 mm (10PCS) - BB014",
+                "valueId": "564681830963114019"
+              }
+            ],
+            "priceStr": "$1.64 USD",
+            "promotionInfo": null
+          },
+          {
+            "sku": "b-bb015",
+            "skuId": "42731083464840",
+            "skuName": "0.5x5x30 mm (5PCS) - BB015",
+            "price": 1.42,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/30d9f20e835a49cd809b31fd706530ba/Group1123861210.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10544762454152",
+                "value": "0.5x5x30 mm (5PCS) - BB015",
+                "valueId": "564681830963114020"
+              }
+            ],
+            "priceStr": "$1.42 USD",
+            "promotionInfo": null
+          },
+          {
+            "sku": "b-bb016",
+            "skuId": "42731083497608",
+            "skuName": "0.6x8x20 mm (5PCS) - BB016",
+            "price": 1.42,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/399361ebeca5460b8196e5b10ba07da8/Group1123861209.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10544762454152",
+                "value": "0.6x8x20 mm (5PCS) - BB016",
+                "valueId": "564681830963114021"
+              }
+            ],
+            "priceStr": "$1.42 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 1.07,
+              "lowestPriceStr": "$1.07",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 25,
+                  "valueStr": "25",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 15,
+                  "valueStr": "15"
+                }
+              }
+            }
+          },
+          {
+            "sku": "b-bb017",
+            "skuId": "42731083530376",
+            "skuName": "0.6x8x40 mm (5PCS) - BB017",
+            "price": 1.64,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/0b74063ed84341cba66d848e4db52493/Group1123861208.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10544762454152",
+                "value": "0.6x8x40 mm (5PCS) - BB017",
+                "valueId": "564681830963114022"
+              }
+            ],
+            "priceStr": "$1.64 USD",
+            "promotionInfo": null
+          },
+          {
+            "sku": "b-bb018",
+            "skuId": "42731083563144",
+            "skuName": "0.5x7x150 mm (5PCS) - BB018",
+            "price": 2.19,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/2d952d91883a4043ba1e05da6fd0da20/Group1123861212.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10544762454152",
+                "value": "0.5x7x150 mm (5PCS) - BB018",
+                "valueId": "564681830963114023"
+              }
+            ],
+            "priceStr": "$2.19 USD",
+            "promotionInfo": null
+          },
+          {
+            "sku": "b-bb019",
+            "skuId": "42952921251976",
+            "skuName": "0.6x8x80 mm (5PCS) - BB019",
+            "price": 1.86,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/567fb06dd76c44fe817cbafbba68debc/Group_1123861397.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10544762454152",
+                "value": "0.6x8x80 mm (5PCS) - BB019",
+                "valueId": "564681830963114024"
+              }
+            ],
+            "priceStr": "$1.86 USD",
+            "promotionInfo": null
+          },
+          {
+            "sku": "b-bb020",
+            "skuId": "43054245314696",
+            "skuName": "0.3x3x5 mm (20PCS) - BB020",
+            "price": 2.19,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/130a23eaadf84a2a95c4a221b7596dc1/Group_1123861414.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10544762454152",
+                "value": "0.3x3x5 mm (20PCS) - BB020",
+                "valueId": "564681830963114025"
+              }
+            ],
+            "priceStr": "$2.19 USD",
+            "promotionInfo": null
+          },
+          {
+            "sku": "b-bb021",
+            "skuId": "43054245347464",
+            "skuName": "1x18x15 mm (2PCS) - BB021",
+            "price": 1.64,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/4d04a93161f940dbac64ae7da479cca2/Group_1123861415.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10544762454152",
+                "value": "1x18x15 mm (2PCS) - BB021",
+                "valueId": "564681830963114026"
+              }
+            ],
+            "priceStr": "$1.64 USD",
+            "promotionInfo": null
+          }
+        ]
+      }
+    ],
+    "boms_of_filaments_v2": [],
+    "boms_of_materials_v2": [],
+    "boms_of_other_parts": "",
+    "boms_of_other_part_list": [],
+    "boms_links": [],
+    "preset": {
+      "type": "",
+      "filamentConfig": [],
+      "printerConfig": [],
+      "processConfig": [],
+      "printerSettings": [],
+      "file": {
+        "name": "",
+        "size": 0,
+        "url": ""
+      }
+    },
+    "bomsRegion": {
+      "name": "USA",
+      "icon": "https://makerworld.bblmw.com/makerworld/product/public/us.png",
+      "link": "https://us.store.bambulab.com/?skr=yes",
+      "countries": [
+        "United States"
+      ]
+    }
+  },
+  "status": 1,
+  "defaultInstanceId": 2253451,
+  "isStaffPicked": false,
+  "pickReason": "",
+  "isPrintable": true,
+  "isOfficial": false,
+  "isPointRedeemable": false,
+  "pointRedeemDetail": {
+    "price": 0,
+    "sku": "",
+    "status": 0
+  },
+  "isAlreadyRedeemed": false,
+  "isExclusive": true,
+  "designCustomizeCount": 0,
+  "customizedByMakerLab": false,
+  "contest": {
+    "contestId": 119,
+    "rank": 0,
+    "status": 1,
+    "contestName": "The Vortek Design Challenge: Zero Compromise",
+    "contestStatus": 2,
+    "comment": ""
+  },
+  "categoryByMakerLab": "",
+  "boostInfo": {
+    "total": 2,
+    "boostDesignCnt": 0,
+    "boostDesignUserCnt": 0,
+    "canBoost": false,
+    "availableTotal": 0
+  },
+  "preset": {
+    "type": "",
+    "filamentConfig": [],
+    "printerConfig": [],
+    "processConfig": [],
+    "printerSettings": [],
+    "file": {
+      "name": "",
+      "size": 0,
+      "url": ""
+    }
+  },
+  "coverLandscape": "",
+  "coverPortrait": "https://makerworld.bblmw.com/makerworld/model/US7a48f2bdc8cf17/design/2025-12-06_753d98f245b62.jpg",
+  "steps": [],
+  "cyberBrick": {
+    "cyberBrickNeeded": false,
+    "mainControlConfig": {
+      "name": "",
+      "size": 0,
+      "url": "",
+      "uniKey": "",
+      "configName": "",
+      "note": "",
+      "encodeKey": "",
+      "encodeHash": "",
+      "fileCover": "",
+      "fileCoverTitle": "",
+      "checkSumFile": "",
+      "checkSum0": ""
+    },
+    "controlConfig": null,
+    "motionConfig": null,
+    "microPython": null,
+    "microPythonType": "",
+    "isOfficialController": false,
+    "controllerCover": {
+      "isRealLifePhoto": 0
+    },
+    "switchCovers": null,
+    "cyberBrickFramework": "",
+    "firmwareVersion": "",
+    "creationProtection": "",
+    "originMicroPython": null
+  },
+  "cyberBrickNeeded": false,
+  "isFeaturedBoms": false,
+  "isFeaturedCyberBrick": false,
+  "paidSetting": {
+    "isPaid": false,
+    "crowdfunding": 0
+  },
+  "hasBacked": false,
+  "isAIGC": false,
+  "crowdfundingInfo": {
+    "projectId": 0,
+    "rewardItemId": 0,
+    "title": "",
+    "subtitle": "",
+    "image": "",
+    "slug": ""
+  },
+  "abTestVariations": {
+    "bomPositionAndPrice": 0
+  },
+  "relateDesignDetail": null,
+  "relateDesignInfo": null,
+  "licenseDescriptionInfo": {
+    "title": "This user content is licensed under a Standard Digital File License.",
+    "content": "You shall not share, sub-license, sell, rent, host, transfer, or distribute in any way the digital or 3D printed versions of this object, nor any other derivative work of this object in its digital or physical format (including - but not limited to - remixes of this object, and hosting on other digital platforms). The objects may not be used without permission in any way whatsoever in which you charge money, or collect fees."
+  },
+  "tagsOriginal": [
+    "gengar",
+    "Pokemon",
+    "Pikachu",
+    "articualated",
+    "宝可梦",
+    "耿鬼",
+    "皮卡丘",
+    "活动关节",
+    "可动"
+  ]
+}

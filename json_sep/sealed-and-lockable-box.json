@@ -1,0 +1,672 @@
+{
+  "id": 2086229,
+  "designType": 0,
+  "title": "Sealed and lockable box",
+  "slug": "sealed-and-lockable-box",
+  "titleTranslated": "Sealed and lockable box",
+  "coverUrl": "https://makerworld.bblmw.com/makerworld/model/US34d6d809573a03/design/2025-12-07_b847f08eb7199.jpeg",
+  "summary": "<p>Kiste als Fliegendose für große Streamer designed. Mit Dichtung aber nicht 100% waterproof. Körper besteht aus ASA, die Verschlüsse aus PETG. Optional gibt es auch eine Dichtung, die wäre aus TPU zu drucken. Die Stifte sind alle identisch und halten bei mir ohne Kleber. Innenabmessungen sind Ca. 212mm x  112mm x 15mm. </p><p>&nbsp;</p><p>Lasst mir gern ein Feedback da.</p><p>&nbsp;</p><p>Bitte beachte, wenn Du andere Materialien verwendest kann es durch Schwund oder andere Materialeigenschaften zu einem anderen Ergebnis führen.</p>",
+  "summaryTranslated": "<p>Box designed as a fly box for large streamers. With seal but not 100% waterproof. The body is made of ASA, the latches are made of PETG. Optionally, there is also a seal, which would be printed from TPU. The pins are all identical and hold for me without glue. Internal dimensions are approx. 212mm x  112mm x 15mm.  </p><p>&nbsp;</p><p>Please leave me some feedback.</p><p>&nbsp;</p><p>Please note that if you use other materials, shrinkage or other material properties may lead to a different result.</p>",
+  "likeCount": 37,
+  "collectionCount": 84,
+  "shareCount": 0,
+  "printCount": 2,
+  "commentCount": 0,
+  "downloadCount": 39,
+  "rawModelFileDownloadCount": 0,
+  "readCount": 0,
+  "tags": [
+    "flybox",
+    "streamer",
+    "box",
+    "tying",
+    "sealable",
+    "box",
+    "teile",
+    "sort",
+    "aufbewahren",
+    "asa",
+    "petg",
+    "tpu",
+    "flyfishing",
+    "stitching",
+    "tackle",
+    "lure"
+  ],
+  "tagsTranslated": [
+    "flybox",
+    "streamer",
+    "box",
+    "tying",
+    "sealable",
+    "box",
+    "teile",
+    "sort",
+    "aufbewahren",
+    "asa",
+    "petg",
+    "tpu",
+    "flyfishing",
+    "stitching",
+    "tackle",
+    "lure"
+  ],
+  "designCreator": {
+    "uid": 2687741375,
+    "name": "OlliL",
+    "avatar": "https://public-cdn.bblmw.com/avatar/063e5270-c0a1-11ef-bff9-69e9f9928969.jpg",
+    "fanCount": 35,
+    "followCount": 10,
+    "isFollowed": false,
+    "isBlacklist": false,
+    "certificated": false,
+    "handle": "OlliL",
+    "level": 16,
+    "gradeType": 2,
+    "canBeSubscribed": false,
+    "availableCreatorMembershipLevelCnt": 0,
+    "gotoPersonalHomepage": true,
+    "socialPreferenceMainSwitch": 1,
+    "blockUserChat": 1,
+    "blockUserCommentOrRatingOnModelOrProfile": 0,
+    "blockUserCommentOnPost": 0,
+    "blockUserMentionMe": 0
+  },
+  "designCreatorCustomization": {
+    "designHeader": "",
+    "designHeaderTranslated": "",
+    "designFooter": "",
+    "designFooterTranslated": ""
+  },
+  "categories": [
+    {
+      "id": 701,
+      "name": "Organizers",
+      "slug": "",
+      "picUrl": "",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    },
+    {
+      "id": 700,
+      "name": "Tools",
+      "slug": "",
+      "picUrl": "https://public-cdn.bambulab.com/category/tools.svg",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    }
+  ],
+  "modelId": "US34d6d809573a03",
+  "hasLike": false,
+  "hasDislike": false,
+  "hasCollect": false,
+  "instances": [
+    {
+      "id": 2254819,
+      "profileId": 507716278,
+      "profile2dId": "",
+      "status": 1,
+      "title": "0.12mm layer, 2 walls, 15% infill",
+      "titleTranslated": "",
+      "summary": "<p>ASA Body</p><p>PETG Verschlüsse</p><p>TPU für die Dichtung</p>",
+      "summaryTranslated": "<p>ASA Body</p><p>PETG latches</p><p>TPU for the seal</p>",
+      "createTime": "2025-12-07T07:34:49Z",
+      "updateTime": "2025-12-08T11:02:35Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "2025-12-07_b847f08eb7199.jpeg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US34d6d809573a03/507716278/instance/2025-12-07_b847f08eb7199.jpeg",
+              "isRealLifePhoto": 1
+            },
+            {
+              "name": "IMG_4484.jpeg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US34d6d809573a03/507716278/instance/2025-12-07_7134b260ce112.jpeg",
+              "isRealLifePhoto": -1
+            },
+            {
+              "name": "IMG_4485.jpeg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US34d6d809573a03/507716278/instance/2025-12-07_4a9b37a2b26f3.jpeg",
+              "isRealLifePhoto": -1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "C12",
+            "devProductName": "P1S",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N2S",
+              "devProductName": "A1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US34d6d809573a03/507716278/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 3782,
+              "weight": 4,
+              "filaments": [
+                {
+                  "id": "2",
+                  "type": "ASA",
+                  "color": "#000000",
+                  "usedM": "1.25",
+                  "usedG": "4"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 2,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_2.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US34d6d809573a03/507716278/instance/plate_2.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 17431,
+              "weight": 77,
+              "filaments": [
+                {
+                  "id": "2",
+                  "type": "ASA",
+                  "color": "#000000",
+                  "usedM": "30.21",
+                  "usedG": "77"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 3,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_3.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US34d6d809573a03/507716278/instance/plate_3.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 911,
+              "weight": 2,
+              "filaments": [
+                {
+                  "id": "3",
+                  "type": "TPU",
+                  "color": "#FFFFFF",
+                  "usedM": "0.66",
+                  "usedG": "2"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 4,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_4.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US34d6d809573a03/507716278/instance/plate_4.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 2599,
+              "weight": 5,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PETG",
+                  "color": "#BC0900",
+                  "usedM": "1.38",
+                  "usedG": "5"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 5,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_5.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US34d6d809573a03/507716278/instance/plate_5.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 17506,
+              "weight": 77,
+              "filaments": [
+                {
+                  "id": "2",
+                  "type": "ASA",
+                  "color": "#000000",
+                  "usedM": "30.34",
+                  "usedG": "77"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 42229,
+      "weight": 165,
+      "instanceCreator": {
+        "uid": 2687741375,
+        "name": "OlliL",
+        "avatar": "https://public-cdn.bblmw.com/avatar/063e5270-c0a1-11ef-bff9-69e9f9928969.jpg",
+        "fanCount": 35,
+        "followCount": 10,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "OlliL",
+        "level": 16,
+        "gradeType": 2,
+        "canBeSubscribed": false,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/US34d6d809573a03/507716278/instance/2025-12-07_b847f08eb7199.jpeg",
+      "materialCnt": 3,
+      "isDefault": false,
+      "materialColorCnt": 3,
+      "needAms": false,
+      "instanceFilaments": [
+        {
+          "type": "ASA",
+          "color": "#000000",
+          "usedM": "61.80",
+          "usedG": "158"
+        },
+        {
+          "type": "TPU",
+          "color": "#FFFFFF",
+          "usedM": "0.66",
+          "usedG": "2"
+        },
+        {
+          "type": "PETG",
+          "color": "#BC0900",
+          "usedM": "1.38",
+          "usedG": "5"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-07T07:34:49Z",
+      "downloadCount": 41,
+      "printCount": 2,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "2025-12-07_b847f08eb7199.jpeg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US34d6d809573a03/507716278/instance/2025-12-07_b847f08eb7199.jpeg",
+          "isRealLifePhoto": 1
+        },
+        {
+          "name": "IMG_4484.jpeg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US34d6d809573a03/507716278/instance/2025-12-07_7134b260ce112.jpeg",
+          "isRealLifePhoto": -1
+        },
+        {
+          "name": "IMG_4485.jpeg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US34d6d809573a03/507716278/instance/2025-12-07_4a9b37a2b26f3.jpeg",
+          "isRealLifePhoto": -1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    }
+  ],
+  "license": "BY-NC-SA",
+  "allowReCreation": true,
+  "nsfw": false,
+  "originals": [],
+  "createTime": "2025-12-07T07:34:48Z",
+  "updateTime": "2025-12-08T11:13:35Z",
+  "modelSource": 1,
+  "designExtension": {
+    "design_setting": {
+      "allowOthersProfile": false,
+      "submitAsPrivate": false,
+      "designUpdateMsg": {
+        "noticeInstanceAuthor": false,
+        "noticeDownloadUser": false,
+        "content": "",
+        "images": null
+      },
+      "makerLab": "",
+      "makerLabVersion": ""
+    },
+    "design_pictures": [
+      {
+        "name": "cover",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US34d6d809573a03/design/2025-12-07_b847f08eb7199.jpeg",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "IMG_4483.jpeg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US34d6d809573a03/design/2025-12-07_40f8dda3eaa4d.jpeg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "IMG_4485.jpeg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US34d6d809573a03/design/2025-12-07_e8541503cd974.jpeg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "IMG_4484.jpeg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US34d6d809573a03/design/2025-12-07_f57b34bbaf50e.jpeg",
+        "isRealLifePhoto": 1
+      }
+    ],
+    "design_bom": [],
+    "design_guide": [],
+    "design_other": [],
+    "model_files": [],
+    "instances_order": [],
+    "boms_needed": false,
+    "boms": [],
+    "boms_of_filaments": [],
+    "boms_of_materials": [],
+    "boms_v2": null,
+    "boms_of_filaments_v2": null,
+    "boms_of_materials_v2": null,
+    "boms_of_other_parts": "",
+    "boms_of_other_part_list": [],
+    "boms_links": [],
+    "preset": {
+      "type": "",
+      "filamentConfig": [],
+      "printerConfig": [],
+      "processConfig": [],
+      "printerSettings": [],
+      "file": {
+        "name": "",
+        "size": 0,
+        "url": ""
+      }
+    },
+    "bomsRegion": {
+      "name": "",
+      "icon": "",
+      "link": "",
+      "countries": null
+    }
+  },
+  "status": 1,
+  "defaultInstanceId": 2254819,
+  "isStaffPicked": false,
+  "pickReason": "",
+  "isPrintable": true,
+  "isOfficial": false,
+  "isPointRedeemable": false,
+  "pointRedeemDetail": {
+    "price": 0,
+    "sku": "",
+    "status": 0
+  },
+  "isAlreadyRedeemed": false,
+  "isExclusive": false,
+  "designCustomizeCount": 0,
+  "customizedByMakerLab": false,
+  "contest": {
+    "contestId": 0,
+    "rank": 0,
+    "status": 0,
+    "contestName": "",
+    "contestStatus": 0,
+    "comment": ""
+  },
+  "categoryByMakerLab": "",
+  "boostInfo": {
+    "total": 0,
+    "boostDesignCnt": 0,
+    "boostDesignUserCnt": 0,
+    "canBoost": false,
+    "availableTotal": 0
+  },
+  "preset": {
+    "type": "",
+    "filamentConfig": [],
+    "printerConfig": [],
+    "processConfig": [],
+    "printerSettings": [],
+    "file": {
+      "name": "",
+      "size": 0,
+      "url": ""
+    }
+  },
+  "coverLandscape": "",
+  "coverPortrait": "https://makerworld.bblmw.com/makerworld/model/US34d6d809573a03/design/2025-12-07_294a37ca2b54b.jpeg",
+  "steps": [],
+  "cyberBrick": {
+    "cyberBrickNeeded": false,
+    "mainControlConfig": {
+      "name": "",
+      "size": 0,
+      "url": "",
+      "uniKey": "",
+      "configName": "",
+      "note": "",
+      "encodeKey": "",
+      "encodeHash": "",
+      "fileCover": "",
+      "fileCoverTitle": "",
+      "checkSumFile": "",
+      "checkSum0": ""
+    },
+    "controlConfig": null,
+    "motionConfig": null,
+    "microPython": null,
+    "microPythonType": "",
+    "isOfficialController": false,
+    "controllerCover": {
+      "isRealLifePhoto": 0
+    },
+    "switchCovers": null,
+    "cyberBrickFramework": "",
+    "firmwareVersion": "",
+    "creationProtection": "",
+    "originMicroPython": null
+  },
+  "cyberBrickNeeded": false,
+  "isFeaturedBoms": false,
+  "isFeaturedCyberBrick": false,
+  "paidSetting": {
+    "isPaid": false,
+    "crowdfunding": 0
+  },
+  "hasBacked": false,
+  "isAIGC": false,
+  "crowdfundingInfo": {
+    "projectId": 0,
+    "rewardItemId": 0,
+    "title": "",
+    "subtitle": "",
+    "image": "",
+    "slug": ""
+  },
+  "abTestVariations": {
+    "bomPositionAndPrice": 0
+  },
+  "relateDesignDetail": null,
+  "relateDesignInfo": null,
+  "licenseDescriptionInfo": {
+    "title": "",
+    "content": ""
+  },
+  "tagsOriginal": [
+    "flybox",
+    "streamer",
+    "box",
+    "tying",
+    "verschliessbar",
+    "schachtel",
+    "teile",
+    "sortieren",
+    "aufbewahren",
+    "asa",
+    "petg",
+    "tpu",
+    "flyfishing",
+    "stitching",
+    "tackle",
+    "lure"
+  ]
+}

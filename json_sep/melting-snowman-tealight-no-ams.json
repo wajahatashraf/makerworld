@@ -1,0 +1,1372 @@
+{
+  "id": 2087225,
+  "designType": 0,
+  "title": "Melting Snowman Tealight (No AMS)",
+  "slug": "melting-snowman-tealight-no-ams",
+  "titleTranslated": "",
+  "coverUrl": "https://makerworld.bblmw.com/makerworld/model/US515f1f817723ea/design/2025-12-07_de68beafee7f3.gif",
+  "summary": "<p><strong>Melted Snowman Tealight Holder – Cute &amp; Easy Print!</strong><br>This adorable melted snowman tealight holder brings cozy winter vibes to any space. It’s designed to print in <strong>multiple separate parts</strong>, so <strong>no AMS is needed</strong>—just simple color swaps if you want! Assembly is super easy: assemble the arms, hat, and carrot nose into place, drop in an LED tealight, and you’re ready to glow.</p><p>A fun, beginner-friendly print that makes the perfect holiday decoration or gift!<br> </p><figure class=\"image\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002087225/design/2025-12-07_ca9475c43988e8.png\"></figure><figure class=\"image\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002087225/design/2025-12-07_3ea86631429078.gif\"></figure>",
+  "summaryTranslated": "",
+  "likeCount": 105,
+  "collectionCount": 273,
+  "shareCount": 0,
+  "printCount": 32,
+  "commentCount": 1,
+  "downloadCount": 66,
+  "rawModelFileDownloadCount": 0,
+  "readCount": 0,
+  "tags": [
+    "snowman",
+    "Christmas",
+    "christmas",
+    "tealight",
+    "decor",
+    "decoration"
+  ],
+  "tagsTranslated": [
+    "snowman",
+    "Christmas",
+    "christmas",
+    "tealight",
+    "decor",
+    "decoration"
+  ],
+  "designCreator": {
+    "uid": 465187756,
+    "name": "3dPrintInPlace",
+    "avatar": "https://public-cdn.bblmw.com/avatar/465187756/2024-11-11_493d379ae2cc2.png",
+    "fanCount": 6900,
+    "followCount": 14,
+    "isFollowed": false,
+    "isBlacklist": false,
+    "certificated": true,
+    "handle": "3dPrintInPlace",
+    "level": 30,
+    "gradeType": 4,
+    "canBeSubscribed": true,
+    "availableCreatorMembershipLevelCnt": 2,
+    "gotoPersonalHomepage": true,
+    "socialPreferenceMainSwitch": 1,
+    "blockUserChat": 1,
+    "blockUserCommentOrRatingOnModelOrProfile": 0,
+    "blockUserCommentOnPost": 0,
+    "blockUserMentionMe": 0
+  },
+  "designCreatorCustomization": {
+    "designHeader": "<h3><strong>Wanna sell my models?⬇️⬇️⬇️</strong></h3><commercialme><commercialtitle>Membership</commercialtitle><commercialcontent>Click Join to get a commercial license!&nbsp;</commercialcontent></commercialme><boostme><boosttitle>Boost Me</boosttitle><boostcontent>Click boost if this made you smile!</boostcontent></boostme><p>Like this model? ☕ Buy me a coffee!<br>https://buymeacoffee.com/3dprintinplace</p><p><img class=\"image_resized\" style=\"aspect-ratio:700/700;width:20%;\" src=\"https://makerworld.bblmw.com/makerworld/user/465187756/draft/2025-07-17_a775325f12e8f.png\" width=\"700\" height=\"700\"></p>",
+    "designHeaderTranslated": "",
+    "designFooter": "",
+    "designFooterTranslated": ""
+  },
+  "categories": [
+    {
+      "id": 401,
+      "name": "Decor",
+      "slug": "",
+      "picUrl": "",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    },
+    {
+      "id": 400,
+      "name": "Household",
+      "slug": "",
+      "picUrl": "https://public-cdn.bambulab.com/category/household.svg",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    }
+  ],
+  "modelId": "US515f1f817723ea",
+  "hasLike": false,
+  "hasDislike": false,
+  "hasCollect": false,
+  "instances": [
+    {
+      "id": 2255925,
+      "profileId": 508016754,
+      "profile2dId": "",
+      "status": 1,
+      "title": "0.24mm layer, 2 walls, 3% infill",
+      "titleTranslated": "",
+      "summary": "<p>Arms print with lower speed please don&#39;t change the profile</p>",
+      "summaryTranslated": "",
+      "createTime": "2025-12-07T12:43:35Z",
+      "updateTime": "2025-12-08T11:04:14Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "2025-12-07_de68beafee7f3.gif",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US515f1f817723ea/508016754/instance/2025-12-07_de68beafee7f3.gif",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "BL-P001",
+            "devProductName": "X1 Carbon",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N1",
+              "devProductName": "A1 mini",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C12",
+              "devProductName": "P1S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N2S",
+              "devProductName": "A1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "snowman and cube to hold the hat",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US515f1f817723ea/508016754/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 7086,
+              "weight": 58,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "19.21",
+                  "usedG": "58"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 2,
+              "name": "Hat and Eyes",
+              "thumbnail": {
+                "name": "plate_2.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US515f1f817723ea/508016754/instance/plate_2.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 1211,
+              "weight": 7,
+              "filaments": [
+                {
+                  "id": "2",
+                  "type": "PLA",
+                  "color": "#000000",
+                  "usedM": "2.08",
+                  "usedG": "7"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 3,
+              "name": "Hands",
+              "thumbnail": {
+                "name": "plate_3.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US515f1f817723ea/508016754/instance/plate_3.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 1208,
+              "weight": 3,
+              "filaments": [
+                {
+                  "id": "3",
+                  "type": "PLA",
+                  "color": "#6F5034",
+                  "usedM": "0.75",
+                  "usedG": "3"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 4,
+              "name": "Nose",
+              "thumbnail": {
+                "name": "plate_4.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US515f1f817723ea/508016754/instance/plate_4.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 673,
+              "weight": 1,
+              "filaments": [
+                {
+                  "id": "5",
+                  "type": "PLA",
+                  "color": "#FF6A13",
+                  "usedM": "0.22",
+                  "usedG": "1"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 10178,
+      "weight": 69,
+      "instanceCreator": {
+        "uid": 465187756,
+        "name": "3dPrintInPlace",
+        "avatar": "https://public-cdn.bblmw.com/avatar/465187756/2024-11-11_493d379ae2cc2.png",
+        "fanCount": 6900,
+        "followCount": 14,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": true,
+        "handle": "3dPrintInPlace",
+        "level": 30,
+        "gradeType": 4,
+        "canBeSubscribed": true,
+        "availableCreatorMembershipLevelCnt": 2,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/US515f1f817723ea/508016754/instance/2025-12-07_de68beafee7f3.gif",
+      "materialCnt": 4,
+      "isDefault": false,
+      "materialColorCnt": 4,
+      "needAms": false,
+      "instanceFilaments": [
+        {
+          "type": "PLA",
+          "color": "#FFFFFF",
+          "usedM": "19.21",
+          "usedG": "58"
+        },
+        {
+          "type": "PLA",
+          "color": "#000000",
+          "usedM": "2.08",
+          "usedG": "7"
+        },
+        {
+          "type": "PLA",
+          "color": "#6F5034",
+          "usedM": "0.75",
+          "usedG": "3"
+        },
+        {
+          "type": "PLA",
+          "color": "#FF6A13",
+          "usedM": "0.22",
+          "usedG": "1"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-07T12:43:24Z",
+      "downloadCount": 60,
+      "printCount": 30,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "2025-12-07_de68beafee7f3.gif",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US515f1f817723ea/508016754/instance/2025-12-07_de68beafee7f3.gif",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    },
+    {
+      "id": 2257924,
+      "profileId": 508601540,
+      "profile2dId": "",
+      "status": 1,
+      "title": "0.24mm layer, 2 walls, 3% infill [1 plate AMS]",
+      "titleTranslated": "",
+      "summary": "<p><i>Optimized AMS version</i></p><p>Only 1 build plate →<strong> AMS optimized</strong></p><p>Print by object → <strong>Reduce time and eliminate Timelapse</strong></p>",
+      "summaryTranslated": "",
+      "createTime": "2025-12-07T19:34:24Z",
+      "updateTime": "2025-12-08T11:02:58Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "nieve.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US515f1f817723ea/508601540/instance/2025-12-07_7ecaf6ff502d18.jpg",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "BL-P001",
+            "devProductName": "X1 Carbon",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "C12",
+              "devProductName": "P1S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "snowman and cube to hold the hat",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US515f1f817723ea/508601540/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 8906,
+              "weight": 69,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "19.21",
+                  "usedG": "58"
+                },
+                {
+                  "id": "2",
+                  "type": "PLA",
+                  "color": "#000000",
+                  "usedM": "1.99",
+                  "usedG": "7"
+                },
+                {
+                  "id": "3",
+                  "type": "PLA",
+                  "color": "#6F5034",
+                  "usedM": "0.79",
+                  "usedG": "3"
+                },
+                {
+                  "id": "5",
+                  "type": "PLA",
+                  "color": "#FF6A13",
+                  "usedM": "0.25",
+                  "usedG": "1"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 8906,
+      "weight": 69,
+      "instanceCreator": {
+        "uid": 1364438992,
+        "name": "Fazt3d",
+        "avatar": "https://public-cdn.bblmw.com/avatar/1364438992/2025-11-22_8edae5277e29c.png",
+        "fanCount": 16,
+        "followCount": 0,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "Fazt3d",
+        "level": 17,
+        "gradeType": 2,
+        "canBeSubscribed": false,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/US515f1f817723ea/508601540/instance/2025-12-07_7ecaf6ff502d18.jpg",
+      "materialCnt": 4,
+      "isDefault": false,
+      "materialColorCnt": 4,
+      "needAms": true,
+      "instanceFilaments": [
+        {
+          "type": "PLA",
+          "color": "#FFFFFF",
+          "usedM": "19.21",
+          "usedG": "58"
+        },
+        {
+          "type": "PLA",
+          "color": "#000000",
+          "usedM": "1.99",
+          "usedG": "7"
+        },
+        {
+          "type": "PLA",
+          "color": "#6F5034",
+          "usedM": "0.79",
+          "usedG": "3"
+        },
+        {
+          "type": "PLA",
+          "color": "#FF6A13",
+          "usedM": "0.25",
+          "usedG": "1"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-07T19:34:24Z",
+      "downloadCount": 8,
+      "printCount": 2,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "nieve.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US515f1f817723ea/508601540/instance/2025-12-07_7ecaf6ff502d18.jpg",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    }
+  ],
+  "license": "Standard Digital File License",
+  "allowReCreation": false,
+  "nsfw": false,
+  "originals": [],
+  "createTime": "2025-12-07T12:43:24Z",
+  "updateTime": "2025-12-08T11:15:01Z",
+  "modelSource": 1,
+  "designExtension": {
+    "design_setting": {
+      "allowOthersProfile": false,
+      "submitAsPrivate": false,
+      "designUpdateMsg": {
+        "noticeInstanceAuthor": false,
+        "noticeDownloadUser": false,
+        "content": "",
+        "images": null
+      },
+      "makerLab": "",
+      "makerLabVersion": ""
+    },
+    "design_pictures": [
+      {
+        "name": "cover",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US515f1f817723ea/design/2025-12-07_de68beafee7f3.gif",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "photo-output 49.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US515f1f817723ea/design/2025-12-07_5753c0ce8405a8.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "Screen Shot 2025-12-07 at 14.27.35.png",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US515f1f817723ea/design/2025-12-07_baefe45a82d858.png",
+        "isRealLifePhoto": 0
+      }
+    ],
+    "design_bom": [],
+    "design_guide": [],
+    "design_other": [],
+    "model_files": [],
+    "instances_order": [],
+    "boms_needed": true,
+    "boms": [],
+    "boms_of_filaments": [],
+    "boms_of_materials": [],
+    "boms_v2": [
+      {
+        "sku": "b-kc008",
+        "spuName": "D37.2x36.6mm LED Flame Tea Light Candle Set",
+        "handle": "led-flame-tea-light-candle-set-warm-yellow",
+        "quantity": 1,
+        "productProperyList": [
+          {
+            "key": "Color",
+            "keyId": "10937090965640",
+            "values": [
+              {
+                "value": "Warm Yellow (KC008)",
+                "valueId": "564681857836019712",
+                "colorImage": "https://store.bblcdn.com/s7/default/8e3ab8dc9e894fdab8f5f6c859a492e6/11ad071e570d4d3887dc8ea94ae69ba8.jpg"
+              },
+              {
+                "value": "Cold White (KC017)",
+                "valueId": "564681857836019713",
+                "colorImage": "https://store.bblcdn.com/s7/default/b3419b319e644557968bdb17a766e89c/cd0682fe861d4073a3a66269fa403d1a.png"
+              },
+              {
+                "value": "Warm White (KC018)",
+                "valueId": "564681857836019714",
+                "colorImage": "https://store.bblcdn.com/s7/default/d9f5174552d94e6486f47b8cb17712bc/d20658e37d4748f3aef422f50975cce8.png"
+              }
+            ]
+          }
+        ],
+        "productSkuList": [
+          {
+            "sku": "b-kc008",
+            "skuId": "42738890604680",
+            "skuName": "Warm Yellow (KC008)",
+            "price": 10.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/85399b23cf9346e3ab7d584b750ae6a1/1_23a62926-b163-485c-a9c5-c7afe86501f6.png",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "10937090965640",
+                "value": "Warm Yellow (KC008)",
+                "valueId": "564681857836019712"
+              }
+            ],
+            "priceStr": "$10.99 USD",
+            "promotionInfo": {
+              "price": 8.79,
+              "priceStr": "$8.79 USD",
+              "priceType": 2,
+              "priceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 20,
+                  "valueStr": "20",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 1,
+                  "valueStr": "1"
+                }
+              },
+              "priceDiscount": 20,
+              "lowestPrice": 6.59,
+              "lowestPriceStr": "$6.59",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 5,
+                  "valueStr": "5"
+                }
+              }
+            }
+          },
+          {
+            "sku": "b-kc017",
+            "skuId": "42892870058120",
+            "skuName": "Cold White (KC017)",
+            "price": 10.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/8919154da3a04651a0cdce8d61f57146/RAIN_76bdc800-96dc-4efc-8416-105d0ab2ab85.png",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "10937090965640",
+                "value": "Cold White (KC017)",
+                "valueId": "564681857836019713"
+              }
+            ],
+            "priceStr": "$10.99 USD",
+            "promotionInfo": {
+              "price": 8.79,
+              "priceStr": "$8.79 USD",
+              "priceType": 2,
+              "priceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 20,
+                  "valueStr": "20",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 1,
+                  "valueStr": "1"
+                }
+              },
+              "priceDiscount": 20,
+              "lowestPrice": 6.59,
+              "lowestPriceStr": "$6.59",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 5,
+                  "valueStr": "5"
+                }
+              }
+            }
+          },
+          {
+            "sku": "b-kc018",
+            "skuId": "42892871925896",
+            "skuName": "Warm White (KC018)",
+            "price": 10.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/132ee7171c2e4192b38ed3af2677e55a/84ee6653275655612ff8dddbd89de1d3_f9820458-ff52-4845-bf14-ed5851a5138a.png",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "10937090965640",
+                "value": "Warm White (KC018)",
+                "valueId": "564681857836019714"
+              }
+            ],
+            "priceStr": "$10.99 USD",
+            "promotionInfo": {
+              "price": 8.79,
+              "priceStr": "$8.79 USD",
+              "priceType": 2,
+              "priceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 20,
+                  "valueStr": "20",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 1,
+                  "valueStr": "1"
+                }
+              },
+              "priceDiscount": 20,
+              "lowestPrice": 6.59,
+              "lowestPriceStr": "$6.59",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 5,
+                  "valueStr": "5"
+                }
+              }
+            }
+          }
+        ]
+      },
+      {
+        "sku": "b-kc017",
+        "spuName": "D37.2x36.6mm LED Flame Tea Light Candle Set",
+        "handle": "led-flame-tea-light-candle-set-warm-yellow",
+        "quantity": 1,
+        "productProperyList": [
+          {
+            "key": "Color",
+            "keyId": "10937090965640",
+            "values": [
+              {
+                "value": "Warm Yellow (KC008)",
+                "valueId": "564681857836019712",
+                "colorImage": "https://store.bblcdn.com/s7/default/8e3ab8dc9e894fdab8f5f6c859a492e6/11ad071e570d4d3887dc8ea94ae69ba8.jpg"
+              },
+              {
+                "value": "Cold White (KC017)",
+                "valueId": "564681857836019713",
+                "colorImage": "https://store.bblcdn.com/s7/default/b3419b319e644557968bdb17a766e89c/cd0682fe861d4073a3a66269fa403d1a.png"
+              },
+              {
+                "value": "Warm White (KC018)",
+                "valueId": "564681857836019714",
+                "colorImage": "https://store.bblcdn.com/s7/default/d9f5174552d94e6486f47b8cb17712bc/d20658e37d4748f3aef422f50975cce8.png"
+              }
+            ]
+          }
+        ],
+        "productSkuList": [
+          {
+            "sku": "b-kc008",
+            "skuId": "42738890604680",
+            "skuName": "Warm Yellow (KC008)",
+            "price": 10.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/85399b23cf9346e3ab7d584b750ae6a1/1_23a62926-b163-485c-a9c5-c7afe86501f6.png",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "10937090965640",
+                "value": "Warm Yellow (KC008)",
+                "valueId": "564681857836019712"
+              }
+            ],
+            "priceStr": "$10.99 USD",
+            "promotionInfo": {
+              "price": 8.79,
+              "priceStr": "$8.79 USD",
+              "priceType": 2,
+              "priceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 20,
+                  "valueStr": "20",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 1,
+                  "valueStr": "1"
+                }
+              },
+              "priceDiscount": 20,
+              "lowestPrice": 6.59,
+              "lowestPriceStr": "$6.59",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 5,
+                  "valueStr": "5"
+                }
+              }
+            }
+          },
+          {
+            "sku": "b-kc017",
+            "skuId": "42892870058120",
+            "skuName": "Cold White (KC017)",
+            "price": 10.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/8919154da3a04651a0cdce8d61f57146/RAIN_76bdc800-96dc-4efc-8416-105d0ab2ab85.png",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "10937090965640",
+                "value": "Cold White (KC017)",
+                "valueId": "564681857836019713"
+              }
+            ],
+            "priceStr": "$10.99 USD",
+            "promotionInfo": {
+              "price": 8.79,
+              "priceStr": "$8.79 USD",
+              "priceType": 2,
+              "priceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 20,
+                  "valueStr": "20",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 1,
+                  "valueStr": "1"
+                }
+              },
+              "priceDiscount": 20,
+              "lowestPrice": 6.59,
+              "lowestPriceStr": "$6.59",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 5,
+                  "valueStr": "5"
+                }
+              }
+            }
+          },
+          {
+            "sku": "b-kc018",
+            "skuId": "42892871925896",
+            "skuName": "Warm White (KC018)",
+            "price": 10.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/132ee7171c2e4192b38ed3af2677e55a/84ee6653275655612ff8dddbd89de1d3_f9820458-ff52-4845-bf14-ed5851a5138a.png",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "10937090965640",
+                "value": "Warm White (KC018)",
+                "valueId": "564681857836019714"
+              }
+            ],
+            "priceStr": "$10.99 USD",
+            "promotionInfo": {
+              "price": 8.79,
+              "priceStr": "$8.79 USD",
+              "priceType": 2,
+              "priceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 20,
+                  "valueStr": "20",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 1,
+                  "valueStr": "1"
+                }
+              },
+              "priceDiscount": 20,
+              "lowestPrice": 6.59,
+              "lowestPriceStr": "$6.59",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 5,
+                  "valueStr": "5"
+                }
+              }
+            }
+          }
+        ]
+      },
+      {
+        "sku": "b-kc018",
+        "spuName": "D37.2x36.6mm LED Flame Tea Light Candle Set",
+        "handle": "led-flame-tea-light-candle-set-warm-yellow",
+        "quantity": 1,
+        "productProperyList": [
+          {
+            "key": "Color",
+            "keyId": "10937090965640",
+            "values": [
+              {
+                "value": "Warm Yellow (KC008)",
+                "valueId": "564681857836019712",
+                "colorImage": "https://store.bblcdn.com/s7/default/8e3ab8dc9e894fdab8f5f6c859a492e6/11ad071e570d4d3887dc8ea94ae69ba8.jpg"
+              },
+              {
+                "value": "Cold White (KC017)",
+                "valueId": "564681857836019713",
+                "colorImage": "https://store.bblcdn.com/s7/default/b3419b319e644557968bdb17a766e89c/cd0682fe861d4073a3a66269fa403d1a.png"
+              },
+              {
+                "value": "Warm White (KC018)",
+                "valueId": "564681857836019714",
+                "colorImage": "https://store.bblcdn.com/s7/default/d9f5174552d94e6486f47b8cb17712bc/d20658e37d4748f3aef422f50975cce8.png"
+              }
+            ]
+          }
+        ],
+        "productSkuList": [
+          {
+            "sku": "b-kc008",
+            "skuId": "42738890604680",
+            "skuName": "Warm Yellow (KC008)",
+            "price": 10.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/85399b23cf9346e3ab7d584b750ae6a1/1_23a62926-b163-485c-a9c5-c7afe86501f6.png",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "10937090965640",
+                "value": "Warm Yellow (KC008)",
+                "valueId": "564681857836019712"
+              }
+            ],
+            "priceStr": "$10.99 USD",
+            "promotionInfo": {
+              "price": 8.79,
+              "priceStr": "$8.79 USD",
+              "priceType": 2,
+              "priceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 20,
+                  "valueStr": "20",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 1,
+                  "valueStr": "1"
+                }
+              },
+              "priceDiscount": 20,
+              "lowestPrice": 6.59,
+              "lowestPriceStr": "$6.59",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 5,
+                  "valueStr": "5"
+                }
+              }
+            }
+          },
+          {
+            "sku": "b-kc017",
+            "skuId": "42892870058120",
+            "skuName": "Cold White (KC017)",
+            "price": 10.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/8919154da3a04651a0cdce8d61f57146/RAIN_76bdc800-96dc-4efc-8416-105d0ab2ab85.png",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "10937090965640",
+                "value": "Cold White (KC017)",
+                "valueId": "564681857836019713"
+              }
+            ],
+            "priceStr": "$10.99 USD",
+            "promotionInfo": {
+              "price": 8.79,
+              "priceStr": "$8.79 USD",
+              "priceType": 2,
+              "priceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 20,
+                  "valueStr": "20",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 1,
+                  "valueStr": "1"
+                }
+              },
+              "priceDiscount": 20,
+              "lowestPrice": 6.59,
+              "lowestPriceStr": "$6.59",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 5,
+                  "valueStr": "5"
+                }
+              }
+            }
+          },
+          {
+            "sku": "b-kc018",
+            "skuId": "42892871925896",
+            "skuName": "Warm White (KC018)",
+            "price": 10.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/132ee7171c2e4192b38ed3af2677e55a/84ee6653275655612ff8dddbd89de1d3_f9820458-ff52-4845-bf14-ed5851a5138a.png",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "10937090965640",
+                "value": "Warm White (KC018)",
+                "valueId": "564681857836019714"
+              }
+            ],
+            "priceStr": "$10.99 USD",
+            "promotionInfo": {
+              "price": 8.79,
+              "priceStr": "$8.79 USD",
+              "priceType": 2,
+              "priceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 20,
+                  "valueStr": "20",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 1,
+                  "valueStr": "1"
+                }
+              },
+              "priceDiscount": 20,
+              "lowestPrice": 6.59,
+              "lowestPriceStr": "$6.59",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 5,
+                  "valueStr": "5"
+                }
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "boms_of_filaments_v2": [],
+    "boms_of_materials_v2": [],
+    "boms_of_other_parts": "",
+    "boms_of_other_part_list": [],
+    "boms_links": [],
+    "preset": {
+      "type": "",
+      "filamentConfig": [],
+      "printerConfig": [],
+      "processConfig": [],
+      "printerSettings": [],
+      "file": {
+        "name": "",
+        "size": 0,
+        "url": ""
+      }
+    },
+    "bomsRegion": {
+      "name": "USA",
+      "icon": "https://makerworld.bblmw.com/makerworld/product/public/us.png",
+      "link": "https://us.store.bambulab.com/?skr=yes",
+      "countries": [
+        "United States"
+      ]
+    }
+  },
+  "status": 1,
+  "defaultInstanceId": 2255925,
+  "isStaffPicked": false,
+  "pickReason": "",
+  "isPrintable": true,
+  "isOfficial": false,
+  "isPointRedeemable": false,
+  "pointRedeemDetail": {
+    "price": 0,
+    "sku": "",
+    "status": 0
+  },
+  "isAlreadyRedeemed": false,
+  "isExclusive": true,
+  "designCustomizeCount": 0,
+  "customizedByMakerLab": false,
+  "contest": {
+    "contestId": 120,
+    "rank": 0,
+    "status": 1,
+    "contestName": "Printmas 2025",
+    "contestStatus": 2,
+    "comment": ""
+  },
+  "categoryByMakerLab": "",
+  "boostInfo": {
+    "total": 2,
+    "boostDesignCnt": 0,
+    "boostDesignUserCnt": 0,
+    "canBoost": false,
+    "availableTotal": 0
+  },
+  "preset": {
+    "type": "",
+    "filamentConfig": [],
+    "printerConfig": [],
+    "processConfig": [],
+    "printerSettings": [],
+    "file": {
+      "name": "",
+      "size": 0,
+      "url": ""
+    }
+  },
+  "coverLandscape": "",
+  "coverPortrait": "https://makerworld.bblmw.com/makerworld/model/US515f1f817723ea/design/2025-12-07_ee796485ae2f2.gif",
+  "steps": [],
+  "cyberBrick": {
+    "cyberBrickNeeded": false,
+    "mainControlConfig": {
+      "name": "",
+      "size": 0,
+      "url": "",
+      "uniKey": "",
+      "configName": "",
+      "note": "",
+      "encodeKey": "",
+      "encodeHash": "",
+      "fileCover": "",
+      "fileCoverTitle": "",
+      "checkSumFile": "",
+      "checkSum0": ""
+    },
+    "controlConfig": null,
+    "motionConfig": null,
+    "microPython": null,
+    "microPythonType": "",
+    "isOfficialController": false,
+    "controllerCover": {
+      "isRealLifePhoto": 0
+    },
+    "switchCovers": null,
+    "cyberBrickFramework": "",
+    "firmwareVersion": "",
+    "creationProtection": "",
+    "originMicroPython": null
+  },
+  "cyberBrickNeeded": false,
+  "isFeaturedBoms": false,
+  "isFeaturedCyberBrick": false,
+  "paidSetting": {
+    "isPaid": false,
+    "crowdfunding": 0
+  },
+  "hasBacked": false,
+  "isAIGC": false,
+  "crowdfundingInfo": {
+    "projectId": 0,
+    "rewardItemId": 0,
+    "title": "",
+    "subtitle": "",
+    "image": "",
+    "slug": ""
+  },
+  "abTestVariations": {
+    "bomPositionAndPrice": 0
+  },
+  "relateDesignDetail": null,
+  "relateDesignInfo": null,
+  "licenseDescriptionInfo": {
+    "title": "This user content is licensed under a Standard Digital File License.",
+    "content": "You shall not share, sub-license, sell, rent, host, transfer, or distribute in any way the digital or 3D printed versions of this object, nor any other derivative work of this object in its digital or physical format (including - but not limited to - remixes of this object, and hosting on other digital platforms). The objects may not be used without permission in any way whatsoever in which you charge money, or collect fees."
+  },
+  "tagsOriginal": [
+    "snowman",
+    "Christmas",
+    "christmas",
+    "tealight",
+    "decor",
+    "decoration"
+  ]
+}

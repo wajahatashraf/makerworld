@@ -1,0 +1,506 @@
+{
+  "id": 2084415,
+  "designType": 0,
+  "title": "North Pole SWORD",
+  "slug": "north-pole-sword",
+  "titleTranslated": "",
+  "coverUrl": "https://makerworld.bblmw.com/makerworld/model/US1666f0701283c3/design/2025-12-07_7987b74064e518.png",
+  "summary": "<p>A Santa claus sword from North Pole   Print in place!!! </p><p>Easy print !!! </p><p>&nbsp;</p><p>&nbsp;</p><boostme><boosttitle>Boost Me</boosttitle><boostcontent>Support my work! :)</boostcontent></boostme>",
+  "summaryTranslated": "",
+  "likeCount": 40,
+  "collectionCount": 64,
+  "shareCount": 0,
+  "printCount": 17,
+  "commentCount": 4,
+  "downloadCount": 41,
+  "rawModelFileDownloadCount": 0,
+  "readCount": 0,
+  "tags": [
+    "sword",
+    "print in place",
+    "christmas",
+    "santa claus",
+    "gift",
+    "toy"
+  ],
+  "tagsTranslated": [
+    "sword",
+    "print in place",
+    "christmas",
+    "santa claus",
+    "gift",
+    "toy"
+  ],
+  "designCreator": {
+    "uid": 4253758617,
+    "name": "BondFire",
+    "avatar": "https://public-cdn.bblmw.com/avatar/4253758617/2025-04-09_d129414dfe4d3.png",
+    "fanCount": 1975,
+    "followCount": 17,
+    "isFollowed": false,
+    "isBlacklist": false,
+    "certificated": false,
+    "handle": "SEVALS2",
+    "level": 30,
+    "gradeType": 4,
+    "canBeSubscribed": true,
+    "availableCreatorMembershipLevelCnt": 1,
+    "gotoPersonalHomepage": true,
+    "socialPreferenceMainSwitch": 1,
+    "blockUserChat": 1,
+    "blockUserCommentOrRatingOnModelOrProfile": 0,
+    "blockUserCommentOnPost": 0,
+    "blockUserMentionMe": 0
+  },
+  "designCreatorCustomization": {
+    "designHeader": "",
+    "designHeaderTranslated": "",
+    "designFooter": "",
+    "designFooterTranslated": ""
+  },
+  "categories": [
+    {
+      "id": 805,
+      "name": "Other Toys & Games",
+      "slug": "",
+      "picUrl": "",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    },
+    {
+      "id": 800,
+      "name": "Toys & Games",
+      "slug": "",
+      "picUrl": "https://public-cdn.bambulab.com/category/toygames.svg",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    }
+  ],
+  "modelId": "US1666f0701283c3",
+  "hasLike": false,
+  "hasDislike": false,
+  "hasCollect": false,
+  "instances": [
+    {
+      "id": 2252718,
+      "profileId": 507034947,
+      "profile2dId": "",
+      "status": 1,
+      "title": "Sword",
+      "titleTranslated": "",
+      "summary": "",
+      "summaryTranslated": "",
+      "createTime": "2025-12-06T19:05:43Z",
+      "updateTime": "2025-12-08T09:23:44Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "2025-12-06_8a6d656e9e74c.gif",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US1666f0701283c3/507034947/instance/2025-12-06_8a6d656e9e74c.gif",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "N2S",
+            "devProductName": "A1",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C12",
+              "devProductName": "P1S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US1666f0701283c3/507034947/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 19644,
+              "weight": 146,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "20.08",
+                  "usedG": "61"
+                },
+                {
+                  "id": "2",
+                  "type": "PLA",
+                  "color": "#C12E1F",
+                  "usedM": "27.82",
+                  "usedG": "85"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 19644,
+      "weight": 146,
+      "instanceCreator": {
+        "uid": 4253758617,
+        "name": "BondFire",
+        "avatar": "https://public-cdn.bblmw.com/avatar/4253758617/2025-04-09_d129414dfe4d3.png",
+        "fanCount": 1975,
+        "followCount": 17,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "SEVALS2",
+        "level": 30,
+        "gradeType": 4,
+        "canBeSubscribed": true,
+        "availableCreatorMembershipLevelCnt": 1,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/US1666f0701283c3/507034947/instance/2025-12-06_8a6d656e9e74c.gif",
+      "materialCnt": 2,
+      "isDefault": false,
+      "materialColorCnt": 2,
+      "needAms": true,
+      "instanceFilaments": [
+        {
+          "type": "PLA",
+          "color": "#FFFFFF",
+          "usedM": "20.08",
+          "usedG": "61"
+        },
+        {
+          "type": "PLA",
+          "color": "#C12E1F",
+          "usedM": "27.82",
+          "usedG": "85"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-06T19:05:31Z",
+      "downloadCount": 41,
+      "printCount": 17,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "2025-12-06_8a6d656e9e74c.gif",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US1666f0701283c3/507034947/instance/2025-12-06_8a6d656e9e74c.gif",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    }
+  ],
+  "license": "Standard Digital File License",
+  "allowReCreation": false,
+  "nsfw": false,
+  "originals": [],
+  "createTime": "2025-12-06T19:05:31Z",
+  "updateTime": "2025-12-08T11:11:47Z",
+  "modelSource": 1,
+  "designExtension": {
+    "design_setting": {
+      "allowOthersProfile": false,
+      "submitAsPrivate": false,
+      "designUpdateMsg": {
+        "noticeInstanceAuthor": false,
+        "noticeDownloadUser": false,
+        "content": "",
+        "images": null
+      },
+      "makerLab": "",
+      "makerLabVersion": ""
+    },
+    "design_pictures": [
+      {
+        "name": "cover",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US1666f0701283c3/design/2025-12-07_7987b74064e518.png",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "IMG-20251206-WA0020.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US1666f0701283c3/design/2025-12-06_54cce98c9b6408.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "IMG-20251206-WA0030.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US1666f0701283c3/design/2025-12-06_5e325f01277948.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "IMG-20251206-WA0031.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US1666f0701283c3/design/2025-12-06_f46bcffd2af83.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "IMG-20251206-WA0032.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US1666f0701283c3/design/2025-12-06_429087d1928478.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "IMG-20251206-WA0033.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US1666f0701283c3/design/2025-12-06_4b852dfafc7d7.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "ezgif.com-video-to-gif-converter (29).gif",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US1666f0701283c3/design/2025-12-07_f4dbc94f77311.gif",
+        "isRealLifePhoto": 1
+      }
+    ],
+    "design_bom": [],
+    "design_guide": [],
+    "design_other": [],
+    "model_files": [],
+    "instances_order": [],
+    "boms_needed": false,
+    "boms": [],
+    "boms_of_filaments": [],
+    "boms_of_materials": [],
+    "boms_v2": null,
+    "boms_of_filaments_v2": null,
+    "boms_of_materials_v2": null,
+    "boms_of_other_parts": "",
+    "boms_of_other_part_list": [],
+    "boms_links": [],
+    "preset": {
+      "type": "",
+      "filamentConfig": [],
+      "printerConfig": [],
+      "processConfig": [],
+      "printerSettings": [],
+      "file": {
+        "name": "",
+        "size": 0,
+        "url": ""
+      }
+    },
+    "bomsRegion": {
+      "name": "",
+      "icon": "",
+      "link": "",
+      "countries": null
+    }
+  },
+  "status": 1,
+  "defaultInstanceId": 2252718,
+  "isStaffPicked": false,
+  "pickReason": "",
+  "isPrintable": true,
+  "isOfficial": false,
+  "isPointRedeemable": false,
+  "pointRedeemDetail": {
+    "price": 0,
+    "sku": "",
+    "status": 0
+  },
+  "isAlreadyRedeemed": false,
+  "isExclusive": false,
+  "designCustomizeCount": 0,
+  "customizedByMakerLab": false,
+  "contest": {
+    "contestId": 0,
+    "rank": 0,
+    "status": 0,
+    "contestName": "",
+    "contestStatus": 0,
+    "comment": ""
+  },
+  "categoryByMakerLab": "",
+  "boostInfo": {
+    "total": 2,
+    "boostDesignCnt": 0,
+    "boostDesignUserCnt": 0,
+    "canBoost": false,
+    "availableTotal": 0
+  },
+  "preset": {
+    "type": "",
+    "filamentConfig": [],
+    "printerConfig": [],
+    "processConfig": [],
+    "printerSettings": [],
+    "file": {
+      "name": "",
+      "size": 0,
+      "url": ""
+    }
+  },
+  "coverLandscape": "",
+  "coverPortrait": "",
+  "steps": [],
+  "cyberBrick": {
+    "cyberBrickNeeded": false,
+    "mainControlConfig": {
+      "name": "",
+      "size": 0,
+      "url": "",
+      "uniKey": "",
+      "configName": "",
+      "note": "",
+      "encodeKey": "",
+      "encodeHash": "",
+      "fileCover": "",
+      "fileCoverTitle": "",
+      "checkSumFile": "",
+      "checkSum0": ""
+    },
+    "controlConfig": null,
+    "motionConfig": null,
+    "microPython": null,
+    "microPythonType": "",
+    "isOfficialController": false,
+    "controllerCover": {
+      "isRealLifePhoto": 0
+    },
+    "switchCovers": null,
+    "cyberBrickFramework": "",
+    "firmwareVersion": "",
+    "creationProtection": "",
+    "originMicroPython": null
+  },
+  "cyberBrickNeeded": false,
+  "isFeaturedBoms": false,
+  "isFeaturedCyberBrick": false,
+  "paidSetting": {
+    "isPaid": false,
+    "crowdfunding": 0
+  },
+  "hasBacked": false,
+  "isAIGC": false,
+  "crowdfundingInfo": {
+    "projectId": 0,
+    "rewardItemId": 0,
+    "title": "",
+    "subtitle": "",
+    "image": "",
+    "slug": ""
+  },
+  "abTestVariations": {
+    "bomPositionAndPrice": 0
+  },
+  "relateDesignDetail": null,
+  "relateDesignInfo": null,
+  "licenseDescriptionInfo": {
+    "title": "This user content is licensed under a Standard Digital File License.",
+    "content": "You shall not share, sub-license, sell, rent, host, transfer, or distribute in any way the digital or 3D printed versions of this object, nor any other derivative work of this object in its digital or physical format (including - but not limited to - remixes of this object, and hosting on other digital platforms). The objects may not be used without permission in any way whatsoever in which you charge money, or collect fees."
+  },
+  "tagsOriginal": [
+    "sword",
+    "print in place",
+    "christmas",
+    "santa claus",
+    "gift",
+    "toy"
+  ]
+}

@@ -1,0 +1,649 @@
+{
+  "id": 2069497,
+  "designType": 0,
+  "title": "Gridfinity Cable Organizer 1x3 6U",
+  "slug": "gridfinity-cable-organizer-1x3-6u",
+  "titleTranslated": "",
+  "coverUrl": "https://makerworld.bblmw.com/makerworld/model/USe59f8188549c8e/design/2025-12-02_6d72739869f4e8.jpg",
+  "summary": "<p>This gridfinity cable organizer was designed to fit inside Bookfinity so I wanted the cables contained inside the bin without any wires sticking out.</p><p>&nbsp;</p><p>The bins are 1x3, and fit 2 cables. The clips require an AMS for the design but can be used without and just labeled. </p><p>&nbsp;</p><p>The bins are 6U high, and have a lip for stacking. </p><p>&nbsp;</p><boostme><boosttitle>Boost Me</boosttitle><boostcontent>Please don&#39;t make me beg. </boostcontent></boostme><p>&nbsp;</p><p>&nbsp;</p><p>This model was designed for Bookfinity. Get yours here! The book is USB Cables under Consumables, and you want the 3x4 6U Version. </p><figure class=\"image image_resized\" style=\"width: 56.03%\"><a href=\"https://makerworld.com/en/models/1978845-bookfinity-complete-collection\" target=\"_blank\" rel=\"noopener noreferrer ugc\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002069497/design/2025-12-04_786252a874c2d.jpg\"></a></figure><p>&nbsp;</p>",
+  "summaryTranslated": "",
+  "likeCount": 394,
+  "collectionCount": 1345,
+  "shareCount": 0,
+  "printCount": 132,
+  "commentCount": 7,
+  "downloadCount": 341,
+  "rawModelFileDownloadCount": 49,
+  "readCount": 0,
+  "tags": [
+    "GRIDFINITY",
+    "Gridfinity",
+    "GridFinity",
+    "gridfinity 1x3",
+    "1x3",
+    "bin",
+    "container",
+    "storage",
+    "organizer",
+    "organiser",
+    "cable",
+    "cables",
+    "Apple",
+    "iPhone",
+    "USB C",
+    "USB",
+    "Micro",
+    "compact",
+    "AMS"
+  ],
+  "tagsTranslated": [
+    "GRIDFINITY",
+    "Gridfinity",
+    "GridFinity",
+    "gridfinity 1x3",
+    "1x3",
+    "bin",
+    "container",
+    "storage",
+    "organizer",
+    "organiser",
+    "cable",
+    "cables",
+    "Apple",
+    "iPhone",
+    "USB C",
+    "USB",
+    "Micro",
+    "compact",
+    "AMS"
+  ],
+  "designCreator": {
+    "uid": 1577948922,
+    "name": "Martin",
+    "avatar": "https://public-cdn.bblmw.com/avatar/1577948922/2024-02-29_58d7a152f28c9.png",
+    "fanCount": 1995,
+    "followCount": 4,
+    "isFollowed": false,
+    "isBlacklist": false,
+    "certificated": false,
+    "handle": "ThatRobotGuy",
+    "level": 23,
+    "gradeType": 3,
+    "canBeSubscribed": true,
+    "availableCreatorMembershipLevelCnt": 0,
+    "gotoPersonalHomepage": true,
+    "socialPreferenceMainSwitch": 1,
+    "blockUserChat": 1,
+    "blockUserCommentOrRatingOnModelOrProfile": 0,
+    "blockUserCommentOnPost": 0,
+    "blockUserMentionMe": 0
+  },
+  "designCreatorCustomization": {
+    "designHeader": "",
+    "designHeaderTranslated": "",
+    "designFooter": "",
+    "designFooterTranslated": ""
+  },
+  "categories": [
+    {
+      "id": 701,
+      "name": "Organizers",
+      "slug": "",
+      "picUrl": "",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    },
+    {
+      "id": 700,
+      "name": "Tools",
+      "slug": "",
+      "picUrl": "https://public-cdn.bambulab.com/category/tools.svg",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    }
+  ],
+  "modelId": "USe59f8188549c8e",
+  "hasLike": false,
+  "hasDislike": false,
+  "hasCollect": false,
+  "instances": [
+    {
+      "id": 2235050,
+      "profileId": 501134622,
+      "profile2dId": "",
+      "status": 1,
+      "title": "1x3 Bin",
+      "titleTranslated": "",
+      "summary": "",
+      "summaryTranslated": "",
+      "createTime": "2025-12-02T19:42:25Z",
+      "updateTime": "2025-12-08T10:12:16Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "2025-12-02_6d72739869f4e8.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/USe59f8188549c8e/501134622/instance/2025-12-02_6d72739869f4e8.jpg",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "N2S",
+            "devProductName": "A1",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N1",
+              "devProductName": "A1 mini",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C12",
+              "devProductName": "P1S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USe59f8188549c8e/501134622/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 5799,
+              "weight": 60,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "18.25",
+                  "usedG": "56"
+                },
+                {
+                  "id": "2",
+                  "type": "PLA",
+                  "color": "#000000",
+                  "usedM": "1.30",
+                  "usedG": "4"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 5799,
+      "weight": 60,
+      "instanceCreator": {
+        "uid": 1577948922,
+        "name": "Martin",
+        "avatar": "https://public-cdn.bblmw.com/avatar/1577948922/2024-02-29_58d7a152f28c9.png",
+        "fanCount": 1995,
+        "followCount": 4,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "ThatRobotGuy",
+        "level": 23,
+        "gradeType": 3,
+        "canBeSubscribed": true,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/USe59f8188549c8e/501134622/instance/2025-12-02_6d72739869f4e8.jpg",
+      "materialCnt": 2,
+      "isDefault": false,
+      "materialColorCnt": 2,
+      "needAms": true,
+      "instanceFilaments": [
+        {
+          "type": "PLA",
+          "color": "#FFFFFF",
+          "usedM": "18.25",
+          "usedG": "56"
+        },
+        {
+          "type": "PLA",
+          "color": "#000000",
+          "usedM": "1.30",
+          "usedG": "4"
+        }
+      ],
+      "ratingScoreTotal": 20,
+      "ratingCount": 4,
+      "score": 0.7483909594372101,
+      "publishTime": "2025-12-02T19:42:12Z",
+      "downloadCount": 294,
+      "printCount": 127,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "2025-12-02_6d72739869f4e8.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/USe59f8188549c8e/501134622/instance/2025-12-02_6d72739869f4e8.jpg",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    }
+  ],
+  "license": "MakerWorld Exclusive License",
+  "allowReCreation": true,
+  "nsfw": false,
+  "originals": [],
+  "createTime": "2025-12-02T19:42:11Z",
+  "updateTime": "2025-12-08T10:47:37Z",
+  "modelSource": 1,
+  "designExtension": {
+    "design_setting": {
+      "allowOthersProfile": false,
+      "submitAsPrivate": false,
+      "designUpdateMsg": {
+        "noticeInstanceAuthor": false,
+        "noticeDownloadUser": false,
+        "content": "",
+        "images": null
+      },
+      "makerLab": "",
+      "makerLabVersion": ""
+    },
+    "design_pictures": [
+      {
+        "name": "cover",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USe59f8188549c8e/design/2025-12-02_6d72739869f4e8.jpg",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "1acb3190-24e9-4d3b-a37e-8378fabfb704.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USe59f8188549c8e/design/2025-12-02_5993a1d134679.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "8a992a7b-da93-44aa-b7b2-6b0fb99cc60b.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USe59f8188549c8e/design/2025-12-02_3007a9f6c3b96.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "WhatsApp Image 2025-12-04 at 07.50.49.jpeg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USe59f8188549c8e/design/2025-12-04_773ce28b268d2.jpeg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "67780ceb-734f-4383-98fe-c2cc0dc5f0fa.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USe59f8188549c8e/design/2025-12-02_1bc9fe5e506ce.jpg",
+        "isRealLifePhoto": 1
+      }
+    ],
+    "design_bom": [],
+    "design_guide": [],
+    "design_other": [],
+    "model_files": [
+      {
+        "thumbnailName": "3x1 6U Cable Tidy Gridfinity Box.jpeg",
+        "thumbnailSize": 17169,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USe59f8188549c8e/msfile/2025-12-02_ac81b7315a2e8.stl.jpeg?at=1765192646&exp=1765196246&key=f6377ca00bea9476a8f534e7d114254f&uid=0",
+        "modelName": "3x1 6U Cable Tidy Gridfinity Box.stl",
+        "modelSize": 407284,
+        "modelUrl": "",
+        "modelType": "stl",
+        "modelUpdateTime": "2025-12-02T19:33:46.978Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "4ce64ebc-ddb6-47b5-83ab-c2a3d29e6054",
+        "children": null
+      },
+      {
+        "thumbnailName": "Apple Clip.jpeg",
+        "thumbnailSize": 14688,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USe59f8188549c8e/msfile/2025-12-02_5b0752700ab328.stl.jpeg?at=1765192646&exp=1765196246&key=f6377ca00bea9476a8f534e7d114254f&uid=0",
+        "modelName": "Apple Clip.stl",
+        "modelSize": 68084,
+        "modelUrl": "",
+        "modelType": "stl",
+        "modelUpdateTime": "2025-12-02T19:33:46.976Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "d9226332-e4ee-43d9-82b5-92f5b67384fc",
+        "children": null
+      },
+      {
+        "thumbnailName": "Micro_Clip.jpeg",
+        "thumbnailSize": 14688,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USe59f8188549c8e/msfile/2025-12-02_c977a00f45068.stl.jpeg?at=1765192646&exp=1765196246&key=f6377ca00bea9476a8f534e7d114254f&uid=0",
+        "modelName": "Micro_Clip.stl",
+        "modelSize": 76284,
+        "modelUrl": "",
+        "modelType": "stl",
+        "modelUpdateTime": "2025-12-02T19:33:46.977Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "b15ed6df-4a92-450c-8e4a-223e67d21a3a",
+        "children": null
+      },
+      {
+        "thumbnailName": "USB_C_Clip.jpeg",
+        "thumbnailSize": 14688,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USe59f8188549c8e/msfile/2025-12-02_d2ea43c673b0a8.stl.jpeg?at=1765192646&exp=1765196246&key=f6377ca00bea9476a8f534e7d114254f&uid=0",
+        "modelName": "USB_C_Clip.stl",
+        "modelSize": 103284,
+        "modelUrl": "",
+        "modelType": "stl",
+        "modelUpdateTime": "2025-12-02T19:33:46.977Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "7fe54fd6-3be4-4cb0-9682-e56028973b65",
+        "children": null
+      }
+    ],
+    "instances_order": [],
+    "boms_needed": false,
+    "boms": [],
+    "boms_of_filaments": [],
+    "boms_of_materials": [],
+    "boms_v2": null,
+    "boms_of_filaments_v2": null,
+    "boms_of_materials_v2": null,
+    "boms_of_other_parts": "",
+    "boms_of_other_part_list": [],
+    "boms_links": [],
+    "preset": {
+      "type": "",
+      "filamentConfig": [],
+      "printerConfig": [],
+      "processConfig": [],
+      "printerSettings": [],
+      "file": {
+        "name": "",
+        "size": 0,
+        "url": ""
+      }
+    },
+    "bomsRegion": {
+      "name": "",
+      "icon": "",
+      "link": "",
+      "countries": null
+    }
+  },
+  "status": 1,
+  "defaultInstanceId": 2235050,
+  "isStaffPicked": false,
+  "pickReason": "",
+  "isPrintable": true,
+  "isOfficial": false,
+  "isPointRedeemable": false,
+  "pointRedeemDetail": {
+    "price": 0,
+    "sku": "",
+    "status": 0
+  },
+  "isAlreadyRedeemed": false,
+  "isExclusive": true,
+  "designCustomizeCount": 0,
+  "customizedByMakerLab": false,
+  "contest": {
+    "contestId": 0,
+    "rank": 0,
+    "status": 0,
+    "contestName": "",
+    "contestStatus": 0,
+    "comment": ""
+  },
+  "categoryByMakerLab": "",
+  "boostInfo": {
+    "total": 3,
+    "boostDesignCnt": 0,
+    "boostDesignUserCnt": 0,
+    "canBoost": false,
+    "availableTotal": 0
+  },
+  "preset": {
+    "type": "",
+    "filamentConfig": [],
+    "printerConfig": [],
+    "processConfig": [],
+    "printerSettings": [],
+    "file": {
+      "name": "",
+      "size": 0,
+      "url": ""
+    }
+  },
+  "coverLandscape": "",
+  "coverPortrait": "https://makerworld.bblmw.com/makerworld/model/USe59f8188549c8e/design/2025-12-02_6b82043d19c7d.jpg",
+  "steps": [],
+  "cyberBrick": {
+    "cyberBrickNeeded": false,
+    "mainControlConfig": {
+      "name": "",
+      "size": 0,
+      "url": "",
+      "uniKey": "",
+      "configName": "",
+      "note": "",
+      "encodeKey": "",
+      "encodeHash": "",
+      "fileCover": "",
+      "fileCoverTitle": "",
+      "checkSumFile": "",
+      "checkSum0": ""
+    },
+    "controlConfig": null,
+    "motionConfig": null,
+    "microPython": null,
+    "microPythonType": "",
+    "isOfficialController": false,
+    "controllerCover": {
+      "isRealLifePhoto": 0
+    },
+    "switchCovers": null,
+    "cyberBrickFramework": "",
+    "firmwareVersion": "",
+    "creationProtection": "",
+    "originMicroPython": null
+  },
+  "cyberBrickNeeded": false,
+  "isFeaturedBoms": false,
+  "isFeaturedCyberBrick": false,
+  "paidSetting": {
+    "isPaid": false,
+    "crowdfunding": 0
+  },
+  "hasBacked": false,
+  "isAIGC": false,
+  "crowdfundingInfo": {
+    "projectId": 0,
+    "rewardItemId": 0,
+    "title": "",
+    "subtitle": "",
+    "image": "",
+    "slug": ""
+  },
+  "abTestVariations": {
+    "bomPositionAndPrice": 0
+  },
+  "relateDesignDetail": null,
+  "relateDesignInfo": null,
+  "licenseDescriptionInfo": {
+    "title": "This user content is licensed under the MakerWorld Exclusive License.",
+    "content": "You may create derivative works based on this object, provided that all such derivative works are published exclusively on the MakerWorld platform and include proper attribution to the original creator. You may not share, upload, host, distribute, or publish this object—or any derivative work of this object—on any other digital platform, marketplace, or distribution channel. Commercial use of this object and any derivative works is strictly prohibited. This includes, but is not limited to, selling, renting, sublicensing, or using the object in any context in which you receive monetary compensation or other financial benefits."
+  },
+  "tagsOriginal": [
+    "GRIDFINITY",
+    "Gridfinity",
+    "GridFinity",
+    "gridfinity 1x3",
+    "1x3",
+    "bin",
+    "container",
+    "storage",
+    "organizer",
+    "organiser",
+    "cable",
+    "cables",
+    "Apple",
+    "iPhone",
+    "USB C",
+    "USB",
+    "Micro",
+    "compact",
+    "AMS"
+  ]
+}

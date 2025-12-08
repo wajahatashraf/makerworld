@@ -1,0 +1,1604 @@
+{
+  "id": 2085839,
+  "designType": 0,
+  "title": "Maker Screwbox",
+  "slug": "maker-screwbox",
+  "titleTranslated": "",
+  "coverUrl": "https://makerworld.bblmw.com/makerworld/model/USb57859a46b4888/design/2025-12-06_b00048736d4928.png",
+  "summary": "<p>This screw box is your perfect maker’s companion for organizing all your hardware. It comes in two sizes: an 80 mm version ideal for standard screws, and a 120 mm version perfect for larger screws and bits. Once mounted on the wall, the tilting design gives you easy access, plus you can grab the whole box and take it with you whenever you need it. </p><p>&nbsp;</p><p>You also get multiple style options: choose a clean no-logo version, or pick from SPAX, DeWalt, Milwaukee, Bosch, or Makita logos to match your favorite tool ecosystem. </p><p>&nbsp;</p><p>The box prints in three parts: an outer housing and a two-piece inner box. This eliminates the need for supports and makes it easy to customize the front face with text or labels to identify what’s inside. Once printed, just snap the back plate into the main box and you&#39;re ready to go. It’s a practical, maker-friendly storage solution for anyone who loves keeping their workspace organized! </p><p>&nbsp;</p><p>I printed everything in PLA and so far haven’t had any issues, but if you try it in PETG, let me know how it turns out :) </p><p>&nbsp;</p><p>I also made a video showing it in action: instagram.com/juan.themaker</p>",
+  "summaryTranslated": "",
+  "likeCount": 49,
+  "collectionCount": 82,
+  "shareCount": 0,
+  "printCount": 0,
+  "commentCount": 0,
+  "downloadCount": 52,
+  "rawModelFileDownloadCount": 21,
+  "readCount": 0,
+  "tags": [
+    "screw",
+    "box",
+    "container",
+    "bin",
+    "organizer",
+    "wallmount",
+    "spax",
+    "tornillo",
+    "box",
+    "tornillos",
+    "container",
+    "screws"
+  ],
+  "tagsTranslated": [
+    "screw",
+    "box",
+    "container",
+    "bin",
+    "organizer",
+    "wallmount",
+    "spax",
+    "tornillo",
+    "box",
+    "tornillos",
+    "container",
+    "screws"
+  ],
+  "designCreator": {
+    "uid": 2026856130,
+    "name": "JuanTheMaker",
+    "avatar": "https://public-cdn.bblmw.com/avatar/2026856130/2024-12-22_7a88821096ae6.jpg",
+    "fanCount": 61,
+    "followCount": 8,
+    "isFollowed": false,
+    "isBlacklist": false,
+    "certificated": false,
+    "handle": "JuanTheMaker",
+    "level": 13,
+    "gradeType": 2,
+    "canBeSubscribed": false,
+    "availableCreatorMembershipLevelCnt": 0,
+    "gotoPersonalHomepage": true,
+    "socialPreferenceMainSwitch": 1,
+    "blockUserChat": 1,
+    "blockUserCommentOrRatingOnModelOrProfile": 0,
+    "blockUserCommentOnPost": 0,
+    "blockUserMentionMe": 0
+  },
+  "designCreatorCustomization": {
+    "designHeader": "",
+    "designHeaderTranslated": "",
+    "designFooter": "",
+    "designFooterTranslated": ""
+  },
+  "categories": [
+    {
+      "id": 701,
+      "name": "Organizers",
+      "slug": "",
+      "picUrl": "",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    },
+    {
+      "id": 700,
+      "name": "Tools",
+      "slug": "",
+      "picUrl": "https://public-cdn.bambulab.com/category/tools.svg",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    }
+  ],
+  "modelId": "USb57859a46b4888",
+  "hasLike": false,
+  "hasDislike": false,
+  "hasCollect": false,
+  "instances": [
+    {
+      "id": 2254361,
+      "profileId": 507585249,
+      "profile2dId": "",
+      "status": 1,
+      "title": "80mm and 120mm versions, all logo variations included",
+      "titleTranslated": "",
+      "summary": "<p>.2mm layer height,</p><p>2 walls</p><p>15% infill</p><p>Logos are already painted on the boxes</p><p>&nbsp;</p>",
+      "summaryTranslated": "",
+      "createTime": "2025-12-07T04:08:37Z",
+      "updateTime": "2025-12-08T11:11:19Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "MSB 10.png",
+              "url": "https://makerworld.bblmw.com/makerworld/model/USb57859a46b4888/507585249/instance/2025-12-06_a54cf8a2ce4268.png",
+              "isRealLifePhoto": 1
+            },
+            {
+              "name": "MSB 6.png",
+              "url": "https://makerworld.bblmw.com/makerworld/model/USb57859a46b4888/507585249/instance/2025-12-06_b0c7ae16f95d88.png",
+              "isRealLifePhoto": 1
+            },
+            {
+              "name": "MSB 5.png",
+              "url": "https://makerworld.bblmw.com/makerworld/model/USb57859a46b4888/507585249/instance/2025-12-06_29272314de9e28.png",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "N2S",
+            "devProductName": "A1",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C12",
+              "devProductName": "P1S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "120mm Outer Box",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USb57859a46b4888/507585249/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 9861,
+              "weight": 99,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#000000",
+                  "usedM": "32.95",
+                  "usedG": "99"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 2,
+              "name": "120mm Main Box No Logo",
+              "thumbnail": {
+                "name": "plate_2.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USb57859a46b4888/507585249/instance/plate_2.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 9980,
+              "weight": 90,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#000000",
+                  "usedM": "29.97",
+                  "usedG": "90"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 3,
+              "name": "120mm Main Box Spax",
+              "thumbnail": {
+                "name": "plate_3.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USb57859a46b4888/507585249/instance/plate_3.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 10282,
+              "weight": 92,
+              "filaments": [
+                {
+                  "id": "2",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "0.49",
+                  "usedG": "2"
+                },
+                {
+                  "id": "3",
+                  "type": "PLA",
+                  "color": "#13C629",
+                  "usedM": "29.95",
+                  "usedG": "90"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 4,
+              "name": "120mm Main Box DeWalt",
+              "thumbnail": {
+                "name": "plate_4.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USb57859a46b4888/507585249/instance/plate_4.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 10395,
+              "weight": 93,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#000000",
+                  "usedM": "0.43",
+                  "usedG": "2"
+                },
+                {
+                  "id": "4",
+                  "type": "PLA",
+                  "color": "#F2C409",
+                  "usedM": "30.22",
+                  "usedG": "91"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 5,
+              "name": "120mm Main Box Milwaukee",
+              "thumbnail": {
+                "name": "plate_5.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USb57859a46b4888/507585249/instance/plate_5.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 10418,
+              "weight": 92,
+              "filaments": [
+                {
+                  "id": "2",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "0.56",
+                  "usedG": "2"
+                },
+                {
+                  "id": "5",
+                  "type": "PLA",
+                  "color": "#EA0000",
+                  "usedM": "30.00",
+                  "usedG": "90"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 6,
+              "name": "120mm Main Box Makita",
+              "thumbnail": {
+                "name": "plate_6.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USb57859a46b4888/507585249/instance/plate_6.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 10447,
+              "weight": 93,
+              "filaments": [
+                {
+                  "id": "2",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "0.67",
+                  "usedG": "3"
+                },
+                {
+                  "id": "7",
+                  "type": "PLA",
+                  "color": "#408080",
+                  "usedM": "29.95",
+                  "usedG": "90"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 7,
+              "name": "120mm Main Box Bosch",
+              "thumbnail": {
+                "name": "plate_7.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USb57859a46b4888/507585249/instance/plate_7.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 10724,
+              "weight": 94,
+              "filaments": [
+                {
+                  "id": "2",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "0.46",
+                  "usedG": "2"
+                },
+                {
+                  "id": "5",
+                  "type": "PLA",
+                  "color": "#EA0000",
+                  "usedM": "0.58",
+                  "usedG": "2"
+                },
+                {
+                  "id": "6",
+                  "type": "PLA",
+                  "color": "#004080",
+                  "usedM": "29.94",
+                  "usedG": "90"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 8,
+              "name": "80mm Outer Box",
+              "thumbnail": {
+                "name": "plate_8.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USb57859a46b4888/507585249/instance/plate_8.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 8137,
+              "weight": 76,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#000000",
+                  "usedM": "25.46",
+                  "usedG": "76"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 9,
+              "name": "80mm Main Box No Logo",
+              "thumbnail": {
+                "name": "plate_9.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USb57859a46b4888/507585249/instance/plate_9.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 8022,
+              "weight": 69,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#000000",
+                  "usedM": "22.84",
+                  "usedG": "69"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 10,
+              "name": "80mm Main Box Spax",
+              "thumbnail": {
+                "name": "plate_10.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USb57859a46b4888/507585249/instance/plate_10.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 8491,
+              "weight": 70,
+              "filaments": [
+                {
+                  "id": "2",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "0.49",
+                  "usedG": "2"
+                },
+                {
+                  "id": "3",
+                  "type": "PLA",
+                  "color": "#13C629",
+                  "usedM": "22.77",
+                  "usedG": "68"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 11,
+              "name": "80mm Main Box DeWalt",
+              "thumbnail": {
+                "name": "plate_11.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USb57859a46b4888/507585249/instance/plate_11.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 8591,
+              "weight": 71,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#000000",
+                  "usedM": "0.40",
+                  "usedG": "2"
+                },
+                {
+                  "id": "4",
+                  "type": "PLA",
+                  "color": "#F2C409",
+                  "usedM": "23.06",
+                  "usedG": "69"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 12,
+              "name": "80mm Main Box Milwaukee",
+              "thumbnail": {
+                "name": "plate_12.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USb57859a46b4888/507585249/instance/plate_12.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 8584,
+              "weight": 71,
+              "filaments": [
+                {
+                  "id": "2",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "0.53",
+                  "usedG": "2"
+                },
+                {
+                  "id": "5",
+                  "type": "PLA",
+                  "color": "#EA0000",
+                  "usedM": "22.83",
+                  "usedG": "69"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 13,
+              "name": "80mm Main Box Makita",
+              "thumbnail": {
+                "name": "plate_13.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USb57859a46b4888/507585249/instance/plate_13.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 8645,
+              "weight": 70,
+              "filaments": [
+                {
+                  "id": "2",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "0.67",
+                  "usedG": "2"
+                },
+                {
+                  "id": "7",
+                  "type": "PLA",
+                  "color": "#408080",
+                  "usedM": "22.76",
+                  "usedG": "68"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 14,
+              "name": "80mm Main Box Bosch",
+              "thumbnail": {
+                "name": "plate_14.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USb57859a46b4888/507585249/instance/plate_14.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 8904,
+              "weight": 72,
+              "filaments": [
+                {
+                  "id": "2",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "0.46",
+                  "usedG": "2"
+                },
+                {
+                  "id": "5",
+                  "type": "PLA",
+                  "color": "#EA0000",
+                  "usedM": "0.56",
+                  "usedG": "2"
+                },
+                {
+                  "id": "6",
+                  "type": "PLA",
+                  "color": "#004080",
+                  "usedM": "22.75",
+                  "usedG": "68"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 131481,
+      "weight": 1152,
+      "instanceCreator": {
+        "uid": 2026856130,
+        "name": "JuanTheMaker",
+        "avatar": "https://public-cdn.bblmw.com/avatar/2026856130/2024-12-22_7a88821096ae6.jpg",
+        "fanCount": 61,
+        "followCount": 8,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "JuanTheMaker",
+        "level": 13,
+        "gradeType": 2,
+        "canBeSubscribed": false,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/USb57859a46b4888/507585249/instance/2025-12-06_a54cf8a2ce4268.png",
+      "materialCnt": 7,
+      "isDefault": false,
+      "materialColorCnt": 7,
+      "needAms": true,
+      "instanceFilaments": [
+        {
+          "type": "PLA",
+          "color": "#000000",
+          "usedM": "112.05",
+          "usedG": "338"
+        },
+        {
+          "type": "PLA",
+          "color": "#FFFFFF",
+          "usedM": "4.33",
+          "usedG": "17"
+        },
+        {
+          "type": "PLA",
+          "color": "#13C629",
+          "usedM": "52.72",
+          "usedG": "158"
+        },
+        {
+          "type": "PLA",
+          "color": "#F2C409",
+          "usedM": "53.28",
+          "usedG": "160"
+        },
+        {
+          "type": "PLA",
+          "color": "#EA0000",
+          "usedM": "53.97",
+          "usedG": "163"
+        },
+        {
+          "type": "PLA",
+          "color": "#408080",
+          "usedM": "52.71",
+          "usedG": "158"
+        },
+        {
+          "type": "PLA",
+          "color": "#004080",
+          "usedM": "52.69",
+          "usedG": "158"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-07T04:08:27Z",
+      "downloadCount": 31,
+      "printCount": 0,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "MSB 10.png",
+          "url": "https://makerworld.bblmw.com/makerworld/model/USb57859a46b4888/507585249/instance/2025-12-06_a54cf8a2ce4268.png",
+          "isRealLifePhoto": 1
+        },
+        {
+          "name": "MSB 6.png",
+          "url": "https://makerworld.bblmw.com/makerworld/model/USb57859a46b4888/507585249/instance/2025-12-06_b0c7ae16f95d88.png",
+          "isRealLifePhoto": 1
+        },
+        {
+          "name": "MSB 5.png",
+          "url": "https://makerworld.bblmw.com/makerworld/model/USb57859a46b4888/507585249/instance/2025-12-06_29272314de9e28.png",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    }
+  ],
+  "license": "BY",
+  "allowReCreation": true,
+  "nsfw": false,
+  "originals": [],
+  "createTime": "2025-12-07T04:08:27Z",
+  "updateTime": "2025-12-08T11:13:59Z",
+  "modelSource": 1,
+  "designExtension": {
+    "design_setting": {
+      "allowOthersProfile": false,
+      "submitAsPrivate": false,
+      "designUpdateMsg": {
+        "noticeInstanceAuthor": false,
+        "noticeDownloadUser": false,
+        "content": "",
+        "images": null
+      },
+      "makerLab": "",
+      "makerLabVersion": ""
+    },
+    "design_pictures": [
+      {
+        "name": "cover",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USb57859a46b4888/design/2025-12-06_b00048736d4928.png",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "MSB 2.png",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USb57859a46b4888/design/2025-12-06_137c00e03a3b3.png",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "MSB 6.png",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USb57859a46b4888/design/2025-12-06_07ce2173f95818.png",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "MSB 5.png",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USb57859a46b4888/design/2025-12-06_ad4ed2ae9969d8.png",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "MSB 8.png",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USb57859a46b4888/design/2025-12-06_1aa0dd6040f7f8.png",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "MSB 10.png",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USb57859a46b4888/design/2025-12-06_2ea016679dc988.png",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "MSB 11.png",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USb57859a46b4888/design/2025-12-06_cb7acffef43de.png",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "MSB 13.png",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USb57859a46b4888/design/2025-12-06_7e96593699e4e.png",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "MSB 17.png",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USb57859a46b4888/design/2025-12-06_42d0e3ee785f98.png",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "MSB 18.png",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USb57859a46b4888/design/2025-12-06_c80a9fe89876.png",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "MSB 19.png",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USb57859a46b4888/design/2025-12-06_814c28172c2298.png",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "MSB 20.png",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USb57859a46b4888/design/2025-12-06_c519e318bee0c8.png",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "MSB 21.png",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USb57859a46b4888/design/2025-12-06_eea93155f9b08.png",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "MSB 1.png",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USb57859a46b4888/design/2025-12-06_c85ff7207d82e.png",
+        "isRealLifePhoto": 1
+      }
+    ],
+    "design_bom": [],
+    "design_guide": [],
+    "design_other": [],
+    "model_files": [
+      {
+        "thumbnailName": "",
+        "thumbnailSize": 0,
+        "thumbnailUrl": "",
+        "modelName": "",
+        "modelSize": 0,
+        "modelUrl": "",
+        "modelType": "",
+        "modelUpdateTime": "",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": true,
+        "dirName": "80mm Screwbox",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "87e882fc-669e-4e20-a97d-e2e51096e7d5",
+        "children": [
+          {
+            "thumbnailName": "Maker Screwbox 80mm Outer Box.jpeg",
+            "thumbnailSize": 14421,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USb57859a46b4888/msfile/2025-12-06_ac1d6a704230e8.stl.jpeg?at=1765192650&exp=1765196250&key=630598b7f012bcf40eb6b83fa800d23b&uid=0",
+            "modelName": "Maker Screwbox 80mm Outer Box.stl",
+            "modelSize": 63684,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-07T03:48:58.820Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "ab02376b-8370-49d1-8bf8-8d32ed2fbbb1",
+            "children": null
+          },
+          {
+            "thumbnailName": "Maker Screwbox 80mm Back Lid.jpeg",
+            "thumbnailSize": 14427,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USb57859a46b4888/msfile/2025-12-06_4f00b4a9ed47a.stl.jpeg?at=1765192650&exp=1765196250&key=630598b7f012bcf40eb6b83fa800d23b&uid=0",
+            "modelName": "Maker Screwbox 80mm Back Lid.stl",
+            "modelSize": 138484,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-07T03:48:58.699Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "9851bc88-0ebe-4cf5-a62b-a72e9308ae43",
+            "children": null
+          },
+          {
+            "thumbnailName": "Maker Screwbox 80mm Main Box.jpeg",
+            "thumbnailSize": 12340,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USb57859a46b4888/msfile/2025-12-06_058c3fd02eb9e.stl.jpeg?at=1765192650&exp=1765196250&key=630598b7f012bcf40eb6b83fa800d23b&uid=0",
+            "modelName": "Maker Screwbox 80mm Main Box.stl",
+            "modelSize": 142284,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-07T03:48:58.819Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "19f9e7c4-c7b4-4602-a4bb-15ca4d23ed3b",
+            "children": null
+          },
+          {
+            "thumbnailName": "Maker Screwbox 80mm Main Box Spax.jpeg",
+            "thumbnailSize": 12341,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USb57859a46b4888/msfile/2025-12-06_8f401bf5096a38.stl.jpeg?at=1765192650&exp=1765196250&key=630598b7f012bcf40eb6b83fa800d23b&uid=0",
+            "modelName": "Maker Screwbox 80mm Main Box Spax.stl",
+            "modelSize": 371484,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-07T03:48:58.814Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "846e1693-eb42-4043-94fa-cded5a717f67",
+            "children": null
+          },
+          {
+            "thumbnailName": "Maker Screwbox 80mm Main Box Dewalt.jpeg",
+            "thumbnailSize": 12339,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USb57859a46b4888/msfile/2025-12-06_ad77c0d2c9def8.stl.jpeg?at=1765192650&exp=1765196250&key=630598b7f012bcf40eb6b83fa800d23b&uid=0",
+            "modelName": "Maker Screwbox 80mm Main Box Dewalt.stl",
+            "modelSize": 214484,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-07T03:48:58.766Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "8441967a-db38-457c-ab57-f60afba8e3fa",
+            "children": null
+          },
+          {
+            "thumbnailName": "Maker Screwbox 80mm Main Box Milwaukee.jpeg",
+            "thumbnailSize": 12350,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USb57859a46b4888/msfile/2025-12-06_9968f0a4c8301.stl.jpeg?at=1765192650&exp=1765196250&key=630598b7f012bcf40eb6b83fa800d23b&uid=0",
+            "modelName": "Maker Screwbox 80mm Main Box Milwaukee.stl",
+            "modelSize": 423284,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-07T03:48:58.784Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "dc8ee6f8-5501-447c-b896-e9f574c20e1c",
+            "children": null
+          },
+          {
+            "thumbnailName": "Maker Screwbox 80mm Main Box Makita.jpeg",
+            "thumbnailSize": 12341,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USb57859a46b4888/msfile/2025-12-06_f552918ec70238.stl.jpeg?at=1765192650&exp=1765196250&key=630598b7f012bcf40eb6b83fa800d23b&uid=0",
+            "modelName": "Maker Screwbox 80mm Main Box Makita.stl",
+            "modelSize": 294484,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-07T03:48:58.772Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "e77583e4-de09-4897-8682-8d4236864173",
+            "children": null
+          },
+          {
+            "thumbnailName": "Maker Screwbox 80mm Main Box Bosch.jpeg",
+            "thumbnailSize": 12353,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USb57859a46b4888/msfile/2025-12-06_495a878a7c8688.stl.jpeg?at=1765192650&exp=1765196250&key=630598b7f012bcf40eb6b83fa800d23b&uid=0",
+            "modelName": "Maker Screwbox 80mm Main Box Bosch.stl",
+            "modelSize": 454284,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-07T03:48:58.741Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "db76388f-444f-4c82-9527-aca04edfbbdc",
+            "children": null
+          }
+        ]
+      },
+      {
+        "thumbnailName": "",
+        "thumbnailSize": 0,
+        "thumbnailUrl": "",
+        "modelName": "",
+        "modelSize": 0,
+        "modelUrl": "",
+        "modelType": "",
+        "modelUpdateTime": "",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": true,
+        "dirName": "120mm Screwbox",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "a9cc866c-868d-41c0-b3ea-c91b5c268b63",
+        "children": [
+          {
+            "thumbnailName": "Maker Screwbox 120mm Outer Box.jpeg",
+            "thumbnailSize": 14521,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USb57859a46b4888/msfile/2025-12-06_63d6f9d35bad38.stl.jpeg?at=1765192650&exp=1765196250&key=630598b7f012bcf40eb6b83fa800d23b&uid=0",
+            "modelName": "Maker Screwbox 120mm Outer Box.stl",
+            "modelSize": 61484,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-07T03:48:58.998Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "b1947542-1637-465e-9b38-d4b448ab1322",
+            "children": null
+          },
+          {
+            "thumbnailName": "Maker Screwbox 120mm Back Lid.jpeg",
+            "thumbnailSize": 12764,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USb57859a46b4888/msfile/2025-12-06_4429946b263a6.stl.jpeg?at=1765192650&exp=1765196250&key=630598b7f012bcf40eb6b83fa800d23b&uid=0",
+            "modelName": "Maker Screwbox 120mm Back Lid.stl",
+            "modelSize": 177584,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-07T03:48:58.831Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "26073919-4834-4ebc-9eee-be9f7ad27252",
+            "children": null
+          },
+          {
+            "thumbnailName": "Maker Screwbox 120mm Main Box.jpeg",
+            "thumbnailSize": 11698,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USb57859a46b4888/msfile/2025-12-06_7483083f36aa98.stl.jpeg?at=1765192650&exp=1765196250&key=630598b7f012bcf40eb6b83fa800d23b&uid=0",
+            "modelName": "Maker Screwbox 120mm Main Box.stl",
+            "modelSize": 144684,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-07T03:48:58.998Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "02e3ed5b-01c5-442f-9a26-efc118be6d24",
+            "children": null
+          },
+          {
+            "thumbnailName": "Maker Screwbox 120mm Main Box Spax.jpeg",
+            "thumbnailSize": 11889,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USb57859a46b4888/msfile/2025-12-06_d8f17d262037b8.stl.jpeg?at=1765192650&exp=1765196250&key=630598b7f012bcf40eb6b83fa800d23b&uid=0",
+            "modelName": "Maker Screwbox 120mm Main Box Spax.stl",
+            "modelSize": 744484,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-07T03:48:58.961Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "f2e7094c-909f-492d-b264-ce634a9cd5cc",
+            "children": null
+          },
+          {
+            "thumbnailName": "Maker Screwbox 120mm Main Box Dewalt.jpeg",
+            "thumbnailSize": 11939,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USb57859a46b4888/msfile/2025-12-06_61e634066a64e8.stl.jpeg?at=1765192650&exp=1765196250&key=630598b7f012bcf40eb6b83fa800d23b&uid=0",
+            "modelName": "Maker Screwbox 120mm Main Box Dewalt.stl",
+            "modelSize": 221384,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-07T03:48:58.900Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "32923051-57a6-42cc-b20c-e989b2a9c03f",
+            "children": null
+          },
+          {
+            "thumbnailName": "Maker Screwbox 120mm Main Box Milwaukee.jpeg",
+            "thumbnailSize": 11939,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USb57859a46b4888/msfile/2025-12-06_da2cbfac333ac.stl.jpeg?at=1765192650&exp=1765196250&key=630598b7f012bcf40eb6b83fa800d23b&uid=0",
+            "modelName": "Maker Screwbox 120mm Main Box Milwaukee.stl",
+            "modelSize": 428884,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-07T03:48:58.952Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "69ca6dae-be6e-4dd7-a5c9-977b454bc15c",
+            "children": null
+          },
+          {
+            "thumbnailName": "Maker Screwbox 120mm Main Box Makita.jpeg",
+            "thumbnailSize": 11939,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USb57859a46b4888/msfile/2025-12-06_0775083a012d1.stl.jpeg?at=1765192650&exp=1765196250&key=630598b7f012bcf40eb6b83fa800d23b&uid=0",
+            "modelName": "Maker Screwbox 120mm Main Box Makita.stl",
+            "modelSize": 299684,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-07T03:48:58.930Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "50588b1b-2d4f-44ce-9018-7c0f7df51a5a",
+            "children": null
+          },
+          {
+            "thumbnailName": "Maker Screwbox 120mm Main Box Bosch.jpeg",
+            "thumbnailSize": 11939,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USb57859a46b4888/msfile/2025-12-06_b16281f681d74.stl.jpeg?at=1765192650&exp=1765196250&key=630598b7f012bcf40eb6b83fa800d23b&uid=0",
+            "modelName": "Maker Screwbox 120mm Main Box Bosch.stl",
+            "modelSize": 454384,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-07T03:48:58.866Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "ea157de2-d035-4e6e-b29c-a2442d10a930",
+            "children": null
+          }
+        ]
+      }
+    ],
+    "instances_order": [],
+    "boms_needed": false,
+    "boms": [],
+    "boms_of_filaments": [],
+    "boms_of_materials": [],
+    "boms_v2": null,
+    "boms_of_filaments_v2": null,
+    "boms_of_materials_v2": null,
+    "boms_of_other_parts": "",
+    "boms_of_other_part_list": [],
+    "boms_links": [],
+    "preset": {
+      "type": "",
+      "filamentConfig": [],
+      "printerConfig": [],
+      "processConfig": [],
+      "printerSettings": [],
+      "file": {
+        "name": "",
+        "size": 0,
+        "url": ""
+      }
+    },
+    "bomsRegion": {
+      "name": "",
+      "icon": "",
+      "link": "",
+      "countries": null
+    }
+  },
+  "status": 1,
+  "defaultInstanceId": 2254361,
+  "isStaffPicked": false,
+  "pickReason": "",
+  "isPrintable": true,
+  "isOfficial": false,
+  "isPointRedeemable": false,
+  "pointRedeemDetail": {
+    "price": 0,
+    "sku": "",
+    "status": 0
+  },
+  "isAlreadyRedeemed": false,
+  "isExclusive": false,
+  "designCustomizeCount": 0,
+  "customizedByMakerLab": false,
+  "contest": {
+    "contestId": 0,
+    "rank": 0,
+    "status": 0,
+    "contestName": "",
+    "contestStatus": 0,
+    "comment": ""
+  },
+  "categoryByMakerLab": "",
+  "boostInfo": {
+    "total": 3,
+    "boostDesignCnt": 0,
+    "boostDesignUserCnt": 0,
+    "canBoost": false,
+    "availableTotal": 0
+  },
+  "preset": {
+    "type": "",
+    "filamentConfig": [],
+    "printerConfig": [],
+    "processConfig": [],
+    "printerSettings": [],
+    "file": {
+      "name": "",
+      "size": 0,
+      "url": ""
+    }
+  },
+  "coverLandscape": "",
+  "coverPortrait": "https://makerworld.bblmw.com/makerworld/model/USb57859a46b4888/design/2025-12-06_8a1f3756ae73d8.png",
+  "steps": [],
+  "cyberBrick": {
+    "cyberBrickNeeded": false,
+    "mainControlConfig": {
+      "name": "",
+      "size": 0,
+      "url": "",
+      "uniKey": "",
+      "configName": "",
+      "note": "",
+      "encodeKey": "",
+      "encodeHash": "",
+      "fileCover": "",
+      "fileCoverTitle": "",
+      "checkSumFile": "",
+      "checkSum0": ""
+    },
+    "controlConfig": null,
+    "motionConfig": null,
+    "microPython": null,
+    "microPythonType": "",
+    "isOfficialController": false,
+    "controllerCover": {
+      "isRealLifePhoto": 0
+    },
+    "switchCovers": null,
+    "cyberBrickFramework": "",
+    "firmwareVersion": "",
+    "creationProtection": "",
+    "originMicroPython": null
+  },
+  "cyberBrickNeeded": false,
+  "isFeaturedBoms": false,
+  "isFeaturedCyberBrick": false,
+  "paidSetting": {
+    "isPaid": false,
+    "crowdfunding": 0
+  },
+  "hasBacked": false,
+  "isAIGC": false,
+  "crowdfundingInfo": {
+    "projectId": 0,
+    "rewardItemId": 0,
+    "title": "",
+    "subtitle": "",
+    "image": "",
+    "slug": ""
+  },
+  "abTestVariations": {
+    "bomPositionAndPrice": 0
+  },
+  "relateDesignDetail": null,
+  "relateDesignInfo": null,
+  "licenseDescriptionInfo": {
+    "title": "",
+    "content": ""
+  },
+  "tagsOriginal": [
+    "screw",
+    "box",
+    "container",
+    "bin",
+    "organizer",
+    "wallmount",
+    "spax",
+    "tornillo",
+    "caja",
+    "tornillos",
+    "contenedor",
+    "screws"
+  ]
+}

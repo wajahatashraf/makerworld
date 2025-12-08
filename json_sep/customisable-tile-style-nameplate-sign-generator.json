@@ -1,0 +1,638 @@
+{
+  "id": 2077794,
+  "designType": 0,
+  "title": "Customisable Tile Style Nameplate Sign Generator",
+  "slug": "customisable-tile-style-nameplate-sign-generator",
+  "titleTranslated": "",
+  "coverUrl": "https://makerworld.bblmw.com/makerworld/model/USa62488ee3f01b8/design/2025-12-04_d5eb2f4a593f.jpg",
+  "summary": "<h2>⭐ <strong>Customisable Tile-Style Sign Generator</strong></h2><p>Create your own personalised tile-style nameplate with this easy-to-use OpenSCAD customiser!<br>Perfect for bedroom signs, nameplates, toybox labels, office displays, craft stalls, and gifts.</p><p>This customiser builds a bold, playful “tile block” aesthetic using individual connected tiles, each with a raised letter on top. Simple, clean, and prints beautifully.</p><p>&nbsp;</p><h2>🔧 <strong>Main Features</strong></h2><h3>🧱 <strong>Tile-Block Text Design</strong></h3><p>Your sign is built one tile per character, joined together in a seamless strip.<br>This gives a fun and modern look that works great for both short and long names.</p><h3>🎨 <strong>Two-Colour Preview</strong></h3><p>Choose different colours for:</p><ul><li>Base tiles</li><li>Raised letters</li></ul><p>(Colours are visual only — actual colour changes are done in your slicer.) You can print in two or more colours, printing each character in a  different colour can offer a cool aesthetic. </p><h3>✏️ <strong>Built-In Font Options </strong></h3><p>This model includes a curated selection of 20 MakerWorld-safe fonts covering a variety of styles:</p><ul><li><strong>Chunky / Bold</strong></li><li><strong>Rounded / Soft-edge</strong></li><li><strong>Modern Sans-Serif</strong></li><li><strong>Classic Serif</strong></li><li><strong>Handwritten / Playful</strong></li><li><strong>Blocky / Pixel-inspired</strong></li><li><strong>Futuristic / Tech-style</strong></li><li><strong>Decorative / Themed</strong></li></ul><p>Perfect for giving your sign the exact personality you want.</p><h3>🧩 <strong>Optional Puzzle-Style Tabs</strong></h3><p>The tiles can include connecting tabs for a “puzzle piece” look — or you can disable them for a clean straight-edged bar.</p><h3>🟦 <strong>Fully Adjustable Dimensions</strong></h3><p>You can customise:</p><ul><li>Tile width</li><li>Tile height</li><li>Corner radius</li><li>Puzzle tab radius</li><li>Base thickness</li><li>Raised letter height</li><li>Font size</li></ul><p>This lets you create compact, chunky signs or big display pieces.</p><h3>🔲 <strong>Optional Rounded Edge Fillet</strong></h3><p>Turn on a subtle smoothing effect that softens harsh edges for a more premium feel.</p><h3>🖨️ <strong>Print-Friendly Geometry</strong></h3><p>The model prints flat on the bed with no supports required.<br>Raised letters print cleanly on almost any printer and are ideal for minimal colour-swap printing.</p><p>&nbsp;</p><h2>🖨️ <strong>Suggested Print Settings</strong></h2><ul><li><strong>Material:</strong> PLA or PETG</li><li><strong>Layer height:</strong> 0.16–0.28 mm depending on size</li><li><strong>Supports:</strong> None</li><li><strong>Brim/Raft:</strong> Optional - usually not required</li><li><strong>Orientation:</strong> Print flat on the build plate with text facing upwards</li><li><strong>Multi-colour printing:</strong> Use ‘Height Range&#39; painting for easy two colour printing or ‘Fill’ to colour individual characters</li><li><strong>Ironing: </strong>Optional, but recommended for best finish</li><li><strong>Other Settings: </strong>Wall Generator - Arachne</li></ul><p>&nbsp;</p><h2>🚀 <strong>How to Use the Customiser</strong></h2><ol><li>Enter your sign text</li><li>Pick your preferred font</li><li>Pick your preview colours</li><li>Adjust tile size, thickness, and corner radius</li><li>Choose whether puzzle-tabs are enabled</li><li>Generate the model, download and print!</li></ol>",
+  "summaryTranslated": "",
+  "likeCount": 5,
+  "collectionCount": 10,
+  "shareCount": 0,
+  "printCount": 3,
+  "commentCount": 0,
+  "downloadCount": 18,
+  "rawModelFileDownloadCount": 14,
+  "readCount": 0,
+  "tags": [
+    "parametric",
+    "customisable",
+    "customizable",
+    "sign",
+    "nameplate",
+    "name sign",
+    "door sign",
+    "name plate",
+    "tile",
+    "openscad",
+    "bedroom",
+    "desk sign",
+    "personalisable",
+    "personalized"
+  ],
+  "tagsTranslated": [
+    "parametric",
+    "customisable",
+    "customizable",
+    "sign",
+    "nameplate",
+    "name sign",
+    "door sign",
+    "name plate",
+    "tile",
+    "openscad",
+    "bedroom",
+    "desk sign",
+    "personalisable",
+    "personalized"
+  ],
+  "designCreator": {
+    "uid": 3653197275,
+    "name": "scottd321",
+    "avatar": "https://public-cdn.bblmw.com/default/avatar.png",
+    "fanCount": 2,
+    "followCount": 5,
+    "isFollowed": false,
+    "isBlacklist": false,
+    "certificated": false,
+    "handle": "scottd321",
+    "level": 18,
+    "gradeType": 2,
+    "canBeSubscribed": false,
+    "availableCreatorMembershipLevelCnt": 0,
+    "gotoPersonalHomepage": true,
+    "socialPreferenceMainSwitch": 1,
+    "blockUserChat": 1,
+    "blockUserCommentOrRatingOnModelOrProfile": 0,
+    "blockUserCommentOnPost": 0,
+    "blockUserMentionMe": 0
+  },
+  "designCreatorCustomization": {
+    "designHeader": "",
+    "designHeaderTranslated": "",
+    "designFooter": "",
+    "designFooterTranslated": ""
+  },
+  "categories": [
+    {
+      "id": 102,
+      "name": "Signs & Logos",
+      "slug": "",
+      "picUrl": "",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    },
+    {
+      "id": 100,
+      "name": "Art",
+      "slug": "",
+      "picUrl": "https://public-cdn.bambulab.com/category/art.svg",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    }
+  ],
+  "modelId": "USa62488ee3f01b8",
+  "hasLike": false,
+  "hasDislike": false,
+  "hasCollect": false,
+  "instances": [
+    {
+      "id": 2244917,
+      "profileId": 504423062,
+      "profile2dId": "",
+      "status": 1,
+      "title": "0.2mm layer, 2 walls, 10% infill",
+      "titleTranslated": "",
+      "summary": "<p>Cole sign, 0.2mm Layer Height, 2 Walls, 10% Infill</p><p>Each character individually coloured</p>",
+      "summaryTranslated": "",
+      "createTime": "2025-12-04T23:46:52Z",
+      "updateTime": "2025-12-07T11:12:08Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "2025-12-04_d5eb2f4a593f.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/USa62488ee3f01b8/504423062/instance/2025-12-04_d5eb2f4a593f.jpg",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "BL-P001",
+            "devProductName": "X1 Carbon",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N2S",
+              "devProductName": "A1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C12",
+              "devProductName": "P1S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USa62488ee3f01b8/504423062/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 9187,
+              "weight": 68,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#161616",
+                  "usedM": "14.81",
+                  "usedG": "45"
+                },
+                {
+                  "id": "2",
+                  "type": "PLA",
+                  "color": "#FF6A13",
+                  "usedM": "2.53",
+                  "usedG": "8"
+                },
+                {
+                  "id": "3",
+                  "type": "PLA",
+                  "color": "#76D9F4",
+                  "usedM": "2.99",
+                  "usedG": "9"
+                },
+                {
+                  "id": "4",
+                  "type": "PLA",
+                  "color": "#0ACC38",
+                  "usedM": "1.96",
+                  "usedG": "6"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": true,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 9187,
+      "weight": 68,
+      "instanceCreator": {
+        "uid": 3653197275,
+        "name": "scottd321",
+        "avatar": "https://public-cdn.bblmw.com/default/avatar.png",
+        "fanCount": 2,
+        "followCount": 5,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "scottd321",
+        "level": 18,
+        "gradeType": 2,
+        "canBeSubscribed": false,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/USa62488ee3f01b8/504423062/instance/2025-12-04_d5eb2f4a593f.jpg",
+      "materialCnt": 4,
+      "isDefault": false,
+      "materialColorCnt": 4,
+      "needAms": true,
+      "instanceFilaments": [
+        {
+          "type": "PLA",
+          "color": "#161616",
+          "usedM": "14.81",
+          "usedG": "45"
+        },
+        {
+          "type": "PLA",
+          "color": "#FF6A13",
+          "usedM": "2.53",
+          "usedG": "8"
+        },
+        {
+          "type": "PLA",
+          "color": "#76D9F4",
+          "usedM": "2.99",
+          "usedG": "9"
+        },
+        {
+          "type": "PLA",
+          "color": "#0ACC38",
+          "usedM": "1.96",
+          "usedG": "6"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-04T23:46:50Z",
+      "downloadCount": 4,
+      "printCount": 0,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "2025-12-04_d5eb2f4a593f.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/USa62488ee3f01b8/504423062/instance/2025-12-04_d5eb2f4a593f.jpg",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    }
+  ],
+  "license": "Standard Digital File License",
+  "allowReCreation": false,
+  "nsfw": false,
+  "originals": [],
+  "createTime": "2025-12-04T23:46:50Z",
+  "updateTime": "2025-12-08T02:12:02Z",
+  "modelSource": 1,
+  "designExtension": {
+    "design_setting": {
+      "allowOthersProfile": false,
+      "submitAsPrivate": false,
+      "designUpdateMsg": {
+        "noticeInstanceAuthor": false,
+        "noticeDownloadUser": false,
+        "content": "",
+        "images": null
+      },
+      "makerLab": "",
+      "makerLabVersion": ""
+    },
+    "design_pictures": [
+      {
+        "name": "cover",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USa62488ee3f01b8/design/2025-12-04_d5eb2f4a593f.jpg",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "d7043c82-95d7-4941-a28d-9ae6b0b45904_20251130_062100_0000.png",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USa62488ee3f01b8/design/2025-12-04_d37a999eb5f128.png",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "df79197b-a1e9-4130-88b7-bd49508b7029_20251130_061734_0000.png",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USa62488ee3f01b8/design/2025-12-04_5ea6d6882e043.png",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "DSC_0304.JPG",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USa62488ee3f01b8/design/2025-12-04_7a3e392d161758.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "DSC_0390.JPG",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USa62488ee3f01b8/design/2025-12-04_b5a5cefb10034.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "20251204_225157.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USa62488ee3f01b8/design/2025-12-05_616a848f0edcd8.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "DSC_0259.JPG",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USa62488ee3f01b8/design/2025-12-05_1615afe2e1e5a8.jpg",
+        "isRealLifePhoto": 1
+      }
+    ],
+    "design_bom": [],
+    "design_guide": [],
+    "design_other": [],
+    "model_files": [
+      {
+        "thumbnailName": "TileSign.jpeg",
+        "thumbnailSize": 11219,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USa62488ee3f01b8/msfile/2025-12-05_1745891d3ba378.scad.jpeg?at=1765189814&exp=1765193414&key=59c831eb5e25cf2033154e2825c233ee&uid=0",
+        "modelName": "TileSign.scad",
+        "modelSize": 7120,
+        "modelUrl": "",
+        "modelType": "scad",
+        "modelUpdateTime": "2025-12-05T00:58:15.381Z",
+        "modelFileName": "",
+        "scadStatus": 2,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": true,
+        "unikey": "e33e7bf5-8570-4579-874a-a7fdd9735c13",
+        "children": null
+      },
+      {
+        "thumbnailName": "Holly_TileSign.jpeg",
+        "thumbnailSize": 0,
+        "thumbnailUrl": "",
+        "modelName": "Holly_TileSign.3mf",
+        "modelSize": 149136,
+        "modelUrl": "",
+        "modelType": "3mf",
+        "modelUpdateTime": "2025-12-04T23:01:19.647Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "465e82f6-056e-4a41-8a2e-c3d8c3bbd308",
+        "children": null
+      },
+      {
+        "thumbnailName": "Lucy_TileSign.jpeg",
+        "thumbnailSize": 0,
+        "thumbnailUrl": "",
+        "modelName": "Lucy_TileSign.3mf",
+        "modelSize": 129011,
+        "modelUrl": "",
+        "modelType": "3mf",
+        "modelUpdateTime": "2025-12-04T23:03:35.173Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "b56a2445-9093-408e-a96b-730c170215c2",
+        "children": null
+      }
+    ],
+    "instances_order": [],
+    "boms_needed": false,
+    "boms": [],
+    "boms_of_filaments": [],
+    "boms_of_materials": [],
+    "boms_v2": null,
+    "boms_of_filaments_v2": null,
+    "boms_of_materials_v2": null,
+    "boms_of_other_parts": "",
+    "boms_of_other_part_list": [],
+    "boms_links": [],
+    "preset": {
+      "type": "",
+      "filamentConfig": [],
+      "printerConfig": [],
+      "processConfig": [],
+      "printerSettings": [],
+      "file": {
+        "name": "",
+        "size": 0,
+        "url": ""
+      }
+    },
+    "bomsRegion": {
+      "name": "",
+      "icon": "",
+      "link": "",
+      "countries": null
+    }
+  },
+  "status": 1,
+  "defaultInstanceId": 2244917,
+  "isStaffPicked": false,
+  "pickReason": "",
+  "isPrintable": true,
+  "isOfficial": false,
+  "isPointRedeemable": false,
+  "pointRedeemDetail": {
+    "price": 0,
+    "sku": "",
+    "status": 0
+  },
+  "isAlreadyRedeemed": false,
+  "isExclusive": false,
+  "designCustomizeCount": 112,
+  "customizedByMakerLab": true,
+  "contest": {
+    "contestId": 0,
+    "rank": 0,
+    "status": 0,
+    "contestName": "",
+    "contestStatus": 0,
+    "comment": ""
+  },
+  "categoryByMakerLab": "",
+  "boostInfo": {
+    "total": 1,
+    "boostDesignCnt": 0,
+    "boostDesignUserCnt": 0,
+    "canBoost": false,
+    "availableTotal": 0
+  },
+  "preset": {
+    "type": "",
+    "filamentConfig": [],
+    "printerConfig": [],
+    "processConfig": [],
+    "printerSettings": [],
+    "file": {
+      "name": "",
+      "size": 0,
+      "url": ""
+    }
+  },
+  "coverLandscape": "",
+  "coverPortrait": "https://makerworld.bblmw.com/makerworld/model/USa62488ee3f01b8/design/2025-12-04_c9cb40626a1b08.jpg",
+  "steps": [],
+  "cyberBrick": {
+    "cyberBrickNeeded": false,
+    "mainControlConfig": {
+      "name": "",
+      "size": 0,
+      "url": "",
+      "uniKey": "",
+      "configName": "",
+      "note": "",
+      "encodeKey": "",
+      "encodeHash": "",
+      "fileCover": "",
+      "fileCoverTitle": "",
+      "checkSumFile": "",
+      "checkSum0": ""
+    },
+    "controlConfig": null,
+    "motionConfig": null,
+    "microPython": null,
+    "microPythonType": "",
+    "isOfficialController": false,
+    "controllerCover": {
+      "isRealLifePhoto": 0
+    },
+    "switchCovers": null,
+    "cyberBrickFramework": "",
+    "firmwareVersion": "",
+    "creationProtection": "",
+    "originMicroPython": null
+  },
+  "cyberBrickNeeded": false,
+  "isFeaturedBoms": false,
+  "isFeaturedCyberBrick": false,
+  "paidSetting": {
+    "isPaid": false,
+    "crowdfunding": 0
+  },
+  "hasBacked": false,
+  "isAIGC": false,
+  "crowdfundingInfo": {
+    "projectId": 0,
+    "rewardItemId": 0,
+    "title": "",
+    "subtitle": "",
+    "image": "",
+    "slug": ""
+  },
+  "abTestVariations": {
+    "bomPositionAndPrice": 0
+  },
+  "relateDesignDetail": null,
+  "relateDesignInfo": null,
+  "licenseDescriptionInfo": {
+    "title": "This user content is licensed under a Standard Digital File License.",
+    "content": "You shall not share, sub-license, sell, rent, host, transfer, or distribute in any way the digital or 3D printed versions of this object, nor any other derivative work of this object in its digital or physical format (including - but not limited to - remixes of this object, and hosting on other digital platforms). The objects may not be used without permission in any way whatsoever in which you charge money, or collect fees."
+  },
+  "tagsOriginal": [
+    "parametric",
+    "customisable",
+    "customizable",
+    "sign",
+    "nameplate",
+    "name sign",
+    "door sign",
+    "name plate",
+    "tile",
+    "openscad",
+    "bedroom",
+    "desk sign",
+    "personalisable",
+    "personalized"
+  ]
+}

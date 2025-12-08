@@ -1,0 +1,795 @@
+{
+  "id": 2071210,
+  "designType": 0,
+  "title": "Automatic Rice Washer – Pressure Cleaning System",
+  "slug": "automatic-rice-washer-pressure-cleaning-system",
+  "titleTranslated": "",
+  "coverUrl": "https://makerworld.bblmw.com/makerworld/model/USbc41ffc93960af/design/2025-12-03_a2c489769e1568.jpg",
+  "summary": "<p>This model is an automatic rice washer that uses natural water pressure to clean the grains efficiently, eliminating the need for manual scrubbing. Its internal structure features a channel system that harnesses the upward flow created by water pressure, loosening starch, dust, and small impurities from the rice.</p><p><br> </p><p>The washing chamber includes small, carefully designed slits that allow water to circulate freely while preventing rice grains from getting stuck or clogging the system. These fine openings ensure a smooth, continuous flow and help expel debris without blocking the water path.</p><p><br> </p><p>To use it, simply place the rice inside the perforated chamber, turn on the faucet, and let the water pressure do the work. Water enters from the bottom, moves through the main conduit, and pushes impurities upward and out, creating a continuous and effective cleaning cycle.</p><p><br> </p><p>The design is optimized for functional 3D printing, featuring reinforced walls, evenly distributed openings, and rounded edges for safe and comfortable handling. With no moving parts, it is easy to wash, durable, and ideal for daily use in the kitchen.</p><p>Perfect for anyone looking for a practical, hygienic, and hands-free way to wash rice or other small grains.</p><p>&nbsp;</p><p>&nbsp;</p><p>&nbsp;</p><h2>🖨️</h2><h2>Recommended 3D Printing Parameters</h2><p>&nbsp;</p><p><br> </p><p>Material:</p><p>&nbsp;</p><ul><li>Food-safe PLA ✓ (easy to print)</li><li>PETG ✓ (better durability and water resistance)</li></ul><p>&nbsp;</p><p><br> </p><p>Settings:</p><p>&nbsp;</p><ul><li>Layer height: 0.20 mm (0.16 mm for finer detail in the slits)</li><li>Walls/Perimeters: 3–4</li><li>Infill: 20–30% (rectilinear or gyroid)</li><li>Supports: Not required unless your version includes long bridges or internal overhangs</li><li>Top/Bottom layers: 4–5</li><li><p>Nozzle temperature:</p><p>&nbsp;</p><ul><li>PLA: 200–210 °C</li><li>PETG: 235–245 °C</li></ul><p>&nbsp;</p></li><li><p>Bed temperature:</p><p>&nbsp;</p><ul><li>PLA: 55–60 °C</li><li>PETG: 70–80 °C</li></ul><p>&nbsp;</p></li><li>Print speed: 45–60 mm/s</li><li><p>Cooling fan:</p><p>&nbsp;</p><ul><li>PLA: 100%</li><li>PETG: 30–50%</li></ul><p>&nbsp;</p></li></ul><p>&nbsp;</p><p><br> </p><p>Final recommendation:</p><p>For frequent use with water, PETG is the ideal choice due to its moisture resistance. For easier printing and cleaner surface quality, food-safe PLA also works well.</p>",
+  "summaryTranslated": "",
+  "likeCount": 156,
+  "collectionCount": 418,
+  "shareCount": 0,
+  "printCount": 110,
+  "commentCount": 6,
+  "downloadCount": 289,
+  "rawModelFileDownloadCount": 45,
+  "readCount": 0,
+  "tags": [
+    "rice",
+    "vegetables",
+    "rice",
+    "fruit",
+    "limpieza",
+    "water",
+    "pressure",
+    "cleaning",
+    "clean",
+    "PLA",
+    "petg",
+    "rice washer",
+    "grain",
+    "cooking",
+    "food",
+    "foodaccessories",
+    "gadget",
+    "food safe",
+    "- easyprint",
+    "strainer",
+    "vegetable",
+    "fruit",
+    "fruit 3d print ideas",
+    "easy",
+    "print",
+    "kitchen",
+    "vegetables"
+  ],
+  "tagsTranslated": [
+    "rice",
+    "vegetables",
+    "rice",
+    "fruit",
+    "limpieza",
+    "water",
+    "pressure",
+    "cleaning",
+    "clean",
+    "PLA",
+    "petg",
+    "rice washer",
+    "grain",
+    "cooking",
+    "food",
+    "foodaccessories",
+    "gadget",
+    "food safe",
+    "- easyprint",
+    "strainer",
+    "vegetable",
+    "fruit",
+    "fruit 3d print ideas",
+    "easy",
+    "print",
+    "kitchen",
+    "vegetables"
+  ],
+  "designCreator": {
+    "uid": 4094969611,
+    "name": "iboloki",
+    "avatar": "https://public-cdn.bblmw.com/avatar/67c0cae0-09a4-11f0-af38-efc765995821.jpg",
+    "fanCount": 34,
+    "followCount": 3,
+    "isFollowed": false,
+    "isBlacklist": false,
+    "certificated": false,
+    "handle": "loki94",
+    "level": 18,
+    "gradeType": 2,
+    "canBeSubscribed": false,
+    "availableCreatorMembershipLevelCnt": 0,
+    "gotoPersonalHomepage": true,
+    "socialPreferenceMainSwitch": 1,
+    "blockUserChat": 1,
+    "blockUserCommentOrRatingOnModelOrProfile": 0,
+    "blockUserCommentOnPost": 0,
+    "blockUserMentionMe": 0
+  },
+  "designCreatorCustomization": {
+    "designHeader": "",
+    "designHeaderTranslated": "",
+    "designFooter": "",
+    "designFooterTranslated": ""
+  },
+  "categories": [
+    {
+      "id": 104,
+      "name": "Sculptures",
+      "slug": "",
+      "picUrl": "",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    },
+    {
+      "id": 100,
+      "name": "Art",
+      "slug": "",
+      "picUrl": "https://public-cdn.bambulab.com/category/art.svg",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    }
+  ],
+  "modelId": "USbc41ffc93960af",
+  "hasLike": false,
+  "hasDislike": false,
+  "hasCollect": false,
+  "instances": [
+    {
+      "id": 2245885,
+      "profileId": 504817472,
+      "profile2dId": "",
+      "status": 1,
+      "title": "0.2mm layer, 2 walls, 15% infill",
+      "titleTranslated": "",
+      "summary": "<p>altura de capa 0,2</p>",
+      "summaryTranslated": "0.2 layer height",
+      "createTime": "2025-12-05T08:03:04Z",
+      "updateTime": "2025-12-08T10:49:52Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "IMG_4640.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/USbc41ffc93960af/504817472/instance/2025-12-05_79d151395861c8.jpg",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "N7",
+            "devProductName": "P2S",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N2S",
+              "devProductName": "A1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N1",
+              "devProductName": "A1 mini",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C12",
+              "devProductName": "P1S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USbc41ffc93960af/504817472/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 6037,
+              "weight": 62,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#658CA1FF",
+                  "usedM": "20.35",
+                  "usedG": "62"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 6037,
+      "weight": 62,
+      "instanceCreator": {
+        "uid": 4094969611,
+        "name": "iboloki",
+        "avatar": "https://public-cdn.bblmw.com/avatar/67c0cae0-09a4-11f0-af38-efc765995821.jpg",
+        "fanCount": 34,
+        "followCount": 3,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "loki94",
+        "level": 18,
+        "gradeType": 2,
+        "canBeSubscribed": false,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/USbc41ffc93960af/504817472/instance/2025-12-05_79d151395861c8.jpg",
+      "materialCnt": 1,
+      "isDefault": false,
+      "materialColorCnt": 1,
+      "needAms": false,
+      "instanceFilaments": [
+        {
+          "type": "PLA",
+          "color": "#658CA1FF",
+          "usedM": "20.35",
+          "usedG": "62"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-05T08:03:04Z",
+      "downloadCount": 86,
+      "printCount": 33,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "IMG_4640.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/USbc41ffc93960af/504817472/instance/2025-12-05_79d151395861c8.jpg",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    },
+    {
+      "id": 2246289,
+      "profileId": 504968597,
+      "profile2dId": "",
+      "status": 1,
+      "title": "0.2mm layer, 2 walls, 15% infill",
+      "titleTranslated": "",
+      "summary": "<p>Esta versión tiene las paredes mas altas, perfecto para el arroz para que con la presión del agua no se salga</p>",
+      "summaryTranslated": "<p>This version has taller walls, perfect for rice so it doesn't spill out with water pressure</p>",
+      "createTime": "2025-12-05T11:10:30Z",
+      "updateTime": "2025-12-08T09:45:40Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "IMG_4640.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/USbc41ffc93960af/504968597/instance/2025-12-05_b1f30ae8c2444.jpg",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "N7",
+            "devProductName": "P2S",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C12",
+              "devProductName": "P1S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N2S",
+              "devProductName": "A1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N1",
+              "devProductName": "A1 mini",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USbc41ffc93960af/504968597/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 6597,
+              "weight": 70,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#658CA1FF",
+                  "usedM": "23.10",
+                  "usedG": "70"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 6597,
+      "weight": 70,
+      "instanceCreator": {
+        "uid": 4094969611,
+        "name": "iboloki",
+        "avatar": "https://public-cdn.bblmw.com/avatar/67c0cae0-09a4-11f0-af38-efc765995821.jpg",
+        "fanCount": 34,
+        "followCount": 3,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "loki94",
+        "level": 18,
+        "gradeType": 2,
+        "canBeSubscribed": false,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/USbc41ffc93960af/504968597/instance/2025-12-05_b1f30ae8c2444.jpg",
+      "materialCnt": 1,
+      "isDefault": false,
+      "materialColorCnt": 1,
+      "needAms": false,
+      "instanceFilaments": [
+        {
+          "type": "PLA",
+          "color": "#658CA1FF",
+          "usedM": "23.10",
+          "usedG": "70"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-05T11:10:31Z",
+      "downloadCount": 24,
+      "printCount": 12,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "IMG_4640.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/USbc41ffc93960af/504968597/instance/2025-12-05_b1f30ae8c2444.jpg",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    }
+  ],
+  "license": "Standard Digital File License",
+  "allowReCreation": false,
+  "nsfw": false,
+  "originals": [],
+  "createTime": "2025-12-03T08:16:16Z",
+  "updateTime": "2025-12-08T10:50:26Z",
+  "modelSource": 1,
+  "designExtension": {
+    "design_setting": {
+      "allowOthersProfile": false,
+      "submitAsPrivate": false,
+      "designUpdateMsg": {
+        "noticeInstanceAuthor": false,
+        "noticeDownloadUser": false,
+        "content": "",
+        "images": null
+      },
+      "makerLab": "",
+      "makerLabVersion": ""
+    },
+    "design_pictures": [
+      {
+        "name": "cover",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USbc41ffc93960af/design/2025-12-03_a2c489769e1568.jpg",
+        "isRealLifePhoto": 0
+      }
+    ],
+    "design_bom": [],
+    "design_guide": [],
+    "design_other": [],
+    "model_files": [
+      {
+        "thumbnailName": "RICE.jpeg",
+        "thumbnailSize": 0,
+        "thumbnailUrl": "",
+        "modelName": "RICE.3mf",
+        "modelSize": 3119905,
+        "modelUrl": "",
+        "modelType": "3mf",
+        "modelUpdateTime": "2025-12-03T08:02:35.114Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "74ebb154-e6a4-4d63-a37d-219905790249",
+        "children": null
+      },
+      {
+        "thumbnailName": "RICEe.jpeg",
+        "thumbnailSize": 0,
+        "thumbnailUrl": "",
+        "modelName": "RICEe.3mf",
+        "modelSize": 3736725,
+        "modelUrl": "",
+        "modelType": "3mf",
+        "modelUpdateTime": "2025-12-05T08:01:22.117Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "1f197f2e-7dfb-41ad-beb4-a1bb2441fb25",
+        "children": null
+      }
+    ],
+    "instances_order": [],
+    "boms_needed": false,
+    "boms": [],
+    "boms_of_filaments": [],
+    "boms_of_materials": [],
+    "boms_v2": null,
+    "boms_of_filaments_v2": null,
+    "boms_of_materials_v2": null,
+    "boms_of_other_parts": "",
+    "boms_of_other_part_list": [],
+    "boms_links": [],
+    "preset": {
+      "type": "",
+      "filamentConfig": [],
+      "printerConfig": [],
+      "processConfig": [],
+      "printerSettings": [],
+      "file": {
+        "name": "",
+        "size": 0,
+        "url": ""
+      }
+    },
+    "bomsRegion": {
+      "name": "",
+      "icon": "",
+      "link": "",
+      "countries": null
+    }
+  },
+  "status": 1,
+  "defaultInstanceId": 2237107,
+  "isStaffPicked": false,
+  "pickReason": "",
+  "isPrintable": true,
+  "isOfficial": false,
+  "isPointRedeemable": false,
+  "pointRedeemDetail": {
+    "price": 0,
+    "sku": "",
+    "status": 0
+  },
+  "isAlreadyRedeemed": false,
+  "isExclusive": false,
+  "designCustomizeCount": 0,
+  "customizedByMakerLab": false,
+  "contest": {
+    "contestId": 0,
+    "rank": 0,
+    "status": 0,
+    "contestName": "",
+    "contestStatus": 0,
+    "comment": ""
+  },
+  "categoryByMakerLab": "",
+  "boostInfo": {
+    "total": 4,
+    "boostDesignCnt": 0,
+    "boostDesignUserCnt": 0,
+    "canBoost": false,
+    "availableTotal": 0
+  },
+  "preset": {
+    "type": "",
+    "filamentConfig": [],
+    "printerConfig": [],
+    "processConfig": [],
+    "printerSettings": [],
+    "file": {
+      "name": "",
+      "size": 0,
+      "url": ""
+    }
+  },
+  "coverLandscape": "",
+  "coverPortrait": "",
+  "steps": [],
+  "cyberBrick": {
+    "cyberBrickNeeded": false,
+    "mainControlConfig": {
+      "name": "",
+      "size": 0,
+      "url": "",
+      "uniKey": "",
+      "configName": "",
+      "note": "",
+      "encodeKey": "",
+      "encodeHash": "",
+      "fileCover": "",
+      "fileCoverTitle": "",
+      "checkSumFile": "",
+      "checkSum0": ""
+    },
+    "controlConfig": null,
+    "motionConfig": null,
+    "microPython": null,
+    "microPythonType": "",
+    "isOfficialController": false,
+    "controllerCover": {
+      "isRealLifePhoto": 0
+    },
+    "switchCovers": null,
+    "cyberBrickFramework": "",
+    "firmwareVersion": "",
+    "creationProtection": "",
+    "originMicroPython": null
+  },
+  "cyberBrickNeeded": false,
+  "isFeaturedBoms": false,
+  "isFeaturedCyberBrick": false,
+  "paidSetting": {
+    "isPaid": false,
+    "crowdfunding": 0
+  },
+  "hasBacked": false,
+  "isAIGC": false,
+  "crowdfundingInfo": {
+    "projectId": 0,
+    "rewardItemId": 0,
+    "title": "",
+    "subtitle": "",
+    "image": "",
+    "slug": ""
+  },
+  "abTestVariations": {
+    "bomPositionAndPrice": 0
+  },
+  "relateDesignDetail": null,
+  "relateDesignInfo": null,
+  "licenseDescriptionInfo": {
+    "title": "This user content is licensed under a Standard Digital File License.",
+    "content": "You shall not share, sub-license, sell, rent, host, transfer, or distribute in any way the digital or 3D printed versions of this object, nor any other derivative work of this object in its digital or physical format (including - but not limited to - remixes of this object, and hosting on other digital platforms). The objects may not be used without permission in any way whatsoever in which you charge money, or collect fees."
+  },
+  "tagsOriginal": [
+    "rice",
+    "vegetales",
+    "arroz",
+    "fruta",
+    "limpieza",
+    "water",
+    "pressure",
+    "cleaning",
+    "clean",
+    "pla",
+    "petg",
+    "rice washer",
+    "grain",
+    "cooking",
+    "food",
+    "foodaccessories",
+    "gadget",
+    "food safe",
+    "- easyprint",
+    "strainer",
+    "vegetable",
+    "fruit",
+    "fruit 3d print ideas",
+    "easy",
+    "print",
+    "cocina",
+    "verduras"
+  ]
+}

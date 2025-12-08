@@ -1,0 +1,840 @@
+{
+  "id": 2084931,
+  "designType": 0,
+  "title": "Portable Boombox with unbelievable sound",
+  "slug": "portable-boombox-with-unbelievable-sound",
+  "titleTranslated": "",
+  "coverUrl": "https://makerworld.bblmw.com/makerworld/model/USe449ed9802736e/design/2025-12-06_547d0a311b9c7.jpg",
+  "summary": "<h2>Xanders Boombox</h2><p>Die Boombox wurde ausführlich in diesem Video in diesem Video gezeigt, bitte schaut unbedingt vorher das Video an:</p><figure class=\"media\"><oembed url=\"https://youtu.be/tT6G4KvdNNA\"></oembed></figure><p>&nbsp;</p><h3>Anmerkungen:</h3><p>Der Lautsprecher kann nur auf großen Druckern wie der Bambulab H2 Serie gedruckt werden. Wenn ihr den Lautsprecher auf einem kleinen Drucker wie dem P1S oder A1 drucken möchtet, dann müsst ihr die Teile selbst im Slicer aufteilen und nachträglich kleben. Kann schwierig werden, sollte aber möglich sein.</p><h3>Druckeinstellungen:</h3><ul><li>3-4 Walls</li><li>25-50 % Infill, je nachdem wie tragbar die Box sein soll</li><li>Gyroid &gt; Grid, Grid nur wenn es schnell gehen soll, ansonsten Gyroid Infill</li><li>Fuzzy Skin: Anzeichnen nur auf die sichtbare Außenwand; 0,5mm Punktabstand 0,3mm Stärke</li><li>Supportstruktur: Nur bei der Hochtöner Vertiefung und beim Bedienfeld anzeichnen (Baum)</li></ul><h3>Zusammenbau:</h3><p>Der Zusammenbau wird ausführlich im Video erklärt, eine kurze Zusammenfassung gibt es in der <a target=\"_blank\" rel=\"noopener noreferrer ugc\" href=\"https://www.dropbox.com/scl/fi/yboc7ypp7qcm2q1qkbg23/DIY-Boombox-Building-Instructions.pdf?rlkey=m43hu8k2y4lo5p2o2dpx7gvl7&amp;st=rsyqwzmq&amp;dl=0\">PDF</a> zum runterladen. Alle Teile die benötigt werden können ebenso aus der <a target=\"_blank\" rel=\"noopener noreferrer ugc\" href=\"https://www.dropbox.com/scl/fi/yboc7ypp7qcm2q1qkbg23/DIY-Boombox-Building-Instructions.pdf?rlkey=m43hu8k2y4lo5p2o2dpx7gvl7&amp;st=rsyqwzmq&amp;dl=0\">PDF</a> entnommen werden. Sonstige Dateien wie <a target=\"_blank\" rel=\"noopener noreferrer ugc\" href=\"https://www.dropbox.com/scl/fi/tazdxlfifza0or391fws0/DSP-Profil.c?rlkey=0zgmbq6yqqlej30nyysv56eq9&amp;st=33wrmv7d&amp;dl=0\">DSP Profil</a> und <a target=\"_blank\" rel=\"noopener noreferrer ugc\" href=\"https://www.dropbox.com/scl/fi/8ud9z48vb6y752psu9456/204-Mini-Speaker.f3d?rlkey=mmobmd6xy5k45pta604h853vj&amp;st=hpr578as&amp;dl=0\">Fusion360 Projekt</a> können <a target=\"_blank\" rel=\"noopener noreferrer ugc\" href=\"https://www.dropbox.com/scl/fo/qu3z949uj2pmddzsiizmk/AGARcDpATje9rsRy6nl8WTw?rlkey=aazwfgkmsjgolx0cjn9c9929h&amp;st=xxkg0ohp&amp;dl=0\">hier </a>heruntergeladen werden: </p><ul><li>https://www.dropbox.com/scl/fo/qu3z949uj2pmddzsiizmk/AGARcDpATje9rsRy6nl8WTw?rlkey=aazwfgkmsjgolx0cjn9c9929h&amp;st=xxkg0ohp&amp;dl=0</li></ul><h3>Klang:</h3><p>Die Box ist sehr linear abgestimmt und spielt von 43-20.000hz (-6db). Für Frequenzen darunter werden per DSP psychoakustische Frequenzen erzeugt, um die Box tiefer und größer klingen zu lassen. Durch die Monokonfiguration klingt die Box relativ schmal und hat kein großes Bühnenbild, dennoch klingt sie sehr stark mit intensivem Bass bis zu einer Lautstärke von knapp 100db.</p><p>&nbsp;</p><boostme><boosttitle>Boost Me</boosttitle><boostcontent>Bock auf noch mehr Lautsprecherprojekte? Dann unterstütze mich kostenlos mit einem Boost.</boostcontent></boostme>",
+  "summaryTranslated": "<h2>Xanders Boombox</h2><p>The boombox was shown in detail in this video, please make sure to watch the video beforehand:</p><figure class=\"media\"><oembed url=\"https://youtu.be/tT6G4KvdNNA\"></oembed></figure><p>&nbsp;</p><h3>Notes:</h3><p>The speaker can only be printed on large printers such as the Bambulab H2 series. If you want to print the speaker on a small printer like the P1S or A1, you will have to split the parts yourself in the slicer and glue them afterwards. It can be difficult, but it should be possible.</p><h3>Print Settings:</h3><ul><li>3-4 walls</li><li>25-50% infill, depending on how portable the box should be</li><li>Gyroid > Grid, Grid only if you need it fast, otherwise Gyroid Infill</li><li>Fuzzy Skin: Mark only on the visible outer wall; 0.5mm dot spacing 0.3mm thickness</li><li>Support structure: Mark only at the tweeter recess and on the control panel (tree)</li></ul><h3>Assembly:</h3><p>The assembly is explained in detail in the video, a short summary is available for download in the <a target=\\\"_blank\\\" rel=\\\"noopener noreferrer ugc\\\" href=\\\"https://www.dropbox.com/scl/fi/yboc7ypp7qcm2q1qkbg23/DIY-Boombox-Building-Instructions.pdf?rlkey=m43hu8k2y4lo5p2o2dpx7gvl7&amp;st=rsyqwzmq&amp;dl=0\\\">PDF</a>. All necessary parts can also be found in the <a target=\\\"_blank\\\" rel=\\\"noopener noreferrer ugc\\\" href=\\\"https://www.dropbox.com/scl/fi/yboc7ypp7qcm2q1qkbg23/DIY-Boombox-Building-Instructions.pdf?rlkey=m43hu8k2y4lo5p2o2dpx7gvl7&amp;st=rsyqwzmq&amp;dl=0\\\">PDF</a>. Other files such as <a target=\\\"_blank\\\" rel=\\\"noopener noreferrer ugc\\\" href=\\\"https://www.dropbox.com/scl/fi/tazdxlfifza0or391fws0/DSP-Profil.c?rlkey=0zgmbq6yqqlej30nyysv56eq9&amp;st=33wrmv7d&amp;dl=0\\\">DSP Profile</a> and <a target=\\\"_blank\\\" rel=\\\"noopener noreferrer ugc\\\" href=\\\"https://www.dropbox.com/scl/fi/8ud9z48vb6y752psu9456/204-Mini-Speaker.f3d?rlkey=mmobmd6xy5k45pta604h853vj&amp;st=hpr578as&amp;dl=0\\\">Fusion360 Project</a> can be downloaded <a target=\\\"_blank\\\" rel=\\\"noopener noreferrer ugc\\\" href=\\\"https://www.dropbox.com/scl/fo/qu3z949uj2pmddzsiizmk/AGARcDpATje9rsRy6nl8WTw?rlkey=aazwfgkmsjgolx0cjn9c9929h&amp;st=xxkg0ohp&amp;dl=0\\\">here </a>: </p><ul><li>https://www.dropbox.com/scl/fo/qu3z949uj2pmddzsiizmk/AGARcDpATje9rsRy6nl8WTw?rlkey=aazwfgkmsjgolx0cjn9c9929h&amp;st=xxkg0ohp&amp;dl=0</li></ul><h3>Sound:</h3><p>The box is tuned very linearly and plays from 43-20,000Hz (-6dB). For frequencies below that, psychoacoustic frequencies are generated via DSP to make the box sound deeper and bigger. Due to the mono configuration, the box sounds relatively narrow and does not have a large soundstage, yet it sounds very powerful with intensive bass up to a volume of almost 100dB.</p><p>&nbsp;</p><boostme><boosttitle>Boost Me</boosttitle><boostcontent>Want even more speaker projects? Then support me for free with a boost.</boostcontent></boostme>",
+  "likeCount": 13,
+  "collectionCount": 15,
+  "shareCount": 0,
+  "printCount": 0,
+  "commentCount": 0,
+  "downloadCount": 40,
+  "rawModelFileDownloadCount": 12,
+  "readCount": 0,
+  "tags": [
+    "boombox",
+    "speaker",
+    "electronic",
+    "battery",
+    "hifi",
+    "subwoofer",
+    "bass",
+    "tcp115",
+    "dayton audio",
+    "peerless"
+  ],
+  "tagsTranslated": [
+    "boombox",
+    "speaker",
+    "electronic",
+    "battery",
+    "hifi",
+    "subwoofer",
+    "bass",
+    "tcp115",
+    "dayton audio",
+    "peerless"
+  ],
+  "designCreator": {
+    "uid": 190973398,
+    "name": "Xander's Builds",
+    "avatar": "https://public-cdn.bblmw.com/avatar/190973398/2024-02-22_3bd2b12494a5a.jpg",
+    "fanCount": 184,
+    "followCount": 4,
+    "isFollowed": false,
+    "isBlacklist": false,
+    "certificated": false,
+    "handle": "Xanders_Builds",
+    "level": 17,
+    "gradeType": 2,
+    "canBeSubscribed": false,
+    "availableCreatorMembershipLevelCnt": 0,
+    "gotoPersonalHomepage": true,
+    "socialPreferenceMainSwitch": 1,
+    "blockUserChat": 1,
+    "blockUserCommentOrRatingOnModelOrProfile": 0,
+    "blockUserCommentOnPost": 0,
+    "blockUserMentionMe": 0
+  },
+  "designCreatorCustomization": {
+    "designHeader": "",
+    "designHeaderTranslated": "",
+    "designFooter": "",
+    "designFooterTranslated": ""
+  },
+  "categories": [
+    {
+      "id": 303,
+      "name": "Music",
+      "slug": "",
+      "picUrl": "",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    },
+    {
+      "id": 300,
+      "name": "Hobby & DIY",
+      "slug": "",
+      "picUrl": "https://public-cdn.bambulab.com/category/hobbydiy.svg",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    }
+  ],
+  "modelId": "USe449ed9802736e",
+  "hasLike": false,
+  "hasDislike": false,
+  "hasCollect": false,
+  "instances": [
+    {
+      "id": 2253311,
+      "profileId": 507220890,
+      "profile2dId": "",
+      "status": 1,
+      "title": "0.2mm layer, 3 walls, 30% infill",
+      "titleTranslated": "",
+      "summary": "",
+      "summaryTranslated": "",
+      "createTime": "2025-12-06T21:31:31Z",
+      "updateTime": "2025-12-08T03:03:10Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "2025-12-06_547d0a311b9c7.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/USe449ed9802736e/507220890/instance/2025-12-06_547d0a311b9c7.jpg",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "O1D",
+            "devProductName": "H2D",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "Speaker Body",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USe449ed9802736e/507220890/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 162322,
+              "weight": 1505,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#000000",
+                  "usedM": "496.58",
+                  "usedG": "1505"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 2,
+              "name": "Speaker lid",
+              "thumbnail": {
+                "name": "plate_2.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USe449ed9802736e/507220890/instance/plate_2.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 23655,
+              "weight": 279,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#000000",
+                  "usedM": "91.88",
+                  "usedG": "279"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 3,
+              "name": "Speaker handle",
+              "thumbnail": {
+                "name": "plate_3.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USe449ed9802736e/507220890/instance/plate_3.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 4294,
+              "weight": 50,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#000000",
+                  "usedM": "16.37",
+                  "usedG": "50"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 4,
+              "name": "speaker feet",
+              "thumbnail": {
+                "name": "plate_4.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USe449ed9802736e/507220890/instance/plate_4.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 8669,
+              "weight": 49,
+              "filaments": [
+                {
+                  "id": "2",
+                  "type": "TPU",
+                  "color": "#000000",
+                  "usedM": "16.38",
+                  "usedG": "49"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 5,
+              "name": "TCP115 Ring for screws",
+              "thumbnail": {
+                "name": "plate_5.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USe449ed9802736e/507220890/instance/plate_5.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 2137,
+              "weight": 15,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#000000",
+                  "usedM": "4.72",
+                  "usedG": "15"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 201077,
+      "weight": 1898,
+      "instanceCreator": {
+        "uid": 190973398,
+        "name": "Xander's Builds",
+        "avatar": "https://public-cdn.bblmw.com/avatar/190973398/2024-02-22_3bd2b12494a5a.jpg",
+        "fanCount": 184,
+        "followCount": 4,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "Xanders_Builds",
+        "level": 17,
+        "gradeType": 2,
+        "canBeSubscribed": false,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/USe449ed9802736e/507220890/instance/2025-12-06_547d0a311b9c7.jpg",
+      "materialCnt": 2,
+      "isDefault": false,
+      "materialColorCnt": 1,
+      "needAms": false,
+      "instanceFilaments": [
+        {
+          "type": "PLA",
+          "color": "#000000",
+          "usedM": "609.55",
+          "usedG": "1849"
+        },
+        {
+          "type": "TPU",
+          "color": "#000000",
+          "usedM": "16.38",
+          "usedG": "49"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-06T21:31:26Z",
+      "downloadCount": 30,
+      "printCount": 0,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "2025-12-06_547d0a311b9c7.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/USe449ed9802736e/507220890/instance/2025-12-06_547d0a311b9c7.jpg",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    }
+  ],
+  "license": "MakerWorld Exclusive License",
+  "allowReCreation": true,
+  "nsfw": false,
+  "originals": [],
+  "createTime": "2025-12-06T21:31:25Z",
+  "updateTime": "2025-12-08T08:55:00Z",
+  "modelSource": 1,
+  "designExtension": {
+    "design_setting": {
+      "allowOthersProfile": false,
+      "submitAsPrivate": false,
+      "designUpdateMsg": {
+        "noticeInstanceAuthor": false,
+        "noticeDownloadUser": false,
+        "content": "",
+        "images": null
+      },
+      "makerLab": "",
+      "makerLabVersion": ""
+    },
+    "design_pictures": [
+      {
+        "name": "cover",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USe449ed9802736e/design/2025-12-06_547d0a311b9c7.jpg",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "C0561.MP4.21_47_31_13.Standbild002.png",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USe449ed9802736e/design/2025-12-06_c92ef3ec1bc5.png",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "IMG_1709.MOV.00_00_00_03.Standbild001.png",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USe449ed9802736e/design/2025-12-06_a194196875382.png",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "IMG_1712.MOV.00_00_09_08.Standbild001.png",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USe449ed9802736e/design/2025-12-06_7bb2840d4dbf6.png",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "C0559.MP4.21_44_48_11.Standbild001.png",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USe449ed9802736e/design/2025-12-06_111d1d1cc30ff8.png",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "C0561.MP4.21_47_08_06.Standbild001.png",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USe449ed9802736e/design/2025-12-06_2e3e13e845794.png",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "IMG_1713.MOV.00_00_01_19.Standbild001.png",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USe449ed9802736e/design/2025-12-06_6a9879617d121.png",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "IMG_0638.MOV.00_01_04_07.Standbild001.png",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USe449ed9802736e/design/2025-12-06_dc807c7721df9.png",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "Finale Outdoor Messung 1m.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USe449ed9802736e/design/2025-12-06_8c276f6f0adef.jpg",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "Fullrange 1m Indoor Ergebnis.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USe449ed9802736e/design/2025-12-06_b9b170e11a7288.jpg",
+        "isRealLifePhoto": 0
+      }
+    ],
+    "design_bom": [],
+    "design_guide": [],
+    "design_other": [],
+    "model_files": [
+      {
+        "thumbnailName": "Fuß Boden klein.jpeg",
+        "thumbnailSize": 9101,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USe449ed9802736e/msfile/2025-12-06_b5aa4dbad8abd.stl.jpeg?at=1765192771&exp=1765196371&key=4d101c1e7e2ed56ea6eab2daee32b34e&uid=0",
+        "modelName": "Fuß Boden klein.stl",
+        "modelSize": 340684,
+        "modelUrl": "",
+        "modelType": "stl",
+        "modelUpdateTime": "2025-12-06T16:50:00.867Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "9f543486-c087-4ea4-a10d-bdd6f90d9eb4",
+        "children": null
+      },
+      {
+        "thumbnailName": "Fuß Seite groß.jpeg",
+        "thumbnailSize": 9185,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USe449ed9802736e/msfile/2025-12-06_8d694bc6dfbe4.stl.jpeg?at=1765192771&exp=1765196371&key=4d101c1e7e2ed56ea6eab2daee32b34e&uid=0",
+        "modelName": "Fuß Seite groß.stl",
+        "modelSize": 323584,
+        "modelUrl": "",
+        "modelType": "stl",
+        "modelUpdateTime": "2025-12-06T16:50:00.868Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "bb580444-ebdf-4044-a6bd-bacb1fd3a3f1",
+        "children": null
+      },
+      {
+        "thumbnailName": "Fuß Seite klein.jpeg",
+        "thumbnailSize": 9394,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USe449ed9802736e/msfile/2025-12-06_98c5493b2edb9.stl.jpeg?at=1765192771&exp=1765196371&key=4d101c1e7e2ed56ea6eab2daee32b34e&uid=0",
+        "modelName": "Fuß Seite klein.stl",
+        "modelSize": 340384,
+        "modelUrl": "",
+        "modelType": "stl",
+        "modelUpdateTime": "2025-12-06T16:50:00.869Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "0ea684f9-f436-4a8b-9219-d765f670a4cb",
+        "children": null
+      },
+      {
+        "thumbnailName": "Griff.jpeg",
+        "thumbnailSize": 9757,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USe449ed9802736e/msfile/2025-12-06_64ada744a6e31.stl.jpeg?at=1765192771&exp=1765196371&key=4d101c1e7e2ed56ea6eab2daee32b34e&uid=0",
+        "modelName": "Griff.stl",
+        "modelSize": 479084,
+        "modelUrl": "",
+        "modelType": "stl",
+        "modelUpdateTime": "2025-12-06T16:50:00.870Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "ce1d6e6f-c49d-4a67-b9b7-1921ce71b354",
+        "children": null
+      },
+      {
+        "thumbnailName": "TCP115 Montagering.jpeg",
+        "thumbnailSize": 12579,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USe449ed9802736e/msfile/2025-12-06_007fd0698ee3c8.stl.jpeg?at=1765192771&exp=1765196371&key=4d101c1e7e2ed56ea6eab2daee32b34e&uid=0",
+        "modelName": "TCP115 Montagering.stl",
+        "modelSize": 177484,
+        "modelUrl": "",
+        "modelType": "stl",
+        "modelUpdateTime": "2025-12-06T16:50:00.885Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "7c994696-f4c0-4be5-b8d2-f40bd17e5dc2",
+        "children": null
+      },
+      {
+        "thumbnailName": "Fuß Boden groß.jpeg",
+        "thumbnailSize": 8896,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USe449ed9802736e/msfile/2025-12-06_e3b446e77d52a8.stl.jpeg?at=1765192771&exp=1765196371&key=4d101c1e7e2ed56ea6eab2daee32b34e&uid=0",
+        "modelName": "Fuß Boden groß.stl",
+        "modelSize": 357684,
+        "modelUrl": "",
+        "modelType": "stl",
+        "modelUpdateTime": "2025-12-06T16:50:00.894Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "7059f57c-b635-4745-9b25-fb9d4a39e8c3",
+        "children": null
+      },
+      {
+        "thumbnailName": "Monolith.jpeg",
+        "thumbnailSize": 32635,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USe449ed9802736e/msfile/2025-12-06_079455d4dd197.stl.jpeg?at=1765192771&exp=1765196371&key=4d101c1e7e2ed56ea6eab2daee32b34e&uid=0",
+        "modelName": "Monolith.stl",
+        "modelSize": 9143284,
+        "modelUrl": "",
+        "modelType": "stl",
+        "modelUpdateTime": "2025-12-06T16:51:00.449Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "f4e9c2dd-d0ce-401c-858a-ab86559e62ed",
+        "children": null
+      },
+      {
+        "thumbnailName": "Deckel.jpeg",
+        "thumbnailSize": 32131,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USe449ed9802736e/msfile/2025-12-06_f7ebec80fde2a8.stl.jpeg?at=1765192771&exp=1765196371&key=4d101c1e7e2ed56ea6eab2daee32b34e&uid=0",
+        "modelName": "Deckel.stl",
+        "modelSize": 2957284,
+        "modelUrl": "",
+        "modelType": "stl",
+        "modelUpdateTime": "2025-12-06T16:51:04.905Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "3b53176e-a358-4ead-80e8-7fde94d16b6b",
+        "children": null
+      }
+    ],
+    "instances_order": [],
+    "boms_needed": false,
+    "boms": [],
+    "boms_of_filaments": [],
+    "boms_of_materials": [],
+    "boms_v2": null,
+    "boms_of_filaments_v2": null,
+    "boms_of_materials_v2": null,
+    "boms_of_other_parts": "",
+    "boms_of_other_part_list": [],
+    "boms_links": [],
+    "preset": {
+      "type": "",
+      "filamentConfig": [],
+      "printerConfig": [],
+      "processConfig": [],
+      "printerSettings": [],
+      "file": {
+        "name": "",
+        "size": 0,
+        "url": ""
+      }
+    },
+    "bomsRegion": {
+      "name": "",
+      "icon": "",
+      "link": "",
+      "countries": null
+    }
+  },
+  "status": 1,
+  "defaultInstanceId": 2253311,
+  "isStaffPicked": false,
+  "pickReason": "",
+  "isPrintable": true,
+  "isOfficial": false,
+  "isPointRedeemable": false,
+  "pointRedeemDetail": {
+    "price": 0,
+    "sku": "",
+    "status": 0
+  },
+  "isAlreadyRedeemed": false,
+  "isExclusive": true,
+  "designCustomizeCount": 0,
+  "customizedByMakerLab": false,
+  "contest": {
+    "contestId": 0,
+    "rank": 0,
+    "status": 0,
+    "contestName": "",
+    "contestStatus": 0,
+    "comment": ""
+  },
+  "categoryByMakerLab": "",
+  "boostInfo": {
+    "total": 1,
+    "boostDesignCnt": 0,
+    "boostDesignUserCnt": 0,
+    "canBoost": false,
+    "availableTotal": 0
+  },
+  "preset": {
+    "type": "",
+    "filamentConfig": [],
+    "printerConfig": [],
+    "processConfig": [],
+    "printerSettings": [],
+    "file": {
+      "name": "",
+      "size": 0,
+      "url": ""
+    }
+  },
+  "coverLandscape": "",
+  "coverPortrait": "https://makerworld.bblmw.com/makerworld/model/USe449ed9802736e/design/2025-12-06_cb01df5fc5957.jpg",
+  "steps": [],
+  "cyberBrick": {
+    "cyberBrickNeeded": false,
+    "mainControlConfig": {
+      "name": "",
+      "size": 0,
+      "url": "",
+      "uniKey": "",
+      "configName": "",
+      "note": "",
+      "encodeKey": "",
+      "encodeHash": "",
+      "fileCover": "",
+      "fileCoverTitle": "",
+      "checkSumFile": "",
+      "checkSum0": ""
+    },
+    "controlConfig": null,
+    "motionConfig": null,
+    "microPython": null,
+    "microPythonType": "",
+    "isOfficialController": false,
+    "controllerCover": {
+      "isRealLifePhoto": 0
+    },
+    "switchCovers": null,
+    "cyberBrickFramework": "",
+    "firmwareVersion": "",
+    "creationProtection": "",
+    "originMicroPython": null
+  },
+  "cyberBrickNeeded": false,
+  "isFeaturedBoms": false,
+  "isFeaturedCyberBrick": false,
+  "paidSetting": {
+    "isPaid": false,
+    "crowdfunding": 0
+  },
+  "hasBacked": false,
+  "isAIGC": false,
+  "crowdfundingInfo": {
+    "projectId": 0,
+    "rewardItemId": 0,
+    "title": "",
+    "subtitle": "",
+    "image": "",
+    "slug": ""
+  },
+  "abTestVariations": {
+    "bomPositionAndPrice": 0
+  },
+  "relateDesignDetail": null,
+  "relateDesignInfo": null,
+  "licenseDescriptionInfo": {
+    "title": "This user content is licensed under the MakerWorld Exclusive License.",
+    "content": "You may create derivative works based on this object, provided that all such derivative works are published exclusively on the MakerWorld platform and include proper attribution to the original creator. You may not share, upload, host, distribute, or publish this object—or any derivative work of this object—on any other digital platform, marketplace, or distribution channel. Commercial use of this object and any derivative works is strictly prohibited. This includes, but is not limited to, selling, renting, sublicensing, or using the object in any context in which you receive monetary compensation or other financial benefits."
+  },
+  "tagsOriginal": [
+    "boombox",
+    "speaker",
+    "electronic",
+    "battery",
+    "hifi",
+    "subwoofer",
+    "bass",
+    "tcp115",
+    "dayton audio",
+    "peerless"
+  ]
+}

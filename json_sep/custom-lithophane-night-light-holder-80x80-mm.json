@@ -1,0 +1,556 @@
+{
+  "id": 2068118,
+  "designType": 0,
+  "title": "Custom Lithophane Night-Light Holder (80×80 mm)",
+  "slug": "custom-lithophane-night-light-holder-80x80-mm",
+  "titleTranslated": "",
+  "coverUrl": "https://makerworld.bblmw.com/makerworld/model/USca69bfbc0ee497/design/2025-12-02_fae27ab867979.jpeg",
+  "summary": "<p>This is a simple night-light holder designed to pair with your own custom lithophane. It does not include the lithophane itself — you’ll generate your own image panel sized at 84 mm × 84 mm × 3.2 mm.</p><p>&nbsp;</p><p>When creating the lithophane in MakerLab, set your image size to 80 × 80 mm (this is the only setting I changed, everything else was set to default). The exported lithophane will come out to 84 × 84 mm, which fits this holder perfectly. The easiest option is the Mono Litho Without Frame (the color litho also works):<br><a target=\"_blank\" rel=\"noopener noreferrer ugc\" href=\"https://makerworld.com/en/makerlab/makeMyLithophane?from=makerlab\">https://makerworld.com/en/makerlab/makeMyLithophane?from=makerlab</a></p><p>&nbsp;</p><p>My sample was printed with a 0.4 mm nozzle, but a 0.2 mm nozzle will give you cleaner detail if you want to improve image quality. Standard white PLA was used for both the holder and lithophane. </p><p>&nbsp;</p><p>The socket attachment point is sized for a 16.8 mm base, which matches common night-light bases like this one: <a target=\"_blank\" rel=\"noopener noreferrer ugc\" href=\"https://www.amazon.com/dp/B07GX5B6NZ\">https://www.amazon.com/dp/B07GX5B6NZ</a></p><p><br>Most LED nightlights with that standard base size should work. LED is strongly recommended so the plastic doesn’t soften from heat.</p><p>&nbsp;</p><p>This makes a great personalized holiday gift. Using a favorite photo, a pet picture, a kid’s drawing, or anything meaningful turns it into a warm, sentimental night-light that feels genuinely memorable.</p>",
+  "summaryTranslated": "",
+  "likeCount": 24,
+  "collectionCount": 54,
+  "shareCount": 0,
+  "printCount": 5,
+  "commentCount": 0,
+  "downloadCount": 14,
+  "rawModelFileDownloadCount": 0,
+  "readCount": 0,
+  "tags": [
+    "lithophane",
+    "nightlight",
+    "light",
+    "gift",
+    "holiday",
+    "custom",
+    "printed",
+    "photo",
+    "PLA",
+    "led",
+    "frame",
+    "home",
+    "decor",
+    "sentimental",
+    "personalized",
+    "easyprint"
+  ],
+  "tagsTranslated": [
+    "lithophane",
+    "nightlight",
+    "light",
+    "gift",
+    "holiday",
+    "custom",
+    "printed",
+    "photo",
+    "PLA",
+    "led",
+    "frame",
+    "home",
+    "decor",
+    "sentimental",
+    "personalized",
+    "easyprint"
+  ],
+  "designCreator": {
+    "uid": 2475578319,
+    "name": "hudhancho",
+    "avatar": "https://public-cdn.bblmw.com/avatar/2475578319/2025-03-16_2fc0178840d35.webp",
+    "fanCount": 87,
+    "followCount": 2,
+    "isFollowed": false,
+    "isBlacklist": false,
+    "certificated": false,
+    "handle": "hudhancho",
+    "level": 15,
+    "gradeType": 2,
+    "canBeSubscribed": false,
+    "availableCreatorMembershipLevelCnt": 0,
+    "gotoPersonalHomepage": true,
+    "socialPreferenceMainSwitch": 1,
+    "blockUserChat": 1,
+    "blockUserCommentOrRatingOnModelOrProfile": 0,
+    "blockUserCommentOnPost": 0,
+    "blockUserMentionMe": 0
+  },
+  "designCreatorCustomization": {
+    "designHeader": "",
+    "designHeaderTranslated": "",
+    "designFooter": "",
+    "designFooterTranslated": ""
+  },
+  "categories": [
+    {
+      "id": 401,
+      "name": "Decor",
+      "slug": "",
+      "picUrl": "",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    },
+    {
+      "id": 400,
+      "name": "Household",
+      "slug": "",
+      "picUrl": "https://public-cdn.bambulab.com/category/household.svg",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    }
+  ],
+  "modelId": "USca69bfbc0ee497",
+  "hasLike": false,
+  "hasDislike": false,
+  "hasCollect": false,
+  "instances": [
+    {
+      "id": 2233455,
+      "profileId": 500659928,
+      "profile2dId": "",
+      "status": 1,
+      "title": "0.16mm layer, 2 walls, 15% infill",
+      "titleTranslated": "",
+      "summary": "",
+      "summaryTranslated": "",
+      "createTime": "2025-12-02T13:52:36Z",
+      "updateTime": "2025-12-07T16:27:56Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "2025-12-02_fae27ab867979.jpeg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/USca69bfbc0ee497/500659928/instance/2025-12-02_fae27ab867979.jpeg",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "C12",
+            "devProductName": "P1S",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N1",
+              "devProductName": "A1 mini",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N2S",
+              "devProductName": "A1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USca69bfbc0ee497/500659928/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 5686,
+              "weight": 27,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "8.97",
+                  "usedG": "27"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 5686,
+      "weight": 27,
+      "instanceCreator": {
+        "uid": 2475578319,
+        "name": "hudhancho",
+        "avatar": "https://public-cdn.bblmw.com/avatar/2475578319/2025-03-16_2fc0178840d35.webp",
+        "fanCount": 87,
+        "followCount": 2,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "hudhancho",
+        "level": 15,
+        "gradeType": 2,
+        "canBeSubscribed": false,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/USca69bfbc0ee497/500659928/instance/2025-12-02_fae27ab867979.jpeg",
+      "materialCnt": 1,
+      "isDefault": false,
+      "materialColorCnt": 1,
+      "needAms": false,
+      "instanceFilaments": [
+        {
+          "type": "PLA",
+          "color": "#FFFFFF",
+          "usedM": "8.97",
+          "usedG": "27"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-02T13:52:35Z",
+      "downloadCount": 15,
+      "printCount": 5,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "2025-12-02_fae27ab867979.jpeg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/USca69bfbc0ee497/500659928/instance/2025-12-02_fae27ab867979.jpeg",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    }
+  ],
+  "license": "Standard Digital File License",
+  "allowReCreation": false,
+  "nsfw": false,
+  "originals": [],
+  "createTime": "2025-12-02T13:52:35Z",
+  "updateTime": "2025-12-08T00:33:40Z",
+  "modelSource": 1,
+  "designExtension": {
+    "design_setting": {
+      "allowOthersProfile": false,
+      "submitAsPrivate": false,
+      "designUpdateMsg": {
+        "noticeInstanceAuthor": false,
+        "noticeDownloadUser": false,
+        "content": "",
+        "images": null
+      },
+      "makerLab": "",
+      "makerLabVersion": ""
+    },
+    "design_pictures": [
+      {
+        "name": "cover",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USca69bfbc0ee497/design/2025-12-02_fae27ab867979.jpeg",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "IMG_2770.jpeg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USca69bfbc0ee497/design/2025-12-02_4c789711792ec8.jpeg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "IMG_2762.jpeg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USca69bfbc0ee497/design/2025-12-02_30041284b5481.jpeg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "IMG_2774.jpeg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USca69bfbc0ee497/design/2025-12-02_c366a37e3431b.jpeg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "IMG_2775.jpeg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USca69bfbc0ee497/design/2025-12-02_f7a0fe09846ce.jpeg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "Screenshot 2025-12-02 at 7.22.16 AM.png",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USca69bfbc0ee497/design/2025-12-02_fb8f90cf71b18.png",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "Screenshot 2025-12-02 at 7.22.40 AM.png",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USca69bfbc0ee497/design/2025-12-02_63b6a475990cf8.png",
+        "isRealLifePhoto": 0
+      }
+    ],
+    "design_bom": [],
+    "design_guide": [],
+    "design_other": [],
+    "model_files": [
+      {
+        "thumbnailName": "night_lithophane.jpeg",
+        "thumbnailSize": 24946,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USca69bfbc0ee497/msfile/2025-12-02_fd533147a7f438.stl.jpeg?at=1765192963&exp=1765196563&key=c6873e5c97cdd5ee1ecf14eaae65f17b&uid=0",
+        "modelName": "night_lithophane.stl",
+        "modelSize": 53584,
+        "modelUrl": "",
+        "modelType": "stl",
+        "modelUpdateTime": "2025-12-02T13:19:22.294Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "ac87852d-4c9f-4496-80df-fe819de0b06c",
+        "children": null
+      }
+    ],
+    "instances_order": [],
+    "boms_needed": false,
+    "boms": [],
+    "boms_of_filaments": [],
+    "boms_of_materials": [],
+    "boms_v2": null,
+    "boms_of_filaments_v2": null,
+    "boms_of_materials_v2": null,
+    "boms_of_other_parts": "",
+    "boms_of_other_part_list": [],
+    "boms_links": [],
+    "preset": {
+      "type": "",
+      "filamentConfig": [],
+      "printerConfig": [],
+      "processConfig": [],
+      "printerSettings": [],
+      "file": {
+        "name": "",
+        "size": 0,
+        "url": ""
+      }
+    },
+    "bomsRegion": {
+      "name": "",
+      "icon": "",
+      "link": "",
+      "countries": null
+    }
+  },
+  "status": 1,
+  "defaultInstanceId": 2233455,
+  "isStaffPicked": false,
+  "pickReason": "",
+  "isPrintable": true,
+  "isOfficial": false,
+  "isPointRedeemable": false,
+  "pointRedeemDetail": {
+    "price": 0,
+    "sku": "",
+    "status": 0
+  },
+  "isAlreadyRedeemed": false,
+  "isExclusive": true,
+  "designCustomizeCount": 0,
+  "customizedByMakerLab": false,
+  "contest": {
+    "contestId": 0,
+    "rank": 0,
+    "status": 0,
+    "contestName": "",
+    "contestStatus": 0,
+    "comment": ""
+  },
+  "categoryByMakerLab": "",
+  "boostInfo": {
+    "total": 0,
+    "boostDesignCnt": 0,
+    "boostDesignUserCnt": 0,
+    "canBoost": false,
+    "availableTotal": 0
+  },
+  "preset": {
+    "type": "",
+    "filamentConfig": [],
+    "printerConfig": [],
+    "processConfig": [],
+    "printerSettings": [],
+    "file": {
+      "name": "",
+      "size": 0,
+      "url": ""
+    }
+  },
+  "coverLandscape": "",
+  "coverPortrait": "https://makerworld.bblmw.com/makerworld/model/USca69bfbc0ee497/design/2025-12-02_3e2618a26884b.jpeg",
+  "steps": [],
+  "cyberBrick": {
+    "cyberBrickNeeded": false,
+    "mainControlConfig": {
+      "name": "",
+      "size": 0,
+      "url": "",
+      "uniKey": "",
+      "configName": "",
+      "note": "",
+      "encodeKey": "",
+      "encodeHash": "",
+      "fileCover": "",
+      "fileCoverTitle": "",
+      "checkSumFile": "",
+      "checkSum0": ""
+    },
+    "controlConfig": null,
+    "motionConfig": null,
+    "microPython": null,
+    "microPythonType": "",
+    "isOfficialController": false,
+    "controllerCover": {
+      "isRealLifePhoto": 0
+    },
+    "switchCovers": null,
+    "cyberBrickFramework": "",
+    "firmwareVersion": "",
+    "creationProtection": "",
+    "originMicroPython": null
+  },
+  "cyberBrickNeeded": false,
+  "isFeaturedBoms": false,
+  "isFeaturedCyberBrick": false,
+  "paidSetting": {
+    "isPaid": false,
+    "crowdfunding": 0
+  },
+  "hasBacked": false,
+  "isAIGC": false,
+  "crowdfundingInfo": {
+    "projectId": 0,
+    "rewardItemId": 0,
+    "title": "",
+    "subtitle": "",
+    "image": "",
+    "slug": ""
+  },
+  "abTestVariations": {
+    "bomPositionAndPrice": 0
+  },
+  "relateDesignDetail": null,
+  "relateDesignInfo": null,
+  "licenseDescriptionInfo": {
+    "title": "This user content is licensed under a Standard Digital File License.",
+    "content": "You shall not share, sub-license, sell, rent, host, transfer, or distribute in any way the digital or 3D printed versions of this object, nor any other derivative work of this object in its digital or physical format (including - but not limited to - remixes of this object, and hosting on other digital platforms). The objects may not be used without permission in any way whatsoever in which you charge money, or collect fees."
+  },
+  "tagsOriginal": [
+    "lithophane",
+    "nightlight",
+    "light",
+    "gift",
+    "holiday",
+    "custom",
+    "printed",
+    "photo",
+    "pla",
+    "led",
+    "frame",
+    "home",
+    "decor",
+    "sentimental",
+    "personalized",
+    "easyprint"
+  ]
+}

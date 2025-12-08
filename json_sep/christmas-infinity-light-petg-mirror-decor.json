@@ -1,0 +1,4372 @@
+{
+  "id": 2069421,
+  "designType": 0,
+  "title": "Christmas Infinity Light PETG Mirror Decor",
+  "slug": "christmas-infinity-light-petg-mirror-decor",
+  "titleTranslated": "",
+  "coverUrl": "https://makerworld.bblmw.com/makerworld/model/US70ed3ac918b272/design/2025-12-05_78ee7f4034bac.png",
+  "summary": "<p>You may have seen the infinity mirror decorations at the store and now you can make your own - no mirrors required! All you need is clear PETG and an LED strip to make it work. Everything snaps together - no glue or AMS required. Created in Onshape from scratch, this design comes in Christmas tree, snowman, ornament, and star shapes and is fully scalable to your printer bed size - <span style=\"color: #E14747\"><strong>just make sure you ONLY scale the X and Y, not the Z</strong></span> as it is perfectly measured to fit a single LED strip and “mirrors” on both sides. The Maker&#39;s Supply <a target=\"_blank\" rel=\"noopener noreferrer ugc\" href=\"https://us.store.bambulab.com/products/ws2812b-rgb-led-strip-light\">WS2812B RGB LED Strip Light</a> is perfect for this project because the remote gives a ton of awesome lighting patterns and no need for batteries! </p><boostme><boosttitle>Boost Me</boosttitle><boostcontent>Give this a boost if you want us to continue making new designs!</boostcontent></boostme><p>I strongly recommend using my print profile to make sure your mirrors are clear and not cloudy (don&#39;t let all my test prints go to waste!) BUT if you are planning to make your own, here are the PETG settings I used. <span style=\"color: #E14747\"><u>Also, if you sync your filaments or switch printers, the speed and filament settings will clear out so PLEASE check to make sure the following is set correctly</u></span>: </p><p>&nbsp;</p><p><u>Quality </u><br>First layer .28<br>Rest: .2</p><p><u>Strength</u><br>Top bottom internal surface pattern: Archimedean Chords <span style=\"color: #E14747\">(← this is very important for the infinity light effect!)</span><br>Infill/wall overlap: 0</p><p><u>Speed</u><br>Initial layer and infill 15<br>Other layers top outer and inner: 20</p><p><u>Filament settings</u><br>Engineering plate initial and other layers: 90 <span style=\"color: #E14747\">(←do not use the textured plate!!!!!!!)</span><br>Nozzle initial and other layers: 265  <span style=\"color: #E14747\">(← very important to prevent cloudy prints!)</span><br>Cooling: Fan speeds 0 uncheck keep fan always on</p><p>&nbsp;</p><p>The following assembly instructions can be used for all the shapes (just don&#39;t worry about the topper for the big star one).</p><figure class=\"image\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002069421/design/2025-12-02_65f51fa40f6d98.png\"></figure><figure class=\"image\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002069421/design/2025-12-02_6615fae01f09a8.png\"></figure><p>&nbsp;</p><p>Designer: Anna</p>",
+  "summaryTranslated": "",
+  "likeCount": 21,
+  "collectionCount": 36,
+  "shareCount": 0,
+  "printCount": 3,
+  "commentCount": 0,
+  "downloadCount": 13,
+  "rawModelFileDownloadCount": 0,
+  "readCount": 0,
+  "tags": [
+    "christmas",
+    "holiday",
+    "infinity mirror",
+    "infinity light",
+    "christmas tree",
+    "ornament",
+    "star",
+    "snowman",
+    "led",
+    "decor",
+    "led strip",
+    "petg mirror",
+    "winter",
+    "celebration",
+    "decorations",
+    "no ams"
+  ],
+  "tagsTranslated": [
+    "christmas",
+    "holiday",
+    "infinity mirror",
+    "infinity light",
+    "christmas tree",
+    "ornament",
+    "star",
+    "snowman",
+    "led",
+    "decor",
+    "led strip",
+    "petg mirror",
+    "winter",
+    "celebration",
+    "decorations",
+    "no ams"
+  ],
+  "designCreator": {
+    "uid": 3557568949,
+    "name": "Kopp3D",
+    "avatar": "https://public-cdn.bblmw.com/avatar/3557568949/2023-09-28_ea5c2166dfeb5.png",
+    "fanCount": 2514,
+    "followCount": 7,
+    "isFollowed": false,
+    "isBlacklist": false,
+    "certificated": false,
+    "handle": "Kopp3D",
+    "level": 30,
+    "gradeType": 4,
+    "canBeSubscribed": true,
+    "availableCreatorMembershipLevelCnt": 0,
+    "gotoPersonalHomepage": true,
+    "socialPreferenceMainSwitch": 1,
+    "blockUserChat": 1,
+    "blockUserCommentOrRatingOnModelOrProfile": 0,
+    "blockUserCommentOnPost": 0,
+    "blockUserMentionMe": 0
+  },
+  "designCreatorCustomization": {
+    "designHeader": "",
+    "designHeaderTranslated": "",
+    "designFooter": "",
+    "designFooterTranslated": ""
+  },
+  "categories": [
+    {
+      "id": 401,
+      "name": "Decor",
+      "slug": "",
+      "picUrl": "",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    },
+    {
+      "id": 400,
+      "name": "Household",
+      "slug": "",
+      "picUrl": "https://public-cdn.bambulab.com/category/household.svg",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    }
+  ],
+  "modelId": "US70ed3ac918b272",
+  "hasLike": false,
+  "hasDislike": false,
+  "hasCollect": false,
+  "instances": [
+    {
+      "id": 2234971,
+      "profileId": 505618619,
+      "profile2dId": "",
+      "status": 1,
+      "title": "All shapes on plates separated by shape and color",
+      "titleTranslated": "",
+      "summary": "<p>0.2mm layer, 2 walls, 15% Gyroid infill<br>Tree supports<br>Don&#39;t auto-orient, especially the bases.<br>If you&#39;re going to scale, ONLY scale X and Y, NOT Z!<br> </p>",
+      "summaryTranslated": "",
+      "createTime": "2025-12-02T19:23:30Z",
+      "updateTime": "2025-12-07T19:11:50Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "IMG_6896.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US70ed3ac918b272/505618619/instance/2025-12-02_fd2bdb7551635.jpg",
+              "isRealLifePhoto": 1
+            },
+            {
+              "name": "IMG_6842.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US70ed3ac918b272/505618619/instance/2025-12-02_9cbccbd8dcbb58.jpg",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "BL-P001",
+            "devProductName": "X1 Carbon",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "C12",
+              "devProductName": "P1S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N2S",
+              "devProductName": "A1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "Tree",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US70ed3ac918b272/505618619/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 7836,
+              "weight": 76,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#00FF00",
+                  "usedM": "25.17",
+                  "usedG": "76"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 2,
+              "name": "Tree",
+              "thumbnail": {
+                "name": "plate_2.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US70ed3ac918b272/505618619/instance/plate_2.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 1391,
+              "weight": 9,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#00FF00",
+                  "usedM": "2.72",
+                  "usedG": "9"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 3,
+              "name": "Tree",
+              "thumbnail": {
+                "name": "plate_3.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US70ed3ac918b272/505618619/instance/plate_3.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 1724,
+              "weight": 9,
+              "filaments": [
+                {
+                  "id": "2",
+                  "type": "PLA",
+                  "color": "#FFFF00",
+                  "usedM": "2.91",
+                  "usedG": "9"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 4,
+              "name": "Tree",
+              "thumbnail": {
+                "name": "plate_4.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US70ed3ac918b272/505618619/instance/plate_4.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 867,
+              "weight": 3,
+              "filaments": [
+                {
+                  "id": "3",
+                  "type": "PLA",
+                  "color": "#4D3324",
+                  "usedM": "0.86",
+                  "usedG": "3"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 5,
+              "name": "Tree",
+              "thumbnail": {
+                "name": "plate_5.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US70ed3ac918b272/505618619/instance/plate_5.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 5205,
+              "weight": 31,
+              "filaments": [
+                {
+                  "id": "4",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "10.17",
+                  "usedG": "31"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 6,
+              "name": "Snowman",
+              "thumbnail": {
+                "name": "plate_6.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US70ed3ac918b272/505618619/instance/plate_6.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 12282,
+              "weight": 103,
+              "filaments": [
+                {
+                  "id": "4",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "34.35",
+                  "usedG": "103"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 7,
+              "name": "Snowman",
+              "thumbnail": {
+                "name": "plate_7.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US70ed3ac918b272/505618619/instance/plate_7.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 1786,
+              "weight": 9,
+              "filaments": [
+                {
+                  "id": "5",
+                  "type": "PLA",
+                  "color": "#000000",
+                  "usedM": "3.00",
+                  "usedG": "9"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 8,
+              "name": "Star",
+              "thumbnail": {
+                "name": "plate_8.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US70ed3ac918b272/505618619/instance/plate_8.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 5382,
+              "weight": 57,
+              "filaments": [
+                {
+                  "id": "2",
+                  "type": "PLA",
+                  "color": "#FFFF00",
+                  "usedM": "19.04",
+                  "usedG": "57"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 9,
+              "name": "Star",
+              "thumbnail": {
+                "name": "plate_9.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US70ed3ac918b272/505618619/instance/plate_9.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 1402,
+              "weight": 6,
+              "filaments": [
+                {
+                  "id": "2",
+                  "type": "PLA",
+                  "color": "#FFFF00",
+                  "usedM": "1.95",
+                  "usedG": "6"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 10,
+              "name": "Star",
+              "thumbnail": {
+                "name": "plate_10.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US70ed3ac918b272/505618619/instance/plate_10.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 2196,
+              "weight": 12,
+              "filaments": [
+                {
+                  "id": "5",
+                  "type": "PLA",
+                  "color": "#000000",
+                  "usedM": "3.77",
+                  "usedG": "12"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 11,
+              "name": "Ornament",
+              "thumbnail": {
+                "name": "plate_11.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US70ed3ac918b272/505618619/instance/plate_11.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 4350,
+              "weight": 40,
+              "filaments": [
+                {
+                  "id": "6",
+                  "type": "PLA",
+                  "color": "#FF0000",
+                  "usedM": "13.23",
+                  "usedG": "40"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 12,
+              "name": "Ornament",
+              "thumbnail": {
+                "name": "plate_12.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US70ed3ac918b272/505618619/instance/plate_12.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 1192,
+              "weight": 3,
+              "filaments": [
+                {
+                  "id": "2",
+                  "type": "PLA",
+                  "color": "#FFFF00",
+                  "usedM": "0.95",
+                  "usedG": "3"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 13,
+              "name": "Ornament",
+              "thumbnail": {
+                "name": "plate_13.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US70ed3ac918b272/505618619/instance/plate_13.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 3218,
+              "weight": 17,
+              "filaments": [
+                {
+                  "id": "4",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "5.45",
+                  "usedG": "17"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 48831,
+      "weight": 375,
+      "instanceCreator": {
+        "uid": 3557568949,
+        "name": "Kopp3D",
+        "avatar": "https://public-cdn.bblmw.com/avatar/3557568949/2023-09-28_ea5c2166dfeb5.png",
+        "fanCount": 2514,
+        "followCount": 7,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "Kopp3D",
+        "level": 30,
+        "gradeType": 4,
+        "canBeSubscribed": true,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/US70ed3ac918b272/505618619/instance/2025-12-02_fd2bdb7551635.jpg",
+      "materialCnt": 6,
+      "isDefault": false,
+      "materialColorCnt": 6,
+      "needAms": false,
+      "instanceFilaments": [
+        {
+          "type": "PLA",
+          "color": "#00FF00",
+          "usedM": "27.89",
+          "usedG": "85"
+        },
+        {
+          "type": "PLA",
+          "color": "#FFFF00",
+          "usedM": "24.85",
+          "usedG": "75"
+        },
+        {
+          "type": "PLA",
+          "color": "#4D3324",
+          "usedM": "0.86",
+          "usedG": "3"
+        },
+        {
+          "type": "PLA",
+          "color": "#FFFFFF",
+          "usedM": "49.97",
+          "usedG": "151"
+        },
+        {
+          "type": "PLA",
+          "color": "#000000",
+          "usedM": "6.77",
+          "usedG": "21"
+        },
+        {
+          "type": "PLA",
+          "color": "#FF0000",
+          "usedM": "13.23",
+          "usedG": "40"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-05T19:46:28Z",
+      "downloadCount": 11,
+      "printCount": 1,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "IMG_6896.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US70ed3ac918b272/505618619/instance/2025-12-02_fd2bdb7551635.jpg",
+          "isRealLifePhoto": 1
+        },
+        {
+          "name": "IMG_6842.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US70ed3ac918b272/505618619/instance/2025-12-02_9cbccbd8dcbb58.jpg",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    },
+    {
+      "id": 2234997,
+      "profileId": 501121067,
+      "profile2dId": "",
+      "status": 1,
+      "title": "All shapes PETG inserts",
+      "titleTranslated": "",
+      "summary": "<p><span style=\"background-color: rgb(36,36,36); color: rgb(214,214,214); font-size: 16px\">I strongly recommend using my print profile to make sure your mirrors are clear and not cloudy (don&#39;t let all my test prints go to waste!) BUT if you are planning to make your own, here are the PETG settings I used. </span><span style=\"background-color: rgb(36,36,36); color: rgb(225,71,71); font-size: 16px\"><u>Also, if you sync your filaments or switch printers, the speed and filament settings will clear out so PLEASE check to make sure the following is set correctly</u></span><span style=\"background-color: rgb(36,36,36); color: rgb(214,214,214); font-size: 16px\">: </span></p><p>&nbsp;</p><p><u>Quality </u><br>First layer .28<br>Rest: .2</p><p><u>Strength</u><br>Top bottom internal surface pattern: Archimedean Chords <span style=\"color: rgb(225,71,71)\">(← this is very important for the infinity light effect!)</span><br>Infill/wall overlap: 0</p><p><u>Speed</u><br>Initial layer and infill 15<br>Other layers top outer and inner: 20</p><p><u>Filament settings</u><br>Engineering plate initial and other layers: 90 <span style=\"color: rgb(225,71,71)\">(←do not use the textured plate!!!!!!!)</span><br>Nozzle initial and other layers: 265  <span style=\"color: rgb(225,71,71)\">(← very important to prevent cloudy prints!)</span><br>Cooling: Fan speeds 0 uncheck keep fan always on</p>",
+      "summaryTranslated": "",
+      "createTime": "2025-12-02T19:33:06Z",
+      "updateTime": "2025-12-06T17:31:36Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "IMG_6918.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US70ed3ac918b272/501121067/instance/2025-12-02_6924ad9d8e7598.jpg",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "BL-P001",
+            "devProductName": "X1 Carbon",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C12",
+              "devProductName": "P1S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N2S",
+              "devProductName": "A1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "inner tree",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US70ed3ac918b272/501121067/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 6462,
+              "weight": 12,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PETG",
+                  "color": "#C1C1C1",
+                  "usedM": "3.86",
+                  "usedG": "12"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 2,
+              "name": "outer tree",
+              "thumbnail": {
+                "name": "plate_2.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US70ed3ac918b272/501121067/instance/plate_2.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 6825,
+              "weight": 13,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PETG",
+                  "color": "#C1C1C1",
+                  "usedM": "4.11",
+                  "usedG": "13"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 3,
+              "name": "inner snowman",
+              "thumbnail": {
+                "name": "plate_3.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US70ed3ac918b272/501121067/instance/plate_3.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 5320,
+              "weight": 10,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PETG",
+                  "color": "#C1C1C1",
+                  "usedM": "3.11",
+                  "usedG": "10"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 4,
+              "name": "outer snowman",
+              "thumbnail": {
+                "name": "plate_4.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US70ed3ac918b272/501121067/instance/plate_4.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 5656,
+              "weight": 11,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PETG",
+                  "color": "#C1C1C1",
+                  "usedM": "3.33",
+                  "usedG": "11"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 5,
+              "name": "inner star",
+              "thumbnail": {
+                "name": "plate_5.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US70ed3ac918b272/501121067/instance/plate_5.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 5346,
+              "weight": 10,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PETG",
+                  "color": "#C1C1C1",
+                  "usedM": "3.14",
+                  "usedG": "10"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 6,
+              "name": "outer star",
+              "thumbnail": {
+                "name": "plate_6.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US70ed3ac918b272/501121067/instance/plate_6.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 5509,
+              "weight": 10,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PETG",
+                  "color": "#C1C1C1",
+                  "usedM": "3.25",
+                  "usedG": "10"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 7,
+              "name": "Inner ornament",
+              "thumbnail": {
+                "name": "plate_7.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US70ed3ac918b272/501121067/instance/plate_7.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 3569,
+              "weight": 7,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PETG",
+                  "color": "#C1C1C1",
+                  "usedM": "1.98",
+                  "usedG": "7"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 8,
+              "name": "outer ornament",
+              "thumbnail": {
+                "name": "plate_8.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US70ed3ac918b272/501121067/instance/plate_8.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 3694,
+              "weight": 7,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PETG",
+                  "color": "#C1C1C1",
+                  "usedM": "2.07",
+                  "usedG": "7"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 42381,
+      "weight": 80,
+      "instanceCreator": {
+        "uid": 3557568949,
+        "name": "Kopp3D",
+        "avatar": "https://public-cdn.bblmw.com/avatar/3557568949/2023-09-28_ea5c2166dfeb5.png",
+        "fanCount": 2514,
+        "followCount": 7,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "Kopp3D",
+        "level": 30,
+        "gradeType": 4,
+        "canBeSubscribed": true,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/US70ed3ac918b272/501121067/instance/2025-12-02_6924ad9d8e7598.jpg",
+      "materialCnt": 1,
+      "isDefault": false,
+      "materialColorCnt": 1,
+      "needAms": false,
+      "instanceFilaments": [
+        {
+          "type": "PETG",
+          "color": "#C1C1C1",
+          "usedM": "24.85",
+          "usedG": "80"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-02T19:33:07Z",
+      "downloadCount": 1,
+      "printCount": 2,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "IMG_6918.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US70ed3ac918b272/501121067/instance/2025-12-02_6924ad9d8e7598.jpg",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    },
+    {
+      "id": 2235047,
+      "profileId": 501132402,
+      "profile2dId": "",
+      "status": 1,
+      "title": "A1 Mini all shapes on plates separated by color",
+      "titleTranslated": "",
+      "summary": "<p><span style=\"background-color: rgb(36,36,36); color: rgb(239,239,240); font-size: 16px\">0.2mm layer, 2 walls, 15% Gyroid infill</span><br><span style=\"background-color: rgb(36,36,36); color: rgb(239,239,240); font-size: 16px\">Tree supports</span><br><span style=\"background-color: rgb(36,36,36); color: rgb(239,239,240); font-size: 16px\">Don&#39;t auto-orient, especially the bases.</span><br><span style=\"background-color: rgb(36,36,36); color: rgb(239,239,240); font-size: 16px\">If you&#39;re going to scale, ONLY scale X and Y, NOT Z!</span></p>",
+      "summaryTranslated": "",
+      "createTime": "2025-12-02T19:42:11Z",
+      "updateTime": "2025-12-05T19:44:51Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "a1mini.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US70ed3ac918b272/501132402/instance/2025-12-02_93613eacf1d7b.jpg",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "N1",
+            "devProductName": "A1 mini",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C12",
+              "devProductName": "P1S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N2S",
+              "devProductName": "A1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "Tree A1 Mini",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US70ed3ac918b272/501132402/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 4015,
+              "weight": 40,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#00FF00",
+                  "usedM": "13.17",
+                  "usedG": "40"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 2,
+              "name": "Tree",
+              "thumbnail": {
+                "name": "plate_2.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US70ed3ac918b272/501132402/instance/plate_2.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 1110,
+              "weight": 4,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#00FF00",
+                  "usedM": "1.30",
+                  "usedG": "4"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 3,
+              "name": "Tree",
+              "thumbnail": {
+                "name": "plate_3.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US70ed3ac918b272/501132402/instance/plate_3.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 1361,
+              "weight": 5,
+              "filaments": [
+                {
+                  "id": "2",
+                  "type": "PLA",
+                  "color": "#FFFF00",
+                  "usedM": "1.41",
+                  "usedG": "5"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 4,
+              "name": "Tree",
+              "thumbnail": {
+                "name": "plate_4.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US70ed3ac918b272/501132402/instance/plate_4.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 866,
+              "weight": 2,
+              "filaments": [
+                {
+                  "id": "3",
+                  "type": "PLA",
+                  "color": "#4D3324",
+                  "usedM": "0.44",
+                  "usedG": "2"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 5,
+              "name": "Tree",
+              "thumbnail": {
+                "name": "plate_5.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US70ed3ac918b272/501132402/instance/plate_5.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 3579,
+              "weight": 17,
+              "filaments": [
+                {
+                  "id": "4",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "5.45",
+                  "usedG": "17"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 6,
+              "name": "Snowman",
+              "thumbnail": {
+                "name": "plate_6.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US70ed3ac918b272/501132402/instance/plate_6.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 6681,
+              "weight": 47,
+              "filaments": [
+                {
+                  "id": "4",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "15.47",
+                  "usedG": "47"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 7,
+              "name": "Snowman",
+              "thumbnail": {
+                "name": "plate_7.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US70ed3ac918b272/501132402/instance/plate_7.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 1275,
+              "weight": 4,
+              "filaments": [
+                {
+                  "id": "5",
+                  "type": "PLA",
+                  "color": "#000000",
+                  "usedM": "1.23",
+                  "usedG": "4"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 8,
+              "name": "Star",
+              "thumbnail": {
+                "name": "plate_8.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US70ed3ac918b272/501132402/instance/plate_8.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 5524,
+              "weight": 57,
+              "filaments": [
+                {
+                  "id": "2",
+                  "type": "PLA",
+                  "color": "#FFFF00",
+                  "usedM": "18.97",
+                  "usedG": "57"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 9,
+              "name": "Star",
+              "thumbnail": {
+                "name": "plate_9.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US70ed3ac918b272/501132402/instance/plate_9.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 1400,
+              "weight": 6,
+              "filaments": [
+                {
+                  "id": "2",
+                  "type": "PLA",
+                  "color": "#FFFF00",
+                  "usedM": "1.88",
+                  "usedG": "6"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 10,
+              "name": "Star",
+              "thumbnail": {
+                "name": "plate_10.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US70ed3ac918b272/501132402/instance/plate_10.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 2385,
+              "weight": 11,
+              "filaments": [
+                {
+                  "id": "5",
+                  "type": "PLA",
+                  "color": "#000000",
+                  "usedM": "3.69",
+                  "usedG": "11"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 11,
+              "name": "Ornament",
+              "thumbnail": {
+                "name": "plate_11.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US70ed3ac918b272/501132402/instance/plate_11.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 3842,
+              "weight": 37,
+              "filaments": [
+                {
+                  "id": "6",
+                  "type": "PLA",
+                  "color": "#FF0000",
+                  "usedM": "12.18",
+                  "usedG": "37"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 12,
+              "name": "Ornament",
+              "thumbnail": {
+                "name": "plate_12.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US70ed3ac918b272/501132402/instance/plate_12.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 1116,
+              "weight": 3,
+              "filaments": [
+                {
+                  "id": "6",
+                  "type": "PLA",
+                  "color": "#FF0000",
+                  "usedM": "1.00",
+                  "usedG": "3"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 13,
+              "name": "Ornament",
+              "thumbnail": {
+                "name": "plate_13.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US70ed3ac918b272/501132402/instance/plate_13.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 1228,
+              "weight": 3,
+              "filaments": [
+                {
+                  "id": "2",
+                  "type": "PLA",
+                  "color": "#FFFF00",
+                  "usedM": "0.87",
+                  "usedG": "3"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 14,
+              "name": "Ornament",
+              "thumbnail": {
+                "name": "plate_14.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US70ed3ac918b272/501132402/instance/plate_14.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 3424,
+              "weight": 16,
+              "filaments": [
+                {
+                  "id": "4",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "5.25",
+                  "usedG": "16"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 37806,
+      "weight": 252,
+      "instanceCreator": {
+        "uid": 3557568949,
+        "name": "Kopp3D",
+        "avatar": "https://public-cdn.bblmw.com/avatar/3557568949/2023-09-28_ea5c2166dfeb5.png",
+        "fanCount": 2514,
+        "followCount": 7,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "Kopp3D",
+        "level": 30,
+        "gradeType": 4,
+        "canBeSubscribed": true,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/US70ed3ac918b272/501132402/instance/2025-12-02_93613eacf1d7b.jpg",
+      "materialCnt": 6,
+      "isDefault": false,
+      "materialColorCnt": 6,
+      "needAms": false,
+      "instanceFilaments": [
+        {
+          "type": "PLA",
+          "color": "#00FF00",
+          "usedM": "14.47",
+          "usedG": "44"
+        },
+        {
+          "type": "PLA",
+          "color": "#FFFF00",
+          "usedM": "23.13",
+          "usedG": "71"
+        },
+        {
+          "type": "PLA",
+          "color": "#4D3324",
+          "usedM": "0.44",
+          "usedG": "2"
+        },
+        {
+          "type": "PLA",
+          "color": "#FFFFFF",
+          "usedM": "26.17",
+          "usedG": "80"
+        },
+        {
+          "type": "PLA",
+          "color": "#000000",
+          "usedM": "4.92",
+          "usedG": "15"
+        },
+        {
+          "type": "PLA",
+          "color": "#FF0000",
+          "usedM": "13.18",
+          "usedG": "40"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-02T19:42:12Z",
+      "downloadCount": 0,
+      "printCount": 0,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "a1mini.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US70ed3ac918b272/501132402/instance/2025-12-02_93613eacf1d7b.jpg",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    },
+    {
+      "id": 2235005,
+      "profileId": 501126313,
+      "profile2dId": "",
+      "status": 1,
+      "title": "A1 Mini all shapes PETG inserts",
+      "titleTranslated": "",
+      "summary": "<p><span style=\"background-color: rgb(36,36,36); color: rgb(214,214,214); font-size: 16px\">I strongly recommend using my print profile to make sure your mirrors are clear and not cloudy (don&#39;t let all my test prints go to waste!) BUT if you are planning to make your own, here are the PETG settings I used. </span><span style=\"background-color: rgb(36,36,36); color: rgb(225,71,71); font-size: 16px\"><u>Also, if you sync your filaments or switch printers, the speed and filament settings will clear out so PLEASE check to make sure the following is set correctly</u></span><span style=\"background-color: rgb(36,36,36); color: rgb(214,214,214); font-size: 16px\">: </span></p><p>&nbsp;</p><p><u>Quality </u><br>First layer .28<br>Rest: .2</p><p><u>Strength</u><br>Top bottom internal surface pattern: Archimedean Chords <span style=\"color: rgb(225,71,71)\">(← this is very important for the infinity light effect!)</span><br>Infill/wall overlap: 0</p><p><u>Speed</u><br>Initial layer and infill 15<br>Other layers top outer and inner: 20</p><p><u>Filament settings</u><br>Engineering plate initial and other layers: 90 <span style=\"color: rgb(225,71,71)\">(←do not use the textured plate!!!!!!!)</span><br>Nozzle initial and other layers: 265  <span style=\"color: rgb(225,71,71)\">(← very important to prevent cloudy prints!)</span><br>Cooling: Fan speeds 0 uncheck keep fan always on</p>",
+      "summaryTranslated": "",
+      "createTime": "2025-12-02T19:34:53Z",
+      "updateTime": "2025-12-06T01:48:47Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "IMG_6919.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US70ed3ac918b272/501126313/instance/2025-12-02_7c974365ba715.jpg",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "N1",
+            "devProductName": "A1 mini",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C12",
+              "devProductName": "P1S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N2S",
+              "devProductName": "A1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "inner tree",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US70ed3ac918b272/501126313/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 3229,
+              "weight": 6,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PETG",
+                  "color": "#C1C1C1",
+                  "usedM": "1.81",
+                  "usedG": "6"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 2,
+              "name": "outer tree",
+              "thumbnail": {
+                "name": "plate_2.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US70ed3ac918b272/501126313/instance/plate_2.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 3403,
+              "weight": 6,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PETG",
+                  "color": "#C1C1C1",
+                  "usedM": "1.92",
+                  "usedG": "6"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 3,
+              "name": "inner snowman",
+              "thumbnail": {
+                "name": "plate_3.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US70ed3ac918b272/501126313/instance/plate_3.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 2319,
+              "weight": 4,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PETG",
+                  "color": "#C1C1C1",
+                  "usedM": "1.21",
+                  "usedG": "4"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 4,
+              "name": "outer snowman",
+              "thumbnail": {
+                "name": "plate_4.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US70ed3ac918b272/501126313/instance/plate_4.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 2454,
+              "weight": 4,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PETG",
+                  "color": "#C1C1C1",
+                  "usedM": "1.29",
+                  "usedG": "4"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 5,
+              "name": "inner star",
+              "thumbnail": {
+                "name": "plate_5.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US70ed3ac918b272/501126313/instance/plate_5.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 5112,
+              "weight": 10,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PETG",
+                  "color": "#C1C1C1",
+                  "usedM": "3.07",
+                  "usedG": "10"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 6,
+              "name": "outer star",
+              "thumbnail": {
+                "name": "plate_6.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US70ed3ac918b272/501126313/instance/plate_6.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 5276,
+              "weight": 10,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PETG",
+                  "color": "#C1C1C1",
+                  "usedM": "3.17",
+                  "usedG": "10"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 7,
+              "name": "Inner ornament",
+              "thumbnail": {
+                "name": "plate_7.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US70ed3ac918b272/501126313/instance/plate_7.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 3332,
+              "weight": 6,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PETG",
+                  "color": "#C1C1C1",
+                  "usedM": "1.90",
+                  "usedG": "6"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 8,
+              "name": "outer ornament",
+              "thumbnail": {
+                "name": "plate_8.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US70ed3ac918b272/501126313/instance/plate_8.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 3460,
+              "weight": 7,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PETG",
+                  "color": "#C1C1C1",
+                  "usedM": "1.99",
+                  "usedG": "7"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 28585,
+      "weight": 53,
+      "instanceCreator": {
+        "uid": 3557568949,
+        "name": "Kopp3D",
+        "avatar": "https://public-cdn.bblmw.com/avatar/3557568949/2023-09-28_ea5c2166dfeb5.png",
+        "fanCount": 2514,
+        "followCount": 7,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "Kopp3D",
+        "level": 30,
+        "gradeType": 4,
+        "canBeSubscribed": true,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/US70ed3ac918b272/501126313/instance/2025-12-02_7c974365ba715.jpg",
+      "materialCnt": 1,
+      "isDefault": false,
+      "materialColorCnt": 1,
+      "needAms": false,
+      "instanceFilaments": [
+        {
+          "type": "PETG",
+          "color": "#C1C1C1",
+          "usedM": "16.36",
+          "usedG": "53"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-02T19:34:54Z",
+      "downloadCount": 1,
+      "printCount": 0,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "IMG_6919.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US70ed3ac918b272/501126313/instance/2025-12-02_7c974365ba715.jpg",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    }
+  ],
+  "license": "MakerWorld Exclusive License",
+  "allowReCreation": true,
+  "nsfw": false,
+  "originals": [],
+  "createTime": "2025-12-02T19:23:05Z",
+  "updateTime": "2025-12-08T06:55:10Z",
+  "modelSource": 1,
+  "designExtension": {
+    "design_setting": {
+      "allowOthersProfile": false,
+      "submitAsPrivate": false,
+      "designUpdateMsg": {
+        "noticeInstanceAuthor": false,
+        "noticeDownloadUser": false,
+        "content": "",
+        "images": null
+      },
+      "makerLab": "",
+      "makerLabVersion": ""
+    },
+    "design_pictures": [
+      {
+        "name": "cover",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US70ed3ac918b272/design/2025-12-05_78ee7f4034bac.png",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "fixed front page.gif",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US70ed3ac918b272/design/2025-12-05_175a3fb4cd02e.gif",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "IMG_6896.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US70ed3ac918b272/design/2025-12-02_6011bfe1aa4df8.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "comparison.png",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US70ed3ac918b272/design/2025-12-02_2f37115cf2f65.png",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "NEW GIF.gif",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US70ed3ac918b272/design/2025-12-02_d5fca0ecf79e4.gif",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "IMG_6842.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US70ed3ac918b272/design/2025-12-02_919f6ca64cfdd.jpg",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "scaling tree.png",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US70ed3ac918b272/design/2025-12-02_0043ea79b0945.png",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "IMG_6898.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US70ed3ac918b272/design/2025-12-02_063d7077598148.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "IMG_6904.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US70ed3ac918b272/design/2025-12-02_3f9929ffe8e28.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "IMG_6905.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US70ed3ac918b272/design/2025-12-02_98246edd24a85.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "IMG_6907.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US70ed3ac918b272/design/2025-12-02_9589c58905d728.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "IMG_6897.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US70ed3ac918b272/design/2025-12-02_c92f6861cceb7.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "IMG_6899.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US70ed3ac918b272/design/2025-12-02_c65048cf582e6.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "tree assembly part 1.png",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US70ed3ac918b272/design/2025-12-02_44fac4b0859aa.png",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "tree assembly part 2.png",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US70ed3ac918b272/design/2025-12-02_2fd81944cc78b.png",
+        "isRealLifePhoto": 1
+      }
+    ],
+    "design_bom": [],
+    "design_guide": [],
+    "design_other": [],
+    "model_files": [],
+    "instances_order": [
+      2234971,
+      2234997,
+      2235047,
+      2235005
+    ],
+    "boms_needed": true,
+    "boms": [],
+    "boms_of_filaments": [],
+    "boms_of_materials": [],
+    "boms_v2": [
+      {
+        "sku": "b-ka001",
+        "spuName": "WS2812B RGB LED Strip Light",
+        "handle": "ws2812b-rgb-led-strip-light",
+        "quantity": 1,
+        "productProperyList": [
+          {
+            "key": "Type",
+            "keyId": "10575724216456",
+            "values": [
+              {
+                "value": "WS2812B RGB LED Strip Light (1pcs) - KA001",
+                "valueId": "564681977746976768",
+                "colorImage": ""
+              }
+            ]
+          },
+          {
+            "key": "Color",
+            "keyId": "10165333655688",
+            "values": [
+              {
+                "value": "RGB(97809)",
+                "valueId": "564681977746976769",
+                "colorImage": "https://store.bblcdn.com/s7/default/03287de3bdc24a2487d450b93bd55bd9/rgb-p.jpg"
+              }
+            ]
+          }
+        ],
+        "productSkuList": [
+          {
+            "sku": "b-ka001",
+            "skuId": "41607768342664",
+            "skuName": "WS2812B RGB LED Strip Light (1pcs) - KA001 / RGB(97809)",
+            "price": 25.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/06ddcf44c13643a79b0f5924f36b33b2/KA001-2_a79f2f71-4e7f-4fc8-8ce1-fff0257725b2.png",
+            "productProperties": [
+              {
+                "key": "Type",
+                "keyId": "10575724216456",
+                "value": "WS2812B RGB LED Strip Light (1pcs) - KA001",
+                "valueId": "564681977746976768"
+              },
+              {
+                "key": "Color",
+                "keyId": "10165333655688",
+                "value": "RGB(97809)",
+                "valueId": "564681977746976769"
+              }
+            ],
+            "priceStr": "$25.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 19.49,
+              "lowestPriceStr": "$19.49",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 25,
+                  "valueStr": "25",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 15,
+                  "valueStr": "15"
+                }
+              }
+            }
+          }
+        ]
+      },
+      {
+        "sku": "b-kc019",
+        "spuName": "LED Light Strip Remote Controller",
+        "handle": "led-light-strip-remote-controller",
+        "quantity": 1,
+        "productProperyList": [
+          {
+            "key": "Size",
+            "keyId": "11122014224520",
+            "values": [
+              {
+                "value": "LED Light Strip Remote Controller - KC019",
+                "valueId": "564681886348898305",
+                "colorImage": ""
+              }
+            ]
+          }
+        ],
+        "productSkuList": [
+          {
+            "sku": "b-kc019",
+            "skuId": "43114242015368",
+            "skuName": "LED Light Strip Remote Controller - KC019",
+            "price": 6.59,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/c491a7342c1049c598d11d415af8bd08/KC019_-_2.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "11122014224520",
+                "value": "LED Light Strip Remote Controller - KC019",
+                "valueId": "564681886348898305"
+              }
+            ],
+            "priceStr": "$6.59 USD",
+            "promotionInfo": null
+          }
+        ]
+      }
+    ],
+    "boms_of_filaments_v2": [
+      {
+        "sku": "g01-c0-1.75-1000-splfree",
+        "spuName": "PETG Translucent",
+        "handle": "petg-translucent",
+        "quantity": 1,
+        "productProperyList": [
+          {
+            "key": "Color",
+            "keyId": "10201543639176",
+            "values": [
+              {
+                "value": "Translucent Teal (32501)",
+                "valueId": "564681962920112141",
+                "colorImage": "https://store.bblcdn.com/s7/default/4c9f8c155c174e478018cc44cf031cfb/0f982290866445e2aa2a0e87f3999f85.media"
+              },
+              {
+                "value": "Translucent Light Blue (32600)",
+                "valueId": "564681962920112142",
+                "colorImage": "https://store.bblcdn.com/s7/default/eb22f4c236594b24acb9ccf60d3c2caf/342df5a8028045e49ad43889ca05d3a7.media"
+              },
+              {
+                "value": "Clear (32101)",
+                "valueId": "564681962920112143",
+                "colorImage": "https://store.bblcdn.com/s7/default/f4dd56ed2651490b96abe80c7dc9dcad/daf1de2327714f57bd6aa32670d329cc.media"
+              },
+              {
+                "value": "Translucent Gray (32100)",
+                "valueId": "564681962920112149",
+                "colorImage": "https://store.bblcdn.com/s7/default/89c68be306594e00840d023526d07861/ad3609015eb94c1bbca999caf63e20f6.media"
+              },
+              {
+                "value": "Translucent Olive (32500)",
+                "valueId": "564681962920112144",
+                "colorImage": "https://store.bblcdn.com/s7/default/aedce0713b0f4abb9b0b6730e52be253/e0a9f45779d04ae28677449c1ff03d44.media"
+              },
+              {
+                "value": "Translucent Brown (32800)",
+                "valueId": "564681962920112148",
+                "colorImage": "https://store.bblcdn.com/s7/default/a7ecdd3737ce4e18abb986f83a081a3e/62a0a80a60d4438d9cdf6624bdef3643.media"
+              },
+              {
+                "value": "Translucent Orange (32300)",
+                "valueId": "564681962920112145",
+                "colorImage": "https://store.bblcdn.com/s7/default/c66eeabfd6ca486db3c2a6fed2f282a8/5f5b2ce4c11b4a7bb6a577d658fb2c8b.media"
+              },
+              {
+                "value": "Translucent Pink (32200)",
+                "valueId": "564681962920112147",
+                "colorImage": "https://store.bblcdn.com/s7/default/19136aee68624543b2f4ea9d2a496d54/042c27699ca7449ba6b4adc1d0b54b00.media"
+              },
+              {
+                "value": "Translucent Purple (32700)",
+                "valueId": "564681962920112146",
+                "colorImage": "https://store.bblcdn.com/s7/default/25c823e18c964300ae363a5693b400b3/d7588868519f40ed9286d9230e2f3ae1.media"
+              }
+            ]
+          },
+          {
+            "key": "Type",
+            "keyId": "10201543573640",
+            "values": [
+              {
+                "value": "Refill",
+                "valueId": "564681962920112151",
+                "colorImage": ""
+              },
+              {
+                "value": "Filament with spool",
+                "valueId": "564681962920112150",
+                "colorImage": ""
+              }
+            ]
+          },
+          {
+            "key": "Size",
+            "keyId": "10201543606408",
+            "values": [
+              {
+                "value": "1 kg",
+                "valueId": "564681962920112152",
+                "colorImage": ""
+              }
+            ]
+          }
+        ],
+        "productSkuList": [
+          {
+            "sku": "g01-b0-1.75-1000-spl",
+            "skuId": "41638807994504",
+            "skuName": "Translucent Light Blue (32600) / Filament with spool / 1 kg",
+            "price": 22.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/1d517c39b3074e7c979abfec8f13b68c/JP34971_66ae3280-57b6-4733-8831-9f628c89b352.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "10201543639176",
+                "value": "Translucent Light Blue (32600)",
+                "valueId": "564681962920112142"
+              },
+              {
+                "key": "Type",
+                "keyId": "10201543573640",
+                "value": "Filament with spool",
+                "valueId": "564681962920112150"
+              },
+              {
+                "key": "Size",
+                "keyId": "10201543606408",
+                "value": "1 kg",
+                "valueId": "564681962920112152"
+              }
+            ],
+            "priceStr": "$22.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 13.79,
+              "lowestPriceStr": "$13.79",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "g01-g1-1.75-1000-spl",
+            "skuId": "41638808092808",
+            "skuName": "Translucent Teal (32501) / Filament with spool / 1 kg",
+            "price": 22.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/9d6c7b93cef74230a6075b81df079696/JP34951_360f550d-25f1-4d47-84cb-0212d548652d.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "10201543639176",
+                "value": "Translucent Teal (32501)",
+                "valueId": "564681962920112141"
+              },
+              {
+                "key": "Type",
+                "keyId": "10201543573640",
+                "value": "Filament with spool",
+                "valueId": "564681962920112150"
+              },
+              {
+                "key": "Size",
+                "keyId": "10201543606408",
+                "value": "1 kg",
+                "valueId": "564681962920112152"
+              }
+            ],
+            "priceStr": "$22.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 13.79,
+              "lowestPriceStr": "$13.79",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "g01-c0-1.75-1000-spl",
+            "skuId": "42235108098184",
+            "skuName": "Clear (32101) / Filament with spool / 1 kg",
+            "price": 22.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/4a76b13107454bc2ba9631f40880ac2e/3d4408c8738e6ed420e7e514a97a8bf9.png",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "10201543639176",
+                "value": "Clear (32101)",
+                "valueId": "564681962920112143"
+              },
+              {
+                "key": "Type",
+                "keyId": "10201543573640",
+                "value": "Filament with spool",
+                "valueId": "564681962920112150"
+              },
+              {
+                "key": "Size",
+                "keyId": "10201543606408",
+                "value": "1 kg",
+                "valueId": "564681962920112152"
+              }
+            ],
+            "priceStr": "$22.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 13.79,
+              "lowestPriceStr": "$13.79",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "g01-c0-1.75-1000-splfree",
+            "skuId": "42479468281992",
+            "skuName": "Clear (32101) / Refill / 1 kg",
+            "price": 19.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/4a76b13107454bc2ba9631f40880ac2e/3d4408c8738e6ed420e7e514a97a8bf9.png",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "10201543639176",
+                "value": "Clear (32101)",
+                "valueId": "564681962920112143"
+              },
+              {
+                "key": "Type",
+                "keyId": "10201543573640",
+                "value": "Refill",
+                "valueId": "564681962920112151"
+              },
+              {
+                "key": "Size",
+                "keyId": "10201543606408",
+                "value": "1 kg",
+                "valueId": "564681962920112152"
+              }
+            ],
+            "priceStr": "$19.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 11.99,
+              "lowestPriceStr": "$11.99",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "g01-b0-1.75-1000-splfree",
+            "skuId": "42720023445640",
+            "skuName": "Translucent Light Blue (32600) / Refill / 1 kg",
+            "price": 19.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/1d517c39b3074e7c979abfec8f13b68c/JP34971_66ae3280-57b6-4733-8831-9f628c89b352.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "10201543639176",
+                "value": "Translucent Light Blue (32600)",
+                "valueId": "564681962920112142"
+              },
+              {
+                "key": "Type",
+                "keyId": "10201543573640",
+                "value": "Refill",
+                "valueId": "564681962920112151"
+              },
+              {
+                "key": "Size",
+                "keyId": "10201543606408",
+                "value": "1 kg",
+                "valueId": "564681962920112152"
+              }
+            ],
+            "priceStr": "$19.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 11.99,
+              "lowestPriceStr": "$11.99",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "g01-g1-1.75-1000-splfree",
+            "skuId": "42720024952968",
+            "skuName": "Translucent Teal (32501) / Refill / 1 kg",
+            "price": 19.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/9d6c7b93cef74230a6075b81df079696/JP34951_360f550d-25f1-4d47-84cb-0212d548652d.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "10201543639176",
+                "value": "Translucent Teal (32501)",
+                "valueId": "564681962920112141"
+              },
+              {
+                "key": "Type",
+                "keyId": "10201543573640",
+                "value": "Refill",
+                "valueId": "564681962920112151"
+              },
+              {
+                "key": "Size",
+                "keyId": "10201543606408",
+                "value": "1 kg",
+                "valueId": "564681962920112152"
+              }
+            ],
+            "priceStr": "$19.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 11.99,
+              "lowestPriceStr": "$11.99",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "g01-g0-1.75-1000-splfree",
+            "skuId": "42720025804936",
+            "skuName": "Translucent Olive (32500) / Refill / 1 kg",
+            "price": 19.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/5a8c094b5123420294abc7eafaf29e18/JP34954_1d062b61-68e2-4f22-9aca-8c03ba869506.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "10201543639176",
+                "value": "Translucent Olive (32500)",
+                "valueId": "564681962920112144"
+              },
+              {
+                "key": "Type",
+                "keyId": "10201543573640",
+                "value": "Refill",
+                "valueId": "564681962920112151"
+              },
+              {
+                "key": "Size",
+                "keyId": "10201543606408",
+                "value": "1 kg",
+                "valueId": "564681962920112152"
+              }
+            ],
+            "priceStr": "$19.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 11.99,
+              "lowestPriceStr": "$11.99",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "g01-a0-1.75-1000-splfree",
+            "skuId": "42720026656904",
+            "skuName": "Translucent Orange (32300) / Refill / 1 kg",
+            "price": 19.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/2c444a016f9444a4a87a609a8e3f1537/JP34975_37d31da8-f534-4cb0-838e-a02630ef2dcc.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "10201543639176",
+                "value": "Translucent Orange (32300)",
+                "valueId": "564681962920112145"
+              },
+              {
+                "key": "Type",
+                "keyId": "10201543573640",
+                "value": "Refill",
+                "valueId": "564681962920112151"
+              },
+              {
+                "key": "Size",
+                "keyId": "10201543606408",
+                "value": "1 kg",
+                "valueId": "564681962920112152"
+              }
+            ],
+            "priceStr": "$19.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 11.99,
+              "lowestPriceStr": "$11.99",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "g01-p0-1.75-1000-splfree",
+            "skuId": "42720027771016",
+            "skuName": "Translucent Purple (32700) / Refill / 1 kg",
+            "price": 19.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/f34eb5c43a3d4700ab5c342f85232b2d/JP34969_bb22cf73-c280-4b3b-b43e-1ffaa97bad8d.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "10201543639176",
+                "value": "Translucent Purple (32700)",
+                "valueId": "564681962920112146"
+              },
+              {
+                "key": "Type",
+                "keyId": "10201543573640",
+                "value": "Refill",
+                "valueId": "564681962920112151"
+              },
+              {
+                "key": "Size",
+                "keyId": "10201543606408",
+                "value": "1 kg",
+                "valueId": "564681962920112152"
+              }
+            ],
+            "priceStr": "$19.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 11.99,
+              "lowestPriceStr": "$11.99",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "g01-p1-1.75-1000-splfree",
+            "skuId": "42720032653448",
+            "skuName": "Translucent Pink (32200) / Refill / 1 kg",
+            "price": 19.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/b61ed7bbc23e4f41a0d2fa872821bdab/JP34961_15c864bc-53b4-40cd-b707-d9a750cef236.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "10201543639176",
+                "value": "Translucent Pink (32200)",
+                "valueId": "564681962920112147"
+              },
+              {
+                "key": "Type",
+                "keyId": "10201543573640",
+                "value": "Refill",
+                "valueId": "564681962920112151"
+              },
+              {
+                "key": "Size",
+                "keyId": "10201543606408",
+                "value": "1 kg",
+                "valueId": "564681962920112152"
+              }
+            ],
+            "priceStr": "$19.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 11.99,
+              "lowestPriceStr": "$11.99",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "g01-n0-1.75-1000-splfree",
+            "skuId": "42797055869064",
+            "skuName": "Translucent Brown (32800) / Refill / 1 kg",
+            "price": 19.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/460724d326864d70a179f10c9b30e90d/JP34965_72cab014-4ff2-4be4-b30a-284a5ea7b2d4.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "10201543639176",
+                "value": "Translucent Brown (32800)",
+                "valueId": "564681962920112148"
+              },
+              {
+                "key": "Type",
+                "keyId": "10201543573640",
+                "value": "Refill",
+                "valueId": "564681962920112151"
+              },
+              {
+                "key": "Size",
+                "keyId": "10201543606408",
+                "value": "1 kg",
+                "valueId": "564681962920112152"
+              }
+            ],
+            "priceStr": "$19.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 11.99,
+              "lowestPriceStr": "$11.99",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "g01-d0-1.75-1000-splfree",
+            "skuId": "42828180390024",
+            "skuName": "Translucent Gray (32100) / Refill / 1 kg",
+            "price": 19.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/9282e0339ded472b884b8c9252852851/JP34968_eb46aef1-f085-4e36-9e09-45e25fb87b79.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "10201543639176",
+                "value": "Translucent Gray (32100)",
+                "valueId": "564681962920112149"
+              },
+              {
+                "key": "Type",
+                "keyId": "10201543573640",
+                "value": "Refill",
+                "valueId": "564681962920112151"
+              },
+              {
+                "key": "Size",
+                "keyId": "10201543606408",
+                "value": "1 kg",
+                "valueId": "564681962920112152"
+              }
+            ],
+            "priceStr": "$19.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 11.99,
+              "lowestPriceStr": "$11.99",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          }
+        ]
+      },
+      {
+        "sku": "a06-r0-1.75-1000-spl",
+        "spuName": "PLA Silk+",
+        "handle": "pla-silk-upgrade",
+        "quantity": 1,
+        "productProperyList": [
+          {
+            "key": "Color",
+            "keyId": "11127080976520",
+            "values": [
+              {
+                "value": "Gold (13405)",
+                "valueId": "564681970696351759",
+                "colorImage": "https://store.bblcdn.com/s7/default/0f1992d21e4f4c9d872b9596b442055d/e3138a7f12ff424a9f033dae1ecc3e5b.png"
+              },
+              {
+                "value": "Titan Gray (13108)",
+                "valueId": "564681970696351760",
+                "colorImage": "https://store.bblcdn.com/s7/default/9bedc7ffdbfe4d63a456d7e1d454f27a/8508648cec13489ab718c418b5f1f6fc.png"
+              },
+              {
+                "value": "Silver (13109)",
+                "valueId": "564681970696351771",
+                "colorImage": "https://store.bblcdn.com/s7/default/d94ce891eea54282b2a4fd12658385ca/07d108b79a8a4b2bbf2e1087381a720b.png"
+              },
+              {
+                "value": "White (13110)",
+                "valueId": "564681970696351770",
+                "colorImage": "https://store.bblcdn.com/s7/default/d668a260a33a4169954d3438e852646d/5710aedc075446f694ec8a393a779be2.png"
+              },
+              {
+                "value": "Candy Red (13205)",
+                "valueId": "564681970696351763",
+                "colorImage": "https://store.bblcdn.com/s7/default/83ead94c84eb418d81347df534869637/74d0884c3c3e48deb606dff285cb9c50.png"
+              },
+              {
+                "value": "Candy Green (13506)",
+                "valueId": "564681970696351764",
+                "colorImage": "https://store.bblcdn.com/s7/default/a3525a1adc244ab88e58847d5fbec51a/acece968b6744a20987536468921111c.png"
+              },
+              {
+                "value": "Mint (13507)",
+                "valueId": "564681970696351767",
+                "colorImage": "https://store.bblcdn.com/s7/default/5b6c2452a2ed46bdab869dd23d304a7f/0315945587e04863be19889a3fcb308e.png"
+              },
+              {
+                "value": "Blue (13604)",
+                "valueId": "564681970696351761",
+                "colorImage": "https://store.bblcdn.com/s7/default/4674d5e282be42519fa5895bfece3864/a8ca2a3c76ed4b9aa59cbe9252a257da.png"
+              },
+              {
+                "value": "Baby Blue (13603)",
+                "valueId": "564681970696351766",
+                "colorImage": "https://store.bblcdn.com/s7/default/290c3c8b818640f9a72f8fdf491a4d41/7d8ebe300b2f401b9050108f73f5b031.png"
+              },
+              {
+                "value": "Purple (13702)",
+                "valueId": "564681970696351762",
+                "colorImage": "https://store.bblcdn.com/s7/default/37671f4673034e6da095e2aa931bd876/48b55cfca8ad4fe7bf2c6ad634bdd591.png"
+              },
+              {
+                "value": "Rose Gold (13206)",
+                "valueId": "564681970696351765",
+                "colorImage": "https://store.bblcdn.com/s7/default/ebe07dccf2c4487db94f525c32590f0e/cc16fe6653384ba8be2339ea007fceb5.png"
+              },
+              {
+                "value": "Pink (13207)",
+                "valueId": "564681970696351768",
+                "colorImage": "https://store.bblcdn.com/s7/default/135f0fe860c649c08e16381784701e17/c78393158aba4d519ae220102d177a5e.png"
+              },
+              {
+                "value": "Champagne (13404)",
+                "valueId": "564681970696351769",
+                "colorImage": "https://store.bblcdn.com/s7/default/0c05c5356e164c7097e708c8bfa80f19/7b2acb3c9bbe45b88dda6135f77828ba.png"
+              }
+            ]
+          },
+          {
+            "key": "Type",
+            "keyId": "11127081009288",
+            "values": [
+              {
+                "value": "Filament with spool",
+                "valueId": "564681970696351772",
+                "colorImage": ""
+              },
+              {
+                "value": "Refill",
+                "valueId": "669699942791499777",
+                "colorImage": ""
+              }
+            ]
+          },
+          {
+            "key": "Size",
+            "keyId": "11127081042056",
+            "values": [
+              {
+                "value": "1 kg",
+                "valueId": "564681970696351773",
+                "colorImage": ""
+              }
+            ]
+          }
+        ],
+        "productSkuList": [
+          {
+            "sku": "a06-b1-1.75-1000-spl",
+            "skuId": "43128679628936",
+            "skuName": "Blue (13604) / Filament with spool / 1 kg",
+            "price": 22.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/5f3e5ce01de7453a9ceb39837a2574b1/PLA_Silk_4.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "11127080976520",
+                "value": "Blue (13604)",
+                "valueId": "564681970696351761"
+              },
+              {
+                "key": "Type",
+                "keyId": "11127081009288",
+                "value": "Filament with spool",
+                "valueId": "564681970696351772"
+              },
+              {
+                "key": "Size",
+                "keyId": "11127081042056",
+                "value": "1 kg",
+                "valueId": "564681970696351773"
+              }
+            ],
+            "priceStr": "$22.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 13.79,
+              "lowestPriceStr": "$13.79",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "a06-p0-1.75-1000-spl",
+            "skuId": "43128679661704",
+            "skuName": "Purple (13702) / Filament with spool / 1 kg",
+            "price": 22.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/a20bb5bfc489456895f3d594efc256d9/PLA_Silk_9.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "11127080976520",
+                "value": "Purple (13702)",
+                "valueId": "564681970696351762"
+              },
+              {
+                "key": "Type",
+                "keyId": "11127081009288",
+                "value": "Filament with spool",
+                "valueId": "564681970696351772"
+              },
+              {
+                "key": "Size",
+                "keyId": "11127081042056",
+                "value": "1 kg",
+                "valueId": "564681970696351773"
+              }
+            ],
+            "priceStr": "$22.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 13.79,
+              "lowestPriceStr": "$13.79",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "a06-r2-1.75-1000-spl",
+            "skuId": "43128679694472",
+            "skuName": "Pink (13207) / Filament with spool / 1 kg",
+            "price": 22.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/f1c6753f09b6462e81452926a8360c94/PLA_Silk_1.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "11127080976520",
+                "value": "Pink (13207)",
+                "valueId": "564681970696351768"
+              },
+              {
+                "key": "Type",
+                "keyId": "11127081009288",
+                "value": "Filament with spool",
+                "valueId": "564681970696351772"
+              },
+              {
+                "key": "Size",
+                "keyId": "11127081042056",
+                "value": "1 kg",
+                "valueId": "564681970696351773"
+              }
+            ],
+            "priceStr": "$22.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 13.79,
+              "lowestPriceStr": "$13.79",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "a06-w0-1.75-1000-spl",
+            "skuId": "43128679727240",
+            "skuName": "White (13110) / Filament with spool / 1 kg",
+            "price": 22.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/c3d94745f6ea493d9c786497701a09b2/PLA_Silk_6.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "11127080976520",
+                "value": "White (13110)",
+                "valueId": "564681970696351770"
+              },
+              {
+                "key": "Type",
+                "keyId": "11127081009288",
+                "value": "Filament with spool",
+                "valueId": "564681970696351772"
+              },
+              {
+                "key": "Size",
+                "keyId": "11127081042056",
+                "value": "1 kg",
+                "valueId": "564681970696351773"
+              }
+            ],
+            "priceStr": "$22.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 13.79,
+              "lowestPriceStr": "$13.79",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "a06-d1-1.75-1000-spl",
+            "skuId": "43128679760008",
+            "skuName": "Silver (13109) / Filament with spool / 1 kg",
+            "price": 22.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/0e3f181bc25342ca9c3a96fe019bb796/PLA_Silk_11.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "11127080976520",
+                "value": "Silver (13109)",
+                "valueId": "564681970696351771"
+              },
+              {
+                "key": "Type",
+                "keyId": "11127081009288",
+                "value": "Filament with spool",
+                "valueId": "564681970696351772"
+              },
+              {
+                "key": "Size",
+                "keyId": "11127081042056",
+                "value": "1 kg",
+                "valueId": "564681970696351773"
+              }
+            ],
+            "priceStr": "$22.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 13.79,
+              "lowestPriceStr": "$13.79",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "a06-y1-1.75-1000-spl",
+            "skuId": "43128679792776",
+            "skuName": "Gold (13405) / Filament with spool / 1 kg",
+            "price": 22.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/8ffced148867425fb0d6d3fb59de0f37/PLA_Silk_8_d3d9592f-96fd-4456-8a9c-fbe9996b41ce.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "11127080976520",
+                "value": "Gold (13405)",
+                "valueId": "564681970696351759"
+              },
+              {
+                "key": "Type",
+                "keyId": "11127081009288",
+                "value": "Filament with spool",
+                "valueId": "564681970696351772"
+              },
+              {
+                "key": "Size",
+                "keyId": "11127081042056",
+                "value": "1 kg",
+                "valueId": "564681970696351773"
+              }
+            ],
+            "priceStr": "$22.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 13.79,
+              "lowestPriceStr": "$13.79",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "a06-g1-1.75-1000-spl",
+            "skuId": "43128679825544",
+            "skuName": "Mint (13507) / Filament with spool / 1 kg",
+            "price": 22.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/c9d92c7ba5f34919a263318fb16852f0/PLA_Silk_2_58fea091-c6cb-45e3-95f0-3c9b11c57f89.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "11127080976520",
+                "value": "Mint (13507)",
+                "valueId": "564681970696351767"
+              },
+              {
+                "key": "Type",
+                "keyId": "11127081009288",
+                "value": "Filament with spool",
+                "valueId": "564681970696351772"
+              },
+              {
+                "key": "Size",
+                "keyId": "11127081042056",
+                "value": "1 kg",
+                "valueId": "564681970696351773"
+              }
+            ],
+            "priceStr": "$22.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 13.79,
+              "lowestPriceStr": "$13.79",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "a06-d0-1.75-1000-spl",
+            "skuId": "43128679858312",
+            "skuName": "Titan Gray (13108) / Filament with spool / 1 kg",
+            "price": 22.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/7a8f7b8c0848412d90ea0f4594b897e1/PLA_Silk_13.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "11127080976520",
+                "value": "Titan Gray (13108)",
+                "valueId": "564681970696351760"
+              },
+              {
+                "key": "Type",
+                "keyId": "11127081009288",
+                "value": "Filament with spool",
+                "valueId": "564681970696351772"
+              },
+              {
+                "key": "Size",
+                "keyId": "11127081042056",
+                "value": "1 kg",
+                "valueId": "564681970696351773"
+              }
+            ],
+            "priceStr": "$22.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 13.79,
+              "lowestPriceStr": "$13.79",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "a06-r1-1.75-1000-spl",
+            "skuId": "43128679891080",
+            "skuName": "Rose Gold (13206) / Filament with spool / 1 kg",
+            "price": 22.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/913d068062cb4e2299f6d51238b611e2/PLA_Silk_10.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "11127080976520",
+                "value": "Rose Gold (13206)",
+                "valueId": "564681970696351765"
+              },
+              {
+                "key": "Type",
+                "keyId": "11127081009288",
+                "value": "Filament with spool",
+                "valueId": "564681970696351772"
+              },
+              {
+                "key": "Size",
+                "keyId": "11127081042056",
+                "value": "1 kg",
+                "valueId": "564681970696351773"
+              }
+            ],
+            "priceStr": "$22.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 13.79,
+              "lowestPriceStr": "$13.79",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "a06-y0-1.75-1000-spl",
+            "skuId": "43128679923848",
+            "skuName": "Champagne (13404) / Filament with spool / 1 kg",
+            "price": 22.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/02258af41f4048839e070cf2215ca724/PLA_Silk_3.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "11127080976520",
+                "value": "Champagne (13404)",
+                "valueId": "564681970696351769"
+              },
+              {
+                "key": "Type",
+                "keyId": "11127081009288",
+                "value": "Filament with spool",
+                "valueId": "564681970696351772"
+              },
+              {
+                "key": "Size",
+                "keyId": "11127081042056",
+                "value": "1 kg",
+                "valueId": "564681970696351773"
+              }
+            ],
+            "priceStr": "$22.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 13.79,
+              "lowestPriceStr": "$13.79",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "a06-b0-1.75-1000-spl",
+            "skuId": "43128679956616",
+            "skuName": "Baby Blue (13603) / Filament with spool / 1 kg",
+            "price": 22.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/2401f9efeeb9486a9a21dd02364a13a7/PLA_Silk_7.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "11127080976520",
+                "value": "Baby Blue (13603)",
+                "valueId": "564681970696351766"
+              },
+              {
+                "key": "Type",
+                "keyId": "11127081009288",
+                "value": "Filament with spool",
+                "valueId": "564681970696351772"
+              },
+              {
+                "key": "Size",
+                "keyId": "11127081042056",
+                "value": "1 kg",
+                "valueId": "564681970696351773"
+              }
+            ],
+            "priceStr": "$22.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 13.79,
+              "lowestPriceStr": "$13.79",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "a06-g0-1.75-1000-spl",
+            "skuId": "43128679989384",
+            "skuName": "Candy Green (13506) / Filament with spool / 1 kg",
+            "price": 22.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/b28f83dcbfaf45fe8f0dcf8e96559fb5/PLA_Silk_12.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "11127080976520",
+                "value": "Candy Green (13506)",
+                "valueId": "564681970696351764"
+              },
+              {
+                "key": "Type",
+                "keyId": "11127081009288",
+                "value": "Filament with spool",
+                "valueId": "564681970696351772"
+              },
+              {
+                "key": "Size",
+                "keyId": "11127081042056",
+                "value": "1 kg",
+                "valueId": "564681970696351773"
+              }
+            ],
+            "priceStr": "$22.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 13.79,
+              "lowestPriceStr": "$13.79",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "a06-r0-1.75-1000-spl",
+            "skuId": "43128680022152",
+            "skuName": "Candy Red (13205) / Filament with spool / 1 kg",
+            "price": 22.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/dd7fc499e4144dd0a1826ca43f3dd4d0/PLA_Silk_5.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "11127080976520",
+                "value": "Candy Red (13205)",
+                "valueId": "564681970696351763"
+              },
+              {
+                "key": "Type",
+                "keyId": "11127081009288",
+                "value": "Filament with spool",
+                "valueId": "564681970696351772"
+              },
+              {
+                "key": "Size",
+                "keyId": "11127081042056",
+                "value": "1 kg",
+                "valueId": "564681970696351773"
+              }
+            ],
+            "priceStr": "$22.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 13.79,
+              "lowestPriceStr": "$13.79",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "a06-y1-1.75-1000-splfree",
+            "skuId": "669699942791499778",
+            "skuName": "Gold (13405) / Refill / 1 kg",
+            "price": 19.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/8ffced148867425fb0d6d3fb59de0f37/PLA_Silk_8_d3d9592f-96fd-4456-8a9c-fbe9996b41ce.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "11127080976520",
+                "value": "Gold (13405)",
+                "valueId": "564681970696351759"
+              },
+              {
+                "key": "Type",
+                "keyId": "11127081009288",
+                "value": "Refill",
+                "valueId": "669699942791499777"
+              },
+              {
+                "key": "Size",
+                "keyId": "11127081042056",
+                "value": "1 kg",
+                "valueId": "564681970696351773"
+              }
+            ],
+            "priceStr": "$19.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 11.99,
+              "lowestPriceStr": "$11.99",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "a06-d0-1.75-1000-splfree",
+            "skuId": "669699942791499784",
+            "skuName": "Titan Gray (13108) / Refill / 1 kg",
+            "price": 19.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/7a8f7b8c0848412d90ea0f4594b897e1/PLA_Silk_13.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "11127080976520",
+                "value": "Titan Gray (13108)",
+                "valueId": "564681970696351760"
+              },
+              {
+                "key": "Type",
+                "keyId": "11127081009288",
+                "value": "Refill",
+                "valueId": "669699942791499777"
+              },
+              {
+                "key": "Size",
+                "keyId": "11127081042056",
+                "value": "1 kg",
+                "valueId": "564681970696351773"
+              }
+            ],
+            "priceStr": "$19.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 11.99,
+              "lowestPriceStr": "$11.99",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "a06-d1-1.75-1000-splfree",
+            "skuId": "669699942791499790",
+            "skuName": "Silver (13109) / Refill / 1 kg",
+            "price": 19.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/0e3f181bc25342ca9c3a96fe019bb796/PLA_Silk_11.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "11127080976520",
+                "value": "Silver (13109)",
+                "valueId": "564681970696351771"
+              },
+              {
+                "key": "Type",
+                "keyId": "11127081009288",
+                "value": "Refill",
+                "valueId": "669699942791499777"
+              },
+              {
+                "key": "Size",
+                "keyId": "11127081042056",
+                "value": "1 kg",
+                "valueId": "564681970696351773"
+              }
+            ],
+            "priceStr": "$19.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 11.99,
+              "lowestPriceStr": "$11.99",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          },
+          {
+            "sku": "a06-w0-1.75-1000-splfree",
+            "skuId": "669699942791499796",
+            "skuName": "White (13110) / Refill / 1 kg",
+            "price": 19.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/c3d94745f6ea493d9c786497701a09b2/PLA_Silk_6.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "11127080976520",
+                "value": "White (13110)",
+                "valueId": "564681970696351770"
+              },
+              {
+                "key": "Type",
+                "keyId": "11127081009288",
+                "value": "Refill",
+                "valueId": "669699942791499777"
+              },
+              {
+                "key": "Size",
+                "keyId": "11127081042056",
+                "value": "1 kg",
+                "valueId": "564681970696351773"
+              }
+            ],
+            "priceStr": "$19.99 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 11.99,
+              "lowestPriceStr": "$11.99",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 14,
+                  "valueStr": "14"
+                }
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "boms_of_materials_v2": [],
+    "boms_of_other_parts": "",
+    "boms_of_other_part_list": [],
+    "boms_links": [],
+    "preset": {
+      "type": "",
+      "filamentConfig": [],
+      "printerConfig": [],
+      "processConfig": [],
+      "printerSettings": [],
+      "file": {
+        "name": "",
+        "size": 0,
+        "url": ""
+      }
+    },
+    "bomsRegion": {
+      "name": "USA",
+      "icon": "https://makerworld.bblmw.com/makerworld/product/public/us.png",
+      "link": "https://us.store.bambulab.com/?skr=yes",
+      "countries": [
+        "United States"
+      ]
+    }
+  },
+  "status": 1,
+  "defaultInstanceId": 2234971,
+  "isStaffPicked": false,
+  "pickReason": "",
+  "isPrintable": true,
+  "isOfficial": false,
+  "isPointRedeemable": false,
+  "pointRedeemDetail": {
+    "price": 0,
+    "sku": "",
+    "status": 0
+  },
+  "isAlreadyRedeemed": false,
+  "isExclusive": true,
+  "designCustomizeCount": 0,
+  "customizedByMakerLab": false,
+  "contest": {
+    "contestId": 120,
+    "rank": 0,
+    "status": 1,
+    "contestName": "Printmas 2025",
+    "contestStatus": 2,
+    "comment": ""
+  },
+  "categoryByMakerLab": "",
+  "boostInfo": {
+    "total": 0,
+    "boostDesignCnt": 0,
+    "boostDesignUserCnt": 0,
+    "canBoost": false,
+    "availableTotal": 0
+  },
+  "preset": {
+    "type": "",
+    "filamentConfig": [],
+    "printerConfig": [],
+    "processConfig": [],
+    "printerSettings": [],
+    "file": {
+      "name": "",
+      "size": 0,
+      "url": ""
+    }
+  },
+  "coverLandscape": "",
+  "coverPortrait": "",
+  "steps": [],
+  "cyberBrick": {
+    "cyberBrickNeeded": false,
+    "mainControlConfig": {
+      "name": "",
+      "size": 0,
+      "url": "",
+      "uniKey": "",
+      "configName": "",
+      "note": "",
+      "encodeKey": "",
+      "encodeHash": "",
+      "fileCover": "",
+      "fileCoverTitle": "",
+      "checkSumFile": "",
+      "checkSum0": ""
+    },
+    "controlConfig": null,
+    "motionConfig": null,
+    "microPython": null,
+    "microPythonType": "",
+    "isOfficialController": false,
+    "controllerCover": {
+      "isRealLifePhoto": 0
+    },
+    "switchCovers": null,
+    "cyberBrickFramework": "",
+    "firmwareVersion": "",
+    "creationProtection": "",
+    "originMicroPython": null
+  },
+  "cyberBrickNeeded": false,
+  "isFeaturedBoms": false,
+  "isFeaturedCyberBrick": false,
+  "paidSetting": {
+    "isPaid": false,
+    "crowdfunding": 0
+  },
+  "hasBacked": false,
+  "isAIGC": false,
+  "crowdfundingInfo": {
+    "projectId": 0,
+    "rewardItemId": 0,
+    "title": "",
+    "subtitle": "",
+    "image": "",
+    "slug": ""
+  },
+  "abTestVariations": {
+    "bomPositionAndPrice": 0
+  },
+  "relateDesignDetail": null,
+  "relateDesignInfo": null,
+  "licenseDescriptionInfo": {
+    "title": "This user content is licensed under the MakerWorld Exclusive License.",
+    "content": "You may create derivative works based on this object, provided that all such derivative works are published exclusively on the MakerWorld platform and include proper attribution to the original creator. You may not share, upload, host, distribute, or publish this object—or any derivative work of this object—on any other digital platform, marketplace, or distribution channel. Commercial use of this object and any derivative works is strictly prohibited. This includes, but is not limited to, selling, renting, sublicensing, or using the object in any context in which you receive monetary compensation or other financial benefits."
+  },
+  "tagsOriginal": [
+    "christmas",
+    "holiday",
+    "infinity mirror",
+    "infinity light",
+    "christmas tree",
+    "ornament",
+    "star",
+    "snowman",
+    "led",
+    "decor",
+    "led strip",
+    "petg mirror",
+    "winter",
+    "celebration",
+    "decorations",
+    "no ams"
+  ]
+}

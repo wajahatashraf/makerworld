@@ -22,14 +22,20 @@
         --shadow: 0 8px 30px rgba(0,0,0,0.08);
         --shadow-hover: 0 15px 40px rgba(0,0,0,0.12);
         --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        --dark-bg: #0f172a;
+        --card-bg: #1e293b;
+        --text-light: #f8fafc;
+        --text-gray: #94a3b8;
     }
 
     body {
         font-family: 'Inter', sans-serif;
-        background: #f8f9fa;
-        color: var(--dark);
+        background: var(--dark-bg);
+        color: var(--text-light);
         line-height: 1.6;
         min-height: 100vh;
+        margin: 0;
+        padding: 0;
     }
 
     .container-main {
@@ -38,52 +44,101 @@
         padding: 0 1rem;
     }
 
+    /* Navigation Cards Styles */
+    .nav-section {
+        margin: 2rem 0 2rem 0;
+    }
+
+    .nav-card {
+        background: var(--card-bg);
+        border-radius: 15px;
+        padding: 1.5rem;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+        border: 1px solid rgba(255,255,255,0.1);
+        height: 100%;
+        text-decoration: none;
+        display: block;
+        color: var(--text-light);
+    }
+
+    .nav-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 15px 35px rgba(0,0,0,0.3);
+        border-color: rgba(255,255,255,0.2);
+        color: var(--text-light);
+        text-decoration: none;
+    }
+
+    .nav-icon {
+        font-size: 2.5rem;
+        margin-bottom: 1rem;
+        color: var(--primary);
+    }
+
+    .nav-title {
+        font-weight: 600;
+        font-size: 1.2rem;
+        margin-bottom: 0.5rem;
+    }
+
+    .nav-description {
+        color: var(--text-gray);
+        font-size: 0.9rem;
+        margin-bottom: 1rem;
+    }
+
+    .nav-arrow {
+        color: var(--primary);
+        font-size: 0.9rem;
+    }
+
     /* Header */
     .model-header {
-        background: white;
+        background: var(--card-bg);
         border-radius: var(--border-radius);
         padding: 2rem;
         margin: 1rem 0 2rem;
         box-shadow: var(--shadow);
         border-left: 4px solid var(--primary);
+        border: 1px solid rgba(255,255,255,0.1);
     }
 
     .model-title {
         font-weight: 700;
         margin-bottom: 1rem;
         font-size: 2rem;
-        color: var(--dark);
+        color: var(--text-light);
     }
 
     /* Tags */
     .tag {
         display: inline-block;
-        background: rgba(67, 97, 238, 0.1);
+        background: rgba(67, 97, 238, 0.2);
         color: var(--primary);
         padding: 6px 14px;
         border-radius: 20px;
         font-size: 0.85rem;
         font-weight: 500;
         margin: 0 8px 8px 0;
-        border: 1px solid rgba(67, 97, 238, 0.2);
+        border: 1px solid rgba(67, 97, 238, 0.3);
     }
 
     /* Cards */
     .card-modern {
-        background: white;
+        background: var(--card-bg);
         border-radius: var(--border-radius);
-        border: 1px solid rgba(0,0,0,0.08);
+        border: 1px solid rgba(255,255,255,0.1);
         box-shadow: var(--shadow);
         margin-bottom: 1.5rem;
         overflow: hidden;
     }
 
     .card-header-modern {
-        background: #f8f9fa;
-        border-bottom: 1px solid rgba(0,0,0,0.08);
+        background: rgba(255,255,255,0.05);
+        border-bottom: 1px solid rgba(255,255,255,0.1);
         padding: 1rem 1.5rem;
         font-weight: 600;
-        color: var(--dark);
+        color: var(--text-light);
         display: flex;
         justify-content: space-between;
         align-items: center;
@@ -96,12 +151,14 @@
         box-shadow: var(--shadow);
         margin-bottom: 2rem;
         position: relative;
+        border: 1px solid rgba(255,255,255,0.1);
     }
 
     .carousel-img {
         width: 100%;
         height: 500px;
         object-fit: cover;
+        background: rgba(0,0,0,0.2);
     }
 
     /* Summary Section */
@@ -126,7 +183,7 @@
         left: 0;
         right: 0;
         height: 60px;
-        background: linear-gradient(to bottom, transparent, white);
+        background: linear-gradient(to bottom, transparent, var(--card-bg));
         pointer-events: none;
         transition: opacity 0.3s ease;
     }
@@ -138,25 +195,25 @@
     /* Instance Cards */
     .instance-item {
         margin-bottom: 1rem;
-        border: 1px solid #dee2e6;
+        border: 1px solid rgba(255,255,255,0.1);
         border-radius: 8px;
         overflow: hidden;
-        background: white;
+        background: rgba(255,255,255,0.03);
     }
 
     .instance-header {
         padding: 1rem 1.5rem;
-        background: #f8f9fa;
+        background: rgba(255,255,255,0.05);
         cursor: pointer;
         display: flex;
         justify-content: space-between;
         align-items: center;
-        border-bottom: 1px solid #dee2e6;
+        border-bottom: 1px solid rgba(255,255,255,0.1);
         user-select: none;
     }
 
     .instance-header:hover {
-        background: #f0f2f5;
+        background: rgba(255,255,255,0.08);
     }
 
     .instance-title {
@@ -164,11 +221,13 @@
         margin: 0;
         font-size: 1.1rem;
         flex: 1;
+        color: var(--text-light);
     }
 
     .instance-toggle {
         transition: transform 0.3s ease;
         margin-left: 1rem;
+        color: var(--text-gray);
     }
 
     .instance-toggle i {
@@ -196,8 +255,8 @@
     }
 
     .plate-card {
-        background: white;
-        border: 1px solid #e9ecef;
+        background: rgba(255,255,255,0.05);
+        border: 1px solid rgba(255,255,255,0.1);
         border-radius: 8px;
         padding: 1rem;
         transition: all 0.3s ease;
@@ -205,15 +264,16 @@
 
     .plate-card:hover {
         transform: translateY(-2px);
-        box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        box-shadow: 0 4px 12px rgba(0,0,0,0.2);
         border-color: var(--primary);
+        background: rgba(255,255,255,0.08);
     }
 
     .plate-thumbnail {
         width: 100%;
         height: 150px;
         object-fit: contain;
-        background: #f8f9fa;
+        background: rgba(0,0,0,0.2);
         border-radius: 6px;
         margin-bottom: 0.75rem;
         cursor: pointer;
@@ -238,7 +298,8 @@
         overflow: hidden;
         cursor: pointer;
         aspect-ratio: 1;
-        background: #f8f9fa;
+        background: rgba(0,0,0,0.2);
+        border: 1px solid rgba(255,255,255,0.1);
     }
 
     .gallery-item img {
@@ -295,13 +356,14 @@
     .stat-badge {
         display: inline-flex;
         align-items: center;
-        background: white;
+        background: rgba(255,255,255,0.05);
+        color: var(--text-light);
         padding: 6px 12px;
         border-radius: 20px;
         font-size: 0.85rem;
         margin-right: 8px;
         margin-bottom: 8px;
-        border: 1px solid #dee2e6;
+        border: 1px solid rgba(255,255,255,0.1);
     }
 
     /* Material Chips */
@@ -312,8 +374,9 @@
         border-radius: 16px;
         margin: 4px;
         font-size: 0.8rem;
-        background: rgba(67, 97, 238, 0.1);
-        color: var(--dark);
+        background: rgba(67, 97, 238, 0.2);
+        color: var(--text-light);
+        border: 1px solid rgba(67, 97, 238, 0.3);
     }
 
     .color-dot {
@@ -326,7 +389,7 @@
     /* Compatibility */
     .compatibility-chip {
         display: inline-block;
-        background: rgba(76, 201, 240, 0.1);
+        background: rgba(76, 201, 240, 0.2);
         border: 1px solid rgba(76, 201, 240, 0.3);
         color: #4895ef;
         padding: 4px 10px;
@@ -340,9 +403,9 @@
         display: flex;
         align-items: center;
         padding: 1rem;
-        background: white;
+        background: rgba(255,255,255,0.05);
         border-radius: 8px;
-        border: 1px solid #dee2e6;
+        border: 1px solid rgba(255,255,255,0.1);
         margin-bottom: 1rem;
     }
 
@@ -353,13 +416,14 @@
         object-fit: cover;
         margin-right: 1rem;
         border: 2px solid var(--primary);
+        background: rgba(0,0,0,0.2);
     }
 
     /* Back Button */
     .back-btn {
         display: inline-flex;
         align-items: center;
-        color: #6c757d;
+        color: var(--text-gray);
         text-decoration: none;
         font-weight: 500;
         margin: 1rem 0;
@@ -370,6 +434,19 @@
     .back-btn:hover {
         color: var(--primary);
         transform: translateX(-5px);
+    }
+
+    /* Stats Card */
+    .stats-card .stat-box {
+        background: rgba(255,255,255,0.03);
+        border: 1px solid rgba(255,255,255,0.1);
+        transition: all 0.3s ease;
+    }
+
+    .stats-card .stat-box:hover {
+        background: rgba(255,255,255,0.05);
+        transform: translateY(-2px);
+        border-color: var(--primary);
     }
 
     /* Responsive */
@@ -392,6 +469,10 @@
 
         .container-main {
             padding: 0 0.5rem;
+        }
+
+        .nav-card {
+            margin-bottom: 20px;
         }
     }
 
@@ -423,6 +504,56 @@
     <a href="/" class="back-btn">
         <i class="fas fa-arrow-left me-2"></i> Back to Models
     </a>
+
+    <!-- Navigation Cards -->
+    <div class="nav-section">
+        <div class="row g-4">
+            <div class="col-md-4">
+                <a href="/" class="nav-card text-center">
+                    <div class="nav-icon">
+                        <i class="fas fa-cube"></i>
+                    </div>
+                    <div class="nav-title">Browse Models</div>
+                    <div class="nav-description">
+                        Explore all collected models with pagination and search
+                    </div>
+                    <div class="nav-arrow">
+                        <i class="fas fa-arrow-right"></i> View All
+                    </div>
+                </a>
+            </div>
+
+            <div class="col-md-4">
+                <a href="/analysis" class="nav-card text-center">
+                    <div class="nav-icon">
+                        <i class="fas fa-chart-bar"></i>
+                    </div>
+                    <div class="nav-title">Analysis Tool</div>
+                    <div class="nav-description">
+                        Filter and analyze models with advanced metrics
+                    </div>
+                    <div class="nav-arrow">
+                        <i class="fas fa-arrow-right"></i> Analyze
+                    </div>
+                </a>
+            </div>
+
+            <div class="col-md-4">
+                <a href="/scrape" class="nav-card text-center">
+                    <div class="nav-icon">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <div class="nav-title">Scraper Dashboard</div>
+                    <div class="nav-description">
+                        Control and monitor the data collection process
+                    </div>
+                    <div class="nav-arrow">
+                        <i class="fas fa-arrow-right"></i> Launch Scraper
+                    </div>
+                </a>
+            </div>
+        </div>
+    </div>
 
     <!-- Model Header -->
     <div class="model-header">
@@ -520,7 +651,7 @@
                                         </span>
                                         {% endif %}
                                         {% if instance.needAms %}
-                                        <span class="stat-badge" style="background: #fff3cd; border-color: #ffc107;">
+                                        <span class="stat-badge" style="background: rgba(255, 193, 7, 0.2); border-color: rgba(255, 193, 7, 0.3);">
                                             <i class="fas fa-palette me-1"></i>AMS
                                         </span>
                                         {% endif %}
@@ -535,24 +666,25 @@
                         <div class="instance-body" id="instanceBody-{{ loop.index }}">
                             <!-- Creator -->
                             {% if instance.instanceCreator %}
-                            <div class="creator-card">
+                            <div class="creator-card d-flex align-items-center">
                                 <img src="{{ instance.instanceCreator.avatar }}"
                                      alt="{{ instance.instanceCreator.name }}"
-                                     class="creator-avatar"
+                                     class="creator-avatar me-3"
                                      loading="lazy"
                                      onload="this.classList.add('loaded')">
                                 <div>
-                                    <h5 class="mb-1">{{ instance.instanceCreator.name }}</h5>
-                                    <p class="text-muted mb-1" style="font-size: 0.9rem;">
+                                    <h5 class="mb-1 text-white">{{ instance.instanceCreator.name }}</h5>
+                                    <p class="text-white-50 mb-1" style="font-size: 0.9rem;">
                                         <i class="fas fa-star me-1"></i>Level {{ instance.instanceCreator.level }}
                                         • {{ instance.instanceCreator.fanCount }} followers
                                     </p>
                                     {% if instance.createTime %}
-                                    <small class="text-muted">{{ instance.createTime[:10] }}</small>
+                                    <small class="text-white-50">{{ instance.createTime[:10] }}</small>
                                     {% endif %}
                                 </div>
                             </div>
                             {% endif %}
+
 
                             <!-- Compatibility -->
                             {% if instance.compatibility or instance.otherCompatibility %}
@@ -601,7 +733,7 @@
                             {% if instance.summary %}
                             <div class="mb-3">
                                 <h6 class="mb-2"><i class="fas fa-info-circle me-2"></i>Profile Details</h6>
-                                <div class="bg-light p-3 rounded">
+                                <div class="bg-light p-3 rounded" style="background: rgba(255,255,255,0.05) !important;">
                                     {{ instance.summary | safe }}
                                 </div>
                             </div>
@@ -661,7 +793,7 @@
 
                                         <div class="d-flex justify-content-between align-items-center mt-2">
                                             <div>
-                                                <span class="badge bg-light text-dark" style="font-size: 0.8rem;">
+                                                <span class="badge" style="background: rgba(255,255,255,0.1); color: var(--text-light); font-size: 0.8rem;">
                                                     <i class="fas fa-weight-hanging me-1"></i>{{ plate.weight }}g
                                                 </span>
                                             </div>
@@ -677,7 +809,7 @@
                                         </div>
 
                                         {% if plate.warning %}
-                                        <div class="alert alert-warning p-2 mt-2 mb-0" style="font-size: 0.8rem;">
+                                        <div class="alert alert-warning p-2 mt-2 mb-0" style="font-size: 0.8rem; background: rgba(255,193,7,0.2); border-color: rgba(255,193,7,0.3); color: #ffc107;">
                                             <i class="fas fa-exclamation-triangle me-1"></i> {{ plate.warning }}
                                         </div>
                                         {% endif %}
@@ -697,60 +829,60 @@
         <!-- Sidebar -->
         <div class="col-lg-4">
             <!-- Stats Card -->
-            <div class="card-modern stats-card shadow-sm">
-    <div class="card-header-modern d-flex align-items-center">
-        <div class="stats-icon-wrapper me-3">
-            <i class="fas fa-chart-pie fa-lg text-primary"></i>
-        </div>
-        <div>
-            <h5 class="mb-0">Model Statistics</h5>
-            <small class="text-muted">Performance Overview</small>
-        </div>
-    </div>
-
-    <div class="card-body p-4">
-        <div class="row g-3 text-center">
-            {% set stat_list = [
-                {'icon': 'fa-print', 'color': 'primary', 'label': 'Print Profiles', 'value': instances|length},
-                {'icon': 'fa-download', 'color': 'success', 'label': 'Downloads', 'value': download_count},
-                {'icon': 'fa-thumbs-up', 'color': 'info', 'label': 'Likes', 'value': like_count},
-                {'icon': 'fa-comment', 'color': 'warning', 'label': 'Comments', 'value': comment_count},
-                {'icon': 'fa-layer-group', 'color': 'secondary', 'label': 'Collections', 'value': collection_count}
-            ] %}
-
-            {% for stat in stat_list %}
-            <div class="col-6 col-md-4 col-lg">
-                <div class="stat-box p-3 rounded d-flex flex-column align-items-center justify-content-center h-100">
-                    <div class="stat-icon mb-2">
-                        <i class="fas {{ stat.icon }} fa-2x text-{{ stat.color }}"></i>
+            <div class="card-modern stats-card">
+                <div class="card-header-modern d-flex align-items-center">
+                    <div class="stats-icon-wrapper me-3">
+                        <i class="fas fa-chart-pie fa-lg text-primary"></i>
                     </div>
-                    <div class="stat-number fw-bold fs-4">{{ stat.value }}</div>
-                    <div class="stat-label text-muted small text-center w-100">{{ stat.label }}</div>
-                </div>
-            </div>
-            {% endfor %}
-        </div>
-
-        <!-- Average Downloads -->
-        <div class="mt-4 pt-3 border-top">
-            <div class="row align-items-center">
-                <div class="col">
-                    <div class="text-muted small">Avg. Downloads per Profile</div>
-                    <div class="fw-bold fs-5">
-                        {% if instances|length > 0 %}
-                            {{ (download_count / instances|length)|round|int }}
-                        {% else %}
-                            0
-                        {% endif %}
+                    <div>
+                        <h5 class="mb-0">Model Statistics</h5>
+                        <small class="text-white-50">Performance Overview</small>
                     </div>
                 </div>
-                <div class="col-auto">
-                    <i class="fas fa-chart-bar text-primary fs-4"></i>
+
+                <div class="card-body p-4">
+                <div class="row g-3 text-center">
+                    {% set stat_list = [
+                        {'icon': 'fa-print', 'color': 'primary', 'label': 'Print Profiles', 'value': instances|length},
+                        {'icon': 'fa-download', 'color': 'success', 'label': 'Downloads', 'value': download_count},
+                        {'icon': 'fa-thumbs-up', 'color': 'info', 'label': 'Likes', 'value': like_count},
+                        {'icon': 'fa-comment', 'color': 'warning', 'label': 'Comments', 'value': comment_count},
+                        {'icon': 'fa-layer-group', 'color': 'secondary', 'label': 'Collections', 'value': collection_count}
+                    ] %}
+
+                    {% for stat in stat_list %}
+                    <div class="col-6 col-md-4 col-lg">
+                        <div class="stat-box p-3 rounded d-flex flex-column align-items-center justify-content-center h-100">
+                            <div class="stat-icon mb-2">
+                                <i class="fas {{ stat.icon }} fa-2x text-{{ stat.color }}"></i>
+                            </div>
+                            <div class="stat-number fw-bold fs-4 text-white">{{ stat.value }}</div>
+                            <div class="stat-label text-white-50 small text-center w-100">{{ stat.label }}</div>
+                        </div>
+                    </div>
+                    {% endfor %}
+                </div>
+
+                <!-- Average Downloads -->
+                <div class="mt-4 pt-3 border-top" style="border-color: rgba(255,255,255,0.1) !important;">
+                    <div class="row align-items-center">
+                        <div class="col">
+                            <div class="text-white-50 small">Avg. Downloads per Profile</div>
+                            <div class="fw-bold fs-5 text-white">
+                                {% if instances|length > 0 %}
+                                    {{ (download_count / instances|length)|round|int }}
+                                {% else %}
+                                    0
+                                {% endif %}
+                            </div>
+                        </div>
+                        <div class="col-auto">
+                            <i class="fas fa-chart-bar text-primary fs-4"></i>
+                        </div>
+                    </div>
                 </div>
             </div>
-        </div>
-    </div>
-</div>
+
 
             <!-- Gallery -->
             {% if pictures %}
@@ -779,6 +911,7 @@
                 </div>
             </div>
             {% endif %}
+        </div>
     </div>
 </div>
 
@@ -800,10 +933,10 @@
 <!-- All Images Modal -->
 <div class="modal fade" id="allImagesModal" tabindex="-1" aria-hidden="true">
     <div class="modal-dialog modal-xl">
-        <div class="modal-content">
-            <div class="modal-header">
+        <div class="modal-content bg-dark">
+            <div class="modal-header border-bottom" style="border-color: rgba(255,255,255,0.1) !important;">
                 <h5 class="modal-title">All Images ({{ pictures|length }})</h5>
-                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
             </div>
             <div class="modal-body">
                 <div class="row g-3" id="allImagesGrid">
@@ -913,24 +1046,6 @@ document.addEventListener('DOMContentLoaded', function() {
         });
     }
 });
-
-// Share Model
-function shareModel() {
-    if(navigator.share) {
-        navigator.share({
-            title: document.title,
-            text: 'Check out this 3D model on MakerWorld',
-            url: window.location.href
-        });
-    } else {
-        navigator.clipboard.writeText(window.location.href).then(() => alert('Link copied to clipboard!'));
-    }
-}
-
-// Download Model
-function downloadModel() {
-    alert('Download functionality would be implemented here.');
-}
 
 // Carousel
 document.addEventListener('DOMContentLoaded', function() {

@@ -1,0 +1,586 @@
+{
+  "id": 2080426,
+  "designType": 0,
+  "title": "Christmas cookie cutter set",
+  "slug": "christmas-cookie-cutter-set",
+  "titleTranslated": "",
+  "coverUrl": "https://makerworld.bblmw.com/makerworld/model/USf97c418fe92bc1/design/2025-12-05_e476580649eea8.png",
+  "summary": "<p>Hey guys!</p><p>The templates are 8cm on their longest side.</p><p>The STL files don&#39;t include handles; we suggest using a cylinder for the basic shapes, adjusting it to your preferred size, and then using glue to secure it.</p><p>Happy holidays!</p>",
+  "summaryTranslated": "",
+  "likeCount": 6,
+  "collectionCount": 12,
+  "shareCount": 0,
+  "printCount": 0,
+  "commentCount": 0,
+  "downloadCount": 5,
+  "rawModelFileDownloadCount": 2,
+  "readCount": 0,
+  "tags": [
+    "gingerbread cookie",
+    "Santa Claus",
+    "cookie cutter",
+    "Christmas"
+  ],
+  "tagsTranslated": [
+    "gingerbread cookie",
+    "Santa Claus",
+    "cookie cutter",
+    "Christmas"
+  ],
+  "designCreator": {
+    "uid": 3017821547,
+    "name": "Estefano",
+    "avatar": "https://public-cdn.bblmw.com/avatar/3017821547/2025-11-27_8e1d2e7b2dcbe8.png",
+    "fanCount": 1,
+    "followCount": 172,
+    "isFollowed": false,
+    "isBlacklist": false,
+    "certificated": false,
+    "handle": "estefano.darold",
+    "level": 26,
+    "gradeType": 4,
+    "canBeSubscribed": false,
+    "availableCreatorMembershipLevelCnt": 0,
+    "gotoPersonalHomepage": true,
+    "socialPreferenceMainSwitch": 1,
+    "blockUserChat": 0,
+    "blockUserCommentOrRatingOnModelOrProfile": 0,
+    "blockUserCommentOnPost": 0,
+    "blockUserMentionMe": 0
+  },
+  "designCreatorCustomization": {
+    "designHeader": "",
+    "designHeaderTranslated": "",
+    "designFooter": "",
+    "designFooterTranslated": ""
+  },
+  "categories": [
+    {
+      "id": 403,
+      "name": "Festivities",
+      "slug": "",
+      "picUrl": "",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    },
+    {
+      "id": 400,
+      "name": "Household",
+      "slug": "",
+      "picUrl": "https://public-cdn.bambulab.com/category/household.svg",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    }
+  ],
+  "modelId": "USf97c418fe92bc1",
+  "hasLike": false,
+  "hasDislike": false,
+  "hasCollect": false,
+  "instances": [
+    {
+      "id": 2247977,
+      "profileId": 505511066,
+      "profile2dId": "",
+      "status": 1,
+      "title": "0.2mm layer, 2 walls, 10% infill",
+      "titleTranslated": "",
+      "summary": "",
+      "summaryTranslated": "",
+      "createTime": "2025-12-05T18:23:14Z",
+      "updateTime": "2025-12-07T20:38:46Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "2025-12-05_e476580649eea8.png",
+              "url": "https://makerworld.bblmw.com/makerworld/model/USf97c418fe92bc1/505511066/instance/2025-12-05_e476580649eea8.png",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "N2S",
+            "devProductName": "A1",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C12",
+              "devProductName": "P1S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USf97c418fe92bc1/505511066/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 11610,
+              "weight": 61,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#FF0000",
+                  "usedM": "20.07",
+                  "usedG": "61"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 11610,
+      "weight": 61,
+      "instanceCreator": {
+        "uid": 3017821547,
+        "name": "Estefano",
+        "avatar": "https://public-cdn.bblmw.com/avatar/3017821547/2025-11-27_8e1d2e7b2dcbe8.png",
+        "fanCount": 1,
+        "followCount": 172,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "estefano.darold",
+        "level": 26,
+        "gradeType": 4,
+        "canBeSubscribed": false,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 0,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/USf97c418fe92bc1/505511066/instance/2025-12-05_e476580649eea8.png",
+      "materialCnt": 1,
+      "isDefault": false,
+      "materialColorCnt": 1,
+      "needAms": false,
+      "instanceFilaments": [
+        {
+          "type": "PLA",
+          "color": "#FF0000",
+          "usedM": "20.07",
+          "usedG": "61"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-05T18:23:12Z",
+      "downloadCount": 3,
+      "printCount": 0,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "2025-12-05_e476580649eea8.png",
+          "url": "https://makerworld.bblmw.com/makerworld/model/USf97c418fe92bc1/505511066/instance/2025-12-05_e476580649eea8.png",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    }
+  ],
+  "license": "Standard Digital File License",
+  "allowReCreation": false,
+  "nsfw": false,
+  "originals": [],
+  "createTime": "2025-12-05T18:23:11Z",
+  "updateTime": "2025-12-08T01:25:52Z",
+  "modelSource": 1,
+  "designExtension": {
+    "design_setting": {
+      "allowOthersProfile": false,
+      "submitAsPrivate": false,
+      "designUpdateMsg": {
+        "noticeInstanceAuthor": false,
+        "noticeDownloadUser": false,
+        "content": "",
+        "images": null
+      },
+      "makerLab": "",
+      "makerLabVersion": ""
+    },
+    "design_pictures": [
+      {
+        "name": "cover",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USf97c418fe92bc1/design/2025-12-05_e476580649eea8.png",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "WhatsApp Image 2025-12-05 at 11.14.22.jpeg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USf97c418fe92bc1/design/2025-12-05_2ceeeb6d887c28.jpeg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "WhatsApp Image 2025-12-05 at 11.14.21 (2).jpeg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USf97c418fe92bc1/design/2025-12-05_dbb4c826583e1.jpeg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "WhatsApp Image 2025-12-05 at 11.14.23.jpeg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USf97c418fe92bc1/design/2025-12-05_91c5d4cd3f1838.jpeg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "WhatsApp Image 2025-12-05 at 11.14.23 (1).jpeg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USf97c418fe92bc1/design/2025-12-05_87c16d9b60a8d8.jpeg",
+        "isRealLifePhoto": 1
+      }
+    ],
+    "design_bom": [],
+    "design_guide": [],
+    "design_other": [],
+    "model_files": [
+      {
+        "thumbnailName": "1-Gingerbread cookie.jpeg",
+        "thumbnailSize": 17120,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USf97c418fe92bc1/msfile/2025-12-05_84eb01cf7ced8.stl.jpeg?at=1765189866&exp=1765193466&key=4d43ff45ca31ece04aac9122b9811863&uid=0",
+        "modelName": "1-Gingerbread cookie.stl",
+        "modelSize": 1237384,
+        "modelUrl": "",
+        "modelType": "stl",
+        "modelUpdateTime": "2025-12-05T13:23:09.009Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "f38a9a83-8ea5-45be-9410-457ca285be73",
+        "children": null
+      },
+      {
+        "thumbnailName": "2-Christmas tree.jpeg",
+        "thumbnailSize": 18474,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USf97c418fe92bc1/msfile/2025-12-05_2ee89686acee18.stl.jpeg?at=1765189866&exp=1765193466&key=4d43ff45ca31ece04aac9122b9811863&uid=0",
+        "modelName": "2-Christmas tree.stl",
+        "modelSize": 1493984,
+        "modelUrl": "",
+        "modelType": "stl",
+        "modelUpdateTime": "2025-12-05T13:23:14.818Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "c329a68b-e5b8-482a-a3ed-16af5e17820a",
+        "children": null
+      },
+      {
+        "thumbnailName": "3-Christmas reindeer.jpeg",
+        "thumbnailSize": 17809,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USf97c418fe92bc1/msfile/2025-12-05_4b925b50feef4.stl.jpeg?at=1765189866&exp=1765193466&key=4d43ff45ca31ece04aac9122b9811863&uid=0",
+        "modelName": "3-Christmas reindeer.stl",
+        "modelSize": 1346984,
+        "modelUrl": "",
+        "modelType": "stl",
+        "modelUpdateTime": "2025-12-05T13:23:22.352Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "875256c8-a7ce-4b9c-a24e-b95d8d9a63b6",
+        "children": null
+      },
+      {
+        "thumbnailName": "5-Santa Claus.jpeg",
+        "thumbnailSize": 17822,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USf97c418fe92bc1/msfile/2025-12-05_33c6da1feb9f4.stl.jpeg?at=1765189866&exp=1765193466&key=4d43ff45ca31ece04aac9122b9811863&uid=0",
+        "modelName": "4-Santa Claus.stl",
+        "modelSize": 1255484,
+        "modelUrl": "",
+        "modelType": "stl",
+        "modelUpdateTime": "2025-12-05T13:23:27.555Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "df2ded31-5635-467d-9944-bba22709d05d",
+        "children": null
+      }
+    ],
+    "instances_order": [],
+    "boms_needed": false,
+    "boms": [],
+    "boms_of_filaments": [],
+    "boms_of_materials": [],
+    "boms_v2": null,
+    "boms_of_filaments_v2": null,
+    "boms_of_materials_v2": null,
+    "boms_of_other_parts": "",
+    "boms_of_other_part_list": [],
+    "boms_links": [],
+    "preset": {
+      "type": "",
+      "filamentConfig": [],
+      "printerConfig": [],
+      "processConfig": [],
+      "printerSettings": [],
+      "file": {
+        "name": "",
+        "size": 0,
+        "url": ""
+      }
+    },
+    "bomsRegion": {
+      "name": "",
+      "icon": "",
+      "link": "",
+      "countries": null
+    }
+  },
+  "status": 1,
+  "defaultInstanceId": 2247977,
+  "isStaffPicked": false,
+  "pickReason": "",
+  "isPrintable": true,
+  "isOfficial": false,
+  "isPointRedeemable": false,
+  "pointRedeemDetail": {
+    "price": 0,
+    "sku": "",
+    "status": 0
+  },
+  "isAlreadyRedeemed": false,
+  "isExclusive": false,
+  "designCustomizeCount": 0,
+  "customizedByMakerLab": false,
+  "contest": {
+    "contestId": 0,
+    "rank": 0,
+    "status": 0,
+    "contestName": "",
+    "contestStatus": 0,
+    "comment": ""
+  },
+  "categoryByMakerLab": "",
+  "boostInfo": {
+    "total": 0,
+    "boostDesignCnt": 0,
+    "boostDesignUserCnt": 0,
+    "canBoost": false,
+    "availableTotal": 0
+  },
+  "preset": {
+    "type": "",
+    "filamentConfig": [],
+    "printerConfig": [],
+    "processConfig": [],
+    "printerSettings": [],
+    "file": {
+      "name": "",
+      "size": 0,
+      "url": ""
+    }
+  },
+  "coverLandscape": "",
+  "coverPortrait": "https://makerworld.bblmw.com/makerworld/model/USf97c418fe92bc1/design/2025-12-05_7cd62e48f12558.png",
+  "steps": [],
+  "cyberBrick": {
+    "cyberBrickNeeded": false,
+    "mainControlConfig": {
+      "name": "",
+      "size": 0,
+      "url": "",
+      "uniKey": "",
+      "configName": "",
+      "note": "",
+      "encodeKey": "",
+      "encodeHash": "",
+      "fileCover": "",
+      "fileCoverTitle": "",
+      "checkSumFile": "",
+      "checkSum0": ""
+    },
+    "controlConfig": null,
+    "motionConfig": null,
+    "microPython": null,
+    "microPythonType": "",
+    "isOfficialController": false,
+    "controllerCover": {
+      "isRealLifePhoto": 0
+    },
+    "switchCovers": null,
+    "cyberBrickFramework": "",
+    "firmwareVersion": "",
+    "creationProtection": "",
+    "originMicroPython": null
+  },
+  "cyberBrickNeeded": false,
+  "isFeaturedBoms": false,
+  "isFeaturedCyberBrick": false,
+  "paidSetting": {
+    "isPaid": false,
+    "crowdfunding": 0
+  },
+  "hasBacked": false,
+  "isAIGC": false,
+  "crowdfundingInfo": {
+    "projectId": 0,
+    "rewardItemId": 0,
+    "title": "",
+    "subtitle": "",
+    "image": "",
+    "slug": ""
+  },
+  "abTestVariations": {
+    "bomPositionAndPrice": 0
+  },
+  "relateDesignDetail": null,
+  "relateDesignInfo": null,
+  "licenseDescriptionInfo": {
+    "title": "This user content is licensed under a Standard Digital File License.",
+    "content": "You shall not share, sub-license, sell, rent, host, transfer, or distribute in any way the digital or 3D printed versions of this object, nor any other derivative work of this object in its digital or physical format (including - but not limited to - remixes of this object, and hosting on other digital platforms). The objects may not be used without permission in any way whatsoever in which you charge money, or collect fees."
+  },
+  "tagsOriginal": [
+    "gingerbread cookie",
+    "Santa Claus",
+    "cookie cutter",
+    "Christmas"
+  ]
+}

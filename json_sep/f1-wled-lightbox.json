@@ -1,0 +1,564 @@
+{
+  "id": 2068365,
+  "designType": 0,
+  "title": "F1 WLED Lightbox",
+  "slug": "f1-wled-lightbox",
+  "titleTranslated": "",
+  "coverUrl": "https://makerworld.bblmw.com/makerworld/model/US96a9176b61b2fb/design/2025-12-02_34623321c6f5b8.webp",
+  "summary": "<p>After popular demand on the <a target=\"_blank\" rel=\"noopener noreferrer ugc\" href=\"https://www.reddit.com/r/WLED/comments/1oz9ydi/dynamic_f1_logo/\">WLED subreddit</a>, these are the source files used for my dynamic WLED lightbox.</p><p>&nbsp;</p><p>The lightbox can be used as-is, with normal leds. Or you can setup a system like i did, that dynamically changes the lightbox colors based on the live F1 flags. <a target=\"_blank\" rel=\"noopener noreferrer ugc\" href=\"https://joppe.dev/2025/12/01/dynamic-f1-lightbox/\">You can read more about this on my blog.</a></p><p>&nbsp;</p><p>Please note the design is provided as-is, with no guarantees. This is in no way, shape or form supposed to be a perfect flawless end product.</p><p>&nbsp;</p><p><strong>Print details</strong></p><p>I used the default P2S print settings. The important part is, that the front diffuser was printed in matte white PLA, 2 layers thick (so 0.4mm thick).</p><p>&nbsp;</p><p>You can decide if you want the ESP Box or not. If you dont print it, you just have the lightbox with a small opening in the back for wires to come out.</p><p>&nbsp;</p><p>I used heated inserts and small bolts to bolt everything together. There is also a cutout for a USB-C port in the ESP box. But i guess you can also just route a cable through it or something. I shared the original files as well, so you can have your way with them :) </p>",
+  "summaryTranslated": "",
+  "likeCount": 37,
+  "collectionCount": 86,
+  "shareCount": 0,
+  "printCount": 18,
+  "commentCount": 8,
+  "downloadCount": 80,
+  "rawModelFileDownloadCount": 26,
+  "readCount": 0,
+  "tags": [
+    "f1",
+    "wled",
+    "lightbox"
+  ],
+  "tagsTranslated": [
+    "f1",
+    "wled",
+    "lightbox"
+  ],
+  "designCreator": {
+    "uid": 473306662,
+    "name": "JoppeDC",
+    "avatar": "https://public-cdn.bblmw.com/avatar/473306662/2025-12-04_9f3b73579f1ad.jpg",
+    "fanCount": 1,
+    "followCount": 2,
+    "isFollowed": false,
+    "isBlacklist": false,
+    "certificated": false,
+    "handle": "JoppeDC",
+    "level": 11,
+    "gradeType": 1,
+    "canBeSubscribed": false,
+    "availableCreatorMembershipLevelCnt": 0,
+    "gotoPersonalHomepage": true,
+    "socialPreferenceMainSwitch": 1,
+    "blockUserChat": 1,
+    "blockUserCommentOrRatingOnModelOrProfile": 0,
+    "blockUserCommentOnPost": 0,
+    "blockUserMentionMe": 0
+  },
+  "designCreatorCustomization": {
+    "designHeader": "",
+    "designHeaderTranslated": "",
+    "designFooter": "",
+    "designFooterTranslated": ""
+  },
+  "categories": [
+    {
+      "id": 102,
+      "name": "Signs & Logos",
+      "slug": "",
+      "picUrl": "",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    },
+    {
+      "id": 100,
+      "name": "Art",
+      "slug": "",
+      "picUrl": "https://public-cdn.bambulab.com/category/art.svg",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    }
+  ],
+  "modelId": "US96a9176b61b2fb",
+  "hasLike": false,
+  "hasDislike": false,
+  "hasCollect": false,
+  "instances": [
+    {
+      "id": 2233736,
+      "profileId": 500743054,
+      "profile2dId": "",
+      "status": 1,
+      "title": "0.2mm layer, 2 walls, 15% infill",
+      "titleTranslated": "",
+      "summary": "<p>0.2mm layer height. Matte white pla for the front diffuser</p>",
+      "summaryTranslated": "",
+      "createTime": "2025-12-02T14:58:48Z",
+      "updateTime": "2025-12-08T03:28:43Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "2025-12-02_34623321c6f5b8.webp",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US96a9176b61b2fb/500743054/instance/2025-12-02_34623321c6f5b8.webp",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "N7",
+            "devProductName": "P2S",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N2S",
+              "devProductName": "A1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US96a9176b61b2fb/500743054/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 8453,
+              "weight": 90,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#000000",
+                  "usedM": "29.40",
+                  "usedG": "90"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 2,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_2.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US96a9176b61b2fb/500743054/instance/plate_2.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 1388,
+              "weight": 10,
+              "filaments": [
+                {
+                  "id": "2",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "3.07",
+                  "usedG": "10"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 3,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_3.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US96a9176b61b2fb/500743054/instance/plate_3.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 3011,
+              "weight": 34,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#000000",
+                  "usedM": "11.00",
+                  "usedG": "34"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 12852,
+      "weight": 134,
+      "instanceCreator": {
+        "uid": 473306662,
+        "name": "JoppeDC",
+        "avatar": "https://public-cdn.bblmw.com/avatar/473306662/2025-12-04_9f3b73579f1ad.jpg",
+        "fanCount": 1,
+        "followCount": 2,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "JoppeDC",
+        "level": 11,
+        "gradeType": 1,
+        "canBeSubscribed": false,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/US96a9176b61b2fb/500743054/instance/2025-12-02_34623321c6f5b8.webp",
+      "materialCnt": 2,
+      "isDefault": false,
+      "materialColorCnt": 2,
+      "needAms": false,
+      "instanceFilaments": [
+        {
+          "type": "PLA",
+          "color": "#000000",
+          "usedM": "40.40",
+          "usedG": "124"
+        },
+        {
+          "type": "PLA",
+          "color": "#FFFFFF",
+          "usedM": "3.07",
+          "usedG": "10"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-02T14:58:46Z",
+      "downloadCount": 55,
+      "printCount": 18,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "2025-12-02_34623321c6f5b8.webp",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US96a9176b61b2fb/500743054/instance/2025-12-02_34623321c6f5b8.webp",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    }
+  ],
+  "license": "BY-NC-SA",
+  "allowReCreation": true,
+  "nsfw": false,
+  "originals": [],
+  "createTime": "2025-12-02T14:58:46Z",
+  "updateTime": "2025-12-08T06:42:00Z",
+  "modelSource": 1,
+  "designExtension": {
+    "design_setting": {
+      "allowOthersProfile": false,
+      "submitAsPrivate": false,
+      "designUpdateMsg": {
+        "noticeInstanceAuthor": false,
+        "noticeDownloadUser": false,
+        "content": "",
+        "images": null
+      },
+      "makerLab": "",
+      "makerLabVersion": ""
+    },
+    "design_pictures": [
+      {
+        "name": "cover",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US96a9176b61b2fb/design/2025-12-02_34623321c6f5b8.webp",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "final-result.gif",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US96a9176b61b2fb/design/2025-12-02_3198e284ccffc.gif",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "lightbox parts.png",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US96a9176b61b2fb/design/2025-12-02_de71ca71b09de8.png",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "installing led strips.png",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US96a9176b61b2fb/design/2025-12-02_a25a1f18fe8c4.png",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "led strips on for the first time.png",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US96a9176b61b2fb/design/2025-12-02_8b84e70573a9a8.png",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "Lightbox show picture.png",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US96a9176b61b2fb/design/2025-12-02_54501cb0663238.png",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "closing the lightbox.png",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US96a9176b61b2fb/design/2025-12-02_4c72957ae0ed58.png",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "esp32 in its box.png",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US96a9176b61b2fb/design/2025-12-02_535e9996325ca8.png",
+        "isRealLifePhoto": 1
+      }
+    ],
+    "design_bom": [],
+    "design_guide": [],
+    "design_other": [],
+    "model_files": [
+      {
+        "thumbnailName": "F1 LED LAMP.jpeg",
+        "thumbnailSize": 0,
+        "thumbnailUrl": "",
+        "modelName": "F1 LED LAMP.obj",
+        "modelSize": 512228,
+        "modelUrl": "",
+        "modelType": "obj",
+        "modelUpdateTime": "2025-12-02T14:51:52.888Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "Original source files",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "04c417af-4de3-407f-ae56-0e3190860103",
+        "children": null
+      }
+    ],
+    "instances_order": [],
+    "boms_needed": false,
+    "boms": [],
+    "boms_of_filaments": [],
+    "boms_of_materials": [],
+    "boms_v2": null,
+    "boms_of_filaments_v2": null,
+    "boms_of_materials_v2": null,
+    "boms_of_other_parts": "",
+    "boms_of_other_part_list": [],
+    "boms_links": [],
+    "preset": {
+      "type": "",
+      "filamentConfig": [],
+      "printerConfig": [],
+      "processConfig": [],
+      "printerSettings": [],
+      "file": {
+        "name": "",
+        "size": 0,
+        "url": ""
+      }
+    },
+    "bomsRegion": {
+      "name": "",
+      "icon": "",
+      "link": "",
+      "countries": null
+    }
+  },
+  "status": 1,
+  "defaultInstanceId": 2233736,
+  "isStaffPicked": false,
+  "pickReason": "",
+  "isPrintable": true,
+  "isOfficial": false,
+  "isPointRedeemable": false,
+  "pointRedeemDetail": {
+    "price": 0,
+    "sku": "",
+    "status": 0
+  },
+  "isAlreadyRedeemed": false,
+  "isExclusive": false,
+  "designCustomizeCount": 0,
+  "customizedByMakerLab": false,
+  "contest": {
+    "contestId": 0,
+    "rank": 0,
+    "status": 0,
+    "contestName": "",
+    "contestStatus": 0,
+    "comment": ""
+  },
+  "categoryByMakerLab": "",
+  "boostInfo": {
+    "total": 4,
+    "boostDesignCnt": 0,
+    "boostDesignUserCnt": 0,
+    "canBoost": false,
+    "availableTotal": 0
+  },
+  "preset": {
+    "type": "",
+    "filamentConfig": [],
+    "printerConfig": [],
+    "processConfig": [],
+    "printerSettings": [],
+    "file": {
+      "name": "",
+      "size": 0,
+      "url": ""
+    }
+  },
+  "coverLandscape": "",
+  "coverPortrait": "https://makerworld.bblmw.com/makerworld/model/US96a9176b61b2fb/design/2025-12-02_63d724300e606.png",
+  "steps": [],
+  "cyberBrick": {
+    "cyberBrickNeeded": false,
+    "mainControlConfig": {
+      "name": "",
+      "size": 0,
+      "url": "",
+      "uniKey": "",
+      "configName": "",
+      "note": "",
+      "encodeKey": "",
+      "encodeHash": "",
+      "fileCover": "",
+      "fileCoverTitle": "",
+      "checkSumFile": "",
+      "checkSum0": ""
+    },
+    "controlConfig": null,
+    "motionConfig": null,
+    "microPython": null,
+    "microPythonType": "",
+    "isOfficialController": false,
+    "controllerCover": {
+      "isRealLifePhoto": 0
+    },
+    "switchCovers": null,
+    "cyberBrickFramework": "",
+    "firmwareVersion": "",
+    "creationProtection": "",
+    "originMicroPython": null
+  },
+  "cyberBrickNeeded": false,
+  "isFeaturedBoms": false,
+  "isFeaturedCyberBrick": false,
+  "paidSetting": {
+    "isPaid": false,
+    "crowdfunding": 0
+  },
+  "hasBacked": false,
+  "isAIGC": false,
+  "crowdfundingInfo": {
+    "projectId": 0,
+    "rewardItemId": 0,
+    "title": "",
+    "subtitle": "",
+    "image": "",
+    "slug": ""
+  },
+  "abTestVariations": {
+    "bomPositionAndPrice": 0
+  },
+  "relateDesignDetail": null,
+  "relateDesignInfo": null,
+  "licenseDescriptionInfo": {
+    "title": "",
+    "content": ""
+  },
+  "tagsOriginal": [
+    "f1",
+    "wled",
+    "lightbox"
+  ]
+}

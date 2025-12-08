@@ -1,0 +1,526 @@
+{
+  "id": 2082909,
+  "designType": 0,
+  "title": "LEGOs Frog 10/1",
+  "slug": "legos-frog-10-1",
+  "titleTranslated": "",
+  "coverUrl": "https://makerworld.bblmw.com/makerworld/model/USac62305c5506d2/design/2025-12-06_18f066b816c6f8.jpg",
+  "summary": "<p>Modèle de grenouille à l&#39;échelle 10/1 de la marque LEGOs</p><p>&nbsp;</p><p>J&#39;ai utilisé un modèles de « Printablebricks.com » (qui ne sont pas une qualité suffisante pour être imprimés en grand format), afin d&#39;obtenir des mesures officielles et d&#39;améliorer la qualité des modèles en les modélisant moi-même.</p><p>&nbsp;</p><p>J&#39;ai ensuite modifié les mesures d&#39;emboîtement pour les adapter à l&#39;impression 3D.</p><p>&nbsp;</p><p>(Pour ceux qui voudraient l&#39;imprimer dans un autre format que le mien, il faudra modifier l&#39;espacement entre les pièces pour qu&#39;il corresponde toujours à 0,01 mm).</p>",
+  "summaryTranslated": "<p>10/1 scale LEGO frog model</p><p>&nbsp;</p><p>I used models from \"Printablebricks.com\" (which are not of sufficient quality to be printed large scale), to get official measurements and improve the quality of the models by modeling them myself</p><p>&nbsp;</p><p>I then modified the interlocking measurements to adapt them for 3D printing</p><p>&nbsp;</p><p>(For those who wish to print it in a different format than mine, you will need to modify the spacing between the parts so that it always corresponds to 0.01 mm)</p>",
+  "likeCount": 14,
+  "collectionCount": 27,
+  "shareCount": 0,
+  "printCount": 9,
+  "commentCount": 0,
+  "downloadCount": 18,
+  "rawModelFileDownloadCount": 1,
+  "readCount": 0,
+  "tags": [
+    "building blocks"
+  ],
+  "tagsTranslated": [
+    "building blocks"
+  ],
+  "designCreator": {
+    "uid": 726528645,
+    "name": "Nicolas Beckers",
+    "avatar": "https://public-cdn.bblmw.com/avatar/a9023d20-bb1c-11f0-97d7-691bc560df63.jpg",
+    "fanCount": 30,
+    "followCount": 3,
+    "isFollowed": false,
+    "isBlacklist": false,
+    "certificated": false,
+    "handle": "Nicolas_beckers",
+    "level": 13,
+    "gradeType": 2,
+    "canBeSubscribed": false,
+    "availableCreatorMembershipLevelCnt": 0,
+    "gotoPersonalHomepage": true,
+    "socialPreferenceMainSwitch": 1,
+    "blockUserChat": 1,
+    "blockUserCommentOrRatingOnModelOrProfile": 0,
+    "blockUserCommentOnPost": 0,
+    "blockUserMentionMe": 0
+  },
+  "designCreatorCustomization": {
+    "designHeader": "",
+    "designHeaderTranslated": "",
+    "designFooter": "",
+    "designFooterTranslated": ""
+  },
+  "categories": [
+    {
+      "id": 805,
+      "name": "Other Toys & Games",
+      "slug": "",
+      "picUrl": "",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    },
+    {
+      "id": 800,
+      "name": "Toys & Games",
+      "slug": "",
+      "picUrl": "https://public-cdn.bambulab.com/category/toygames.svg",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    }
+  ],
+  "modelId": "USac62305c5506d2",
+  "hasLike": false,
+  "hasDislike": false,
+  "hasCollect": false,
+  "instances": [
+    {
+      "id": 2250983,
+      "profileId": 506474960,
+      "profile2dId": "",
+      "status": 1,
+      "title": "0.2mm layer, 2 walls, 15% infill",
+      "titleTranslated": "",
+      "summary": "",
+      "summaryTranslated": "",
+      "createTime": "2025-12-06T11:54:53Z",
+      "updateTime": "2025-12-08T07:20:59Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "2025-12-06_18f066b816c6f8.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/USac62305c5506d2/506474960/instance/2025-12-06_18f066b816c6f8.jpg",
+              "isRealLifePhoto": 1
+            },
+            {
+              "name": "20251206_123907.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/USac62305c5506d2/506474960/instance/2025-12-06_163c8f0cd064a.jpg",
+              "isRealLifePhoto": 1
+            },
+            {
+              "name": "20251206_124012.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/USac62305c5506d2/506474960/instance/2025-12-06_e97cea960b1d4.jpg",
+              "isRealLifePhoto": 1
+            },
+            {
+              "name": "20251206_123837.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/USac62305c5506d2/506474960/instance/2025-12-06_b445ba003640c8.jpg",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "C11",
+            "devProductName": "P1P",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "C12",
+              "devProductName": "P1S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N1",
+              "devProductName": "A1 mini",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N2S",
+              "devProductName": "A1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USac62305c5506d2/506474960/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 6918,
+              "weight": 70,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#61C680",
+                  "usedM": "22.02",
+                  "usedG": "70"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 6918,
+      "weight": 70,
+      "instanceCreator": {
+        "uid": 726528645,
+        "name": "Nicolas Beckers",
+        "avatar": "https://public-cdn.bblmw.com/avatar/a9023d20-bb1c-11f0-97d7-691bc560df63.jpg",
+        "fanCount": 30,
+        "followCount": 3,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "Nicolas_beckers",
+        "level": 13,
+        "gradeType": 2,
+        "canBeSubscribed": false,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/USac62305c5506d2/506474960/instance/2025-12-06_18f066b816c6f8.jpg",
+      "materialCnt": 1,
+      "isDefault": false,
+      "materialColorCnt": 1,
+      "needAms": false,
+      "instanceFilaments": [
+        {
+          "type": "PLA",
+          "color": "#61C680",
+          "usedM": "22.02",
+          "usedG": "70"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-06T11:54:53Z",
+      "downloadCount": 17,
+      "printCount": 9,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "2025-12-06_18f066b816c6f8.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/USac62305c5506d2/506474960/instance/2025-12-06_18f066b816c6f8.jpg",
+          "isRealLifePhoto": 1
+        },
+        {
+          "name": "20251206_123907.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/USac62305c5506d2/506474960/instance/2025-12-06_163c8f0cd064a.jpg",
+          "isRealLifePhoto": 1
+        },
+        {
+          "name": "20251206_124012.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/USac62305c5506d2/506474960/instance/2025-12-06_e97cea960b1d4.jpg",
+          "isRealLifePhoto": 1
+        },
+        {
+          "name": "20251206_123837.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/USac62305c5506d2/506474960/instance/2025-12-06_b445ba003640c8.jpg",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    }
+  ],
+  "license": "Standard Digital File License",
+  "allowReCreation": false,
+  "nsfw": false,
+  "originals": [],
+  "createTime": "2025-12-06T11:54:52Z",
+  "updateTime": "2025-12-08T07:20:59Z",
+  "modelSource": 1,
+  "designExtension": {
+    "design_setting": {
+      "allowOthersProfile": false,
+      "submitAsPrivate": false,
+      "designUpdateMsg": {
+        "noticeInstanceAuthor": false,
+        "noticeDownloadUser": false,
+        "content": "",
+        "images": null
+      },
+      "makerLab": "",
+      "makerLabVersion": ""
+    },
+    "design_pictures": [
+      {
+        "name": "cover",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USac62305c5506d2/design/2025-12-06_18f066b816c6f8.jpg",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "20251206_123907.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USac62305c5506d2/design/2025-12-06_d9fd0131c1ab9.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "20251206_124012.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USac62305c5506d2/design/2025-12-06_6721c0d09b2e98.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "20251206_123837.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USac62305c5506d2/design/2025-12-06_263c34ad03f558.jpg",
+        "isRealLifePhoto": 1
+      }
+    ],
+    "design_bom": [],
+    "design_guide": [],
+    "design_other": [],
+    "model_files": [
+      {
+        "thumbnailName": "LEGO frog.jpeg",
+        "thumbnailSize": 14960,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USac62305c5506d2/msfile/2025-12-06_b511d52c0e191.stl.jpeg?at=1765192814&exp=1765196414&key=47fb7a7d74361c95d3b3f3d602339cd1&uid=0",
+        "modelName": "LEGO frog.stl",
+        "modelSize": 3371884,
+        "modelUrl": "",
+        "modelType": "stl",
+        "modelUpdateTime": "2025-12-06T11:44:11.098Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "216a169b-751b-4e9b-9067-44c1212d28f7",
+        "children": null
+      }
+    ],
+    "instances_order": [],
+    "boms_needed": false,
+    "boms": [],
+    "boms_of_filaments": [],
+    "boms_of_materials": [],
+    "boms_v2": null,
+    "boms_of_filaments_v2": null,
+    "boms_of_materials_v2": null,
+    "boms_of_other_parts": "",
+    "boms_of_other_part_list": [],
+    "boms_links": [],
+    "preset": {
+      "type": "",
+      "filamentConfig": [],
+      "printerConfig": [],
+      "processConfig": [],
+      "printerSettings": [],
+      "file": {
+        "name": "",
+        "size": 0,
+        "url": ""
+      }
+    },
+    "bomsRegion": {
+      "name": "",
+      "icon": "",
+      "link": "",
+      "countries": null
+    }
+  },
+  "status": 1,
+  "defaultInstanceId": 2250983,
+  "isStaffPicked": false,
+  "pickReason": "",
+  "isPrintable": true,
+  "isOfficial": false,
+  "isPointRedeemable": false,
+  "pointRedeemDetail": {
+    "price": 0,
+    "sku": "",
+    "status": 0
+  },
+  "isAlreadyRedeemed": false,
+  "isExclusive": false,
+  "designCustomizeCount": 0,
+  "customizedByMakerLab": false,
+  "contest": {
+    "contestId": 0,
+    "rank": 0,
+    "status": 0,
+    "contestName": "",
+    "contestStatus": 0,
+    "comment": ""
+  },
+  "categoryByMakerLab": "",
+  "boostInfo": {
+    "total": 0,
+    "boostDesignCnt": 0,
+    "boostDesignUserCnt": 0,
+    "canBoost": false,
+    "availableTotal": 0
+  },
+  "preset": {
+    "type": "",
+    "filamentConfig": [],
+    "printerConfig": [],
+    "processConfig": [],
+    "printerSettings": [],
+    "file": {
+      "name": "",
+      "size": 0,
+      "url": ""
+    }
+  },
+  "coverLandscape": "",
+  "coverPortrait": "https://makerworld.bblmw.com/makerworld/model/USac62305c5506d2/design/2025-12-06_179c36943d2a3.jpg",
+  "steps": [],
+  "cyberBrick": {
+    "cyberBrickNeeded": false,
+    "mainControlConfig": {
+      "name": "",
+      "size": 0,
+      "url": "",
+      "uniKey": "",
+      "configName": "",
+      "note": "",
+      "encodeKey": "",
+      "encodeHash": "",
+      "fileCover": "",
+      "fileCoverTitle": "",
+      "checkSumFile": "",
+      "checkSum0": ""
+    },
+    "controlConfig": null,
+    "motionConfig": null,
+    "microPython": null,
+    "microPythonType": "",
+    "isOfficialController": false,
+    "controllerCover": {
+      "isRealLifePhoto": 0
+    },
+    "switchCovers": null,
+    "cyberBrickFramework": "",
+    "firmwareVersion": "",
+    "creationProtection": "",
+    "originMicroPython": null
+  },
+  "cyberBrickNeeded": false,
+  "isFeaturedBoms": false,
+  "isFeaturedCyberBrick": false,
+  "paidSetting": {
+    "isPaid": false,
+    "crowdfunding": 0
+  },
+  "hasBacked": false,
+  "isAIGC": false,
+  "crowdfundingInfo": {
+    "projectId": 0,
+    "rewardItemId": 0,
+    "title": "",
+    "subtitle": "",
+    "image": "",
+    "slug": ""
+  },
+  "abTestVariations": {
+    "bomPositionAndPrice": 0
+  },
+  "relateDesignDetail": null,
+  "relateDesignInfo": null,
+  "licenseDescriptionInfo": {
+    "title": "This user content is licensed under a Standard Digital File License.",
+    "content": "You shall not share, sub-license, sell, rent, host, transfer, or distribute in any way the digital or 3D printed versions of this object, nor any other derivative work of this object in its digital or physical format (including - but not limited to - remixes of this object, and hosting on other digital platforms). The objects may not be used without permission in any way whatsoever in which you charge money, or collect fees."
+  },
+  "tagsOriginal": [
+    "legos"
+  ]
+}

@@ -1,0 +1,559 @@
+{
+  "id": 2063540,
+  "designType": 0,
+  "title": "Sitting Alien",
+  "slug": "sitting-alien",
+  "titleTranslated": "",
+  "coverUrl": "https://makerworld.bblmw.com/makerworld/model/US524bdad7496b0c/design/2025-12-01_032d637baab578.jfif",
+  "summary": "<p>Sitting green alien printed in multicolor.</p><p>Found it on aliexpress link here:<br><a target=\"_blank\" rel=\"noopener noreferrer ugc\" href=\"https://www.aliexpress.com/item/1005009262430363.html\">https://www.aliexpress.com/item/1005009262430363.html</a></p><p>but cannot find any 3d model so I have made one myself.</p>",
+  "summaryTranslated": "",
+  "likeCount": 20,
+  "collectionCount": 28,
+  "shareCount": 0,
+  "printCount": 21,
+  "commentCount": 1,
+  "downloadCount": 46,
+  "rawModelFileDownloadCount": 0,
+  "readCount": 0,
+  "tags": [
+    "sitting",
+    "alien",
+    "green",
+    "ufo",
+    "alien 1",
+    "alien sculpture",
+    "sculpture",
+    "statue",
+    "figure",
+    "character",
+    "creature",
+    "UFO",
+    "ufo 3d",
+    "mimozemstan",
+    "multicolor",
+    "print",
+    "miniature"
+  ],
+  "tagsTranslated": [
+    "sitting",
+    "alien",
+    "green",
+    "ufo",
+    "alien 1",
+    "alien sculpture",
+    "sculpture",
+    "statue",
+    "figure",
+    "character",
+    "creature",
+    "UFO",
+    "ufo 3d",
+    "mimozemstan",
+    "multicolor",
+    "print",
+    "miniature"
+  ],
+  "designCreator": {
+    "uid": 75425701,
+    "name": "OrangeSs",
+    "avatar": "https://public-cdn.bblmw.com/avatar/75425701/2024-01-30_63fc538aa67698.png",
+    "fanCount": 2144,
+    "followCount": 23,
+    "isFollowed": false,
+    "isBlacklist": false,
+    "certificated": false,
+    "handle": "OrangeSs",
+    "level": 30,
+    "gradeType": 4,
+    "canBeSubscribed": true,
+    "availableCreatorMembershipLevelCnt": 1,
+    "gotoPersonalHomepage": true,
+    "socialPreferenceMainSwitch": 1,
+    "blockUserChat": 1,
+    "blockUserCommentOrRatingOnModelOrProfile": 0,
+    "blockUserCommentOnPost": 0,
+    "blockUserMentionMe": 0
+  },
+  "designCreatorCustomization": {
+    "designHeader": "",
+    "designHeaderTranslated": "",
+    "designFooter": "",
+    "designFooterTranslated": ""
+  },
+  "categories": [
+    {
+      "id": 603,
+      "name": "Creatures",
+      "slug": "",
+      "picUrl": "",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    },
+    {
+      "id": 600,
+      "name": "Miniatures",
+      "slug": "",
+      "picUrl": "https://public-cdn.bambulab.com/category/miniatures.svg",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    }
+  ],
+  "modelId": "US524bdad7496b0c",
+  "hasLike": false,
+  "hasDislike": false,
+  "hasCollect": false,
+  "instances": [
+    {
+      "id": 2228204,
+      "profileId": 498983559,
+      "profile2dId": "",
+      "status": 1,
+      "title": "0.2mm layer, 2 walls, 11% infill",
+      "titleTranslated": "",
+      "summary": "",
+      "summaryTranslated": "",
+      "createTime": "2025-12-01T10:29:58Z",
+      "updateTime": "2025-12-08T07:07:55Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "22bbc251-c789-478e-8660-85db4556afd1.jfif",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US524bdad7496b0c/498983559/instance/2025-12-01_127a49a2d9bab8.jfif",
+              "isRealLifePhoto": 1
+            },
+            {
+              "name": "8b0aed12-9c45-4dd6-b0ed-75caa9c963a5.jfif",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US524bdad7496b0c/498983559/instance/2025-12-01_5a037cdd0babf8.jfif",
+              "isRealLifePhoto": 1
+            },
+            {
+              "name": "4e161a14-170a-4e85-bbb0-c0bcccbbb0fc.jfif",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US524bdad7496b0c/498983559/instance/2025-12-01_9ab343875be458.jfif",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "O1D",
+            "devProductName": "H2D",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "C12",
+              "devProductName": "P1S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N2S",
+              "devProductName": "A1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N1",
+              "devProductName": "A1 mini",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US524bdad7496b0c/498983559/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 5417,
+              "weight": 25,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#80FF00",
+                  "usedM": "7.29",
+                  "usedG": "22"
+                },
+                {
+                  "id": "2",
+                  "type": "PLA",
+                  "color": "#000000",
+                  "usedM": "0.89",
+                  "usedG": "3"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 5417,
+      "weight": 25,
+      "instanceCreator": {
+        "uid": 75425701,
+        "name": "OrangeSs",
+        "avatar": "https://public-cdn.bblmw.com/avatar/75425701/2024-01-30_63fc538aa67698.png",
+        "fanCount": 2144,
+        "followCount": 23,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "OrangeSs",
+        "level": 30,
+        "gradeType": 4,
+        "canBeSubscribed": true,
+        "availableCreatorMembershipLevelCnt": 1,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/US524bdad7496b0c/498983559/instance/2025-12-01_127a49a2d9bab8.jfif",
+      "materialCnt": 2,
+      "isDefault": false,
+      "materialColorCnt": 2,
+      "needAms": true,
+      "instanceFilaments": [
+        {
+          "type": "PLA",
+          "color": "#80FF00",
+          "usedM": "7.29",
+          "usedG": "22"
+        },
+        {
+          "type": "PLA",
+          "color": "#000000",
+          "usedM": "0.89",
+          "usedG": "3"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-01T10:29:52Z",
+      "downloadCount": 47,
+      "printCount": 21,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "22bbc251-c789-478e-8660-85db4556afd1.jfif",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US524bdad7496b0c/498983559/instance/2025-12-01_127a49a2d9bab8.jfif",
+          "isRealLifePhoto": 1
+        },
+        {
+          "name": "8b0aed12-9c45-4dd6-b0ed-75caa9c963a5.jfif",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US524bdad7496b0c/498983559/instance/2025-12-01_5a037cdd0babf8.jfif",
+          "isRealLifePhoto": 1
+        },
+        {
+          "name": "4e161a14-170a-4e85-bbb0-c0bcccbbb0fc.jfif",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US524bdad7496b0c/498983559/instance/2025-12-01_9ab343875be458.jfif",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    }
+  ],
+  "license": "CC0",
+  "allowReCreation": true,
+  "nsfw": false,
+  "originals": [],
+  "createTime": "2025-12-01T10:29:51Z",
+  "updateTime": "2025-12-08T07:07:55Z",
+  "modelSource": 1,
+  "designExtension": {
+    "design_setting": {
+      "allowOthersProfile": false,
+      "submitAsPrivate": false,
+      "designUpdateMsg": {
+        "noticeInstanceAuthor": false,
+        "noticeDownloadUser": false,
+        "content": "",
+        "images": null
+      },
+      "makerLab": "",
+      "makerLabVersion": ""
+    },
+    "design_pictures": [
+      {
+        "name": "cover",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US524bdad7496b0c/design/2025-12-01_032d637baab578.jfif",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "8b0aed12-9c45-4dd6-b0ed-75caa9c963a5.jfif",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US524bdad7496b0c/design/2025-12-01_59909b623f8f28.jfif",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "4e161a14-170a-4e85-bbb0-c0bcccbbb0fc.jfif",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US524bdad7496b0c/design/2025-12-01_82a248735e43b8.jfif",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "22bbc251-c789-478e-8660-85db4556afd1.jfif",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US524bdad7496b0c/design/2025-12-01_7a0286bca4bdf8.jfif",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "84cb9611-413c-423a-875a-d178b7fd0b7a.jfif",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US524bdad7496b0c/design/2025-12-01_afd247536abe28.jfif",
+        "isRealLifePhoto": -1
+      },
+      {
+        "name": "50487cec-0178-4996-be1e-6eddaec092df.jfif",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US524bdad7496b0c/design/2025-12-01_dc037e609a6738.jfif",
+        "isRealLifePhoto": -1
+      }
+    ],
+    "design_bom": [],
+    "design_guide": [],
+    "design_other": [],
+    "model_files": [],
+    "instances_order": [],
+    "boms_needed": false,
+    "boms": [],
+    "boms_of_filaments": [],
+    "boms_of_materials": [],
+    "boms_v2": null,
+    "boms_of_filaments_v2": null,
+    "boms_of_materials_v2": null,
+    "boms_of_other_parts": "",
+    "boms_of_other_part_list": [],
+    "boms_links": [],
+    "preset": {
+      "type": "",
+      "filamentConfig": [],
+      "printerConfig": [],
+      "processConfig": [],
+      "printerSettings": [],
+      "file": {
+        "name": "",
+        "size": 0,
+        "url": ""
+      }
+    },
+    "bomsRegion": {
+      "name": "",
+      "icon": "",
+      "link": "",
+      "countries": null
+    }
+  },
+  "status": 1,
+  "defaultInstanceId": 2228204,
+  "isStaffPicked": false,
+  "pickReason": "",
+  "isPrintable": true,
+  "isOfficial": false,
+  "isPointRedeemable": false,
+  "pointRedeemDetail": {
+    "price": 0,
+    "sku": "",
+    "status": 0
+  },
+  "isAlreadyRedeemed": false,
+  "isExclusive": false,
+  "designCustomizeCount": 0,
+  "customizedByMakerLab": false,
+  "contest": {
+    "contestId": 0,
+    "rank": 0,
+    "status": 0,
+    "contestName": "",
+    "contestStatus": 0,
+    "comment": ""
+  },
+  "categoryByMakerLab": "",
+  "boostInfo": {
+    "total": 2,
+    "boostDesignCnt": 0,
+    "boostDesignUserCnt": 0,
+    "canBoost": false,
+    "availableTotal": 0
+  },
+  "preset": {
+    "type": "",
+    "filamentConfig": [],
+    "printerConfig": [],
+    "processConfig": [],
+    "printerSettings": [],
+    "file": {
+      "name": "",
+      "size": 0,
+      "url": ""
+    }
+  },
+  "coverLandscape": "",
+  "coverPortrait": "https://makerworld.bblmw.com/makerworld/model/US524bdad7496b0c/design/2025-12-01_96fe627f842008.jfif",
+  "steps": [],
+  "cyberBrick": {
+    "cyberBrickNeeded": false,
+    "mainControlConfig": {
+      "name": "",
+      "size": 0,
+      "url": "",
+      "uniKey": "",
+      "configName": "",
+      "note": "",
+      "encodeKey": "",
+      "encodeHash": "",
+      "fileCover": "",
+      "fileCoverTitle": "",
+      "checkSumFile": "",
+      "checkSum0": ""
+    },
+    "controlConfig": null,
+    "motionConfig": null,
+    "microPython": null,
+    "microPythonType": "",
+    "isOfficialController": false,
+    "controllerCover": {
+      "isRealLifePhoto": 0
+    },
+    "switchCovers": null,
+    "cyberBrickFramework": "",
+    "firmwareVersion": "",
+    "creationProtection": "",
+    "originMicroPython": null
+  },
+  "cyberBrickNeeded": false,
+  "isFeaturedBoms": false,
+  "isFeaturedCyberBrick": false,
+  "paidSetting": {
+    "isPaid": false,
+    "crowdfunding": 0
+  },
+  "hasBacked": false,
+  "isAIGC": false,
+  "crowdfundingInfo": {
+    "projectId": 0,
+    "rewardItemId": 0,
+    "title": "",
+    "subtitle": "",
+    "image": "",
+    "slug": ""
+  },
+  "abTestVariations": {
+    "bomPositionAndPrice": 0
+  },
+  "relateDesignDetail": null,
+  "relateDesignInfo": null,
+  "licenseDescriptionInfo": {
+    "title": "",
+    "content": ""
+  },
+  "tagsOriginal": [
+    "sitting",
+    "alien",
+    "green",
+    "ufo",
+    "alien 1",
+    "alien sculpture",
+    "sculpture",
+    "statue",
+    "figure",
+    "character",
+    "creature",
+    "UFO",
+    "ufo 3d",
+    "mimozemstan",
+    "multicolor",
+    "print",
+    "miniature"
+  ]
+}

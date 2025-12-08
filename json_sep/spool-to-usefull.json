@@ -1,0 +1,576 @@
+{
+  "id": 2079243,
+  "designType": 0,
+  "title": "spool to usefull",
+  "slug": "spool-to-usefull",
+  "titleTranslated": "",
+  "coverUrl": "https://makerworld.bblmw.com/makerworld/model/US65dcfc6bc22410/design/2025-12-05_46de8dbcadaa58.png",
+  "summary": "<p><strong>Introduction to 3D Printing and Filament</strong></p><p>3D printing (specifically Fused Filament Fabrication or FFF/FDM) is an additive manufacturing process that builds three-dimensional objects layer by layer from a digital design file.</p><ul><li><strong>Filament</strong> is the raw material, typically a thermoplastic like PLA or ABS, wound onto a spool.</li><li>It is fed into a heated extruder, melted, and deposited onto a build plate to form the object.</li><li>A key aspect of using filament is proper storage, as it is hygroscopic (absorbs moisture from the air), which can lead to print failures, nozzle clogs, and brittle material.</li></ul><p><strong>Creating Storage Solutions with 3D Printing</strong></p><p>Makers frequently use 3D printing to create highly customized and efficient storage organizers for their workspaces and tools. Popular systems include:</p><ul><li><strong>Gridfinity:</strong> A modular organization system where various bins and holders snap into a baseplate, allowing for flexible arrangement of tools and components.</li><li><strong>Honeycomb Storage Wall:</strong> A system of interlocking hexagonal pieces that can hold various hooks and containers, great for wall-mounted storage.</li><li><strong>Custom Inserts:</strong> Designing and printing specific inserts to fit existing drawers, toolboxes, or shelves for a perfect fit for specific items.</li></ul><p>Many free designs for these systems can be found on community websites like Printables, MakerWorld, and Thingiverse.</p><p><strong>DIY Filament Storage Solutions (Made by Makers)</strong></p><p>To address the moisture issue, the 3D printing community has developed numerous DIY storage solutions, often using common household items and 3D printed parts:</p><ul><li><strong>Airtight Containers:</strong> Modifying affordable, gasket-sealed plastic containers (like cereal containers or storage totes) to hold filament spools and desiccant packets.</li><li><strong>Integrated Dry Boxes:</strong> Some designs allow the filament to feed directly from the sealed container through a PTFE tube into the 3D printer, ensuring it stays dry during the printing process.</li><li><strong>Hygrometer Integration:</strong> Many DIY designs include a slot for a small, inexpensive digital hygrometer to monitor the humidity level inside the container and indicate when the desiccant needs recharging.</li></ul><p><strong>Filament Maker Machines</strong></p><p>Another interpretation of &#34;filament role to storage maker&#34; is a device that allows users to create their own 3D printing filament. These filament extruders melt raw plastic pellets (or recycled plastic waste like PET bottles and failed prints) and extrude them into a continuous strand of filament with a consistent diameter. This promotes sustainability and allows for experimentation with custom material properties.</p>",
+  "summaryTranslated": "",
+  "likeCount": 17,
+  "collectionCount": 2,
+  "shareCount": 0,
+  "printCount": 0,
+  "commentCount": 0,
+  "downloadCount": 50,
+  "rawModelFileDownloadCount": 0,
+  "readCount": 0,
+  "tags": [
+    "soppl",
+    "storage",
+    "creative",
+    "storage 1kg",
+    "best better",
+    "best",
+    "better",
+    "new",
+    "old"
+  ],
+  "tagsTranslated": [
+    "soppl",
+    "storage",
+    "creative",
+    "storage 1kg",
+    "best better",
+    "best",
+    "better",
+    "new",
+    "old"
+  ],
+  "designCreator": {
+    "uid": 3056154317,
+    "name": "best model maker",
+    "avatar": "https://public-cdn.bblmw.com/avatar/3056154317/2025-11-29_4ed45bf8403fc8.jpg",
+    "fanCount": 57,
+    "followCount": 0,
+    "isFollowed": false,
+    "isBlacklist": false,
+    "certificated": false,
+    "handle": "senthur2010",
+    "level": 8,
+    "gradeType": 1,
+    "canBeSubscribed": false,
+    "availableCreatorMembershipLevelCnt": 0,
+    "gotoPersonalHomepage": true,
+    "socialPreferenceMainSwitch": 1,
+    "blockUserChat": 1,
+    "blockUserCommentOrRatingOnModelOrProfile": 0,
+    "blockUserCommentOnPost": 0,
+    "blockUserMentionMe": 0
+  },
+  "designCreatorCustomization": {
+    "designHeader": "",
+    "designHeaderTranslated": "",
+    "designFooter": "",
+    "designFooterTranslated": ""
+  },
+  "categories": [
+    {
+      "id": 104,
+      "name": "Sculptures",
+      "slug": "",
+      "picUrl": "",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    },
+    {
+      "id": 100,
+      "name": "Art",
+      "slug": "",
+      "picUrl": "https://public-cdn.bambulab.com/category/art.svg",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    }
+  ],
+  "modelId": "US65dcfc6bc22410",
+  "hasLike": false,
+  "hasDislike": false,
+  "hasCollect": false,
+  "instances": [
+    {
+      "id": 2246517,
+      "profileId": 505016666,
+      "profile2dId": "",
+      "status": 1,
+      "title": "0.2mm layer, 2 walls, 8% infill",
+      "titleTranslated": "",
+      "summary": "",
+      "summaryTranslated": "",
+      "createTime": "2025-12-05T12:00:05Z",
+      "updateTime": "2025-12-07T14:34:50Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "2025-12-05_46de8dbcadaa58.png",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US65dcfc6bc22410/505016666/instance/2025-12-05_46de8dbcadaa58.png",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "N2S",
+            "devProductName": "A1",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C12",
+              "devProductName": "P1S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "左侧",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US65dcfc6bc22410/505016666/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 9823,
+              "weight": 127,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "37.48",
+                  "usedG": "127"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 2,
+              "name": "右侧",
+              "thumbnail": {
+                "name": "plate_2.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US65dcfc6bc22410/505016666/instance/plate_2.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 9764,
+              "weight": 127,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "37.50",
+                  "usedG": "127"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 3,
+              "name": "底部1.8销钉更粗一些适合料盘上面部分",
+              "thumbnail": {
+                "name": "plate_3.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US65dcfc6bc22410/505016666/instance/plate_3.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 828,
+              "weight": 1,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "0.19",
+                  "usedG": "1"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 4,
+              "name": "底部1.7mm销钉适合和底部T字形零件搭配",
+              "thumbnail": {
+                "name": "plate_4.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US65dcfc6bc22410/505016666/instance/plate_4.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 1269,
+              "weight": 6,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "1.55",
+                  "usedG": "6"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 21684,
+      "weight": 261,
+      "instanceCreator": {
+        "uid": 3056154317,
+        "name": "best model maker",
+        "avatar": "https://public-cdn.bblmw.com/avatar/3056154317/2025-11-29_4ed45bf8403fc8.jpg",
+        "fanCount": 57,
+        "followCount": 0,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "senthur2010",
+        "level": 8,
+        "gradeType": 1,
+        "canBeSubscribed": false,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/US65dcfc6bc22410/505016666/instance/2025-12-05_46de8dbcadaa58.png",
+      "materialCnt": 1,
+      "isDefault": false,
+      "materialColorCnt": 1,
+      "needAms": false,
+      "instanceFilaments": [
+        {
+          "type": "PLA",
+          "color": "#FFFFFF",
+          "usedM": "76.72",
+          "usedG": "261"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-05T12:00:05Z",
+      "downloadCount": 51,
+      "printCount": 0,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "2025-12-05_46de8dbcadaa58.png",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US65dcfc6bc22410/505016666/instance/2025-12-05_46de8dbcadaa58.png",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    }
+  ],
+  "license": "BY-NC",
+  "allowReCreation": true,
+  "nsfw": false,
+  "originals": [],
+  "createTime": "2025-12-05T12:00:05Z",
+  "updateTime": "2025-12-08T10:47:29Z",
+  "modelSource": 1,
+  "designExtension": {
+    "design_setting": {
+      "allowOthersProfile": false,
+      "submitAsPrivate": false,
+      "designUpdateMsg": {
+        "noticeInstanceAuthor": false,
+        "noticeDownloadUser": false,
+        "content": "",
+        "images": null
+      },
+      "makerLab": "",
+      "makerLabVersion": ""
+    },
+    "design_pictures": [
+      {
+        "name": "cover",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US65dcfc6bc22410/design/2025-12-05_46de8dbcadaa58.png",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "spool.png",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US65dcfc6bc22410/design/2025-12-05_af2aa1b897e2a8.png",
+        "isRealLifePhoto": 1
+      }
+    ],
+    "design_bom": [],
+    "design_guide": [],
+    "design_other": [],
+    "model_files": [],
+    "instances_order": [],
+    "boms_needed": false,
+    "boms": [],
+    "boms_of_filaments": [],
+    "boms_of_materials": [],
+    "boms_v2": null,
+    "boms_of_filaments_v2": null,
+    "boms_of_materials_v2": null,
+    "boms_of_other_parts": "",
+    "boms_of_other_part_list": [],
+    "boms_links": [],
+    "preset": {
+      "type": "",
+      "filamentConfig": [],
+      "printerConfig": [],
+      "processConfig": [],
+      "printerSettings": [],
+      "file": {
+        "name": "",
+        "size": 0,
+        "url": ""
+      }
+    },
+    "bomsRegion": {
+      "name": "",
+      "icon": "",
+      "link": "",
+      "countries": null
+    }
+  },
+  "status": 1,
+  "defaultInstanceId": 2246517,
+  "isStaffPicked": false,
+  "pickReason": "",
+  "isPrintable": true,
+  "isOfficial": false,
+  "isPointRedeemable": false,
+  "pointRedeemDetail": {
+    "price": 0,
+    "sku": "",
+    "status": 0
+  },
+  "isAlreadyRedeemed": false,
+  "isExclusive": false,
+  "designCustomizeCount": 0,
+  "customizedByMakerLab": false,
+  "contest": {
+    "contestId": 0,
+    "rank": 0,
+    "status": 0,
+    "contestName": "",
+    "contestStatus": 0,
+    "comment": ""
+  },
+  "categoryByMakerLab": "",
+  "boostInfo": {
+    "total": 0,
+    "boostDesignCnt": 0,
+    "boostDesignUserCnt": 0,
+    "canBoost": false,
+    "availableTotal": 0
+  },
+  "preset": {
+    "type": "",
+    "filamentConfig": [],
+    "printerConfig": [],
+    "processConfig": [],
+    "printerSettings": [],
+    "file": {
+      "name": "",
+      "size": 0,
+      "url": ""
+    }
+  },
+  "coverLandscape": "",
+  "coverPortrait": "https://makerworld.bblmw.com/makerworld/model/US65dcfc6bc22410/design/2025-12-05_35bfe4ef3dc6e.png",
+  "steps": [],
+  "cyberBrick": {
+    "cyberBrickNeeded": false,
+    "mainControlConfig": {
+      "name": "",
+      "size": 0,
+      "url": "",
+      "uniKey": "",
+      "configName": "",
+      "note": "",
+      "encodeKey": "",
+      "encodeHash": "",
+      "fileCover": "",
+      "fileCoverTitle": "",
+      "checkSumFile": "",
+      "checkSum0": ""
+    },
+    "controlConfig": null,
+    "motionConfig": null,
+    "microPython": null,
+    "microPythonType": "",
+    "isOfficialController": false,
+    "controllerCover": {
+      "isRealLifePhoto": 0
+    },
+    "switchCovers": null,
+    "cyberBrickFramework": "",
+    "firmwareVersion": "",
+    "creationProtection": "",
+    "originMicroPython": null
+  },
+  "cyberBrickNeeded": false,
+  "isFeaturedBoms": false,
+  "isFeaturedCyberBrick": false,
+  "paidSetting": {
+    "isPaid": false,
+    "crowdfunding": 0
+  },
+  "hasBacked": false,
+  "isAIGC": false,
+  "crowdfundingInfo": {
+    "projectId": 0,
+    "rewardItemId": 0,
+    "title": "",
+    "subtitle": "",
+    "image": "",
+    "slug": ""
+  },
+  "abTestVariations": {
+    "bomPositionAndPrice": 0
+  },
+  "relateDesignDetail": null,
+  "relateDesignInfo": null,
+  "licenseDescriptionInfo": {
+    "title": "",
+    "content": ""
+  },
+  "tagsOriginal": [
+    "soppl",
+    "storage",
+    "creative",
+    "storage 1kg",
+    "best better",
+    "best",
+    "better",
+    "new",
+    "old"
+  ]
+}

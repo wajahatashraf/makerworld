@@ -1,0 +1,596 @@
+{
+  "id": 2076399,
+  "designType": 0,
+  "title": "Kitchen Organizer",
+  "slug": "kitchen-organizer",
+  "titleTranslated": "",
+  "coverUrl": "https://makerworld.bblmw.com/makerworld/model/US1d0c6af96a90d7/design/2025-12-04_bc9fd52450fa58.png",
+  "summary": "<p>An organizer for the kitchen sink, fits two soap dispensers, two dish brushes, one dishcloth and a scrubbing sponge.</p><p>&nbsp;</p><p>Apply 4 polyurethane antislide feet to the bottom or print them yourself with TPU</p>",
+  "summaryTranslated": "",
+  "likeCount": 158,
+  "collectionCount": 387,
+  "shareCount": 0,
+  "printCount": 10,
+  "commentCount": 0,
+  "downloadCount": 58,
+  "rawModelFileDownloadCount": 11,
+  "readCount": 0,
+  "tags": [
+    "dish",
+    "dishbrush",
+    "dishcloth",
+    "dishcloth holder",
+    "holder",
+    "Holder",
+    "kitchen",
+    "organizer",
+    "organizing",
+    "dishes",
+    "cloth holder",
+    "dishwasher",
+    "scourer",
+    "dishcloth",
+    "klud",
+    "dispenser",
+    "soap",
+    "soapdispenser",
+    "soapdispenserholder",
+    "soapholder",
+    "washing",
+    "IKEA",
+    "soap",
+    "sink",
+    "sink accesorry",
+    "sponge",
+    "scrub"
+  ],
+  "tagsTranslated": [
+    "dish",
+    "dishbrush",
+    "dishcloth",
+    "dishcloth holder",
+    "holder",
+    "Holder",
+    "kitchen",
+    "organizer",
+    "organizing",
+    "dishes",
+    "cloth holder",
+    "dishwasher",
+    "scourer",
+    "dishcloth",
+    "klud",
+    "dispenser",
+    "soap",
+    "soapdispenser",
+    "soapdispenserholder",
+    "soapholder",
+    "washing",
+    "IKEA",
+    "soap",
+    "sink",
+    "sink accesorry",
+    "sponge",
+    "scrub"
+  ],
+  "designCreator": {
+    "uid": 1205701050,
+    "name": "NikolajRR",
+    "avatar": "https://public-cdn.bblmw.com/avatar/1205701050/2025-12-04_519e462033c67.png",
+    "fanCount": 4,
+    "followCount": 0,
+    "isFollowed": false,
+    "isBlacklist": false,
+    "certificated": false,
+    "handle": "jorke1011",
+    "level": 4,
+    "gradeType": 0,
+    "canBeSubscribed": false,
+    "availableCreatorMembershipLevelCnt": 0,
+    "gotoPersonalHomepage": true,
+    "socialPreferenceMainSwitch": 1,
+    "blockUserChat": 1,
+    "blockUserCommentOrRatingOnModelOrProfile": 0,
+    "blockUserCommentOnPost": 0,
+    "blockUserMentionMe": 0
+  },
+  "designCreatorCustomization": {
+    "designHeader": "",
+    "designHeaderTranslated": "",
+    "designFooter": "",
+    "designFooterTranslated": ""
+  },
+  "categories": [
+    {
+      "id": 406,
+      "name": "Other House Models",
+      "slug": "",
+      "picUrl": "",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    },
+    {
+      "id": 400,
+      "name": "Household",
+      "slug": "",
+      "picUrl": "https://public-cdn.bambulab.com/category/household.svg",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    }
+  ],
+  "modelId": "US1d0c6af96a90d7",
+  "hasLike": false,
+  "hasDislike": false,
+  "hasCollect": false,
+  "instances": [
+    {
+      "id": 2243245,
+      "profileId": 503877335,
+      "profile2dId": "",
+      "status": 1,
+      "title": "0.2mm layer, 6 walls, 15% infill",
+      "titleTranslated": "",
+      "summary": "",
+      "summaryTranslated": "",
+      "createTime": "2025-12-04T16:39:00Z",
+      "updateTime": "2025-12-08T09:36:24Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "2025-12-04_02677071463848.png",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US1d0c6af96a90d7/503877335/instance/2025-12-04_02677071463848.png",
+              "isRealLifePhoto": -1
+            },
+            {
+              "name": "IMG_5261.jpeg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US1d0c6af96a90d7/503877335/instance/2025-12-04_c7f275a0ba6848.jpeg",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "BL-P001",
+            "devProductName": "X1 Carbon",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "C12",
+              "devProductName": "P1S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N2S",
+              "devProductName": "A1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US1d0c6af96a90d7/503877335/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 38651,
+              "weight": 305,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "ABS",
+                  "color": "#FFFFFF",
+                  "usedM": "121.78",
+                  "usedG": "305"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 38651,
+      "weight": 305,
+      "instanceCreator": {
+        "uid": 1205701050,
+        "name": "NikolajRR",
+        "avatar": "https://public-cdn.bblmw.com/avatar/1205701050/2025-12-04_519e462033c67.png",
+        "fanCount": 4,
+        "followCount": 0,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "jorke1011",
+        "level": 4,
+        "gradeType": 0,
+        "canBeSubscribed": false,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/US1d0c6af96a90d7/503877335/instance/2025-12-04_02677071463848.png",
+      "materialCnt": 1,
+      "isDefault": false,
+      "materialColorCnt": 1,
+      "needAms": false,
+      "instanceFilaments": [
+        {
+          "type": "ABS",
+          "color": "#FFFFFF",
+          "usedM": "121.78",
+          "usedG": "305"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-04T16:38:59Z",
+      "downloadCount": 47,
+      "printCount": 10,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "2025-12-04_02677071463848.png",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US1d0c6af96a90d7/503877335/instance/2025-12-04_02677071463848.png",
+          "isRealLifePhoto": -1
+        },
+        {
+          "name": "IMG_5261.jpeg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US1d0c6af96a90d7/503877335/instance/2025-12-04_c7f275a0ba6848.jpeg",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    }
+  ],
+  "license": "BY-NC",
+  "allowReCreation": true,
+  "nsfw": false,
+  "originals": [],
+  "createTime": "2025-12-04T16:38:58Z",
+  "updateTime": "2025-12-08T10:43:51Z",
+  "modelSource": 1,
+  "designExtension": {
+    "design_setting": {
+      "allowOthersProfile": false,
+      "submitAsPrivate": false,
+      "designUpdateMsg": {
+        "noticeInstanceAuthor": false,
+        "noticeDownloadUser": false,
+        "content": "",
+        "images": null
+      },
+      "makerLab": "",
+      "makerLabVersion": ""
+    },
+    "design_pictures": [
+      {
+        "name": "cover",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US1d0c6af96a90d7/design/2025-12-04_bc9fd52450fa58.png",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "Kitchen Organizer.png",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US1d0c6af96a90d7/design/2025-12-04_6b02a7078a3e68.png",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "IMG_5261.jpeg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US1d0c6af96a90d7/design/2025-12-04_065f7aa4e56f38.jpeg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "IMG_5265.jpeg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US1d0c6af96a90d7/design/2025-12-04_9f2dcfd232002.jpeg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "IMG_5266.jpeg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US1d0c6af96a90d7/design/2025-12-04_96c4def2892d1.jpeg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "86-3142_xl_1.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US1d0c6af96a90d7/design/2025-12-04_beeeda953a48.jpg",
+        "isRealLifePhoto": 0
+      }
+    ],
+    "design_bom": [],
+    "design_guide": [],
+    "design_other": [],
+    "model_files": [
+      {
+        "thumbnailName": "Kitchen Organizer.jpeg",
+        "thumbnailSize": 0,
+        "thumbnailUrl": "",
+        "modelName": "Kitchen Organizer.ipt",
+        "modelSize": 635392,
+        "modelUrl": "",
+        "modelType": "ipt",
+        "modelUpdateTime": "2025-12-04T12:09:49.264Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "fd3ceadf-bacd-4de8-8e8c-e990ebf2f298",
+        "children": null
+      }
+    ],
+    "instances_order": [],
+    "boms_needed": false,
+    "boms": [],
+    "boms_of_filaments": [],
+    "boms_of_materials": [],
+    "boms_v2": null,
+    "boms_of_filaments_v2": null,
+    "boms_of_materials_v2": null,
+    "boms_of_other_parts": "",
+    "boms_of_other_part_list": [
+      {
+        "name": "Transparent polyurethane feet with double sided tape",
+        "nameTranslated": "",
+        "quantity": 4,
+        "note": ""
+      }
+    ],
+    "boms_links": [],
+    "preset": {
+      "type": "",
+      "filamentConfig": [],
+      "printerConfig": [],
+      "processConfig": [],
+      "printerSettings": [],
+      "file": {
+        "name": "",
+        "size": 0,
+        "url": ""
+      }
+    },
+    "bomsRegion": {
+      "name": "",
+      "icon": "",
+      "link": "",
+      "countries": null
+    }
+  },
+  "status": 1,
+  "defaultInstanceId": 2243245,
+  "isStaffPicked": false,
+  "pickReason": "",
+  "isPrintable": true,
+  "isOfficial": false,
+  "isPointRedeemable": false,
+  "pointRedeemDetail": {
+    "price": 0,
+    "sku": "",
+    "status": 0
+  },
+  "isAlreadyRedeemed": false,
+  "isExclusive": false,
+  "designCustomizeCount": 0,
+  "customizedByMakerLab": false,
+  "contest": {
+    "contestId": 0,
+    "rank": 0,
+    "status": 0,
+    "contestName": "",
+    "contestStatus": 0,
+    "comment": ""
+  },
+  "categoryByMakerLab": "",
+  "boostInfo": {
+    "total": 0,
+    "boostDesignCnt": 0,
+    "boostDesignUserCnt": 0,
+    "canBoost": false,
+    "availableTotal": 0
+  },
+  "preset": {
+    "type": "",
+    "filamentConfig": [],
+    "printerConfig": [],
+    "processConfig": [],
+    "printerSettings": [],
+    "file": {
+      "name": "",
+      "size": 0,
+      "url": ""
+    }
+  },
+  "coverLandscape": "",
+  "coverPortrait": "https://makerworld.bblmw.com/makerworld/model/US1d0c6af96a90d7/design/2025-12-04_3ea6c87494fd08.jpeg",
+  "steps": [],
+  "cyberBrick": {
+    "cyberBrickNeeded": false,
+    "mainControlConfig": {
+      "name": "",
+      "size": 0,
+      "url": "",
+      "uniKey": "",
+      "configName": "",
+      "note": "",
+      "encodeKey": "",
+      "encodeHash": "",
+      "fileCover": "",
+      "fileCoverTitle": "",
+      "checkSumFile": "",
+      "checkSum0": ""
+    },
+    "controlConfig": null,
+    "motionConfig": null,
+    "microPython": null,
+    "microPythonType": "",
+    "isOfficialController": false,
+    "controllerCover": {
+      "isRealLifePhoto": 0
+    },
+    "switchCovers": null,
+    "cyberBrickFramework": "",
+    "firmwareVersion": "",
+    "creationProtection": "",
+    "originMicroPython": null
+  },
+  "cyberBrickNeeded": false,
+  "isFeaturedBoms": false,
+  "isFeaturedCyberBrick": false,
+  "paidSetting": {
+    "isPaid": false,
+    "crowdfunding": 0
+  },
+  "hasBacked": false,
+  "isAIGC": false,
+  "crowdfundingInfo": {
+    "projectId": 0,
+    "rewardItemId": 0,
+    "title": "",
+    "subtitle": "",
+    "image": "",
+    "slug": ""
+  },
+  "abTestVariations": {
+    "bomPositionAndPrice": 0
+  },
+  "relateDesignDetail": null,
+  "relateDesignInfo": null,
+  "licenseDescriptionInfo": {
+    "title": "",
+    "content": ""
+  },
+  "tagsOriginal": [
+    "dish",
+    "dishbrush",
+    "dishcloth",
+    "dishcloth holder",
+    "holder",
+    "Holder",
+    "kitchen",
+    "organizer",
+    "organizing",
+    "dishes",
+    "cloth holder",
+    "opvask",
+    "skuresvamp",
+    "karklud",
+    "klud",
+    "dispenser",
+    "soap",
+    "soapdispenser",
+    "soapdispenserholder",
+    "soapholder",
+    "abwasch",
+    "IKEA",
+    "seife",
+    "sink",
+    "sink accesorry",
+    "sponge",
+    "scrub"
+  ]
+}

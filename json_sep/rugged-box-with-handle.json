@@ -1,0 +1,282 @@
+{
+  "id": 2076428,
+  "designType": 0,
+  "title": "Rugged Box with Handle",
+  "slug": "rugged-box-with-handle",
+  "titleTranslated": "",
+  "coverUrl": "https://makerworld.bblmw.com/makerworld/model/DSM00000002076428/design/2025-12-04_45b9664b91d358.webp",
+  "summary": "<p>A very simple edit of a remix by Scoot on Thingiverse, which was originally by Yanev on Thingiverse</p><p>&nbsp;</p><p>Now fully parametric via MakerWorld Fusion 360 loader</p><p>&nbsp;</p><p>Note : You need to manually add an extra latch, via clone,  as only one is included in the original design</p><p>&nbsp;</p><p>The handle is automatically resized when you resize the box dimensions</p><p>&nbsp;</p>",
+  "summaryTranslated": "",
+  "likeCount": 26,
+  "collectionCount": 54,
+  "shareCount": 0,
+  "printCount": 4,
+  "commentCount": 0,
+  "downloadCount": 67,
+  "rawModelFileDownloadCount": 67,
+  "readCount": 0,
+  "tags": [
+    "rugged box",
+    "parametric",
+    "handle"
+  ],
+  "tagsTranslated": [
+    "rugged box",
+    "parametric",
+    "handle"
+  ],
+  "designCreator": {
+    "uid": 2405743293,
+    "name": "steptoe",
+    "avatar": "https://public-cdn.bblmw.com/avatar/2405743293/2025-12-06_99d5d6c4da9a08.png",
+    "fanCount": 1,
+    "followCount": 1,
+    "isFollowed": false,
+    "isBlacklist": false,
+    "certificated": false,
+    "handle": "user_2405743293",
+    "level": 16,
+    "gradeType": 2,
+    "canBeSubscribed": false,
+    "availableCreatorMembershipLevelCnt": 0,
+    "gotoPersonalHomepage": true,
+    "socialPreferenceMainSwitch": 1,
+    "blockUserChat": 1,
+    "blockUserCommentOrRatingOnModelOrProfile": 0,
+    "blockUserCommentOnPost": 0,
+    "blockUserMentionMe": 0
+  },
+  "designCreatorCustomization": {
+    "designHeader": "",
+    "designHeaderTranslated": "",
+    "designFooter": "",
+    "designFooterTranslated": ""
+  },
+  "categories": [
+    {
+      "id": 701,
+      "name": "Organizers",
+      "slug": "",
+      "picUrl": "",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    },
+    {
+      "id": 700,
+      "name": "Tools",
+      "slug": "",
+      "picUrl": "https://public-cdn.bambulab.com/category/tools.svg",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    }
+  ],
+  "modelId": "",
+  "hasLike": false,
+  "hasDislike": false,
+  "hasCollect": false,
+  "instances": [],
+  "license": "BY",
+  "allowReCreation": true,
+  "nsfw": false,
+  "originals": [],
+  "createTime": "2025-12-04T16:48:05Z",
+  "updateTime": "2025-12-08T10:28:33Z",
+  "modelSource": 1,
+  "designExtension": {
+    "design_setting": {
+      "allowOthersProfile": false,
+      "submitAsPrivate": false,
+      "designUpdateMsg": {
+        "noticeInstanceAuthor": false,
+        "noticeDownloadUser": false,
+        "content": "",
+        "images": null
+      },
+      "makerLab": "",
+      "makerLabVersion": ""
+    },
+    "design_pictures": [
+      {
+        "name": "cover",
+        "url": "https://makerworld.bblmw.com/makerworld/model/DSM00000002076428/design/2025-12-04_45b9664b91d358.webp",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "img_0334.webp",
+        "url": "https://makerworld.bblmw.com/makerworld/model/DSM00000002076428/design/2025-12-04_f89ee6cada9848.webp",
+        "isRealLifePhoto": 1
+      }
+    ],
+    "design_bom": [],
+    "design_guide": [],
+    "design_other": [],
+    "model_files": [
+      {
+        "thumbnailName": "latching-box-all-parts PARAMETRIC.jpeg",
+        "thumbnailSize": 12835,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/DSM00000002076428/msfile/2025-12-04_4e5c19b7815878.f3d.jpeg?at=1765192818&exp=1765196418&key=482d4399a4dbe66eb72147a6793dd9f7&uid=0",
+        "modelName": "latching-box-all-parts PARAMETRIC.f3d",
+        "modelSize": 1007638,
+        "modelUrl": "",
+        "modelType": "f3d",
+        "modelUpdateTime": "2025-12-04T16:39:21.600Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "success",
+          "parameters": "parametersObject:{\"userParameters\":{\"width\":{\"expression\":\"120 mm\",\"unit\":\"mm\",\"isFavorite\":true},\"length\":{\"expression\":\"180 mm\",\"unit\":\"mm\",\"isFavorite\":true},\"height_bottom\":{\"expression\":\"50 mm\",\"unit\":\"mm\",\"isFavorite\":true},\"screwhole\":{\"expression\":\"2.85 mm\",\"unit\":\"mm\",\"isFavorite\":true},\"rcorner\":{\"expression\":\"10 mm\",\"unit\":\"mm\",\"isFavorite\":true},\"phinge\":{\"expression\":\"20 mm\",\"unit\":\"mm\",\"isFavorite\":true},\"tbox\":{\"expression\":\"2.4 mm\",\"unit\":\"mm\",\"isFavorite\":true},\"trib\":{\"expression\":\"2.4 mm\",\"unit\":\"mm\",\"isFavorite\":true},\"height_top\":{\"expression\":\"20 mm\",\"unit\":\"mm\",\"isFavorite\":true}},\"allParameters\":{\"width\":{\"expression\":\"120 mm\",\"unit\":\"mm\",\"name\":\"width\",\"comment\":\"Min=60 (Outer dimension + 22.4mm)\",\"isFavorite\":true},\"length\":{\"expression\":\"180 mm\",\"unit\":\"mm\",\"name\":\"length\",\"comment\":\"Min=120 (Outer dimension + 8.4mm)\",\"isFavorite\":true},\"height_bottom\":{\"expression\":\"50 mm\",\"unit\":\"mm\",\"name\":\"height_bottom\",\"comment\":\"Min=20\",\"isFavorite\":true},\"screwhole\":{\"expression\":\"2.85 mm\",\"unit\":\"mm\",\"name\":\"screwhole\",\"comment\":\"For M3 screws\",\"isFavorite\":true},\"rcorner\":{\"expression\":\"10 mm\",\"unit\":\"mm\",\"name\":\"rcorner\",\"comment\":\"Min=1 Max=10\",\"isFavorite\":true},\"phinge\":{\"expression\":\"20 mm\",\"unit\":\"mm\",\"name\":\"phinge\",\"comment\":\"Position of hinge and latch from length dimension\",\"isFavorite\":true},\"tbox\":{\"expression\":\"2.4 mm\",\"unit\":\"mm\",\"name\":\"tbox\",\"comment\":\"Min=2 Max=4.2 Box thickness\",\"isFavorite\":true},\"trib\":{\"expression\":\"2.4 mm\",\"unit\":\"mm\",\"name\":\"trib\",\"comment\":\"Min=2.4 Max=3.6 Rib thickness\",\"isFavorite\":true},\"height_top\":{\"expression\":\"20 mm\",\"unit\":\"mm\",\"name\":\"height_top\",\"comment\":\"Min=20\",\"isFavorite\":true}}}",
+          "parametersUrl": "",
+          "f3DUrn": "urn:adsk.wipprod:dm.lineage:qIZPj6rsSYe36199fZW0HA",
+          "fusionId": "NzI3YmYyZmYtZTFhMC00MjIwLWJhYmEtZWRhZGRiMDM2NzI2OjE3NjQ4NjYzNjQwMzk6MjQwNTc0MzI5Mw=="
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "579d4f91-d877-4a63-895e-9ebc785efb4f",
+        "children": null
+      }
+    ],
+    "instances_order": [],
+    "boms_needed": false,
+    "boms": [],
+    "boms_of_filaments": [],
+    "boms_of_materials": [],
+    "boms_v2": null,
+    "boms_of_filaments_v2": null,
+    "boms_of_materials_v2": null,
+    "boms_of_other_parts": "",
+    "boms_of_other_part_list": [],
+    "boms_links": [],
+    "preset": {
+      "type": "",
+      "filamentConfig": [],
+      "printerConfig": [],
+      "processConfig": [],
+      "printerSettings": [],
+      "file": {
+        "name": "",
+        "size": 0,
+        "url": ""
+      }
+    },
+    "bomsRegion": {
+      "name": "",
+      "icon": "",
+      "link": "",
+      "countries": null
+    }
+  },
+  "status": 1,
+  "defaultInstanceId": 0,
+  "isStaffPicked": false,
+  "pickReason": "",
+  "isPrintable": false,
+  "isOfficial": false,
+  "isPointRedeemable": false,
+  "pointRedeemDetail": {
+    "price": 0,
+    "sku": "",
+    "status": 0
+  },
+  "isAlreadyRedeemed": false,
+  "isExclusive": false,
+  "designCustomizeCount": 191,
+  "customizedByMakerLab": true,
+  "contest": {
+    "contestId": 0,
+    "rank": 0,
+    "status": 0,
+    "contestName": "",
+    "contestStatus": 0,
+    "comment": ""
+  },
+  "categoryByMakerLab": "",
+  "boostInfo": {
+    "total": 0,
+    "boostDesignCnt": 0,
+    "boostDesignUserCnt": 0,
+    "canBoost": false,
+    "availableTotal": 0
+  },
+  "preset": {
+    "type": "",
+    "filamentConfig": [],
+    "printerConfig": [],
+    "processConfig": [],
+    "printerSettings": [],
+    "file": {
+      "name": "",
+      "size": 0,
+      "url": ""
+    }
+  },
+  "coverLandscape": "",
+  "coverPortrait": "",
+  "steps": [],
+  "cyberBrick": {
+    "cyberBrickNeeded": false,
+    "mainControlConfig": {
+      "name": "",
+      "size": 0,
+      "url": "",
+      "uniKey": "",
+      "configName": "",
+      "note": "",
+      "encodeKey": "",
+      "encodeHash": "",
+      "fileCover": "",
+      "fileCoverTitle": "",
+      "checkSumFile": "",
+      "checkSum0": ""
+    },
+    "controlConfig": null,
+    "motionConfig": null,
+    "microPython": null,
+    "microPythonType": "",
+    "isOfficialController": false,
+    "controllerCover": {
+      "isRealLifePhoto": 0
+    },
+    "switchCovers": null,
+    "cyberBrickFramework": "",
+    "firmwareVersion": "",
+    "creationProtection": "",
+    "originMicroPython": null
+  },
+  "cyberBrickNeeded": false,
+  "isFeaturedBoms": false,
+  "isFeaturedCyberBrick": false,
+  "paidSetting": {
+    "isPaid": false,
+    "crowdfunding": 0
+  },
+  "hasBacked": false,
+  "isAIGC": false,
+  "crowdfundingInfo": {
+    "projectId": 0,
+    "rewardItemId": 0,
+    "title": "",
+    "subtitle": "",
+    "image": "",
+    "slug": ""
+  },
+  "abTestVariations": {
+    "bomPositionAndPrice": 0
+  },
+  "relateDesignDetail": null,
+  "relateDesignInfo": null,
+  "licenseDescriptionInfo": {
+    "title": "",
+    "content": ""
+  },
+  "tagsOriginal": [
+    "rugged box",
+    "parametric",
+    "handle"
+  ]
+}

@@ -1,0 +1,504 @@
+{
+  "id": 2077756,
+  "designType": 0,
+  "title": "Automotive Wire Loom Tool - V2",
+  "slug": "automotive-wire-loom-tool-v2",
+  "titleTranslated": "",
+  "coverUrl": "https://makerworld.bblmw.com/makerworld/model/US1fbe9369130d0/design/2025-12-04_e5b2d53146be58.jpeg",
+  "summary": "<p><strong>Version 2 is here! I&#39;ve made some changes to this tool to assist with keeping the wire loom from slipping off the tool. The added “chines” make the loom stay in place much better than V1. If you don&#39;t want to print the inner sleeve, you can reuse the one you already have. Save some print time.</strong></p><p>&nbsp;</p><p>This is a tool I made to assist in getting wires into the “loom” or wire wrapping in my car. There were tools available online but the cost seemed ridiculous so I designed one for myself.<br>The tool is made in two pieces so they will need to be assembled. The inner part is easily slid inside the outer part. See the pictures for orientation.<br><br>To use: Turn the inner part so that the openings line up between the inner and outer (this is done so you don&#39;t need to have the ends of the wires loose to use the tool).<br>Drop the wires you&#39;re wrapping into the open gap.<br>Turn the inner tube 180 degrees to close the gap completely.<br>Insert the expander into the loom and stretch the loom toward the open end making sure that it&#39;s wrapped around the tool.<br>Hold both the wires and the loom and gently slide the tool down the loom ensuring that the loom is wrapping around the wires.<br>See pictures for examples on how this will look as you progress.<br><br>It takes some practice but within a short time, you can wrap your wires much more quickly than trying to do this simply by hand.<br><br>Two tools are provided: a small and a large. For my needs, I find that I use the small tool most. You can scale the tool to any size you like, just be sure to scale both the inner and outer halves to the same value.<br><br>Feedback welcome.</p>",
+  "summaryTranslated": "",
+  "likeCount": 175,
+  "collectionCount": 592,
+  "shareCount": 0,
+  "printCount": 82,
+  "commentCount": 7,
+  "downloadCount": 157,
+  "rawModelFileDownloadCount": 0,
+  "readCount": 0,
+  "tags": [
+    "loom",
+    "wireloom",
+    "wiring",
+    "wiring accessories",
+    "automotive",
+    "automotiveaccessories",
+    "automobile",
+    "restoration"
+  ],
+  "tagsTranslated": [
+    "loom",
+    "wireloom",
+    "wiring",
+    "wiring accessories",
+    "automotive",
+    "automotiveaccessories",
+    "automobile",
+    "restoration"
+  ],
+  "designCreator": {
+    "uid": 3792017508,
+    "name": "Zeronilnada",
+    "avatar": "https://public-cdn.bblmw.com/avatar/3792017508/2025-05-12_d2c9c00fa6c328.jpeg",
+    "fanCount": 142,
+    "followCount": 6,
+    "isFollowed": false,
+    "isBlacklist": false,
+    "certificated": false,
+    "handle": "zeronilnada",
+    "level": 18,
+    "gradeType": 2,
+    "canBeSubscribed": false,
+    "availableCreatorMembershipLevelCnt": 0,
+    "gotoPersonalHomepage": true,
+    "socialPreferenceMainSwitch": 1,
+    "blockUserChat": 1,
+    "blockUserCommentOrRatingOnModelOrProfile": 0,
+    "blockUserCommentOnPost": 0,
+    "blockUserMentionMe": 0
+  },
+  "designCreatorCustomization": {
+    "designHeader": "",
+    "designHeaderTranslated": "",
+    "designFooter": "",
+    "designFooterTranslated": ""
+  },
+  "categories": [
+    {
+      "id": 302,
+      "name": "Vehicles",
+      "slug": "",
+      "picUrl": "",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    },
+    {
+      "id": 300,
+      "name": "Hobby & DIY",
+      "slug": "",
+      "picUrl": "https://public-cdn.bambulab.com/category/hobbydiy.svg",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    }
+  ],
+  "modelId": "US1fbe9369130d0",
+  "hasLike": false,
+  "hasDislike": false,
+  "hasCollect": false,
+  "instances": [
+    {
+      "id": 2244868,
+      "profileId": 504402436,
+      "profile2dId": "",
+      "status": 1,
+      "title": "0.12mm layer, 2 walls, 15% infill",
+      "titleTranslated": "",
+      "summary": "",
+      "summaryTranslated": "",
+      "createTime": "2025-12-04T23:26:07Z",
+      "updateTime": "2025-12-08T10:06:46Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "2025-12-04_e5b2d53146be58.jpeg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US1fbe9369130d0/504402436/instance/2025-12-04_e5b2d53146be58.jpeg",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "C12",
+            "devProductName": "P1S",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N2S",
+              "devProductName": "A1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N1",
+              "devProductName": "A1 mini",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US1fbe9369130d0/504402436/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 8895,
+              "weight": 30,
+              "filaments": [
+                {
+                  "id": "3",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "9.70",
+                  "usedG": "30"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 8895,
+      "weight": 30,
+      "instanceCreator": {
+        "uid": 3792017508,
+        "name": "Zeronilnada",
+        "avatar": "https://public-cdn.bblmw.com/avatar/3792017508/2025-05-12_d2c9c00fa6c328.jpeg",
+        "fanCount": 142,
+        "followCount": 6,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "zeronilnada",
+        "level": 18,
+        "gradeType": 2,
+        "canBeSubscribed": false,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/US1fbe9369130d0/504402436/instance/2025-12-04_e5b2d53146be58.jpeg",
+      "materialCnt": 1,
+      "isDefault": false,
+      "materialColorCnt": 1,
+      "needAms": false,
+      "instanceFilaments": [
+        {
+          "type": "PLA",
+          "color": "#FFFFFF",
+          "usedM": "9.70",
+          "usedG": "30"
+        }
+      ],
+      "ratingScoreTotal": 10,
+      "ratingCount": 2,
+      "score": 0.5979430758191819,
+      "publishTime": "2025-12-04T23:26:05Z",
+      "downloadCount": 160,
+      "printCount": 82,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "2025-12-04_e5b2d53146be58.jpeg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US1fbe9369130d0/504402436/instance/2025-12-04_e5b2d53146be58.jpeg",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    }
+  ],
+  "license": "Standard Digital File License",
+  "allowReCreation": false,
+  "nsfw": false,
+  "originals": [],
+  "createTime": "2025-12-04T23:26:05Z",
+  "updateTime": "2025-12-08T11:08:33Z",
+  "modelSource": 1,
+  "designExtension": {
+    "design_setting": {
+      "allowOthersProfile": false,
+      "submitAsPrivate": false,
+      "designUpdateMsg": {
+        "noticeInstanceAuthor": false,
+        "noticeDownloadUser": false,
+        "content": "",
+        "images": null
+      },
+      "makerLab": "",
+      "makerLabVersion": ""
+    },
+    "design_pictures": [
+      {
+        "name": "cover",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US1fbe9369130d0/design/2025-12-04_e5b2d53146be58.jpeg",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "IMG_6050.jpeg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US1fbe9369130d0/design/2025-12-04_07f8a87b6495e8.jpeg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "IMG_6051.jpeg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US1fbe9369130d0/design/2025-12-04_3c84df8f520e5.jpeg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "IMG_6058.jpeg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US1fbe9369130d0/design/2025-12-04_1087a3f6e91e88.jpeg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "IMG_6059.jpeg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US1fbe9369130d0/design/2025-12-04_999aa5f42d5fe.jpeg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "IMG_6060.jpeg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US1fbe9369130d0/design/2025-12-04_9a57947178f258.jpeg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "IMG_6061.jpeg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US1fbe9369130d0/design/2025-12-04_726569f783baa.jpeg",
+        "isRealLifePhoto": 1
+      }
+    ],
+    "design_bom": [],
+    "design_guide": [],
+    "design_other": [],
+    "model_files": [],
+    "instances_order": [],
+    "boms_needed": false,
+    "boms": [],
+    "boms_of_filaments": [],
+    "boms_of_materials": [],
+    "boms_v2": null,
+    "boms_of_filaments_v2": null,
+    "boms_of_materials_v2": null,
+    "boms_of_other_parts": "",
+    "boms_of_other_part_list": [],
+    "boms_links": [],
+    "preset": {
+      "type": "",
+      "filamentConfig": [],
+      "printerConfig": [],
+      "processConfig": [],
+      "printerSettings": [],
+      "file": {
+        "name": "",
+        "size": 0,
+        "url": ""
+      }
+    },
+    "bomsRegion": {
+      "name": "",
+      "icon": "",
+      "link": "",
+      "countries": null
+    }
+  },
+  "status": 1,
+  "defaultInstanceId": 2244868,
+  "isStaffPicked": false,
+  "pickReason": "",
+  "isPrintable": true,
+  "isOfficial": false,
+  "isPointRedeemable": false,
+  "pointRedeemDetail": {
+    "price": 0,
+    "sku": "",
+    "status": 0
+  },
+  "isAlreadyRedeemed": false,
+  "isExclusive": false,
+  "designCustomizeCount": 0,
+  "customizedByMakerLab": false,
+  "contest": {
+    "contestId": 0,
+    "rank": 0,
+    "status": 0,
+    "contestName": "",
+    "contestStatus": 0,
+    "comment": ""
+  },
+  "categoryByMakerLab": "",
+  "boostInfo": {
+    "total": 2,
+    "boostDesignCnt": 0,
+    "boostDesignUserCnt": 0,
+    "canBoost": false,
+    "availableTotal": 0
+  },
+  "preset": {
+    "type": "",
+    "filamentConfig": [],
+    "printerConfig": [],
+    "processConfig": [],
+    "printerSettings": [],
+    "file": {
+      "name": "",
+      "size": 0,
+      "url": ""
+    }
+  },
+  "coverLandscape": "",
+  "coverPortrait": "https://makerworld.bblmw.com/makerworld/model/US1fbe9369130d0/design/2025-12-04_d3805a5a4908e.jpeg",
+  "steps": [],
+  "cyberBrick": {
+    "cyberBrickNeeded": false,
+    "mainControlConfig": {
+      "name": "",
+      "size": 0,
+      "url": "",
+      "uniKey": "",
+      "configName": "",
+      "note": "",
+      "encodeKey": "",
+      "encodeHash": "",
+      "fileCover": "",
+      "fileCoverTitle": "",
+      "checkSumFile": "",
+      "checkSum0": ""
+    },
+    "controlConfig": null,
+    "motionConfig": null,
+    "microPython": null,
+    "microPythonType": "",
+    "isOfficialController": false,
+    "controllerCover": {
+      "isRealLifePhoto": 0
+    },
+    "switchCovers": null,
+    "cyberBrickFramework": "",
+    "firmwareVersion": "",
+    "creationProtection": "",
+    "originMicroPython": null
+  },
+  "cyberBrickNeeded": false,
+  "isFeaturedBoms": false,
+  "isFeaturedCyberBrick": false,
+  "paidSetting": {
+    "isPaid": false,
+    "crowdfunding": 0
+  },
+  "hasBacked": false,
+  "isAIGC": false,
+  "crowdfundingInfo": {
+    "projectId": 0,
+    "rewardItemId": 0,
+    "title": "",
+    "subtitle": "",
+    "image": "",
+    "slug": ""
+  },
+  "abTestVariations": {
+    "bomPositionAndPrice": 0
+  },
+  "relateDesignDetail": null,
+  "relateDesignInfo": null,
+  "licenseDescriptionInfo": {
+    "title": "This user content is licensed under a Standard Digital File License.",
+    "content": "You shall not share, sub-license, sell, rent, host, transfer, or distribute in any way the digital or 3D printed versions of this object, nor any other derivative work of this object in its digital or physical format (including - but not limited to - remixes of this object, and hosting on other digital platforms). The objects may not be used without permission in any way whatsoever in which you charge money, or collect fees."
+  },
+  "tagsOriginal": [
+    "loom",
+    "wireloom",
+    "wiring",
+    "wiring accessories",
+    "automotive",
+    "automotiveaccessories",
+    "automobile",
+    "restoration"
+  ]
+}

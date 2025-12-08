@@ -1,0 +1,536 @@
+{
+  "id": 2077456,
+  "designType": 0,
+  "title": "Raspberry Pi - ROADOM 10.1\" Touch Screen Bracket",
+  "slug": "raspberry-pi-roadom-10-1-touch-screen-bracket",
+  "titleTranslated": "",
+  "coverUrl": "https://makerworld.bblmw.com/makerworld/model/USdf15c012a9bead/design/2025-12-04_10c40ca21d648.png",
+  "summary": "<h3><strong>Description</strong></h3><p><strong>Information:</strong></p><p>Using the ROADOM 10.1&#34; screen for a Raspberry Pi 5 and I didn&#39;t like just having the bare unit on the back. I found a case (linked below) that had good airflow but the screws wouldn&#39;t reach through any case. I made a simple bracket to mount the raspberry pi case with velcro. Clean finish and the option to make changes later. I also included the STL file if anyone wants to improve the design.</p><p>&nbsp;</p><p>Case Featured: https://makerworld.com/en/models/457214-raspberry-pi-5-low-profile-case-active-cooler</p><p>&nbsp;</p><p><strong>Print in Place: </strong></p><p>Yes</p><p>&nbsp;</p><p><strong>Required Hardware:</strong></p><p>1x Screen (ROADOM 10.1&#34; Screen): <a target=\"_blank\" rel=\"noopener noreferrer ugc\" href=\"https://www.amazon.com/dp/B0CJNKFVPY\">https://www.amazon.com/dp/B0CJNKFVPY</a></p><p>1x Hardware (Included with Screen)</p><p>1x Raspberry Pi: 4, or 4b, or 5</p><p>1x Velcro Strip (Industrial Strength recommended)</p><p>&nbsp;</p><p><strong>Assembly:</strong></p><ul style=\"list-style-type: disc\"><li>Print bracket and Pi case of your choice.</li><li>Use the screws included with the screen to secure the bracket to the back of the monitor.</li><li>Apply the velcro to the back of the monitor and back of the case.</li></ul><p>&nbsp;</p><boostme><boosttitle>Boost Me</boosttitle><boostcontent>Hoped this helped!</boostcontent></boostme>",
+  "summaryTranslated": "",
+  "likeCount": 6,
+  "collectionCount": 17,
+  "shareCount": 0,
+  "printCount": 1,
+  "commentCount": 0,
+  "downloadCount": 4,
+  "rawModelFileDownloadCount": 1,
+  "readCount": 0,
+  "tags": [
+    "Raspberry PI",
+    "Raspberry Pi",
+    "PI",
+    "Pi",
+    "pi",
+    "Raspberry Pi 5",
+    "raspberry pi",
+    "10inch",
+    "screen",
+    "screen accesory",
+    "roadom"
+  ],
+  "tagsTranslated": [
+    "Raspberry PI",
+    "Raspberry Pi",
+    "PI",
+    "Pi",
+    "pi",
+    "Raspberry Pi 5",
+    "raspberry pi",
+    "10inch",
+    "screen",
+    "screen accesory",
+    "roadom"
+  ],
+  "designCreator": {
+    "uid": 2985508421,
+    "name": "VinnySpeeds",
+    "avatar": "https://public-cdn.bblmw.com/avatar/2985508421/2025-07-08_23e9db05946f1.png",
+    "fanCount": 10,
+    "followCount": 1,
+    "isFollowed": false,
+    "isBlacklist": false,
+    "certificated": false,
+    "handle": "VinnySpeeds",
+    "level": 17,
+    "gradeType": 2,
+    "canBeSubscribed": false,
+    "availableCreatorMembershipLevelCnt": 0,
+    "gotoPersonalHomepage": true,
+    "socialPreferenceMainSwitch": 1,
+    "blockUserChat": 0,
+    "blockUserCommentOrRatingOnModelOrProfile": 0,
+    "blockUserCommentOnPost": 0,
+    "blockUserMentionMe": 0
+  },
+  "designCreatorCustomization": {
+    "designHeader": "",
+    "designHeaderTranslated": "",
+    "designFooter": "",
+    "designFooterTranslated": ""
+  },
+  "categories": [
+    {
+      "id": 301,
+      "name": "Electronics",
+      "slug": "",
+      "picUrl": "",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    },
+    {
+      "id": 300,
+      "name": "Hobby & DIY",
+      "slug": "",
+      "picUrl": "https://public-cdn.bambulab.com/category/hobbydiy.svg",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    }
+  ],
+  "modelId": "USdf15c012a9bead",
+  "hasLike": false,
+  "hasDislike": false,
+  "hasCollect": false,
+  "instances": [
+    {
+      "id": 2244481,
+      "profileId": 504284956,
+      "profile2dId": "",
+      "status": 1,
+      "title": "10.1\" Touch Screen Bracket",
+      "titleTranslated": "",
+      "summary": "",
+      "summaryTranslated": "",
+      "createTime": "2025-12-04T21:38:56Z",
+      "updateTime": "2025-12-07T20:18:26Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "2025-12-04_10c40ca21d648.png",
+              "url": "https://makerworld.bblmw.com/makerworld/model/USdf15c012a9bead/504284956/instance/2025-12-04_10c40ca21d648.png",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "C12",
+            "devProductName": "P1S",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N2S",
+              "devProductName": "A1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N1",
+              "devProductName": "A1 mini",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "ROADOM - 10.1 Screen Touch - Bracket",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USdf15c012a9bead/504284956/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 975,
+              "weight": 8,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#FF8000",
+                  "usedM": "2.50",
+                  "usedG": "8"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 975,
+      "weight": 8,
+      "instanceCreator": {
+        "uid": 2985508421,
+        "name": "VinnySpeeds",
+        "avatar": "https://public-cdn.bblmw.com/avatar/2985508421/2025-07-08_23e9db05946f1.png",
+        "fanCount": 10,
+        "followCount": 1,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "VinnySpeeds",
+        "level": 17,
+        "gradeType": 2,
+        "canBeSubscribed": false,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 0,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/USdf15c012a9bead/504284956/instance/2025-12-04_10c40ca21d648.png",
+      "materialCnt": 1,
+      "isDefault": false,
+      "materialColorCnt": 1,
+      "needAms": false,
+      "instanceFilaments": [
+        {
+          "type": "PLA",
+          "color": "#FF8000",
+          "usedM": "2.50",
+          "usedG": "8"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-04T21:38:55Z",
+      "downloadCount": 3,
+      "printCount": 1,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "2025-12-04_10c40ca21d648.png",
+          "url": "https://makerworld.bblmw.com/makerworld/model/USdf15c012a9bead/504284956/instance/2025-12-04_10c40ca21d648.png",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    }
+  ],
+  "license": "BY-NC-SA",
+  "allowReCreation": true,
+  "nsfw": false,
+  "originals": [],
+  "createTime": "2025-12-04T21:38:54Z",
+  "updateTime": "2025-12-08T09:32:35Z",
+  "modelSource": 1,
+  "designExtension": {
+    "design_setting": {
+      "allowOthersProfile": false,
+      "submitAsPrivate": false,
+      "designUpdateMsg": {
+        "noticeInstanceAuthor": false,
+        "noticeDownloadUser": false,
+        "content": "",
+        "images": null
+      },
+      "makerLab": "",
+      "makerLabVersion": ""
+    },
+    "design_pictures": [
+      {
+        "name": "cover",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USdf15c012a9bead/design/2025-12-04_10c40ca21d648.png",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "1.png",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USdf15c012a9bead/design/2025-12-04_c1a14a710d08f.png",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "2.png",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USdf15c012a9bead/design/2025-12-04_04e6876ff568d8.png",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "3.png",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USdf15c012a9bead/design/2025-12-04_92d60ad5a4a508.png",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "fusion.png",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USdf15c012a9bead/design/2025-12-04_80e3e9baf86d98.png",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "bambu.png",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USdf15c012a9bead/design/2025-12-04_2f8d8af761f2.png",
+        "isRealLifePhoto": 0
+      }
+    ],
+    "design_bom": [],
+    "design_guide": [],
+    "design_other": [],
+    "model_files": [
+      {
+        "thumbnailName": "ROADOM - 10.1 Screen Touch Raspberry Pi 5 Case.jpeg",
+        "thumbnailSize": 9094,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USdf15c012a9bead/msfile/2025-12-04_1d1af684e0a298.stl.jpeg?at=1765189898&exp=1765193498&key=ad776a971b6f18261462dd070345b6d1&uid=0",
+        "modelName": "ROADOM - 10.1 Screen Touch Raspberry Pi 5 Case.stl",
+        "modelSize": 20684,
+        "modelUrl": "",
+        "modelType": "stl",
+        "modelUpdateTime": "2025-12-04T21:24:07.438Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "8b5b5eb8-4d80-4cdc-bf13-d6b5536ec16d",
+        "children": null
+      }
+    ],
+    "instances_order": [],
+    "boms_needed": false,
+    "boms": [],
+    "boms_of_filaments": [],
+    "boms_of_materials": [],
+    "boms_v2": null,
+    "boms_of_filaments_v2": null,
+    "boms_of_materials_v2": null,
+    "boms_of_other_parts": "",
+    "boms_of_other_part_list": [],
+    "boms_links": [],
+    "preset": {
+      "type": "",
+      "filamentConfig": [],
+      "printerConfig": [],
+      "processConfig": [],
+      "printerSettings": [],
+      "file": {
+        "name": "",
+        "size": 0,
+        "url": ""
+      }
+    },
+    "bomsRegion": {
+      "name": "",
+      "icon": "",
+      "link": "",
+      "countries": null
+    }
+  },
+  "status": 1,
+  "defaultInstanceId": 2244481,
+  "isStaffPicked": false,
+  "pickReason": "",
+  "isPrintable": true,
+  "isOfficial": false,
+  "isPointRedeemable": false,
+  "pointRedeemDetail": {
+    "price": 0,
+    "sku": "",
+    "status": 0
+  },
+  "isAlreadyRedeemed": false,
+  "isExclusive": false,
+  "designCustomizeCount": 0,
+  "customizedByMakerLab": false,
+  "contest": {
+    "contestId": 0,
+    "rank": 0,
+    "status": 0,
+    "contestName": "",
+    "contestStatus": 0,
+    "comment": ""
+  },
+  "categoryByMakerLab": "",
+  "boostInfo": {
+    "total": 0,
+    "boostDesignCnt": 0,
+    "boostDesignUserCnt": 0,
+    "canBoost": false,
+    "availableTotal": 0
+  },
+  "preset": {
+    "type": "",
+    "filamentConfig": [],
+    "printerConfig": [],
+    "processConfig": [],
+    "printerSettings": [],
+    "file": {
+      "name": "",
+      "size": 0,
+      "url": ""
+    }
+  },
+  "coverLandscape": "",
+  "coverPortrait": "https://makerworld.bblmw.com/makerworld/model/USdf15c012a9bead/design/2025-12-04_e9e3be032087a.png",
+  "steps": [],
+  "cyberBrick": {
+    "cyberBrickNeeded": false,
+    "mainControlConfig": {
+      "name": "",
+      "size": 0,
+      "url": "",
+      "uniKey": "",
+      "configName": "",
+      "note": "",
+      "encodeKey": "",
+      "encodeHash": "",
+      "fileCover": "",
+      "fileCoverTitle": "",
+      "checkSumFile": "",
+      "checkSum0": ""
+    },
+    "controlConfig": null,
+    "motionConfig": null,
+    "microPython": null,
+    "microPythonType": "",
+    "isOfficialController": false,
+    "controllerCover": {
+      "isRealLifePhoto": 0
+    },
+    "switchCovers": null,
+    "cyberBrickFramework": "",
+    "firmwareVersion": "",
+    "creationProtection": "",
+    "originMicroPython": null
+  },
+  "cyberBrickNeeded": false,
+  "isFeaturedBoms": false,
+  "isFeaturedCyberBrick": false,
+  "paidSetting": {
+    "isPaid": false,
+    "crowdfunding": 0
+  },
+  "hasBacked": false,
+  "isAIGC": false,
+  "crowdfundingInfo": {
+    "projectId": 0,
+    "rewardItemId": 0,
+    "title": "",
+    "subtitle": "",
+    "image": "",
+    "slug": ""
+  },
+  "abTestVariations": {
+    "bomPositionAndPrice": 0
+  },
+  "relateDesignDetail": null,
+  "relateDesignInfo": null,
+  "licenseDescriptionInfo": {
+    "title": "",
+    "content": ""
+  },
+  "tagsOriginal": [
+    "Raspberry PI",
+    "Raspberry Pi",
+    "PI",
+    "Pi",
+    "pi",
+    "RaspberryPi 5",
+    "raspberry pi",
+    "10inch",
+    "screen",
+    "screen accesory",
+    "roadom"
+  ]
+}

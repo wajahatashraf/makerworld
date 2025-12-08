@@ -1,0 +1,601 @@
+{
+  "id": 2087717,
+  "designType": 0,
+  "title": "Mini Toolbox Riser with Drawer",
+  "slug": "mini-toolbox-riser-with-drawer",
+  "titleTranslated": "",
+  "coverUrl": "https://makerworld.bblmw.com/makerworld/model/US8d99ac21c8cd5b/design/2025-12-07_90aa8474ad1b38.jpg",
+  "summary": "<p>I designed this riser for the Harbor Freight U.S. General mini toolbox. I needed to reclaim some space in my work area and wanted something different than the other options out there so I made my own! This riser lifts the toolbox from the table by 6 inches and features a drawer that is 2.25 inches tall. The top is made so the toolbox can be placed on top without fear of it sliding off when being opened. It prints in 3 pieces, with the riser halves having small tapered dowels designed into them for ease of assembly. Once the riser is assembled, the drawer is captive to the riser. </p><p>&nbsp;</p><p>When assembling, place one half of the riser on its side, place the drawer on the slider, then press the other half down to secure everything together. It may take some force to fully seat the dowels, so don&#39;t be afraid to give it some. Then just place the toolbox on top of the assembly and its ready! The toolbox will also help the two halves stay together so no glue is needed.</p><p>&nbsp;</p><p>This has been a great way to test my 3d modeling skills and I hope you all enjoy my creation! Please feel to remix this design as you see fit! </p>",
+  "summaryTranslated": "",
+  "likeCount": 17,
+  "collectionCount": 48,
+  "shareCount": 0,
+  "printCount": 0,
+  "commentCount": 0,
+  "downloadCount": 4,
+  "rawModelFileDownloadCount": 1,
+  "readCount": 0,
+  "tags": [
+    "us general mini",
+    "Riser",
+    "Desk organizer",
+    "toolbox accessory"
+  ],
+  "tagsTranslated": [
+    "us general mini",
+    "Riser",
+    "Desk organizer",
+    "toolbox accessory"
+  ],
+  "designCreator": {
+    "uid": 2309922300,
+    "name": "mechsoldier91",
+    "avatar": "https://public-cdn.bblmw.com/avatar/a0f58eb0-c6d0-11f0-92df-39c5978271fb.jpg",
+    "fanCount": 0,
+    "followCount": 0,
+    "isFollowed": false,
+    "isBlacklist": false,
+    "certificated": false,
+    "handle": "mechsoldier91",
+    "level": 6,
+    "gradeType": 0,
+    "canBeSubscribed": false,
+    "availableCreatorMembershipLevelCnt": 0,
+    "gotoPersonalHomepage": true,
+    "socialPreferenceMainSwitch": 1,
+    "blockUserChat": 1,
+    "blockUserCommentOrRatingOnModelOrProfile": 0,
+    "blockUserCommentOnPost": 0,
+    "blockUserMentionMe": 0
+  },
+  "designCreatorCustomization": {
+    "designHeader": "",
+    "designHeaderTranslated": "",
+    "designFooter": "",
+    "designFooterTranslated": ""
+  },
+  "categories": [
+    {
+      "id": 701,
+      "name": "Organizers",
+      "slug": "",
+      "picUrl": "",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    },
+    {
+      "id": 700,
+      "name": "Tools",
+      "slug": "",
+      "picUrl": "https://public-cdn.bambulab.com/category/tools.svg",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    }
+  ],
+  "modelId": "US8d99ac21c8cd5b",
+  "hasLike": false,
+  "hasDislike": false,
+  "hasCollect": false,
+  "instances": [
+    {
+      "id": 2256552,
+      "profileId": 508196505,
+      "profile2dId": "",
+      "status": 1,
+      "title": "0.2mm layer, 2 walls, 15% Adaptive Cubic infill, supported",
+      "titleTranslated": "",
+      "summary": "<p>.2mm layer height</p><p>2 walls, 15% infill</p><p>Adaptive Cubic infill pattern for general strength, speed, and printability</p><p>Organic tree-style supports</p><p>Should work on all but A1 Mini due to build plate size</p>",
+      "summaryTranslated": "",
+      "createTime": "2025-12-07T15:04:09Z",
+      "updateTime": "2025-12-08T08:09:31Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "20251207_092008.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US8d99ac21c8cd5b/508196505/instance/2025-12-07_a24bd80879b0f8.jpg",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "N7",
+            "devProductName": "P2S",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N2S",
+              "devProductName": "A1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "Drawer",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US8d99ac21c8cd5b/508196505/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 22246,
+              "weight": 173,
+              "filaments": [
+                {
+                  "id": "2",
+                  "type": "PLA",
+                  "color": "#ADB1B2",
+                  "usedM": "57.90",
+                  "usedG": "173"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 2,
+              "name": "Right Riser",
+              "thumbnail": {
+                "name": "plate_2.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US8d99ac21c8cd5b/508196505/instance/plate_2.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 20727,
+              "weight": 238,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#000000",
+                  "usedM": "79.54",
+                  "usedG": "238"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 3,
+              "name": "Left Riser",
+              "thumbnail": {
+                "name": "plate_3.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US8d99ac21c8cd5b/508196505/instance/plate_3.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 20598,
+              "weight": 237,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#000000",
+                  "usedM": "79.39",
+                  "usedG": "237"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 63571,
+      "weight": 648,
+      "instanceCreator": {
+        "uid": 2309922300,
+        "name": "mechsoldier91",
+        "avatar": "https://public-cdn.bblmw.com/avatar/a0f58eb0-c6d0-11f0-92df-39c5978271fb.jpg",
+        "fanCount": 0,
+        "followCount": 0,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "mechsoldier91",
+        "level": 6,
+        "gradeType": 0,
+        "canBeSubscribed": false,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/US8d99ac21c8cd5b/508196505/instance/2025-12-07_a24bd80879b0f8.jpg",
+      "materialCnt": 2,
+      "isDefault": false,
+      "materialColorCnt": 2,
+      "needAms": false,
+      "instanceFilaments": [
+        {
+          "type": "PLA",
+          "color": "#ADB1B2",
+          "usedM": "57.90",
+          "usedG": "173"
+        },
+        {
+          "type": "PLA",
+          "color": "#000000",
+          "usedM": "158.93",
+          "usedG": "475"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-07T15:04:10Z",
+      "downloadCount": 3,
+      "printCount": 0,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "20251207_092008.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US8d99ac21c8cd5b/508196505/instance/2025-12-07_a24bd80879b0f8.jpg",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    }
+  ],
+  "license": "BY-NC-SA",
+  "allowReCreation": true,
+  "nsfw": false,
+  "originals": [],
+  "createTime": "2025-12-07T14:53:50Z",
+  "updateTime": "2025-12-08T11:19:00Z",
+  "modelSource": 1,
+  "designExtension": {
+    "design_setting": {
+      "allowOthersProfile": false,
+      "submitAsPrivate": false,
+      "designUpdateMsg": {
+        "noticeInstanceAuthor": false,
+        "noticeDownloadUser": false,
+        "content": "",
+        "images": null
+      },
+      "makerLab": "",
+      "makerLabVersion": ""
+    },
+    "design_pictures": [
+      {
+        "name": "cover",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US8d99ac21c8cd5b/design/2025-12-07_90aa8474ad1b38.jpg",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "20251207_092055.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US8d99ac21c8cd5b/design/2025-12-07_518c4577b1e488.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "20251207_092008.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US8d99ac21c8cd5b/design/2025-12-07_d207bdf2eb56b.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "20251207_092000.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US8d99ac21c8cd5b/design/2025-12-07_e9bf0ad469674.jpg",
+        "isRealLifePhoto": 1
+      }
+    ],
+    "design_bom": [],
+    "design_guide": [],
+    "design_other": [],
+    "model_files": [
+      {
+        "thumbnailName": "drawer v3.jpeg",
+        "thumbnailSize": 0,
+        "thumbnailUrl": "",
+        "modelName": "drawer v3.3mf",
+        "modelSize": 467895,
+        "modelUrl": "",
+        "modelType": "3mf",
+        "modelUpdateTime": "2025-12-07T14:49:10.613Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "2877cf4c-b812-4ca4-a620-104185bb09fb",
+        "children": null
+      },
+      {
+        "thumbnailName": "Left Riser v5.jpeg",
+        "thumbnailSize": 0,
+        "thumbnailUrl": "",
+        "modelName": "Left Riser v5.3mf",
+        "modelSize": 217286,
+        "modelUrl": "",
+        "modelType": "3mf",
+        "modelUpdateTime": "2025-12-07T14:49:10.614Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "3e6f1811-ba64-4f55-ad82-05a8959b7141",
+        "children": null
+      },
+      {
+        "thumbnailName": "Right Riser v5.jpeg",
+        "thumbnailSize": 0,
+        "thumbnailUrl": "",
+        "modelName": "Right Riser v5.3mf",
+        "modelSize": 201530,
+        "modelUrl": "",
+        "modelType": "3mf",
+        "modelUpdateTime": "2025-12-07T14:49:10.614Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "76a00bc7-0b3a-4f8b-bfc8-c660b40d0fe5",
+        "children": null
+      }
+    ],
+    "instances_order": [],
+    "boms_needed": false,
+    "boms": [],
+    "boms_of_filaments": [],
+    "boms_of_materials": [],
+    "boms_v2": null,
+    "boms_of_filaments_v2": null,
+    "boms_of_materials_v2": null,
+    "boms_of_other_parts": "",
+    "boms_of_other_part_list": [],
+    "boms_links": [],
+    "preset": {
+      "type": "",
+      "filamentConfig": [],
+      "printerConfig": [],
+      "processConfig": [],
+      "printerSettings": [],
+      "file": {
+        "name": "",
+        "size": 0,
+        "url": ""
+      }
+    },
+    "bomsRegion": {
+      "name": "",
+      "icon": "",
+      "link": "",
+      "countries": null
+    }
+  },
+  "status": 1,
+  "defaultInstanceId": 2256552,
+  "isStaffPicked": false,
+  "pickReason": "",
+  "isPrintable": true,
+  "isOfficial": false,
+  "isPointRedeemable": false,
+  "pointRedeemDetail": {
+    "price": 0,
+    "sku": "",
+    "status": 0
+  },
+  "isAlreadyRedeemed": false,
+  "isExclusive": false,
+  "designCustomizeCount": 0,
+  "customizedByMakerLab": false,
+  "contest": {
+    "contestId": 0,
+    "rank": 0,
+    "status": 0,
+    "contestName": "",
+    "contestStatus": 0,
+    "comment": ""
+  },
+  "categoryByMakerLab": "",
+  "boostInfo": {
+    "total": 0,
+    "boostDesignCnt": 0,
+    "boostDesignUserCnt": 0,
+    "canBoost": false,
+    "availableTotal": 0
+  },
+  "preset": {
+    "type": "",
+    "filamentConfig": [],
+    "printerConfig": [],
+    "processConfig": [],
+    "printerSettings": [],
+    "file": {
+      "name": "",
+      "size": 0,
+      "url": ""
+    }
+  },
+  "coverLandscape": "",
+  "coverPortrait": "https://makerworld.bblmw.com/makerworld/model/US8d99ac21c8cd5b/design/2025-12-07_7afe467114f68.jpg",
+  "steps": [],
+  "cyberBrick": {
+    "cyberBrickNeeded": false,
+    "mainControlConfig": {
+      "name": "",
+      "size": 0,
+      "url": "",
+      "uniKey": "",
+      "configName": "",
+      "note": "",
+      "encodeKey": "",
+      "encodeHash": "",
+      "fileCover": "",
+      "fileCoverTitle": "",
+      "checkSumFile": "",
+      "checkSum0": ""
+    },
+    "controlConfig": null,
+    "motionConfig": null,
+    "microPython": null,
+    "microPythonType": "",
+    "isOfficialController": false,
+    "controllerCover": {
+      "isRealLifePhoto": 0
+    },
+    "switchCovers": null,
+    "cyberBrickFramework": "",
+    "firmwareVersion": "",
+    "creationProtection": "",
+    "originMicroPython": null
+  },
+  "cyberBrickNeeded": false,
+  "isFeaturedBoms": false,
+  "isFeaturedCyberBrick": false,
+  "paidSetting": {
+    "isPaid": false,
+    "crowdfunding": 0
+  },
+  "hasBacked": false,
+  "isAIGC": false,
+  "crowdfundingInfo": {
+    "projectId": 0,
+    "rewardItemId": 0,
+    "title": "",
+    "subtitle": "",
+    "image": "",
+    "slug": ""
+  },
+  "abTestVariations": {
+    "bomPositionAndPrice": 0
+  },
+  "relateDesignDetail": null,
+  "relateDesignInfo": null,
+  "licenseDescriptionInfo": {
+    "title": "",
+    "content": ""
+  },
+  "tagsOriginal": [
+    "us general mini",
+    "Riser",
+    "desk orgainzer",
+    "toolbox accessory"
+  ]
+}

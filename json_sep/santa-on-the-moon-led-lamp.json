@@ -1,0 +1,1000 @@
+{
+  "id": 2072545,
+  "designType": 0,
+  "title": "Santa on the Moon LED Lamp",
+  "slug": "santa-on-the-moon-led-lamp",
+  "titleTranslated": "Santa on the Moon LED Lamp",
+  "coverUrl": "https://makerworld.bblmw.com/makerworld/model/USdfc9d7d478cc63/design/2025-12-03_3c8c8c1532824.jpeg",
+  "summary": "<p>这是一个高细节的圣诞节主题小夜灯，造型为月上圣诞老人，非常符合圣诞节主题，可进行纯色打印，也可以后期进行上色，效果非常不错</p><p>模型可自由缩放尺寸来打印更大的成品。模型的原始尺寸使用了bamboo的led灯组件进行照明，你可以使用自己的led灯，可以通过设置切片软件中模型的负零件尺寸来匹配您的led灯组件尺寸。</p><figure class=\"image\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002072545/design/2025-12-03_9691acec292f08.jpeg\"></figure>",
+  "summaryTranslated": "<p>This is a highly detailed Christmas-themed night light, shaped like Santa on the moon, perfectly fitting the Christmas theme. It can be printed in a single color or painted afterwards, with excellent results</p><p>The model can be freely scaled to print larger finished products. The original size of the model uses Bambu Lab's LED light components for illumination. You can use your own LED lights and match the size of your LED light components by setting the negative part size of the model in the slicing software.</p><figure class=\"image\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002072545/design/2025-12-03_9691acec292f08.jpeg\"></figure>",
+  "likeCount": 31,
+  "collectionCount": 53,
+  "shareCount": 0,
+  "printCount": 12,
+  "commentCount": 0,
+  "downloadCount": 48,
+  "rawModelFileDownloadCount": 0,
+  "readCount": 0,
+  "tags": [
+    "Christmas",
+    "Christmas",
+    "Christmas\\",
+    "Lamp",
+    "LED"
+  ],
+  "tagsTranslated": [
+    "Christmas",
+    "Christmas",
+    "Christmas\\",
+    "Lamp",
+    "LED"
+  ],
+  "designCreator": {
+    "uid": 3863655308,
+    "name": "cuncg",
+    "avatar": "https://public-cdn.bblmw.com/avatar/3863655308/2025-10-22_85a7ebea06a41.jpeg",
+    "fanCount": 436,
+    "followCount": 3,
+    "isFollowed": false,
+    "isBlacklist": false,
+    "certificated": false,
+    "handle": "cuncg",
+    "level": 15,
+    "gradeType": 2,
+    "canBeSubscribed": true,
+    "availableCreatorMembershipLevelCnt": 1,
+    "gotoPersonalHomepage": true,
+    "socialPreferenceMainSwitch": 1,
+    "blockUserChat": 1,
+    "blockUserCommentOrRatingOnModelOrProfile": 0,
+    "blockUserCommentOnPost": 0,
+    "blockUserMentionMe": 0
+  },
+  "designCreatorCustomization": {
+    "designHeader": "",
+    "designHeaderTranslated": "",
+    "designFooter": "<boostme><boosttitle>Boost Me</boosttitle><boostcontent>喜欢我的设计，请给我一个助力，让我做出更多的好作品！</boostcontent></boostme><commercialme><commercialtitle>Membership</commercialtitle><commercialcontent>商业会员资格</commercialcontent></commercialme>",
+    "designFooterTranslated": "<boostme><boosttitle>Boost Me</boosttitle><boostcontent>If you like my design, please give me a boost to help me create more great models!</boostcontent></boostme><commercialme><commercialtitle>Membership</commercialtitle><commercialcontent>Commercial membership</commercialcontent></commercialme>"
+  },
+  "categories": [
+    {
+      "id": 403,
+      "name": "Festivities",
+      "slug": "",
+      "picUrl": "",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    },
+    {
+      "id": 400,
+      "name": "Household",
+      "slug": "",
+      "picUrl": "https://public-cdn.bambulab.com/category/household.svg",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    }
+  ],
+  "modelId": "USdfc9d7d478cc63",
+  "hasLike": false,
+  "hasDislike": false,
+  "hasCollect": false,
+  "instances": [
+    {
+      "id": 2238630,
+      "profileId": 502311849,
+      "profile2dId": "",
+      "status": 1,
+      "title": "Height 19.5cm, single color",
+      "titleTranslated": "Height 19.5cm, single color",
+      "summary": "",
+      "summaryTranslated": "",
+      "createTime": "2025-12-03T15:54:21Z",
+      "updateTime": "2025-12-08T10:42:00Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "2025-12-03_3c8c8c1532824.jpeg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/USdfc9d7d478cc63/502311849/instance/2025-12-03_3c8c8c1532824.jpeg",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "C12",
+            "devProductName": "P1S",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N1",
+              "devProductName": "A1 mini",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N2S",
+              "devProductName": "A1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USdfc9d7d478cc63/502311849/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 43075,
+              "weight": 241,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "79.44",
+                  "usedG": "241"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 43075,
+      "weight": 241,
+      "instanceCreator": {
+        "uid": 3863655308,
+        "name": "cuncg",
+        "avatar": "https://public-cdn.bblmw.com/avatar/3863655308/2025-10-22_85a7ebea06a41.jpeg",
+        "fanCount": 436,
+        "followCount": 3,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "cuncg",
+        "level": 15,
+        "gradeType": 2,
+        "canBeSubscribed": true,
+        "availableCreatorMembershipLevelCnt": 1,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/USdfc9d7d478cc63/502311849/instance/2025-12-03_3c8c8c1532824.jpeg",
+      "materialCnt": 1,
+      "isDefault": false,
+      "materialColorCnt": 1,
+      "needAms": false,
+      "instanceFilaments": [
+        {
+          "type": "PLA",
+          "color": "#FFFFFF",
+          "usedM": "79.44",
+          "usedG": "241"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-03T15:54:08Z",
+      "downloadCount": 48,
+      "printCount": 12,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "2025-12-03_3c8c8c1532824.jpeg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/USdfc9d7d478cc63/502311849/instance/2025-12-03_3c8c8c1532824.jpeg",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    }
+  ],
+  "license": "Standard Digital File License",
+  "allowReCreation": false,
+  "nsfw": false,
+  "originals": [],
+  "createTime": "2025-12-03T15:54:07Z",
+  "updateTime": "2025-12-08T10:42:00Z",
+  "modelSource": 1,
+  "designExtension": {
+    "design_setting": {
+      "allowOthersProfile": false,
+      "submitAsPrivate": false,
+      "designUpdateMsg": {
+        "noticeInstanceAuthor": false,
+        "noticeDownloadUser": false,
+        "content": "",
+        "images": null
+      },
+      "makerLab": "",
+      "makerLabVersion": ""
+    },
+    "design_pictures": [
+      {
+        "name": "cover",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USdfc9d7d478cc63/design/2025-12-03_3c8c8c1532824.jpeg",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "IMG_4577.jpeg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USdfc9d7d478cc63/design/2025-12-03_8a18af3f4fc2b.jpeg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "IMG_4554.jpeg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USdfc9d7d478cc63/design/2025-12-03_4d2244d8b1e828.jpeg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "IMG_4576.jpeg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USdfc9d7d478cc63/design/2025-12-03_e818b9f179dbc8.jpeg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "IMG_4571.jpeg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USdfc9d7d478cc63/design/2025-12-03_3c1a3a34f06358.jpeg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "IMG_4579.jpeg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USdfc9d7d478cc63/design/2025-12-03_377510f9bfbdb8.jpeg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "IMG_4572.jpeg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USdfc9d7d478cc63/design/2025-12-03_4d15066db91e58.jpeg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "IMG_4569.jpeg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USdfc9d7d478cc63/design/2025-12-03_027b5688a90e9.jpeg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "IMG_4609.jpeg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USdfc9d7d478cc63/design/2025-12-03_aa59d0005eeda.jpeg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "IMG_4582.jpeg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USdfc9d7d478cc63/design/2025-12-03_bf4a77054f4568.jpeg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "IMG_4580.jpeg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USdfc9d7d478cc63/design/2025-12-03_155e1092cadf4.jpeg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "IMG_4530.jpeg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USdfc9d7d478cc63/design/2025-12-03_2d99e63cca69b.jpeg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "IMG_4528.jpeg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USdfc9d7d478cc63/design/2025-12-03_20369753e060e8.jpeg",
+        "isRealLifePhoto": 1
+      }
+    ],
+    "design_bom": [],
+    "design_guide": [],
+    "design_other": [],
+    "model_files": [],
+    "instances_order": [],
+    "boms_needed": true,
+    "boms": [],
+    "boms_of_filaments": [],
+    "boms_of_materials": [],
+    "boms_v2": [
+      {
+        "sku": "mh001",
+        "spuName": "LED Lamp Kit Collection",
+        "handle": "led-lamp-kit-001",
+        "quantity": 1,
+        "productProperyList": [
+          {
+            "key": "Type",
+            "keyId": "10355429507208",
+            "values": [
+              {
+                "value": "LED Lamp Kit (1pcs) - MH001",
+                "valueId": "564681859731845128",
+                "colorImage": ""
+              },
+              {
+                "value": "Arc Reactor MK1 for LED Lamp Kit - HK001",
+                "valueId": "564681859731845129",
+                "colorImage": ""
+              },
+              {
+                "value": "Moon Globe for LED Lamp Kit - HK002",
+                "valueId": "564681859731845130",
+                "colorImage": ""
+              },
+              {
+                "value": "Lampshade for LED Lamp Kit - HK003",
+                "valueId": "564681859731845131",
+                "colorImage": ""
+              },
+              {
+                "value": "Easter Bunny Egg Lamp for LED Lamp Kit - HK004",
+                "valueId": "564681859731845132",
+                "colorImage": ""
+              },
+              {
+                "value": "Cozy Minecraft Lantern for LED Lamp Kit - HK005",
+                "valueId": "564681859731845133",
+                "colorImage": ""
+              },
+              {
+                "value": "Japanese Kumiko Large Lamp for LED Kit - ZH068",
+                "valueId": "598268936981520385",
+                "colorImage": ""
+              },
+              {
+                "value": "BellSprout Lamp for LED Kit - ZH069",
+                "valueId": "598268936981520386",
+                "colorImage": ""
+              }
+            ]
+          }
+        ],
+        "productSkuList": [
+          {
+            "sku": "mh001",
+            "skuId": "41806987395208",
+            "skuName": "LED Lamp Kit (1pcs) - MH001",
+            "price": 13,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/eb503d8d5bb548cfaf2bb7b6ccce1d38/LEDLamp_1.png",
+            "productProperties": [
+              {
+                "key": "Type",
+                "keyId": "10355429507208",
+                "value": "LED Lamp Kit (1pcs) - MH001",
+                "valueId": "564681859731845128"
+              }
+            ],
+            "priceStr": "$13.00 USD",
+            "promotionInfo": {
+              "price": 10.4,
+              "priceStr": "$10.40 USD",
+              "priceType": 2,
+              "priceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 20,
+                  "valueStr": "20",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 1,
+                  "valueStr": "1"
+                }
+              },
+              "priceDiscount": 20,
+              "lowestPrice": 7.8,
+              "lowestPriceStr": "$7.80",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 5,
+                  "valueStr": "5"
+                }
+              }
+            }
+          },
+          {
+            "sku": "b-hk001",
+            "skuId": "43160606146696",
+            "skuName": "Arc Reactor MK1 for LED Lamp Kit - HK001",
+            "price": 13,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/cc2ada140feb4a8bb61f58224ac42697/Frame_1123861650_800x800_4d768bb7-1858-40f7-8c26-03505d66fc30.webp",
+            "productProperties": [
+              {
+                "key": "Type",
+                "keyId": "10355429507208",
+                "value": "Arc Reactor MK1 for LED Lamp Kit - HK001",
+                "valueId": "564681859731845129"
+              }
+            ],
+            "priceStr": "$13.00 USD",
+            "promotionInfo": {
+              "price": 10.4,
+              "priceStr": "$10.40 USD",
+              "priceType": 2,
+              "priceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 20,
+                  "valueStr": "20",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 1,
+                  "valueStr": "1"
+                }
+              },
+              "priceDiscount": 20,
+              "lowestPrice": 7.8,
+              "lowestPriceStr": "$7.80",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 5,
+                  "valueStr": "5"
+                }
+              }
+            }
+          },
+          {
+            "sku": "b-hk002",
+            "skuId": "43160606179464",
+            "skuName": "Moon Globe for LED Lamp Kit - HK002",
+            "price": 13,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/4909a767b2cf4030b1179525cad00177/TREE2_800x800_10e66b9e-f0e0-45f9-ae55-0a7e5757e98e.webp",
+            "productProperties": [
+              {
+                "key": "Type",
+                "keyId": "10355429507208",
+                "value": "Moon Globe for LED Lamp Kit - HK002",
+                "valueId": "564681859731845130"
+              }
+            ],
+            "priceStr": "$13.00 USD",
+            "promotionInfo": {
+              "price": 10.4,
+              "priceStr": "$10.40 USD",
+              "priceType": 2,
+              "priceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 20,
+                  "valueStr": "20",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 1,
+                  "valueStr": "1"
+                }
+              },
+              "priceDiscount": 20,
+              "lowestPrice": 7.8,
+              "lowestPriceStr": "$7.80",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 5,
+                  "valueStr": "5"
+                }
+              }
+            }
+          },
+          {
+            "sku": "b-hk003",
+            "skuId": "43160606212232",
+            "skuName": "Lampshade for LED Lamp Kit - HK003",
+            "price": 13,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/35cdcedd70294c93bd75b18ae820e535/Frame_1123861647_800x800_002736d3-5a6b-49d1-9346-8e19fb0e73a7.webp",
+            "productProperties": [
+              {
+                "key": "Type",
+                "keyId": "10355429507208",
+                "value": "Lampshade for LED Lamp Kit - HK003",
+                "valueId": "564681859731845131"
+              }
+            ],
+            "priceStr": "$13.00 USD",
+            "promotionInfo": {
+              "price": 10.4,
+              "priceStr": "$10.40 USD",
+              "priceType": 2,
+              "priceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 20,
+                  "valueStr": "20",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 1,
+                  "valueStr": "1"
+                }
+              },
+              "priceDiscount": 20,
+              "lowestPrice": 7.8,
+              "lowestPriceStr": "$7.80",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 5,
+                  "valueStr": "5"
+                }
+              }
+            }
+          },
+          {
+            "sku": "b-hk004",
+            "skuId": "43160606245000",
+            "skuName": "Easter Bunny Egg Lamp for LED Lamp Kit - HK004",
+            "price": 13,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/fa96405fa81c4241bdcb3f70c426ac8a/Frame_1123861648_800x800_733c7ae6-9166-4e90-9fe9-d79965f58136.webp",
+            "productProperties": [
+              {
+                "key": "Type",
+                "keyId": "10355429507208",
+                "value": "Easter Bunny Egg Lamp for LED Lamp Kit - HK004",
+                "valueId": "564681859731845132"
+              }
+            ],
+            "priceStr": "$13.00 USD",
+            "promotionInfo": {
+              "price": 10.4,
+              "priceStr": "$10.40 USD",
+              "priceType": 2,
+              "priceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 20,
+                  "valueStr": "20",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 1,
+                  "valueStr": "1"
+                }
+              },
+              "priceDiscount": 20,
+              "lowestPrice": 7.8,
+              "lowestPriceStr": "$7.80",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 5,
+                  "valueStr": "5"
+                }
+              }
+            }
+          },
+          {
+            "sku": "b-hk005",
+            "skuId": "43160606277768",
+            "skuName": "Cozy Minecraft Lantern for LED Lamp Kit - HK005",
+            "price": 13,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/e2914016f26e4e5daf8b527f0f57a30b/MC_800x800_7a5b2967-cc1f-41e7-9547-5df597cca625.webp",
+            "productProperties": [
+              {
+                "key": "Type",
+                "keyId": "10355429507208",
+                "value": "Cozy Minecraft Lantern for LED Lamp Kit - HK005",
+                "valueId": "564681859731845133"
+              }
+            ],
+            "priceStr": "$13.00 USD",
+            "promotionInfo": {
+              "price": 10.4,
+              "priceStr": "$10.40 USD",
+              "priceType": 2,
+              "priceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 20,
+                  "valueStr": "20",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 1,
+                  "valueStr": "1"
+                }
+              },
+              "priceDiscount": 20,
+              "lowestPrice": 7.8,
+              "lowestPriceStr": "$7.80",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 5,
+                  "valueStr": "5"
+                }
+              }
+            }
+          },
+          {
+            "sku": "b-zh068",
+            "skuId": "598268936981520387",
+            "skuName": "Japanese Kumiko Large Lamp for LED Kit - ZH068",
+            "price": 13,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/85d4613a30c042a4b900cc636046bf61/B-ZH068.png",
+            "productProperties": [
+              {
+                "key": "Type",
+                "keyId": "10355429507208",
+                "value": "Japanese Kumiko Large Lamp for LED Kit - ZH068",
+                "valueId": "598268936981520385"
+              }
+            ],
+            "priceStr": "$13.00 USD",
+            "promotionInfo": {
+              "price": 10.4,
+              "priceStr": "$10.40 USD",
+              "priceType": 2,
+              "priceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 20,
+                  "valueStr": "20",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 1,
+                  "valueStr": "1"
+                }
+              },
+              "priceDiscount": 20,
+              "lowestPrice": 7.8,
+              "lowestPriceStr": "$7.80",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 5,
+                  "valueStr": "5"
+                }
+              }
+            }
+          },
+          {
+            "sku": "b-zh069",
+            "skuId": "598268936981520391",
+            "skuName": "BellSprout Lamp for LED Kit - ZH069",
+            "price": 13,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/7a6ef8dc98014cc099f4e1332d9d692f/B-ZH069.png",
+            "productProperties": [
+              {
+                "key": "Type",
+                "keyId": "10355429507208",
+                "value": "BellSprout Lamp for LED Kit - ZH069",
+                "valueId": "598268936981520386"
+              }
+            ],
+            "priceStr": "$13.00 USD",
+            "promotionInfo": {
+              "price": 10.4,
+              "priceStr": "$10.40 USD",
+              "priceType": 2,
+              "priceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 20,
+                  "valueStr": "20",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 1,
+                  "valueStr": "1"
+                }
+              },
+              "priceDiscount": 20,
+              "lowestPrice": 7.8,
+              "lowestPriceStr": "$7.80",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 5,
+                  "valueStr": "5"
+                }
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "boms_of_filaments_v2": [],
+    "boms_of_materials_v2": [],
+    "boms_of_other_parts": "",
+    "boms_of_other_part_list": [],
+    "boms_links": [],
+    "preset": {
+      "type": "",
+      "filamentConfig": [],
+      "printerConfig": [],
+      "processConfig": [],
+      "printerSettings": [],
+      "file": {
+        "name": "",
+        "size": 0,
+        "url": ""
+      }
+    },
+    "bomsRegion": {
+      "name": "USA",
+      "icon": "https://makerworld.bblmw.com/makerworld/product/public/us.png",
+      "link": "https://us.store.bambulab.com/?skr=yes",
+      "countries": [
+        "United States"
+      ]
+    }
+  },
+  "status": 1,
+  "defaultInstanceId": 2238630,
+  "isStaffPicked": false,
+  "pickReason": "",
+  "isPrintable": true,
+  "isOfficial": false,
+  "isPointRedeemable": false,
+  "pointRedeemDetail": {
+    "price": 0,
+    "sku": "",
+    "status": 0
+  },
+  "isAlreadyRedeemed": false,
+  "isExclusive": true,
+  "designCustomizeCount": 0,
+  "customizedByMakerLab": false,
+  "contest": {
+    "contestId": 120,
+    "rank": 0,
+    "status": 1,
+    "contestName": "Printmas 2025",
+    "contestStatus": 2,
+    "comment": ""
+  },
+  "categoryByMakerLab": "",
+  "boostInfo": {
+    "total": 0,
+    "boostDesignCnt": 0,
+    "boostDesignUserCnt": 0,
+    "canBoost": false,
+    "availableTotal": 0
+  },
+  "preset": {
+    "type": "",
+    "filamentConfig": [],
+    "printerConfig": [],
+    "processConfig": [],
+    "printerSettings": [],
+    "file": {
+      "name": "",
+      "size": 0,
+      "url": ""
+    }
+  },
+  "coverLandscape": "",
+  "coverPortrait": "https://makerworld.bblmw.com/makerworld/model/USdfc9d7d478cc63/design/2025-12-03_dcf54741c7554.jpeg",
+  "steps": [],
+  "cyberBrick": {
+    "cyberBrickNeeded": false,
+    "mainControlConfig": {
+      "name": "",
+      "size": 0,
+      "url": "",
+      "uniKey": "",
+      "configName": "",
+      "note": "",
+      "encodeKey": "",
+      "encodeHash": "",
+      "fileCover": "",
+      "fileCoverTitle": "",
+      "checkSumFile": "",
+      "checkSum0": ""
+    },
+    "controlConfig": null,
+    "motionConfig": null,
+    "microPython": null,
+    "microPythonType": "",
+    "isOfficialController": false,
+    "controllerCover": {
+      "isRealLifePhoto": 0
+    },
+    "switchCovers": null,
+    "cyberBrickFramework": "",
+    "firmwareVersion": "",
+    "creationProtection": "",
+    "originMicroPython": null
+  },
+  "cyberBrickNeeded": false,
+  "isFeaturedBoms": false,
+  "isFeaturedCyberBrick": false,
+  "paidSetting": {
+    "isPaid": false,
+    "crowdfunding": 0
+  },
+  "hasBacked": false,
+  "isAIGC": false,
+  "crowdfundingInfo": {
+    "projectId": 0,
+    "rewardItemId": 0,
+    "title": "",
+    "subtitle": "",
+    "image": "",
+    "slug": ""
+  },
+  "abTestVariations": {
+    "bomPositionAndPrice": 0
+  },
+  "relateDesignDetail": null,
+  "relateDesignInfo": null,
+  "licenseDescriptionInfo": {
+    "title": "This user content is licensed under a Standard Digital File License.",
+    "content": "You shall not share, sub-license, sell, rent, host, transfer, or distribute in any way the digital or 3D printed versions of this object, nor any other derivative work of this object in its digital or physical format (including - but not limited to - remixes of this object, and hosting on other digital platforms). The objects may not be used without permission in any way whatsoever in which you charge money, or collect fees."
+  },
+  "tagsOriginal": [
+    "圣诞",
+    "Christmas",
+    "Christmas\\",
+    "Lamp",
+    "LED"
+  ]
+}

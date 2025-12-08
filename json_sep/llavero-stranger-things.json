@@ -1,0 +1,563 @@
+{
+  "id": 2064941,
+  "designType": 0,
+  "title": "Llavero Stranger Things ",
+  "slug": "llavero-stranger-things",
+  "titleTranslated": "",
+  "coverUrl": "https://makerworld.bblmw.com/makerworld/model/US1c2d8ade59ca3c/design/2025-12-01_2607c7deec52e.png",
+  "summary": "<p>Llavero inspirado en Stranger Things, para que no pierdas tus llaves cuando vayas al mundo del revés. </p><p>&nbsp;</p><p>Puedes imprimir con AMS en la placa 1 </p><p>Puedes imprimir SIN AMS en la placa 2 (hay una pausa para que cambies el filamento).</p>",
+  "summaryTranslated": "<p>Stranger Things inspired keychain, so you don't lose your keys when you go to the Upside Down </p><p>&nbsp;</p><p>You can print with AMS on plate 1 </p><p>You can print WITHOUT AMS on plate 2 (there's a pause for you to change the filament)</p>",
+  "likeCount": 11,
+  "collectionCount": 26,
+  "shareCount": 0,
+  "printCount": 17,
+  "commentCount": 0,
+  "downloadCount": 35,
+  "rawModelFileDownloadCount": 0,
+  "readCount": 0,
+  "tags": [
+    "Keychain",
+    "2025 keychain",
+    "3D Keychain",
+    "Fantastic 4 Keychain",
+    "stranger",
+    "strangerthings",
+    "things",
+    "keys",
+    "red",
+    "demogorgon",
+    "serie",
+    "TV",
+    "tv",
+    "netflix",
+    "hero"
+  ],
+  "tagsTranslated": [
+    "Keychain",
+    "2025 keychain",
+    "3D Keychain",
+    "Fantastic 4 Keychain",
+    "stranger",
+    "strangerthings",
+    "things",
+    "keys",
+    "red",
+    "demogorgon",
+    "serie",
+    "TV",
+    "tv",
+    "netflix",
+    "hero"
+  ],
+  "designCreator": {
+    "uid": 2232147755,
+    "name": "MJ3D",
+    "avatar": "https://public-cdn.bblmw.com/avatar/116de030-c667-11f0-b6c6-cb3bca5ed71c.jpg",
+    "fanCount": 16,
+    "followCount": 10,
+    "isFollowed": false,
+    "isBlacklist": false,
+    "certificated": false,
+    "handle": "Mikjetsu3D",
+    "level": 15,
+    "gradeType": 2,
+    "canBeSubscribed": false,
+    "availableCreatorMembershipLevelCnt": 0,
+    "gotoPersonalHomepage": true,
+    "socialPreferenceMainSwitch": 1,
+    "blockUserChat": 0,
+    "blockUserCommentOrRatingOnModelOrProfile": 0,
+    "blockUserCommentOnPost": 0,
+    "blockUserMentionMe": 0
+  },
+  "designCreatorCustomization": {
+    "designHeader": "<boostme><boosttitle>Boost Me</boosttitle><boostcontent>\"¿Te encanta? ¡Dale un BOOST! Apoya mis diseños con un 'Boost' y haz que sean visibles para toda la comunidad maker. ¡Gracias por tu apoyo! 🚀\"</boostcontent></boostme><p><br><br>&nbsp;</p><p>&nbsp;</p>",
+    "designHeaderTranslated": "<boostme><boosttitle>Boost Me</boosttitle><boostcontent>\"Love it? Give it a BOOST! Support my designs with a 'Boost' and make them visible to the entire Maker community. Thanks for your support! 🚀\"</boostcontent></boostme><p><br><br>&nbsp;</p><p>&nbsp;</p>",
+    "designFooter": "<boostme><boosttitle>Boost Me</boosttitle><boostcontent>\"Nota del diseñador: Tu apoyo es mi combustible. Si este modelo te ha sido útil o te ha gustado, un 'Boost' me ayudaría enormemente a seguir creando contenido de calidad para la comunidad. ¡Feliz impresión! ✨\"</boostcontent></boostme>",
+    "designFooterTranslated": "<boostme><boosttitle>Boost Me</boosttitle><boostcontent>\"Designer's note: Your support is my fuel. If this model has been useful to you or you liked it, a 'Boost' would greatly help me continue creating quality content for the community. Happy printing! ✨\"</boostcontent></boostme>"
+  },
+  "categories": [
+    {
+      "id": 2007,
+      "name": "Image to Keychain",
+      "slug": "",
+      "picUrl": "",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    },
+    {
+      "id": 2000,
+      "name": "Generative 3D Model",
+      "slug": "",
+      "picUrl": "https://public-cdn.bambulab.com/category/generative_3d_model.svg",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    }
+  ],
+  "modelId": "US1c2d8ade59ca3c",
+  "hasLike": false,
+  "hasDislike": false,
+  "hasCollect": false,
+  "instances": [
+    {
+      "id": 2229821,
+      "profileId": 499496739,
+      "profile2dId": "",
+      "status": 1,
+      "title": "0.16mm layer, 2 walls, 15% infill",
+      "titleTranslated": "",
+      "summary": "",
+      "summaryTranslated": "",
+      "createTime": "2025-12-01T17:48:32Z",
+      "updateTime": "2025-12-08T03:00:26Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "2025-12-01_2607c7deec52e.png",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US1c2d8ade59ca3c/499496739/instance/2025-12-01_2607c7deec52e.png",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "C12",
+            "devProductName": "P1S",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N2S",
+              "devProductName": "A1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N1",
+              "devProductName": "A1 mini",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US1c2d8ade59ca3c/499496739/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 1719,
+              "weight": 5,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#161616",
+                  "usedM": "0.97",
+                  "usedG": "3"
+                },
+                {
+                  "id": "4",
+                  "type": "PLA",
+                  "color": "#F72323",
+                  "usedM": "0.66",
+                  "usedG": "2"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 2,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_2.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US1c2d8ade59ca3c/499496739/instance/plate_2.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 1720,
+              "weight": 5,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#161616",
+                  "usedM": "0.97",
+                  "usedG": "3"
+                },
+                {
+                  "id": "4",
+                  "type": "PLA",
+                  "color": "#F72323",
+                  "usedM": "0.66",
+                  "usedG": "2"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 3439,
+      "weight": 10,
+      "instanceCreator": {
+        "uid": 2232147755,
+        "name": "MJ3D",
+        "avatar": "https://public-cdn.bblmw.com/avatar/116de030-c667-11f0-b6c6-cb3bca5ed71c.jpg",
+        "fanCount": 16,
+        "followCount": 10,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "Mikjetsu3D",
+        "level": 15,
+        "gradeType": 2,
+        "canBeSubscribed": false,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 0,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/US1c2d8ade59ca3c/499496739/instance/2025-12-01_2607c7deec52e.png",
+      "materialCnt": 2,
+      "isDefault": false,
+      "materialColorCnt": 2,
+      "needAms": true,
+      "instanceFilaments": [
+        {
+          "type": "PLA",
+          "color": "#161616",
+          "usedM": "1.94",
+          "usedG": "6"
+        },
+        {
+          "type": "PLA",
+          "color": "#F72323",
+          "usedM": "1.32",
+          "usedG": "4"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-01T17:48:31Z",
+      "downloadCount": 35,
+      "printCount": 17,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "2025-12-01_2607c7deec52e.png",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US1c2d8ade59ca3c/499496739/instance/2025-12-01_2607c7deec52e.png",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    }
+  ],
+  "license": "BY-NC-SA",
+  "allowReCreation": true,
+  "nsfw": false,
+  "originals": [],
+  "createTime": "2025-12-01T17:48:31Z",
+  "updateTime": "2025-12-08T04:49:42Z",
+  "modelSource": 1,
+  "designExtension": {
+    "design_setting": {
+      "allowOthersProfile": false,
+      "submitAsPrivate": false,
+      "designUpdateMsg": {
+        "noticeInstanceAuthor": false,
+        "noticeDownloadUser": false,
+        "content": "",
+        "images": null
+      },
+      "makerLab": "",
+      "makerLabVersion": ""
+    },
+    "design_pictures": [
+      {
+        "name": "cover",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US1c2d8ade59ca3c/design/2025-12-01_2607c7deec52e.png",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "photo_1_2025-12-01_18-39-04.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US1c2d8ade59ca3c/design/2025-12-01_321e021e878608.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "photo_2_2025-12-01_18-39-04.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US1c2d8ade59ca3c/design/2025-12-01_0dde1885d6507.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "unnamed (10).jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US1c2d8ade59ca3c/design/2025-12-01_9071b35f636c48.jpg",
+        "isRealLifePhoto": 0
+      }
+    ],
+    "design_bom": [],
+    "design_guide": [],
+    "design_other": [],
+    "model_files": [],
+    "instances_order": [],
+    "boms_needed": false,
+    "boms": [],
+    "boms_of_filaments": [],
+    "boms_of_materials": [],
+    "boms_v2": null,
+    "boms_of_filaments_v2": null,
+    "boms_of_materials_v2": null,
+    "boms_of_other_parts": "",
+    "boms_of_other_part_list": [],
+    "boms_links": [],
+    "preset": {
+      "type": "",
+      "filamentConfig": [],
+      "printerConfig": [],
+      "processConfig": [],
+      "printerSettings": [],
+      "file": {
+        "name": "",
+        "size": 0,
+        "url": ""
+      }
+    },
+    "bomsRegion": {
+      "name": "",
+      "icon": "",
+      "link": "",
+      "countries": null
+    }
+  },
+  "status": 1,
+  "defaultInstanceId": 2229821,
+  "isStaffPicked": false,
+  "pickReason": "",
+  "isPrintable": true,
+  "isOfficial": false,
+  "isPointRedeemable": false,
+  "pointRedeemDetail": {
+    "price": 0,
+    "sku": "",
+    "status": 0
+  },
+  "isAlreadyRedeemed": false,
+  "isExclusive": false,
+  "designCustomizeCount": 0,
+  "customizedByMakerLab": false,
+  "contest": {
+    "contestId": 0,
+    "rank": 0,
+    "status": 0,
+    "contestName": "",
+    "contestStatus": 0,
+    "comment": ""
+  },
+  "categoryByMakerLab": "",
+  "boostInfo": {
+    "total": 1,
+    "boostDesignCnt": 0,
+    "boostDesignUserCnt": 0,
+    "canBoost": false,
+    "availableTotal": 0
+  },
+  "preset": {
+    "type": "",
+    "filamentConfig": [],
+    "printerConfig": [],
+    "processConfig": [],
+    "printerSettings": [],
+    "file": {
+      "name": "",
+      "size": 0,
+      "url": ""
+    }
+  },
+  "coverLandscape": "",
+  "coverPortrait": "https://makerworld.bblmw.com/makerworld/model/US1c2d8ade59ca3c/design/2025-12-01_fa92b4cbb3ad08.png",
+  "steps": [],
+  "cyberBrick": {
+    "cyberBrickNeeded": false,
+    "mainControlConfig": {
+      "name": "",
+      "size": 0,
+      "url": "",
+      "uniKey": "",
+      "configName": "",
+      "note": "",
+      "encodeKey": "",
+      "encodeHash": "",
+      "fileCover": "",
+      "fileCoverTitle": "",
+      "checkSumFile": "",
+      "checkSum0": ""
+    },
+    "controlConfig": null,
+    "motionConfig": null,
+    "microPython": null,
+    "microPythonType": "",
+    "isOfficialController": false,
+    "controllerCover": {
+      "isRealLifePhoto": 0
+    },
+    "switchCovers": null,
+    "cyberBrickFramework": "",
+    "firmwareVersion": "",
+    "creationProtection": "",
+    "originMicroPython": null
+  },
+  "cyberBrickNeeded": false,
+  "isFeaturedBoms": false,
+  "isFeaturedCyberBrick": false,
+  "paidSetting": {
+    "isPaid": false,
+    "crowdfunding": 0
+  },
+  "hasBacked": false,
+  "isAIGC": false,
+  "crowdfundingInfo": {
+    "projectId": 0,
+    "rewardItemId": 0,
+    "title": "",
+    "subtitle": "",
+    "image": "",
+    "slug": ""
+  },
+  "abTestVariations": {
+    "bomPositionAndPrice": 0
+  },
+  "relateDesignDetail": null,
+  "relateDesignInfo": null,
+  "licenseDescriptionInfo": {
+    "title": "",
+    "content": ""
+  },
+  "tagsOriginal": [
+    "llavero",
+    "llavero 2025",
+    "llavero 3d",
+    "llavero 4 fantasticos",
+    "stranger",
+    "strangerthings",
+    "things",
+    "keys",
+    "red",
+    "demogorgon",
+    "serie",
+    "TV",
+    "tv",
+    "netflix",
+    "hero"
+  ]
+}

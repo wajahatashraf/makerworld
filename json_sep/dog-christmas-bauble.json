@@ -1,0 +1,544 @@
+{
+  "id": 2075634,
+  "designType": 0,
+  "title": "Dog christmas bauble",
+  "slug": "dog-christmas-bauble",
+  "titleTranslated": "",
+  "coverUrl": "https://makerworld.bblmw.com/makerworld/model/US877fa9e614915f/design/2025-12-04_b56093aa677e5.png",
+  "summary": "<p><img class=\"image_resized\" style=\"width: 40.97%\" src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002075634/design/2025-12-04_5d6e901e1fc248.jpg\"></p><p>The Christmas bauble for the Christmas tree is now available for download :)</p><p><strong>Printed without the use of AMS,</strong> the parts are glued together.</p><p>Can be scaled to larger sizes.</p><p>&nbsp;</p><p><span style=\"background-color: rgb(255,255,255); color: rgb(82,82,82)\">All 3DLION models are copyrighted. DO NOT SELL ANY DIGITAL FILES. Sale of printed models through the following license:</span><br><a target=\"_blank\" rel=\"noopener noreferrer ugc\" href=\"https://www.patreon.com/c/3DLION\">PATREON</a></p>",
+  "summaryTranslated": "",
+  "likeCount": 13,
+  "collectionCount": 26,
+  "shareCount": 0,
+  "printCount": 2,
+  "commentCount": 0,
+  "downloadCount": 6,
+  "rawModelFileDownloadCount": 3,
+  "readCount": 0,
+  "tags": [
+    "snow",
+    "christmas",
+    "christmas tree",
+    "bauble",
+    "dog bauble",
+    "MINI",
+    "minis",
+    "Toy",
+    "print in place",
+    "NOAMS"
+  ],
+  "tagsTranslated": [
+    "snow",
+    "christmas",
+    "christmas tree",
+    "bauble",
+    "dog bauble",
+    "MINI",
+    "minis",
+    "Toy",
+    "print in place",
+    "NOAMS"
+  ],
+  "designCreator": {
+    "uid": 3767720626,
+    "name": "3DLION",
+    "avatar": "https://public-cdn.bblmw.com/avatar/3767720626/2025-01-18_3e6959c9d7de2.jpg",
+    "fanCount": 53,
+    "followCount": 0,
+    "isFollowed": false,
+    "isBlacklist": false,
+    "certificated": false,
+    "handle": "3dlion.",
+    "level": 7,
+    "gradeType": 1,
+    "canBeSubscribed": false,
+    "availableCreatorMembershipLevelCnt": 0,
+    "gotoPersonalHomepage": true,
+    "socialPreferenceMainSwitch": 1,
+    "blockUserChat": 1,
+    "blockUserCommentOrRatingOnModelOrProfile": 0,
+    "blockUserCommentOnPost": 0,
+    "blockUserMentionMe": 0
+  },
+  "designCreatorCustomization": {
+    "designHeader": "",
+    "designHeaderTranslated": "",
+    "designFooter": "",
+    "designFooterTranslated": ""
+  },
+  "categories": [
+    {
+      "id": 601,
+      "name": "Animals",
+      "slug": "",
+      "picUrl": "",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    },
+    {
+      "id": 600,
+      "name": "Miniatures",
+      "slug": "",
+      "picUrl": "https://public-cdn.bambulab.com/category/miniatures.svg",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    }
+  ],
+  "modelId": "US877fa9e614915f",
+  "hasLike": false,
+  "hasDislike": false,
+  "hasCollect": false,
+  "instances": [
+    {
+      "id": 2242236,
+      "profileId": 503545249,
+      "profile2dId": "",
+      "status": 1,
+      "title": "0.2mm layer, 2 walls, 15% infill",
+      "titleTranslated": "",
+      "summary": "<p><span style=\"background-color: rgb(255,255,255); color: rgb(0,0,0); font-size: 16px\">filling: 15%</span><br><span style=\"background-color: rgb(255,255,255); color: rgb(0,0,0); font-size: 16px\">number of walls: 2</span><br><span style=\"background-color: rgb(255,255,255); color: rgb(0,0,0); font-size: 16px\">supports: NO</span></p>",
+      "summaryTranslated": "",
+      "createTime": "2025-12-04T12:15:39Z",
+      "updateTime": "2025-12-06T06:47:36Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "2025-12-04_b56093aa677e5.png",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US877fa9e614915f/503545249/instance/2025-12-04_b56093aa677e5.png",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "C12",
+            "devProductName": "P1S",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N2S",
+              "devProductName": "A1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US877fa9e614915f/503545249/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 10810,
+              "weight": 48,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#9D432C",
+                  "usedM": "6.05",
+                  "usedG": "19"
+                },
+                {
+                  "id": "2",
+                  "type": "PLA",
+                  "color": "#D27862",
+                  "usedM": "6.51",
+                  "usedG": "20"
+                },
+                {
+                  "id": "4",
+                  "type": "PLA",
+                  "color": "#000000",
+                  "usedM": "2.76",
+                  "usedG": "9"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 10810,
+      "weight": 48,
+      "instanceCreator": {
+        "uid": 3767720626,
+        "name": "3DLION",
+        "avatar": "https://public-cdn.bblmw.com/avatar/3767720626/2025-01-18_3e6959c9d7de2.jpg",
+        "fanCount": 53,
+        "followCount": 0,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "3dlion.",
+        "level": 7,
+        "gradeType": 1,
+        "canBeSubscribed": false,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/US877fa9e614915f/503545249/instance/2025-12-04_b56093aa677e5.png",
+      "materialCnt": 3,
+      "isDefault": false,
+      "materialColorCnt": 3,
+      "needAms": true,
+      "instanceFilaments": [
+        {
+          "type": "PLA",
+          "color": "#9D432C",
+          "usedM": "6.05",
+          "usedG": "19"
+        },
+        {
+          "type": "PLA",
+          "color": "#D27862",
+          "usedM": "6.51",
+          "usedG": "20"
+        },
+        {
+          "type": "PLA",
+          "color": "#000000",
+          "usedM": "2.76",
+          "usedG": "9"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-04T12:15:38Z",
+      "downloadCount": 3,
+      "printCount": 2,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "2025-12-04_b56093aa677e5.png",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US877fa9e614915f/503545249/instance/2025-12-04_b56093aa677e5.png",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    }
+  ],
+  "license": "Standard Digital File License",
+  "allowReCreation": false,
+  "nsfw": false,
+  "originals": [],
+  "createTime": "2025-12-04T12:15:38Z",
+  "updateTime": "2025-12-08T10:54:30Z",
+  "modelSource": 1,
+  "designExtension": {
+    "design_setting": {
+      "allowOthersProfile": false,
+      "submitAsPrivate": false,
+      "designUpdateMsg": {
+        "noticeInstanceAuthor": false,
+        "noticeDownloadUser": false,
+        "content": "",
+        "images": null
+      },
+      "makerLab": "",
+      "makerLabVersion": ""
+    },
+    "design_pictures": [
+      {
+        "name": "cover",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US877fa9e614915f/design/2025-12-04_b56093aa677e5.png",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "1000000460.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US877fa9e614915f/design/2025-12-04_71faf0acf68af8.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "AB25EE0C-91C8-42AE-A0A8-5FBFED41BED4.PNG",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US877fa9e614915f/design/2025-12-04_cd19a6f3f3bf28.png",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "dog.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US877fa9e614915f/design/2025-12-04_11a2215a825288.jpg",
+        "isRealLifePhoto": 1
+      }
+    ],
+    "design_bom": [],
+    "design_guide": [],
+    "design_other": [],
+    "model_files": [
+      {
+        "thumbnailName": "Dog christmas bauble.jpeg",
+        "thumbnailSize": 0,
+        "thumbnailUrl": "",
+        "modelName": "Dog christmas bauble.3mf",
+        "modelSize": 4309502,
+        "modelUrl": "",
+        "modelType": "3mf",
+        "modelUpdateTime": "2025-12-04T12:09:20.133Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "4e505896-0cc0-4696-82a6-83e51d12db3d",
+        "children": null
+      }
+    ],
+    "instances_order": [],
+    "boms_needed": false,
+    "boms": [],
+    "boms_of_filaments": [],
+    "boms_of_materials": [],
+    "boms_v2": null,
+    "boms_of_filaments_v2": null,
+    "boms_of_materials_v2": null,
+    "boms_of_other_parts": "",
+    "boms_of_other_part_list": [],
+    "boms_links": [],
+    "preset": {
+      "type": "",
+      "filamentConfig": [],
+      "printerConfig": [],
+      "processConfig": [],
+      "printerSettings": [],
+      "file": {
+        "name": "",
+        "size": 0,
+        "url": ""
+      }
+    },
+    "bomsRegion": {
+      "name": "",
+      "icon": "",
+      "link": "",
+      "countries": null
+    }
+  },
+  "status": 1,
+  "defaultInstanceId": 2242236,
+  "isStaffPicked": false,
+  "pickReason": "",
+  "isPrintable": true,
+  "isOfficial": false,
+  "isPointRedeemable": false,
+  "pointRedeemDetail": {
+    "price": 0,
+    "sku": "",
+    "status": 0
+  },
+  "isAlreadyRedeemed": false,
+  "isExclusive": false,
+  "designCustomizeCount": 0,
+  "customizedByMakerLab": false,
+  "contest": {
+    "contestId": 0,
+    "rank": 0,
+    "status": 0,
+    "contestName": "",
+    "contestStatus": 0,
+    "comment": ""
+  },
+  "categoryByMakerLab": "",
+  "boostInfo": {
+    "total": 0,
+    "boostDesignCnt": 0,
+    "boostDesignUserCnt": 0,
+    "canBoost": false,
+    "availableTotal": 0
+  },
+  "preset": {
+    "type": "",
+    "filamentConfig": [],
+    "printerConfig": [],
+    "processConfig": [],
+    "printerSettings": [],
+    "file": {
+      "name": "",
+      "size": 0,
+      "url": ""
+    }
+  },
+  "coverLandscape": "",
+  "coverPortrait": "https://makerworld.bblmw.com/makerworld/model/US877fa9e614915f/design/2025-12-04_7021fb7e554ef.png",
+  "steps": [],
+  "cyberBrick": {
+    "cyberBrickNeeded": false,
+    "mainControlConfig": {
+      "name": "",
+      "size": 0,
+      "url": "",
+      "uniKey": "",
+      "configName": "",
+      "note": "",
+      "encodeKey": "",
+      "encodeHash": "",
+      "fileCover": "",
+      "fileCoverTitle": "",
+      "checkSumFile": "",
+      "checkSum0": ""
+    },
+    "controlConfig": null,
+    "motionConfig": null,
+    "microPython": null,
+    "microPythonType": "",
+    "isOfficialController": false,
+    "controllerCover": {
+      "isRealLifePhoto": 0
+    },
+    "switchCovers": null,
+    "cyberBrickFramework": "",
+    "firmwareVersion": "",
+    "creationProtection": "",
+    "originMicroPython": null
+  },
+  "cyberBrickNeeded": false,
+  "isFeaturedBoms": false,
+  "isFeaturedCyberBrick": false,
+  "paidSetting": {
+    "isPaid": false,
+    "crowdfunding": 0
+  },
+  "hasBacked": false,
+  "isAIGC": false,
+  "crowdfundingInfo": {
+    "projectId": 0,
+    "rewardItemId": 0,
+    "title": "",
+    "subtitle": "",
+    "image": "",
+    "slug": ""
+  },
+  "abTestVariations": {
+    "bomPositionAndPrice": 0
+  },
+  "relateDesignDetail": null,
+  "relateDesignInfo": null,
+  "licenseDescriptionInfo": {
+    "title": "This user content is licensed under a Standard Digital File License.",
+    "content": "You shall not share, sub-license, sell, rent, host, transfer, or distribute in any way the digital or 3D printed versions of this object, nor any other derivative work of this object in its digital or physical format (including - but not limited to - remixes of this object, and hosting on other digital platforms). The objects may not be used without permission in any way whatsoever in which you charge money, or collect fees."
+  },
+  "tagsOriginal": [
+    "snow",
+    "christmas",
+    "christmas tree",
+    "bauble",
+    "dog bauble",
+    "MINI",
+    "minis",
+    "Toy",
+    "print in place",
+    "NOAMS"
+  ]
+}

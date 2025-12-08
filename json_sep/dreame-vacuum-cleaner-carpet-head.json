@@ -1,0 +1,520 @@
+{
+  "id": 2087198,
+  "designType": 0,
+  "title": "Dreame vacuum cleaner carpet head",
+  "slug": "dreame-vacuum-cleaner-carpet-head",
+  "titleTranslated": "Dreame vacuum cleaner carpet head",
+  "coverUrl": "https://makerworld.bblmw.com/makerworld/model/DSM00000002087198/design/2025-12-07_6555f19961314.jpg",
+  "summary": "<p>兼容追觅吸尘器接口的,地毯吸头,扁平吸头</p>",
+  "summaryTranslated": "<p>Carpet head, flat head, compatible with Dreame vacuum cleaner interface</p>",
+  "likeCount": 4,
+  "collectionCount": 20,
+  "shareCount": 0,
+  "printCount": 0,
+  "commentCount": 0,
+  "downloadCount": 2,
+  "rawModelFileDownloadCount": 0,
+  "readCount": 0,
+  "tags": [
+    "Vacuum Cleaner",
+    "Nozzle",
+    "Carpet head",
+    "Dreame",
+    "Flat head"
+  ],
+  "tagsTranslated": [
+    "Vacuum Cleaner",
+    "Nozzle",
+    "Carpet head",
+    "Dreame",
+    "Flat head"
+  ],
+  "designCreator": {
+    "uid": 714594408,
+    "name": "ezrick",
+    "avatar": "https://public-cdn.bblmw.com/default/avatar.png",
+    "fanCount": 7,
+    "followCount": 1,
+    "isFollowed": false,
+    "isBlacklist": false,
+    "certificated": false,
+    "handle": "ezrick",
+    "level": 9,
+    "gradeType": 1,
+    "canBeSubscribed": false,
+    "availableCreatorMembershipLevelCnt": 0,
+    "gotoPersonalHomepage": true,
+    "socialPreferenceMainSwitch": 1,
+    "blockUserChat": 1,
+    "blockUserCommentOrRatingOnModelOrProfile": 0,
+    "blockUserCommentOnPost": 0,
+    "blockUserMentionMe": 0
+  },
+  "designCreatorCustomization": {
+    "designHeader": "",
+    "designHeaderTranslated": "",
+    "designFooter": "",
+    "designFooterTranslated": ""
+  },
+  "categories": [
+    {
+      "id": 406,
+      "name": "Other House Models",
+      "slug": "",
+      "picUrl": "",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    },
+    {
+      "id": 400,
+      "name": "Household",
+      "slug": "",
+      "picUrl": "https://public-cdn.bambulab.com/category/household.svg",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    }
+  ],
+  "modelId": "USc4292721edfba4",
+  "hasLike": false,
+  "hasDislike": false,
+  "hasCollect": false,
+  "instances": [
+    {
+      "id": 2255902,
+      "profileId": 508010205,
+      "profile2dId": "",
+      "status": 1,
+      "title": "0.2mm layer, 3 walls, 15% infill",
+      "titleTranslated": "0.2mm layer, 3 walls, 15% infill",
+      "summary": "",
+      "summaryTranslated": "",
+      "createTime": "2025-12-07T12:34:07Z",
+      "updateTime": "2025-12-07T12:34:07Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "2025-12-07_6555f19961314.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/USc4292721edfba4/508010205/instance/2025-12-07_6555f19961314.jpg",
+              "isRealLifePhoto": 1
+            },
+            {
+              "name": "IMG20251207203019.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/USc4292721edfba4/508010205/instance/2025-12-07_7b51316c4323e.jpg",
+              "isRealLifePhoto": 1
+            },
+            {
+              "name": "IMG20251207203039.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/USc4292721edfba4/508010205/instance/2025-12-07_74cae8ce4237d.jpg",
+              "isRealLifePhoto": 1
+            },
+            {
+              "name": "IMG20251207203045.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/USc4292721edfba4/508010205/instance/2025-12-07_ec73d5c7d01768.jpg",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "C12",
+            "devProductName": "P1S",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N2S",
+              "devProductName": "A1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USc4292721edfba4/508010205/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 15656,
+              "weight": 90,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PETG",
+                  "color": "#FFFFFF",
+                  "usedM": "29.68",
+                  "usedG": "90"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 15656,
+      "weight": 90,
+      "instanceCreator": {
+        "uid": 714594408,
+        "name": "ezrick",
+        "avatar": "https://public-cdn.bblmw.com/default/avatar.png",
+        "fanCount": 7,
+        "followCount": 1,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "ezrick",
+        "level": 9,
+        "gradeType": 1,
+        "canBeSubscribed": false,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/USc4292721edfba4/508010205/instance/2025-12-07_6555f19961314.jpg",
+      "materialCnt": 1,
+      "isDefault": false,
+      "materialColorCnt": 1,
+      "needAms": false,
+      "instanceFilaments": [
+        {
+          "type": "PETG",
+          "color": "#FFFFFF",
+          "usedM": "29.68",
+          "usedG": "90"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-07T12:34:03Z",
+      "downloadCount": 2,
+      "printCount": 0,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "2025-12-07_6555f19961314.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/USc4292721edfba4/508010205/instance/2025-12-07_6555f19961314.jpg",
+          "isRealLifePhoto": 1
+        },
+        {
+          "name": "IMG20251207203019.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/USc4292721edfba4/508010205/instance/2025-12-07_7b51316c4323e.jpg",
+          "isRealLifePhoto": 1
+        },
+        {
+          "name": "IMG20251207203039.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/USc4292721edfba4/508010205/instance/2025-12-07_74cae8ce4237d.jpg",
+          "isRealLifePhoto": 1
+        },
+        {
+          "name": "IMG20251207203045.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/USc4292721edfba4/508010205/instance/2025-12-07_ec73d5c7d01768.jpg",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    }
+  ],
+  "license": "MakerWorld Exclusive License",
+  "allowReCreation": true,
+  "nsfw": false,
+  "originals": [],
+  "createTime": "2025-12-07T12:34:03Z",
+  "updateTime": "2025-12-07T12:34:08Z",
+  "modelSource": 1,
+  "designExtension": {
+    "design_setting": {
+      "allowOthersProfile": false,
+      "submitAsPrivate": false,
+      "designUpdateMsg": {
+        "noticeInstanceAuthor": false,
+        "noticeDownloadUser": false,
+        "content": "",
+        "images": null
+      },
+      "makerLab": "",
+      "makerLabVersion": ""
+    },
+    "design_pictures": [
+      {
+        "name": "cover",
+        "url": "https://makerworld.bblmw.com/makerworld/model/DSM00000002087198/design/2025-12-07_6555f19961314.jpg",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "IMG20251207203019.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/DSM00000002087198/design/2025-12-07_90ed98ad3b5478.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "IMG20251207203045.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/DSM00000002087198/design/2025-12-07_c65447eb38cd38.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "IMG20251207202108.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/DSM00000002087198/design/2025-12-07_017ebaaf8e9d08.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "IMG20251207202124.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/DSM00000002087198/design/2025-12-07_3d5395f4f21648.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "IMG20251207202127.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/DSM00000002087198/design/2025-12-07_44f8d6f1abcf6.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "IMG20251207202151.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/DSM00000002087198/design/2025-12-07_867bb9ffa18c78.jpg",
+        "isRealLifePhoto": 1
+      }
+    ],
+    "design_bom": [],
+    "design_guide": [],
+    "design_other": [],
+    "model_files": [],
+    "instances_order": [],
+    "boms_needed": false,
+    "boms": [],
+    "boms_of_filaments": [],
+    "boms_of_materials": [],
+    "boms_v2": null,
+    "boms_of_filaments_v2": null,
+    "boms_of_materials_v2": null,
+    "boms_of_other_parts": "",
+    "boms_of_other_part_list": [],
+    "boms_links": [],
+    "preset": {
+      "type": "",
+      "filamentConfig": [],
+      "printerConfig": [],
+      "processConfig": [],
+      "printerSettings": [],
+      "file": {
+        "name": "",
+        "size": 0,
+        "url": ""
+      }
+    },
+    "bomsRegion": {
+      "name": "",
+      "icon": "",
+      "link": "",
+      "countries": null
+    }
+  },
+  "status": 1,
+  "defaultInstanceId": 2255902,
+  "isStaffPicked": false,
+  "pickReason": "",
+  "isPrintable": true,
+  "isOfficial": false,
+  "isPointRedeemable": false,
+  "pointRedeemDetail": {
+    "price": 0,
+    "sku": "",
+    "status": 0
+  },
+  "isAlreadyRedeemed": false,
+  "isExclusive": true,
+  "designCustomizeCount": 0,
+  "customizedByMakerLab": false,
+  "contest": {
+    "contestId": 0,
+    "rank": 0,
+    "status": 0,
+    "contestName": "",
+    "contestStatus": 0,
+    "comment": ""
+  },
+  "categoryByMakerLab": "",
+  "boostInfo": {
+    "total": 0,
+    "boostDesignCnt": 0,
+    "boostDesignUserCnt": 0,
+    "canBoost": false,
+    "availableTotal": 0
+  },
+  "preset": {
+    "type": "",
+    "filamentConfig": [],
+    "printerConfig": [],
+    "processConfig": [],
+    "printerSettings": [],
+    "file": {
+      "name": "",
+      "size": 0,
+      "url": ""
+    }
+  },
+  "coverLandscape": "",
+  "coverPortrait": "https://makerworld.bblmw.com/makerworld/model/DSM00000002087198/design/2025-12-07_a325a01bcac4.jpg",
+  "steps": [],
+  "cyberBrick": {
+    "cyberBrickNeeded": false,
+    "mainControlConfig": {
+      "name": "",
+      "size": 0,
+      "url": "",
+      "uniKey": "",
+      "configName": "",
+      "note": "",
+      "encodeKey": "",
+      "encodeHash": "",
+      "fileCover": "",
+      "fileCoverTitle": "",
+      "checkSumFile": "",
+      "checkSum0": ""
+    },
+    "controlConfig": null,
+    "motionConfig": null,
+    "microPython": null,
+    "microPythonType": "",
+    "isOfficialController": false,
+    "controllerCover": {
+      "isRealLifePhoto": 0
+    },
+    "switchCovers": null,
+    "cyberBrickFramework": "",
+    "firmwareVersion": "",
+    "creationProtection": "",
+    "originMicroPython": null
+  },
+  "cyberBrickNeeded": false,
+  "isFeaturedBoms": false,
+  "isFeaturedCyberBrick": false,
+  "paidSetting": {
+    "isPaid": false,
+    "crowdfunding": 0
+  },
+  "hasBacked": false,
+  "isAIGC": false,
+  "crowdfundingInfo": {
+    "projectId": 0,
+    "rewardItemId": 0,
+    "title": "",
+    "subtitle": "",
+    "image": "",
+    "slug": ""
+  },
+  "abTestVariations": {
+    "bomPositionAndPrice": 0
+  },
+  "relateDesignDetail": null,
+  "relateDesignInfo": null,
+  "licenseDescriptionInfo": {
+    "title": "This user content is licensed under the MakerWorld Exclusive License.",
+    "content": "You may create derivative works based on this object, provided that all such derivative works are published exclusively on the MakerWorld platform and include proper attribution to the original creator. You may not share, upload, host, distribute, or publish this object—or any derivative work of this object—on any other digital platform, marketplace, or distribution channel. Commercial use of this object and any derivative works is strictly prohibited. This includes, but is not limited to, selling, renting, sublicensing, or using the object in any context in which you receive monetary compensation or other financial benefits."
+  },
+  "tagsOriginal": [
+    "吸尘器",
+    "吸头",
+    "地毯吸头",
+    "追觅",
+    "扁平吸头"
+  ]
+}

@@ -1,0 +1,1344 @@
+{
+  "id": 2076339,
+  "designType": 0,
+  "title": "RealmeGT8Pro(Multi-FunctionBackModule）",
+  "slug": "realmegt8pro-multi-functionbackmodule",
+  "titleTranslated": "",
+  "coverUrl": "https://makerworld.bblmw.com/makerworld/model/US8c711add7da522/design/2025-12-05_ff3202ad18aaf.jpg",
+  "summary": "<p>&nbsp;</p><h2>Overview 概要</h2><p>&nbsp;</p><p>This project is a three-part modular mechanical system designed for the Realme GT8 Pro.</p><p>It includes:</p><ol><li>Main frame case</li><li>Twist-lock DECO core</li><li>Rear functional module (Stand + SD/Nano SIM storage)</li></ol><p>The twist-lock mechanism allows quick-swap installation without removing the frame case, enabling fast transitions between different rear modules.</p><p><br> </p><p>&nbsp;</p><p>本作品为 Realme GT8 Pro 打造的三段式模块化机械系统，包含：</p><ol><li>主边框壳</li><li>转扭锁 DECO 中枢</li><li>背部功能模组（手机支架＋SD/Nano SIM 隐藏收纳）</li></ol><p>核心结构为快拆式转扭锁机构，无需拆除边框壳即可快速更换背部模组，大幅提升实用性与扩展性。</p><p>&nbsp;</p><p>&nbsp;</p><p>&nbsp;</p><h2>Print Setup &amp; Support Guide  打印配置与支撑说明</h2><p>The model is optimized for PLA + PETG hybrid printing, using material separation to achieve clean, easily removable supports.</p><p>AMS is required to assign specific materials for supports.</p><p><br>AMS Rule:</p><p>White slot = <strong>Support material</strong></p><p>• If your main print uses PLA,<strong> load PETG in the white slot.</strong></p><p>• If your main print uses PETG, <strong>load PLA in the white slot.</strong></p><p><br>This creates a natural separation layer, ensuring perfect support removal and clean supported surfaces.</p><p><br>Example:</p><p>PETG Grey + PETG Green + <strong>PLA White (supports)</strong></p><p>or</p><p>PLA Grey + PLA Green + <strong>PETG White (supports)</strong></p><p><br> </p><p>&nbsp;</p><p>本模型经过优化，可实现 PLA＋PETG 混合打印，利用材料差异达到“<strong>完美拆除支撑</strong>”和“<strong>支撑面光滑完整</strong>”。</p><p>必须使用 AMS 进行材料分槽。</p><p><br>AMS 规则：</p><p>白色槽位 = <strong>支撑专用材料</strong></p><p>• 若主体使用 PLA → 白色槽必须放 <strong>PETG</strong></p><p>• 若主体使用 PETG → 白色槽必须放 <strong>PLA</strong></p><p><br>材料差异将形成天然分离层，支撑轻松剥离且接触面干净利落。</p><p><br>示例配置：</p><p>PETG 灰＋PETG 青＋<strong>PLA 白（支撑）</strong></p><p>或</p><p>PLA 灰＋PLA 青＋<strong>PETG 白（支撑）</strong></p><figure class=\"image\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002076339/design/2025-12-05_ff197384d959.jpg\"></figure><p>&nbsp;</p><figure class=\"image\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002076339/design/2025-12-04_83a75e03442b8.jpg\"></figure><h2>Assembly Guide  组装说明</h2><ol><li>Remove supports after printing. Hybrid materials allow clean separation.</li><li>Install the frame case onto the phone.</li><li>Insert and twist-lock the DECO core.</li><li>Align and press the rear module to snap into the twist-lock system.</li><li>All parts are glue-free and fully modular.</li></ol><p>&nbsp;</p><ol><li>打印完成后拆除支撑，混材结构可轻松剥离。</li><li>安装边框壳于手机本体。</li><li>插入并旋紧转扭锁 DECO 中枢。</li><li>将背部模组对准卡槽并按压即可完成快装或拆卸。</li><li>全部零件皆为免胶结构，可重复拆装。</li></ol><p>&nbsp;</p><figure class=\"image\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002076339/design/2025-12-05_dd8ccc6bd887b8.jpg\"></figure><p>&nbsp;</p><p>&nbsp;</p><h2>Future Expansion 额外内容（后续更新）</h2><p>If this project wins the Realme GT8 Pro device, I will continue building a full modular ecosystem based on the physical phone, including:</p><p>• Photography modules</p><p>• Storage/data modules</p><p>• Tactical tool modules</p><p>• Mounting &amp; extension systems</p><p>• Multi-function advanced backplates</p><p><br>Updates will be added here as new modules are developed.</p><p><br> </p><p>&nbsp;</p><p>若本作品有幸获得 GT8 Pro 实机，我将以实机为基础继续扩展完整的模组化生态，包括：</p><p>• 摄影扩展模组</p><p>• 存储／数据管理模组</p><p>• 战术工具模组</p><p>• 支架与外接扩展系统</p><p>• 多功能复合背板</p><p>&nbsp;</p><p>未来更新内容将持续在此区域补充。</p><p><br> </p><p>———————————————</p><p>&nbsp;</p><p>&nbsp;</p><p>&nbsp;</p><h2><span style=\"color: #E14747\">Update – Back Module: Dual-Leg Mech Unit</span></h2><h2><span style=\"color: #E14747\">更新内容 — 背部功能模组：双足机体单元</span></h2><p>&nbsp;</p><h2>Overview｜概要介绍</h2><p>This update adds a new special back module that does not function as a phone accessory but as a fully designed dual-leg mech unit.</p><p>The mech includes a detachable central cannon and supports three transformation modes.</p><p>This module is presented as a collaborative concept between realme × MakerWorld × V3.6, introducing a collectible mech companion that “travels with the user.”</p><p>&nbsp;</p><p>本次更新新增一个特殊的背部功能模组，它并非手机功能配件，而是一台完整设计的 双足机器人机体。</p><p>机体中间装载一支可拆式大炮，并支持 三种型态。</p><p>此模组以 realme × MakerWorld × V3.6 联名概念呈现，象征“随身携带的机甲伙伴”。</p><p>&nbsp;</p><p>&nbsp;</p><p>&nbsp;</p><h2>Three Modes 三种型态</h2><ol><li><p>Standby Mode</p><p>The mech folds into a compact decorative form that can be mounted on the phone’s back as a visual module.</p></li><li><p>Dual-Leg Mech Mode</p><p>Fully deployed robotic form with articulated leg structure, displaying the design language of a mobile combat unit.</p></li><li><p>Weapon Equipment Mode</p><p>The mech splits into two parts:</p><p>• The main body + legs attach to the Project V mechanical figure’s back</p><p>• The cannon becomes a handheld weapon for the figure</p><p>Forming a complete “equipment upgrade form.”</p></li></ol><p>&nbsp;</p><ol><li><p>待机模式</p><p>机体折叠成紧凑的装饰形态，可安装在手机背后作为外观模组。</p></li><li><p>双足机体模式</p><p>完整展开成为双足战斗机体，展现移动战斗单位的机械语言。</p></li><li><p>武装装备模式</p><p>机体分解成两部分：</p><p>• 主体＋双足安装到 Project V 机械人的背部</p><p>• 大炮由机械人手部握持</p><p>形成完整的“装备强化形态”。</p></li></ol><h2> </h2><h2>Concept 概念说明</h2><p>&nbsp;</p><p>This mech is designed as a special-edition collaboration unit, merging the Realme GT8 Pro modular system with the V3.6 mechanical universe.</p><p>It represents a portable mechanical partner that grows with the user and integrates into both the phone system and the Project V ecosystem.</p><p>&nbsp;</p><p>此机体以特别版形式设计，将 Realme GT8 Pro 的模块化系统与 V3.6 的机械宇宙结合。</p><p>象征一个可与用户同行的随身机械伙伴，同时融入手机模组系统与 Project V 生态中。</p><p>&nbsp;</p><figure class=\"image\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002076339/design/2025-12-01_7042bd94221c18.jpg\"></figure><figure class=\"image\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002076339/design/2025-12-01_01c73324edbe8.jpg\"></figure><figure class=\"image\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002076339/design/2025-12-01_9bffebe49df698.jpg\"></figure><p><br> </p><p>&nbsp;</p><p>&nbsp;</p><p>———————————————</p><p>&nbsp;</p><p>&nbsp;</p><h2><span style=\"color: #E14747\">Update – EVA Edition Expansion </span></h2><h2><span style=\"color: #E14747\">更新内容 — EVA 配色扩展版</span></h2><p>&nbsp;</p><figure class=\"image\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002076339/design/2025-12-05_69e8e89d8d671.jpg\"></figure><p>&nbsp;</p><p><br> </p><p>&nbsp;</p><h2>Overview概要介绍</h2><p>This update introduces the EVA Edition expansion based on the original Realme GT8 Pro modular mech case.</p><p>The EVA edition adds raised mechanical details, EVA-themed structural elements, and redesigned logo components while keeping full compatibility with the original frame, twist-lock DECO core, and rear modules.</p><p>This version is built upon the same mechanical foundation, offering a collectible, character-based visual variant without altering the core system.</p><p>&nbsp;</p><p>本次更新为原版 Realme GT8 Pro 模组化机械壳带来 EVA 配色扩展版。</p><p>在原有结构基础上新增 EVA 专属的凸起机械细节、主题结构元素以及重新设计的标志部件，同时与原版的边框、转扭锁 DECO 中枢与背部模组保持完全兼容。</p><p>此版本为视觉主题延伸，不改变主体结构，是具收藏价值的角色配色款式。</p><p>&nbsp;</p><p>&nbsp;</p><p>&nbsp;</p><h2>Color Variants配色方案</h2><p>&nbsp;</p><p>A complete EVA color expansion pack is included, consisting of 8 variations.</p><p>Each color scheme is visually mapped according to classic EVA units.</p><p>The base model is themed after EVA Unit-01, and additional variants are provided for users who prefer different unit aesthetics.</p><p><br> </p><p>8 EVA Color Variants:</p><p>• Unit-01 (EVA-01) – 2 color variations</p><p>• Unit-00 (EVA-00) – 2 color variations</p><p>• Unit-02 (EVA-02)</p><p>• Unit-06 (EVA-06)</p><p>• Unit-08 (EVA-08)</p><p>• Unit-09 (EVA-09)</p><p><br> </p><p>&nbsp;</p><p>本次更新提供完整的 8 种 EVA 配色方案，均基于原版本体的结构延伸，并以经典 EVA 机体为参考进行配色映射。</p><p>基础版本以 EVA 1 号机（初号机） 为核心，同时提供其他机体的主题外观。</p><p><br> </p><p>8 款配色如下：</p><p>• EVA 1 号机 — 两个配色版本</p><p>• EVA 0 号机 — 两个配色版本</p><p>• EVA 2 号机</p><p>• EVA 6 号机</p><p>• EVA 8 号机</p><p>• EVA 9 号机</p><figure class=\"image\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002076339/design/2025-12-05_636c0a2d35a85.jpg\"></figure><p>Each variant includes its own color reference chart to ensure accurate printing and consistent appearance when using multi-material AMS configurations.</p><p>每一种配色皆附有独立的参考色图，可搭配 AMS 多材料模式进行精准输出，确保成品的一致性与稳定性。</p><p>&nbsp;</p><p>&nbsp;</p><figure class=\"image\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002076339/design/2025-12-05_2f2d60cd9e14c.jpg\"></figure><p>&nbsp;</p><h2><span style=\"color: #E14747\">AMS Color Setup for EVA Edition EVA 版本 AMS 配色说明</span></h2><p>The EVA Edition uses a 4-slot AMS configuration: 3 colors + 1 white support material.</p><p>To ensure clean support removal and accurate color output, the white slot is always reserved for the support material.</p><p>Depending on whether the main model is printed in PLA or PETG, the support material must use the opposite filament type.</p><p><br> </p><p>AMS Rules:</p><p>• Slot 1–3: EVA theme colors</p><p>• <strong>(White): Support material</strong></p><p>• If main EVA colors use PLA, <strong>White must be PETG</strong></p><p>• If main EVA colors use PETG, <strong>White must be PLA</strong></p><p><br>This guarantees a clean separation layer between the model and supports, especially around curved EVA armor shapes and raised themed details.</p><p><br> </p><p>EVA 版本使用 AMS 四槽配置：3 个配色＋1 个白色支撑材料。</p><p>为了达到最佳的拆除支撑效果与稳定的配色表现，白色槽位固定作为支撑材料。</p><p>根据主体材质不同，支撑材料必须使用相反材质。</p><p><br> </p><p>AMS 规则：</p><p>• 1–3 号槽位： EVA主题三色</p><p>• <strong>（白色）： 支撑材料</strong></p><p>• 若主体配色使用 PLA → <strong>白色支撑需使用 PETG</strong></p><p>• 若主体配色使用 PETG → <strong>白色支撑需使用 PLA</strong></p><p><br>此配置能在 EVA 的立体结构、曲面与凸起细节上形成自然分离层，让支撑轻松剥离且表面保持干净完整。</p><figure class=\"image\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002076339/design/2025-12-05_8a8b16406c99e.jpg\"></figure><p><br> </p><p><br> </p><p>———————————————</p><p>&nbsp;</p><p>&nbsp;</p><p>&nbsp;</p><p>&nbsp;</p><p>&nbsp;</p><p>&nbsp;</p><p>&nbsp;</p><p>&nbsp;</p>",
+  "summaryTranslated": "<p>&nbsp;</p><h2>Overview</h2><p>&nbsp;</p><p>This project is a three-part modular mechanical system designed for the Realme GT8 Pro.</p><p>It includes:</p><ol><li>Main frame case</li><li>Twist-lock DECO core</li><li>Rear functional module (Stand + SD/Nano SIM storage)</li></ol><p>The twist-lock mechanism allows quick-swap installation without removing the frame case, enabling fast transitions between different rear modules.</p><p><br> </p><p>&nbsp;</p><p>This project is a three-part modular mechanical system designed for the Realme GT8 Pro, including:</p><ol><li>Main frame case</li><li>Twist-lock DECO core</li><li>Rear functional module (phone stand + SD/Nano SIM hidden storage)</li></ol><p>The core structure is a quick-release twist-lock mechanism, allowing for quick replacement of rear modules without removing the frame case, greatly enhancing practicality and expandability.</p><p>&nbsp;</p><p>&nbsp;</p><p>&nbsp;</p><h2>Print Setup &amp; Support Guide</h2><p>The model is optimized for PLA + PETG hybrid printing, using material separation to achieve clean, easily removable supports.</p><p>AMS is required to assign specific materials for supports.</p><p><br>AMS Rule:</p><p>White slot = <strong>Support material</strong></p><p>• If your main print uses PLA,<strong> load PETG in the white slot.</strong></p><p>• If your main print uses PETG, <strong>load PLA in the white slot.</strong></p><p><br>This creates a natural separation layer, ensuring perfect support removal and clean supported surfaces.</p><p><br>Example:</p><p>PETG Grey + PETG Green + <strong>PLA White (supports)</strong></p><p>or</p><p>PLA Grey + PLA Green + <strong>PETG White (supports)</strong></p><p><br> </p><p>&nbsp;</p><p>This model is optimized for PLA＋PETG hybrid printing, utilizing material differences to achieve \"<strong>perfect support removal</strong>\" and \"<strong>smooth and complete support surfaces</strong>\".</p><p>AMS must be used for material slot assignment.</p><p><br>AMS Rule:</p><p>White slot = <strong>Dedicated support material</strong></p><p>• If the main body uses PLA → the white slot must contain <strong>PETG</strong></p><p>• If the main body uses PETG → the white slot must contain <strong>PLA</strong></p><p><br>The material difference will form a natural separation layer, allowing supports to be easily peeled off and the contact surface to be clean and neat.</p><p><br>Example configuration:</p><p>PETG Grey + PETG Green + <strong>PLA White (supports)</strong></p><p>or</p><p>PLA Grey + PLA Green + <strong>PETG White (supports)</strong></p><figure class=\"image\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002076339/design/2025-12-05_ff197384d959.jpg\"></figure><p>&nbsp;</p><figure class=\"image\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002076339/design/2025-12-04_83a75e03442b8.jpg\"></figure><h2>Assembly Guide</h2><ol><li>Remove supports after printing. Hybrid materials allow clean separation.</li><li>Install the frame case onto the phone.</li><li>Insert and twist-lock the DECO core.</li><li>Align and press the rear module to snap into the twist-lock system.</li><li>All parts are glue-free and fully modular.</li></ol><p>&nbsp;</p><ol><li>Remove supports after printing, the hybrid material structure allows for easy peeling.</li><li>Install the frame case onto the phone body.</li><li>Insert and twist-lock the DECO core.</li><li>Align the rear module with the slot and press to complete quick installation or removal.</li><li>All parts are glue-free and can be repeatedly assembled and disassembled.</li></ol><p>&nbsp;</p><figure class=\"image\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002076339/design/2025-12-05_dd8ccc6bd887b8.jpg\"></figure><p>&nbsp;</p><p>&nbsp;</p><h2>Future Expansion (Subsequent Updates)</h2><p>If this project wins the Realme GT8 Pro device, I will continue building a full modular ecosystem based on the physical phone, including:</p><p>• Photography modules</p><p>• Storage/data modules</p><p>• Tactical tool modules</p><p>• Mounting &amp; extension systems</p><p>• Multi-function advanced backplates</p><p><br>Updates will be added here as new modules are developed.</p><p><br> </p><p>&nbsp;</p><p>If this project is fortunate enough to obtain a physical GT8 Pro device, I will continue to expand a complete modular ecosystem based on the physical device, including:</p><p>• Photography expansion modules</p><p>• Storage/data management modules</p><p>• Tactical tool modules</p><p>• Stand and external expansion systems</p><p>• Multi-functional composite backplates</p><p>&nbsp;</p><p>Future updates will continue to be added in this area.</p><p><br> </p><p>———————————————</p><p>&nbsp;</p><p>&nbsp;</p><p>&nbsp;</p><h2><span style=\"color: #E14747\">Update – Back Module: Dual-Leg Mech Unit</span></h2><h2><span style=\"color: #E14747\">Update Content — Rear Functional Module: Dual-Leg Mech Unit</span></h2><p>&nbsp;</p><h2>Overview</h2><p>This update adds a new special back module that does not function as a phone accessory but as a fully designed dual-leg mech unit.</p><p>The mech includes a detachable central cannon and supports three transformation modes.</p><p>This module is presented as a collaborative concept between realme × MakerWorld × V3.6, introducing a collectible mech companion that “travels with the user.”</p><p>&nbsp;</p><p>This update adds a new special rear functional module, which is not a phone accessory, but a fully designed dual-leg robot body.</p><p>The mech body is equipped with a detachable main cannon and supports three forms.</p><p>This module is presented as a collaborative concept between realme × MakerWorld × V3.6, symbolizing a \"portable mech companion\".</p><p>&nbsp;</p><p>&nbsp;</p><p>&nbsp;</p><h2>Three Modes</h2><ol><li><p>Standby Mode</p><p>The mech folds into a compact decorative form that can be mounted on the phone’s back as a visual module.</p></li><li><p>Dual-Leg Mech Mode</p><p>Fully deployed robotic form with articulated leg structure, displaying the design language of a mobile combat unit.</p></li><li><p>Weapon Equipment Mode</p><p>The mech splits into two parts:</p><p>• The main body + legs attach to the Project V mechanical figure’s back</p><p>• The cannon becomes a handheld weapon for the figure</p><p>Forming a complete “equipment upgrade form.”</p></li></ol><p>&nbsp;</p><ol><li><p>Standby Mode</p><p>The mech folds into a compact decorative form that can be mounted on the back of the phone as a visual module.</p></li><li><p>Dual-Leg Mech Mode</p><p>Fully deployed as a dual-leg combat mech, showcasing the mechanical language of a mobile combat unit.</p></li><li><p>Weapon Equipment Mode</p><p>The mech disassembles into two parts:</p><p>• The main body + legs are attached to the back of the Project V mechanical figure</p><p>• The main cannon is held in the figure's hand</p><p>Forming a complete \"equipment enhancement form\".</p></li></ol><h2> </h2><h2>Concept</h2><p>&nbsp;</p><p>This mech is designed as a special-edition collaboration unit, merging the Realme GT8 Pro modular system with the V3.6 mechanical universe.</p><p>It represents a portable mechanical partner that grows with the user and integrates into both the phone system and the Project V ecosystem.</p><p>&nbsp;</p><p>This mech is designed as a special edition, combining the Realme GT8 Pro modular system with the V3.6 mechanical universe.</p><p>Symbolizing a portable mech companion that can accompany the user, while integrating into both the phone module system and the Project V ecosystem.</p><p>&nbsp;</p><figure class=\"image\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002076339/design/2025-12-01_7042bd94221c18.jpg\"></figure><figure class=\"image\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002076339/design/2025-12-01_01c73324edbe8.jpg\"></figure><figure class=\"image\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002076339/design/2025-12-01_9bffebe49df698.jpg\"></figure><p><br> </p><p>&nbsp;</p><p>&nbsp;</p><p>———————————————</p><p>&nbsp;</p><p>&nbsp;</p><h2><span style=\"color: #E14747\">Update – EVA Edition Expansion </span></h2><h2><span style=\"color: #E14747\">Update Content — EVA Color Scheme Expansion</span></h2><p>&nbsp;</p><figure class=\"image\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002076339/design/2025-12-05_69e8e89d8d671.jpg\"></figure><p>&nbsp;</p><p><br> </p><p>&nbsp;</p><h2>Overview</h2><p>This update introduces the EVA Edition expansion based on the original Realme GT8 Pro modular mech case.</p><p>The EVA edition adds raised mechanical details, EVA-themed structural elements, and redesigned logo components while keeping full compatibility with the original frame, twist-lock DECO core, and rear modules.</p><p>This version is built upon the same mechanical foundation, offering a collectible, character-based visual variant without altering the core system.</p><p>&nbsp;</p><p>This update introduces the EVA color scheme expansion for the original Realme GT8 Pro modular mech case.</p><p>Based on the original structure, it adds EVA-exclusive raised mechanical details, theme-based structural elements, and redesigned logo components, while maintaining full compatibility with the original frame, twist-lock DECO core, and rear modules.</p><p>This version is a visual theme extension that does not change the main structure, making it a collectible character color scheme.</p><p>&nbsp;</p><p>&nbsp;</p><p>&nbsp;</p><h2>Color Variants</h2><p>&nbsp;</p><p>A complete EVA color expansion pack is included, consisting of 8 variations.</p><p>Each color scheme is visually mapped according to classic EVA units.</p><p>The base model is themed after EVA Unit-01, and additional variants are provided for users who prefer different unit aesthetics.</p><p><br> </p><p>8 EVA Color Variants:</p><p>• Unit-01 (EVA-01) – 2 color variations</p><p>• Unit-00 (EVA-00) – 2 color variations</p><p>• Unit-02 (EVA-02)</p><p>• Unit-06 (EVA-06)</p><p>• Unit-08 (EVA-08)</p><p>• Unit-09 (EVA-09)</p><p><br> </p><p>&nbsp;</p><p>This update provides a complete set of 8 EVA color schemes, all based on the structural extension of the original body and color-mapped according to classic EVA units.</p><p>The basic version centers around EVA Unit-01 (Shogoki), while also offering themed appearances for other units.</p><p><br> </p><p>The 8 color schemes are as follows:</p><p>• EVA Unit-01 — two color versions</p><p>• EVA Unit-00 — two color versions</p><p>• EVA Unit-02</p><p>• EVA Unit-06</p><p>• EVA Unit-08</p><p>• EVA Unit-09</p><figure class=\"image\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002076339/design/2025-12-05_636c0a2d35a85.jpg\"></figure><p>Each variant includes its own color reference chart to ensure accurate printing and consistent appearance when using multi-material AMS configurations.</p><p>Each color scheme comes with an independent color reference chart, which can be used with AMS multi-material mode for accurate output, ensuring the consistency and stability of the finished product.</p><p>&nbsp;</p><p>&nbsp;</p><figure class=\"image\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002076339/design/2025-12-05_2f2d60cd9e14c.jpg\"></figure><p>&nbsp;</p><h2><span style=\"color: #E14747\">AMS Color Setup for EVA Edition</span></h2><p>The EVA Edition uses a 4-slot AMS configuration: 3 colors + 1 white support material.</p><p>To ensure clean support removal and accurate color output, the white slot is always reserved for the support material.</p><p>Depending on whether the main model is printed in PLA or PETG, the support material must use the opposite filament type.</p><p><br> </p><p>AMS Rules:</p><p>• Slot 1–3: EVA theme colors</p><p>• <strong>(White): Support material</strong></p><p>• If main EVA colors use PLA, <strong>White must be PETG</strong></p><p>• If main EVA colors use PETG, <strong>White must be PLA</strong></p><p><br>This guarantees a clean separation layer between the model and supports, especially around curved EVA armor shapes and raised themed details.</p><p><br> </p><p>The EVA Edition uses a 4-slot AMS configuration: 3 colors + 1 white support material.</p><p>To achieve the best support removal effect and stable color performance, the white slot is fixed as support material.</p><p>Depending on the main material, the support material must use the opposite type.</p><p><br> </p><p>AMS Rules:</p><p>• Slots 1–3: EVA theme colors</p><p>• <strong>(White): Support material</strong></p><p>• If the main color scheme uses PLA → <strong>white support must use PETG</strong></p><p>• If the main color scheme uses PETG → <strong>white support must use PLA</strong></p><p><br>This configuration creates a natural separation layer on the EVA's three-dimensional structure, curved surfaces, and raised details, allowing supports to be easily peeled off and the surface to remain clean and complete.</p><figure class=\"image\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002076339/design/2025-12-05_8a8b16406c99e.jpg\"></figure><p><br> </p><p><br> </p><p>———————————————</p><p>&nbsp;</p><p>&nbsp;</p><p>&nbsp;</p><p>&nbsp;</p><p>&nbsp;</p><p>&nbsp;</p><p>&nbsp;</p><p>&nbsp;</p>",
+  "likeCount": 39,
+  "collectionCount": 40,
+  "shareCount": 0,
+  "printCount": 1,
+  "commentCount": 2,
+  "downloadCount": 14,
+  "rawModelFileDownloadCount": 1,
+  "readCount": 0,
+  "tags": [
+    "phone case",
+    "phone case accessory",
+    "phone",
+    "CASE",
+    "case",
+    "realme",
+    "realme gt8 pro",
+    "deco",
+    "phone 1 stand",
+    "phoneaccessories",
+    "cyberpunk",
+    "Cyberpunk 2077",
+    "Realme gt8 pro",
+    "Realme GT8 Pro Deco",
+    "Realme",
+    "EVA",
+    "neongenesisevangelion",
+    "Neon Genesis Evangelion",
+    "Neon Genesis Evangelion",
+    "Robot",
+    "concept art",
+    "mechanical",
+    "sci fi"
+  ],
+  "tagsTranslated": [
+    "phone case",
+    "phone case accessory",
+    "phone",
+    "CASE",
+    "case",
+    "realme",
+    "realme gt8 pro",
+    "deco",
+    "phone 1 stand",
+    "phoneaccessories",
+    "cyberpunk",
+    "Cyberpunk 2077",
+    "Realme gt8 pro",
+    "Realme GT8 Pro Deco",
+    "Realme",
+    "EVA",
+    "neongenesisevangelion",
+    "Neon Genesis Evangelion",
+    "Neon Genesis Evangelion",
+    "Robot",
+    "concept art",
+    "mechanical",
+    "sci fi"
+  ],
+  "designCreator": {
+    "uid": 1589518822,
+    "name": "V3.6",
+    "avatar": "https://public-cdn.bblmw.com/avatar/91ae7a90-c4f4-11ef-ba80-21222308b0a2.jpg",
+    "fanCount": 3745,
+    "followCount": 28,
+    "isFollowed": false,
+    "isBlacklist": false,
+    "certificated": false,
+    "handle": "V3.6",
+    "level": 22,
+    "gradeType": 3,
+    "canBeSubscribed": true,
+    "availableCreatorMembershipLevelCnt": 2,
+    "gotoPersonalHomepage": true,
+    "socialPreferenceMainSwitch": 1,
+    "blockUserChat": 1,
+    "blockUserCommentOrRatingOnModelOrProfile": 0,
+    "blockUserCommentOnPost": 0,
+    "blockUserMentionMe": 0
+  },
+  "designCreatorCustomization": {
+    "designHeader": "",
+    "designHeaderTranslated": "",
+    "designFooter": "<boostme><boosttitle>Boost Me</boosttitle><boostcontent>Every boost is a spark that lights my creative journey.\nYour support becomes the seed of the next creation.</boostcontent></boostme><commercialme><commercialtitle>Membership</commercialtitle><commercialcontent>Membership unlocks full commercial rights.\nSell prints, remix my designs, and build your own creative pipeline based on my work.\nEvery membership is a direct investment into future projects \n creation isn’t easy, but your support keeps the engine running.</commercialcontent></commercialme>",
+    "designFooterTranslated": ""
+  },
+  "categories": [
+    {
+      "id": 307,
+      "name": "Other Hobby & DIY",
+      "slug": "",
+      "picUrl": "",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    },
+    {
+      "id": 300,
+      "name": "Hobby & DIY",
+      "slug": "",
+      "picUrl": "https://public-cdn.bambulab.com/category/hobbydiy.svg",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    }
+  ],
+  "modelId": "US8c711add7da522",
+  "hasLike": false,
+  "hasDislike": false,
+  "hasCollect": false,
+  "instances": [
+    {
+      "id": 2243146,
+      "profileId": 503847020,
+      "profile2dId": "",
+      "status": 1,
+      "title": "0.16mm layer, 2 walls, 25% infill",
+      "titleTranslated": "",
+      "summary": "",
+      "summaryTranslated": "",
+      "createTime": "2025-12-04T16:17:44Z",
+      "updateTime": "2025-12-08T10:09:45Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "2025-12-05_ec0c812e236ba8.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US8c711add7da522/503847020/instance/2025-12-05_ec0c812e236ba8.jpg",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "N2S",
+            "devProductName": "A1",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "C12",
+              "devProductName": "P1S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "Deco+Case",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US8c711add7da522/503847020/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 19525,
+              "weight": 73,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PETG",
+                  "color": "#5A657B",
+                  "usedM": "13.04",
+                  "usedG": "40"
+                },
+                {
+                  "id": "2",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "5.23",
+                  "usedG": "16"
+                },
+                {
+                  "id": "3",
+                  "type": "PETG",
+                  "color": "#24E017",
+                  "usedM": "5.45",
+                  "usedG": "17"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 2,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_2.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US8c711add7da522/503847020/instance/plate_2.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 8210,
+              "weight": 37,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PETG",
+                  "color": "#5A657B",
+                  "usedM": "6.31",
+                  "usedG": "20"
+                },
+                {
+                  "id": "2",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "1.59",
+                  "usedG": "5"
+                },
+                {
+                  "id": "3",
+                  "type": "PETG",
+                  "color": "#24E017",
+                  "usedM": "3.69",
+                  "usedG": "12"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 27735,
+      "weight": 110,
+      "instanceCreator": {
+        "uid": 1589518822,
+        "name": "V3.6",
+        "avatar": "https://public-cdn.bblmw.com/avatar/91ae7a90-c4f4-11ef-ba80-21222308b0a2.jpg",
+        "fanCount": 3745,
+        "followCount": 28,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "V3.6",
+        "level": 22,
+        "gradeType": 3,
+        "canBeSubscribed": true,
+        "availableCreatorMembershipLevelCnt": 2,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/US8c711add7da522/503847020/instance/2025-12-05_ec0c812e236ba8.jpg",
+      "materialCnt": 3,
+      "isDefault": false,
+      "materialColorCnt": 3,
+      "needAms": true,
+      "instanceFilaments": [
+        {
+          "type": "PETG",
+          "color": "#5A657B",
+          "usedM": "19.35",
+          "usedG": "60"
+        },
+        {
+          "type": "PLA",
+          "color": "#FFFFFF",
+          "usedM": "6.82",
+          "usedG": "21"
+        },
+        {
+          "type": "PETG",
+          "color": "#24E017",
+          "usedM": "9.14",
+          "usedG": "29"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-04T16:17:28Z",
+      "downloadCount": 9,
+      "printCount": 0,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "2025-12-05_ec0c812e236ba8.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US8c711add7da522/503847020/instance/2025-12-05_ec0c812e236ba8.jpg",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    },
+    {
+      "id": 2243185,
+      "profileId": 503864470,
+      "profile2dId": "",
+      "status": 1,
+      "title": "EVA Edition Expansion",
+      "titleTranslated": "",
+      "summary": "",
+      "summaryTranslated": "",
+      "createTime": "2025-12-04T16:25:58Z",
+      "updateTime": "2025-12-07T11:39:46Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "IMG_3388.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US8c711add7da522/503864470/instance/2025-12-05_7b2d63b12f6fb8.jpg",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "N2S",
+            "devProductName": "A1",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "C12",
+              "devProductName": "P1S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "Deco+Case",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US8c711add7da522/503864470/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 24039,
+              "weight": 94,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PETG",
+                  "color": "#5E00B3",
+                  "usedM": "12.23",
+                  "usedG": "38"
+                },
+                {
+                  "id": "2",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "6.49",
+                  "usedG": "20"
+                },
+                {
+                  "id": "3",
+                  "type": "PETG",
+                  "color": "#2EFF06",
+                  "usedM": "6.89",
+                  "usedG": "22"
+                },
+                {
+                  "id": "4",
+                  "type": "PETG",
+                  "color": "#000000",
+                  "usedM": "4.49",
+                  "usedG": "14"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 2,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_2.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US8c711add7da522/503864470/instance/plate_2.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 11892,
+              "weight": 50,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PETG",
+                  "color": "#5E00B3",
+                  "usedM": "3.77",
+                  "usedG": "12"
+                },
+                {
+                  "id": "2",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "2.12",
+                  "usedG": "7"
+                },
+                {
+                  "id": "3",
+                  "type": "PETG",
+                  "color": "#2EFF06",
+                  "usedM": "3.96",
+                  "usedG": "13"
+                },
+                {
+                  "id": "4",
+                  "type": "PETG",
+                  "color": "#000000",
+                  "usedM": "5.88",
+                  "usedG": "18"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 35931,
+      "weight": 144,
+      "instanceCreator": {
+        "uid": 1589518822,
+        "name": "V3.6",
+        "avatar": "https://public-cdn.bblmw.com/avatar/91ae7a90-c4f4-11ef-ba80-21222308b0a2.jpg",
+        "fanCount": 3745,
+        "followCount": 28,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "V3.6",
+        "level": 22,
+        "gradeType": 3,
+        "canBeSubscribed": true,
+        "availableCreatorMembershipLevelCnt": 2,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/US8c711add7da522/503864470/instance/2025-12-05_7b2d63b12f6fb8.jpg",
+      "materialCnt": 4,
+      "isDefault": false,
+      "materialColorCnt": 4,
+      "needAms": true,
+      "instanceFilaments": [
+        {
+          "type": "PETG",
+          "color": "#5E00B3",
+          "usedM": "16.00",
+          "usedG": "50"
+        },
+        {
+          "type": "PLA",
+          "color": "#FFFFFF",
+          "usedM": "8.61",
+          "usedG": "27"
+        },
+        {
+          "type": "PETG",
+          "color": "#2EFF06",
+          "usedM": "10.85",
+          "usedG": "35"
+        },
+        {
+          "type": "PETG",
+          "color": "#000000",
+          "usedM": "10.37",
+          "usedG": "32"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-04T16:30:12Z",
+      "downloadCount": 3,
+      "printCount": 0,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "IMG_3388.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US8c711add7da522/503864470/instance/2025-12-05_7b2d63b12f6fb8.jpg",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    },
+    {
+      "id": 2243188,
+      "profileId": 503865495,
+      "profile2dId": "",
+      "status": 1,
+      "title": "Dual-Leg Mech Unit",
+      "titleTranslated": "",
+      "summary": "",
+      "summaryTranslated": "",
+      "createTime": "2025-12-04T16:26:24Z",
+      "updateTime": "2025-12-07T10:53:05Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "IMG_3381.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US8c711add7da522/503865495/instance/2025-12-05_cbc42dce77e85.jpg",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "N2S",
+            "devProductName": "A1",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "C12",
+              "devProductName": "P1S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "Deco+Case",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US8c711add7da522/503865495/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 7123,
+              "weight": 21,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PETG",
+                  "color": "#5A657B",
+                  "usedM": "6.65",
+                  "usedG": "21"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 2,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_2.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US8c711add7da522/503865495/instance/plate_2.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 28316,
+              "weight": 95,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PETG",
+                  "color": "#5A657B",
+                  "usedM": "16.18",
+                  "usedG": "50"
+                },
+                {
+                  "id": "2",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "3.09",
+                  "usedG": "10"
+                },
+                {
+                  "id": "3",
+                  "type": "PETG",
+                  "color": "#24E017",
+                  "usedM": "11.15",
+                  "usedG": "35"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 35439,
+      "weight": 116,
+      "instanceCreator": {
+        "uid": 1589518822,
+        "name": "V3.6",
+        "avatar": "https://public-cdn.bblmw.com/avatar/91ae7a90-c4f4-11ef-ba80-21222308b0a2.jpg",
+        "fanCount": 3745,
+        "followCount": 28,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "V3.6",
+        "level": 22,
+        "gradeType": 3,
+        "canBeSubscribed": true,
+        "availableCreatorMembershipLevelCnt": 2,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/US8c711add7da522/503865495/instance/2025-12-05_cbc42dce77e85.jpg",
+      "materialCnt": 3,
+      "isDefault": false,
+      "materialColorCnt": 3,
+      "needAms": true,
+      "instanceFilaments": [
+        {
+          "type": "PETG",
+          "color": "#5A657B",
+          "usedM": "22.83",
+          "usedG": "71"
+        },
+        {
+          "type": "PLA",
+          "color": "#FFFFFF",
+          "usedM": "3.09",
+          "usedG": "10"
+        },
+        {
+          "type": "PETG",
+          "color": "#24E017",
+          "usedM": "11.15",
+          "usedG": "35"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-04T16:30:53Z",
+      "downloadCount": 2,
+      "printCount": 1,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "IMG_3381.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US8c711add7da522/503865495/instance/2025-12-05_cbc42dce77e85.jpg",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    }
+  ],
+  "license": "Standard Digital File License",
+  "allowReCreation": false,
+  "nsfw": false,
+  "originals": [],
+  "createTime": "2025-12-04T16:17:28Z",
+  "updateTime": "2025-12-08T10:09:45Z",
+  "modelSource": 1,
+  "designExtension": {
+    "design_setting": {
+      "allowOthersProfile": false,
+      "submitAsPrivate": false,
+      "designUpdateMsg": {
+        "noticeInstanceAuthor": false,
+        "noticeDownloadUser": false,
+        "content": "",
+        "images": null
+      },
+      "makerLab": "",
+      "makerLabVersion": ""
+    },
+    "design_pictures": [
+      {
+        "name": "cover",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US8c711add7da522/design/2025-12-05_ff3202ad18aaf.jpg",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "IMG_3379.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US8c711add7da522/design/2025-12-05_00d3064bc98be8.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "IMG_3380.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US8c711add7da522/design/2025-12-05_63692e67318c28.jpg",
+        "isRealLifePhoto": -1
+      },
+      {
+        "name": "IMG_3381.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US8c711add7da522/design/2025-12-05_7e0d879e6cf448.jpg",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "IMG_3383.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US8c711add7da522/design/2025-12-05_619859e77c5698.jpg",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "IMG_3385.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US8c711add7da522/design/2025-12-05_6d9c8d7c125cd.jpg",
+        "isRealLifePhoto": 0
+      }
+    ],
+    "design_bom": [],
+    "design_guide": [
+      {
+        "name": "Back Module- Dual-Leg Mech Unit.pdf",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US8c711add7da522/design/2025-12-01_0ba5bf053ecee8.pdf",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "GT8PRO.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US8c711add7da522/design/2025-12-01_e50c32ff57aa48.jpg",
+        "isRealLifePhoto": 0
+      }
+    ],
+    "design_other": [],
+    "model_files": [
+      {
+        "thumbnailName": "GT8Pro.jpeg",
+        "thumbnailSize": 0,
+        "thumbnailUrl": "",
+        "modelName": "GT8Pro.zip",
+        "modelSize": 20280518,
+        "modelUrl": "",
+        "modelType": "zip",
+        "modelUpdateTime": "2025-11-28T11:32:30.095Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "54c9670e-e40b-4edd-9b9a-1d29e7ddaf6c",
+        "children": null
+      }
+    ],
+    "instances_order": [],
+    "boms_needed": true,
+    "boms": [],
+    "boms_of_filaments": [],
+    "boms_of_materials": [],
+    "boms_v2": [
+      {
+        "sku": "b-mg001",
+        "spuName": "Bambu Lab Stickers",
+        "handle": "bambu-lab-stickers",
+        "quantity": 1,
+        "productProperyList": [
+          {
+            "key": "Item",
+            "keyId": "583538825744007168",
+            "values": [
+              {
+                "value": "Bambu Lab Stickers - MG001",
+                "valueId": "583538825744007169",
+                "colorImage": ""
+              },
+              {
+                "value": "1:16 scale Formula One Model Car, F1 - ZH111",
+                "valueId": "656636598893252609",
+                "colorImage": ""
+              }
+            ]
+          }
+        ],
+        "productSkuList": [
+          {
+            "sku": "b-mg001",
+            "skuId": "583538825744007170",
+            "skuName": "Bambu Lab Stickers - MG001",
+            "price": 2.49,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/c894fa45ed494150a8409621a7459c4e/B-MG001-1.jpg",
+            "productProperties": [
+              {
+                "key": "Item",
+                "keyId": "583538825744007168",
+                "value": "Bambu Lab Stickers - MG001",
+                "valueId": "583538825744007169"
+              }
+            ],
+            "priceStr": "$2.49 USD",
+            "promotionInfo": {
+              "price": 1.99,
+              "priceStr": "$1.99 USD",
+              "priceType": 2,
+              "priceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 20,
+                  "valueStr": "20",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 1,
+                  "valueStr": "1"
+                }
+              },
+              "priceDiscount": 20,
+              "lowestPrice": 1.49,
+              "lowestPriceStr": "$1.49",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 5,
+                  "valueStr": "5"
+                }
+              }
+            }
+          },
+          {
+            "sku": "b-zh111",
+            "skuId": "656636598893252610",
+            "skuName": "1:16 scale Formula One Model Car, F1 - ZH111",
+            "price": 4.6,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/395f5cc750f44515b7f59c5e79b58142/B-ZH111.png",
+            "productProperties": [
+              {
+                "key": "Item",
+                "keyId": "583538825744007168",
+                "value": "1:16 scale Formula One Model Car, F1 - ZH111",
+                "valueId": "656636598893252609"
+              }
+            ],
+            "priceStr": "$4.60 USD",
+            "promotionInfo": {
+              "price": 3.68,
+              "priceStr": "$3.68 USD",
+              "priceType": 2,
+              "priceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 20,
+                  "valueStr": "20",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 1,
+                  "valueStr": "1"
+                }
+              },
+              "priceDiscount": 20,
+              "lowestPrice": 2.76,
+              "lowestPriceStr": "$2.76",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 5,
+                  "valueStr": "5"
+                }
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "boms_of_filaments_v2": [],
+    "boms_of_materials_v2": [],
+    "boms_of_other_parts": "",
+    "boms_of_other_part_list": [],
+    "boms_links": [],
+    "preset": {
+      "type": "",
+      "filamentConfig": [],
+      "printerConfig": [],
+      "processConfig": [],
+      "printerSettings": [],
+      "file": {
+        "name": "",
+        "size": 0,
+        "url": ""
+      }
+    },
+    "bomsRegion": {
+      "name": "USA",
+      "icon": "https://makerworld.bblmw.com/makerworld/product/public/us.png",
+      "link": "https://us.store.bambulab.com/?skr=yes",
+      "countries": [
+        "United States"
+      ]
+    }
+  },
+  "status": 1,
+  "defaultInstanceId": 2243146,
+  "isStaffPicked": false,
+  "pickReason": "",
+  "isPrintable": true,
+  "isOfficial": false,
+  "isPointRedeemable": false,
+  "pointRedeemDetail": {
+    "price": 0,
+    "sku": "",
+    "status": 0
+  },
+  "isAlreadyRedeemed": false,
+  "isExclusive": true,
+  "designCustomizeCount": 0,
+  "customizedByMakerLab": false,
+  "contest": {
+    "contestId": 117,
+    "rank": 0,
+    "status": 1,
+    "contestName": "realme GT8 Pro Deco Design Contest",
+    "contestStatus": 2,
+    "comment": ""
+  },
+  "categoryByMakerLab": "",
+  "boostInfo": {
+    "total": 0,
+    "boostDesignCnt": 0,
+    "boostDesignUserCnt": 0,
+    "canBoost": false,
+    "availableTotal": 0
+  },
+  "preset": {
+    "type": "",
+    "filamentConfig": [],
+    "printerConfig": [],
+    "processConfig": [],
+    "printerSettings": [],
+    "file": {
+      "name": "",
+      "size": 0,
+      "url": ""
+    }
+  },
+  "coverLandscape": "",
+  "coverPortrait": "https://makerworld.bblmw.com/makerworld/model/US8c711add7da522/design/2025-12-05_054f2941cd47a8.jpg",
+  "steps": [],
+  "cyberBrick": {
+    "cyberBrickNeeded": false,
+    "mainControlConfig": {
+      "name": "",
+      "size": 0,
+      "url": "",
+      "uniKey": "",
+      "configName": "",
+      "note": "",
+      "encodeKey": "",
+      "encodeHash": "",
+      "fileCover": "",
+      "fileCoverTitle": "",
+      "checkSumFile": "",
+      "checkSum0": ""
+    },
+    "controlConfig": null,
+    "motionConfig": null,
+    "microPython": null,
+    "microPythonType": "",
+    "isOfficialController": false,
+    "controllerCover": {
+      "isRealLifePhoto": 0
+    },
+    "switchCovers": null,
+    "cyberBrickFramework": "",
+    "firmwareVersion": "",
+    "creationProtection": "",
+    "originMicroPython": null
+  },
+  "cyberBrickNeeded": false,
+  "isFeaturedBoms": false,
+  "isFeaturedCyberBrick": false,
+  "paidSetting": {
+    "isPaid": false,
+    "crowdfunding": 0
+  },
+  "hasBacked": false,
+  "isAIGC": false,
+  "crowdfundingInfo": {
+    "projectId": 0,
+    "rewardItemId": 0,
+    "title": "",
+    "subtitle": "",
+    "image": "",
+    "slug": ""
+  },
+  "abTestVariations": {
+    "bomPositionAndPrice": 0
+  },
+  "relateDesignDetail": null,
+  "relateDesignInfo": null,
+  "licenseDescriptionInfo": {
+    "title": "This user content is licensed under a Standard Digital File License.",
+    "content": "You shall not share, sub-license, sell, rent, host, transfer, or distribute in any way the digital or 3D printed versions of this object, nor any other derivative work of this object in its digital or physical format (including - but not limited to - remixes of this object, and hosting on other digital platforms). The objects may not be used without permission in any way whatsoever in which you charge money, or collect fees."
+  },
+  "tagsOriginal": [
+    "phone case",
+    "phone case accessory",
+    "phone",
+    "CASE",
+    "case",
+    "realme",
+    "realme gt8 pro",
+    "deco",
+    "phone 1 stand",
+    "phoneaccessories",
+    "cyberpunk",
+    "Cyberpunk 2077",
+    "真我 gt8 pro",
+    "真我 gt8 pro deco",
+    "真我",
+    "EVA",
+    "neongenesisevangelion",
+    "新世纪福音战士",
+    "EVANGELION",
+    "Robot",
+    "concept art",
+    "mechanical",
+    "sci fi"
+  ]
+}

@@ -1,0 +1,681 @@
+{
+  "id": 2073835,
+  "designType": 0,
+  "title": "Classic lamp bambu lab led kit 001",
+  "slug": "classic-lamp-bambu-lab-led-kit-001",
+  "titleTranslated": "",
+  "coverUrl": "https://makerworld.bblmw.com/makerworld/model/US8e275c83218118/design/2025-12-06_6927fa553b33f8.jpg",
+  "summary": "<boostme><boosttitle>Boost Me</boosttitle><boostcontent>Boost me for free. It helps me a lot to keep creating </boostcontent></boostme><p>I made designed this Classic inspired lamp, so it can be used with an led puck or similar.</p><p>&nbsp;</p><p>The print profile has variable layer height to smooth out the allmost level surfaces.</p><p>You will need a bit of glue to hold the part together.</p><p>NOTE: PLEASE MESSURE THE ON/OFF SWITCH ON YOUR CABLE. THE HOLE FOR THE PLUG IS MADE A BIT LARGER THAN THE LAST MODEL.</p><p>THE HOLE IS 19MM</p><p>&nbsp;</p><p>The shade is made with Powered by MakerWorld-Make My Vase (https://makerworld.com/makerlab/makeMyVase)</p>",
+  "summaryTranslated": "",
+  "likeCount": 37,
+  "collectionCount": 70,
+  "shareCount": 0,
+  "printCount": 6,
+  "commentCount": 3,
+  "downloadCount": 24,
+  "rawModelFileDownloadCount": 1,
+  "readCount": 0,
+  "tags": [
+    "led kit 001",
+    "classic",
+    "lamp",
+    "Light",
+    "scandinavian",
+    "Holmegaard"
+  ],
+  "tagsTranslated": [
+    "led kit 001",
+    "classic",
+    "lamp",
+    "Light",
+    "scandinavian",
+    "Holmegaard"
+  ],
+  "designCreator": {
+    "uid": 2470335116,
+    "name": "Glenn",
+    "avatar": "https://public-cdn.bblmw.com/avatar/2470335116/2025-11-24_2caf281b132dc.jpg",
+    "fanCount": 10,
+    "followCount": 3,
+    "isFollowed": false,
+    "isBlacklist": false,
+    "certificated": false,
+    "handle": "user_2470335116",
+    "level": 13,
+    "gradeType": 2,
+    "canBeSubscribed": false,
+    "availableCreatorMembershipLevelCnt": 0,
+    "gotoPersonalHomepage": true,
+    "socialPreferenceMainSwitch": 1,
+    "blockUserChat": 1,
+    "blockUserCommentOrRatingOnModelOrProfile": 0,
+    "blockUserCommentOnPost": 0,
+    "blockUserMentionMe": 0
+  },
+  "designCreatorCustomization": {
+    "designHeader": "",
+    "designHeaderTranslated": "",
+    "designFooter": "",
+    "designFooterTranslated": ""
+  },
+  "categories": [
+    {
+      "id": 401,
+      "name": "Decor",
+      "slug": "",
+      "picUrl": "",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    },
+    {
+      "id": 400,
+      "name": "Household",
+      "slug": "",
+      "picUrl": "https://public-cdn.bambulab.com/category/household.svg",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    }
+  ],
+  "modelId": "US8e275c83218118",
+  "hasLike": false,
+  "hasDislike": false,
+  "hasCollect": false,
+  "instances": [
+    {
+      "id": 2240176,
+      "profileId": 508003367,
+      "profile2dId": "",
+      "status": 1,
+      "title": "0.2mm layer, 2 walls, 15% infill",
+      "titleTranslated": "",
+      "summary": "",
+      "summaryTranslated": "",
+      "createTime": "2025-12-03T21:51:10Z",
+      "updateTime": "2025-12-07T16:45:09Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "2025-12-03_3823b12ad508b.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US8e275c83218118/508003367/instance/2025-12-03_3823b12ad508b.jpg",
+              "isRealLifePhoto": 1
+            },
+            {
+              "name": "IMG_4376.jpeg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US8e275c83218118/508003367/instance/2025-12-03_ca3dcb2a6d8af8.jpeg",
+              "isRealLifePhoto": 1
+            },
+            {
+              "name": "IMG_4377.JPG",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US8e275c83218118/508003367/instance/2025-12-03_74b0979ff01f38.jpg",
+              "isRealLifePhoto": 1
+            },
+            {
+              "name": "IMG_4378.JPG",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US8e275c83218118/508003367/instance/2025-12-03_c4038cec4418.jpg",
+              "isRealLifePhoto": 1
+            },
+            {
+              "name": "IMG_4379.JPG",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US8e275c83218118/508003367/instance/2025-12-03_24dd140df75f5.jpg",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "C12",
+            "devProductName": "P1S",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N2S",
+              "devProductName": "A1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US8e275c83218118/508003367/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 7446,
+              "weight": 69,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PETG",
+                  "color": "#FFFFFF",
+                  "usedM": "22.30",
+                  "usedG": "69"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 2,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_2.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US8e275c83218118/508003367/instance/plate_2.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 4082,
+              "weight": 23,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PETG",
+                  "color": "#FFFFFF",
+                  "usedM": "7.28",
+                  "usedG": "23"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 3,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_3.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US8e275c83218118/508003367/instance/plate_3.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 11266,
+              "weight": 95,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PETG",
+                  "color": "#FFFFFF",
+                  "usedM": "30.74",
+                  "usedG": "95"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 22794,
+      "weight": 187,
+      "instanceCreator": {
+        "uid": 2470335116,
+        "name": "Glenn",
+        "avatar": "https://public-cdn.bblmw.com/avatar/2470335116/2025-11-24_2caf281b132dc.jpg",
+        "fanCount": 10,
+        "followCount": 3,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "user_2470335116",
+        "level": 13,
+        "gradeType": 2,
+        "canBeSubscribed": false,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/US8e275c83218118/508003367/instance/2025-12-03_3823b12ad508b.jpg",
+      "materialCnt": 1,
+      "isDefault": false,
+      "materialColorCnt": 1,
+      "needAms": false,
+      "instanceFilaments": [
+        {
+          "type": "PETG",
+          "color": "#FFFFFF",
+          "usedM": "60.32",
+          "usedG": "187"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-07T12:31:32Z",
+      "downloadCount": 23,
+      "printCount": 6,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "2025-12-03_3823b12ad508b.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US8e275c83218118/508003367/instance/2025-12-03_3823b12ad508b.jpg",
+          "isRealLifePhoto": 1
+        },
+        {
+          "name": "IMG_4376.jpeg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US8e275c83218118/508003367/instance/2025-12-03_ca3dcb2a6d8af8.jpeg",
+          "isRealLifePhoto": 1
+        },
+        {
+          "name": "IMG_4377.JPG",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US8e275c83218118/508003367/instance/2025-12-03_74b0979ff01f38.jpg",
+          "isRealLifePhoto": 1
+        },
+        {
+          "name": "IMG_4378.JPG",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US8e275c83218118/508003367/instance/2025-12-03_c4038cec4418.jpg",
+          "isRealLifePhoto": 1
+        },
+        {
+          "name": "IMG_4379.JPG",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US8e275c83218118/508003367/instance/2025-12-03_24dd140df75f5.jpg",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    }
+  ],
+  "license": "Standard Digital File License",
+  "allowReCreation": false,
+  "nsfw": false,
+  "originals": [],
+  "createTime": "2025-12-03T21:51:07Z",
+  "updateTime": "2025-12-08T04:37:19Z",
+  "modelSource": 1,
+  "designExtension": {
+    "design_setting": {
+      "allowOthersProfile": false,
+      "submitAsPrivate": false,
+      "designUpdateMsg": {
+        "noticeInstanceAuthor": false,
+        "noticeDownloadUser": false,
+        "content": "",
+        "images": null
+      },
+      "makerLab": "",
+      "makerLabVersion": ""
+    },
+    "design_pictures": [
+      {
+        "name": "cover",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US8e275c83218118/design/2025-12-06_6927fa553b33f8.jpg",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "IMG_4373.jpeg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US8e275c83218118/design/2025-12-03_306defc8735848.jpeg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "IMG_4374.jpeg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US8e275c83218118/design/2025-12-03_c5cce11d0d586.jpeg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "IMG_4375.jpeg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US8e275c83218118/design/2025-12-03_b9dd26bff9b8f.jpeg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "IMG_4377.JPG",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US8e275c83218118/design/2025-12-03_06ece0e791a6d8.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "IMG_4378.JPG",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US8e275c83218118/design/2025-12-03_77eb9a5bb11778.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "IMG_4379.JPG",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US8e275c83218118/design/2025-12-03_fc5a1c21435d98.jpg",
+        "isRealLifePhoto": 1
+      }
+    ],
+    "design_bom": [],
+    "design_guide": [],
+    "design_other": [],
+    "model_files": [
+      {
+        "thumbnailName": "Klassisk lampe update_skærm.jpeg",
+        "thumbnailSize": 56263,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US8e275c83218118/msfile/2025-12-06_aaec094a7d8d98.stl.jpeg?at=1765192837&exp=1765196437&key=cb444d53460bd092153affbf3796eeb2&uid=0",
+        "modelName": "Classic lamp shade.stl",
+        "modelSize": 446184,
+        "modelUrl": "",
+        "modelType": "stl",
+        "modelUpdateTime": "2025-12-06T10:05:57.122Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "e9c14fb5-f6ec-446b-b5fb-9022b80187ce",
+        "children": null
+      },
+      {
+        "thumbnailName": "Klassisk lampe update_top.jpeg",
+        "thumbnailSize": 42234,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US8e275c83218118/msfile/2025-12-06_9b27fdaa71fa6.stl.jpeg?at=1765192837&exp=1765196437&key=cb444d53460bd092153affbf3796eeb2&uid=0",
+        "modelName": "Classic lamp top.stl",
+        "modelSize": 3786084,
+        "modelUrl": "",
+        "modelType": "stl",
+        "modelUpdateTime": "2025-12-06T10:05:59.711Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "652bdb3b-7817-4218-a082-ddd2a989d5e7",
+        "children": null
+      },
+      {
+        "thumbnailName": "Klassisk lampe update_bund.jpeg",
+        "thumbnailSize": 46242,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US8e275c83218118/msfile/2025-12-06_31284cbbd78038.stl.jpeg?at=1765192837&exp=1765196437&key=cb444d53460bd092153affbf3796eeb2&uid=0",
+        "modelName": "Classic lamp base.stl",
+        "modelSize": 3789984,
+        "modelUrl": "",
+        "modelType": "stl",
+        "modelUpdateTime": "2025-12-06T10:06:02.178Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "78f65216-dc12-4b50-98ad-3d309648f997",
+        "children": null
+      }
+    ],
+    "instances_order": [],
+    "boms_needed": false,
+    "boms": [],
+    "boms_of_filaments": [],
+    "boms_of_materials": [],
+    "boms_v2": null,
+    "boms_of_filaments_v2": null,
+    "boms_of_materials_v2": null,
+    "boms_of_other_parts": "",
+    "boms_of_other_part_list": [],
+    "boms_links": [],
+    "preset": {
+      "type": "",
+      "filamentConfig": [],
+      "printerConfig": [],
+      "processConfig": [],
+      "printerSettings": [],
+      "file": {
+        "name": "",
+        "size": 0,
+        "url": ""
+      }
+    },
+    "bomsRegion": {
+      "name": "",
+      "icon": "",
+      "link": "",
+      "countries": null
+    }
+  },
+  "status": 1,
+  "defaultInstanceId": 2240176,
+  "isStaffPicked": false,
+  "pickReason": "",
+  "isPrintable": true,
+  "isOfficial": false,
+  "isPointRedeemable": false,
+  "pointRedeemDetail": {
+    "price": 0,
+    "sku": "",
+    "status": 0
+  },
+  "isAlreadyRedeemed": false,
+  "isExclusive": false,
+  "designCustomizeCount": 0,
+  "customizedByMakerLab": false,
+  "contest": {
+    "contestId": 0,
+    "rank": 0,
+    "status": 0,
+    "contestName": "",
+    "contestStatus": 0,
+    "comment": ""
+  },
+  "categoryByMakerLab": "",
+  "boostInfo": {
+    "total": 0,
+    "boostDesignCnt": 0,
+    "boostDesignUserCnt": 0,
+    "canBoost": false,
+    "availableTotal": 0
+  },
+  "preset": {
+    "type": "",
+    "filamentConfig": [],
+    "printerConfig": [],
+    "processConfig": [],
+    "printerSettings": [],
+    "file": {
+      "name": "",
+      "size": 0,
+      "url": ""
+    }
+  },
+  "coverLandscape": "",
+  "coverPortrait": "https://makerworld.bblmw.com/makerworld/model/US8e275c83218118/design/2025-12-06_f9cadd56c94948.jpg",
+  "steps": [],
+  "cyberBrick": {
+    "cyberBrickNeeded": false,
+    "mainControlConfig": {
+      "name": "",
+      "size": 0,
+      "url": "",
+      "uniKey": "",
+      "configName": "",
+      "note": "",
+      "encodeKey": "",
+      "encodeHash": "",
+      "fileCover": "",
+      "fileCoverTitle": "",
+      "checkSumFile": "",
+      "checkSum0": ""
+    },
+    "controlConfig": null,
+    "motionConfig": null,
+    "microPython": null,
+    "microPythonType": "",
+    "isOfficialController": false,
+    "controllerCover": {
+      "isRealLifePhoto": 0
+    },
+    "switchCovers": null,
+    "cyberBrickFramework": "",
+    "firmwareVersion": "",
+    "creationProtection": "",
+    "originMicroPython": null
+  },
+  "cyberBrickNeeded": false,
+  "isFeaturedBoms": false,
+  "isFeaturedCyberBrick": false,
+  "paidSetting": {
+    "isPaid": false,
+    "crowdfunding": 0
+  },
+  "hasBacked": false,
+  "isAIGC": false,
+  "crowdfundingInfo": {
+    "projectId": 0,
+    "rewardItemId": 0,
+    "title": "",
+    "subtitle": "",
+    "image": "",
+    "slug": ""
+  },
+  "abTestVariations": {
+    "bomPositionAndPrice": 0
+  },
+  "relateDesignDetail": null,
+  "relateDesignInfo": null,
+  "licenseDescriptionInfo": {
+    "title": "This user content is licensed under a Standard Digital File License.",
+    "content": "You shall not share, sub-license, sell, rent, host, transfer, or distribute in any way the digital or 3D printed versions of this object, nor any other derivative work of this object in its digital or physical format (including - but not limited to - remixes of this object, and hosting on other digital platforms). The objects may not be used without permission in any way whatsoever in which you charge money, or collect fees."
+  },
+  "tagsOriginal": [
+    "led kit 001",
+    "classic",
+    "lamp",
+    "Light",
+    "scandinavian",
+    "holmegaard"
+  ]
+}

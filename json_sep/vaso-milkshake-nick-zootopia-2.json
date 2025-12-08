@@ -1,0 +1,1033 @@
+{
+  "id": 2072970,
+  "designType": 0,
+  "title": "vaso milkshake nick, ZOOTOPIA 2",
+  "slug": "vaso-milkshake-nick-zootopia-2",
+  "titleTranslated": "",
+  "coverUrl": "https://makerworld.bblmw.com/makerworld/model/US92c98403e9eed3/design/2025-12-03_645a152b75247.png",
+  "summary": "<p>vaso milkshake nick, ZOOTOPIA 2</p>",
+  "summaryTranslated": "",
+  "likeCount": 27,
+  "collectionCount": 18,
+  "shareCount": 0,
+  "printCount": 4,
+  "commentCount": 2,
+  "downloadCount": 75,
+  "rawModelFileDownloadCount": 24,
+  "readCount": 0,
+  "tags": [],
+  "tagsTranslated": [],
+  "designCreator": {
+    "uid": 3528239966,
+    "name": "MAXX 3D",
+    "avatar": "https://public-cdn.bblmw.com/avatar/3528239966/2025-12-01_3ec5a91df6039.jpg",
+    "fanCount": 56,
+    "followCount": 15,
+    "isFollowed": false,
+    "isBlacklist": false,
+    "certificated": false,
+    "handle": "Leandromax",
+    "level": 13,
+    "gradeType": 2,
+    "canBeSubscribed": false,
+    "availableCreatorMembershipLevelCnt": 0,
+    "gotoPersonalHomepage": true,
+    "socialPreferenceMainSwitch": 1,
+    "blockUserChat": 1,
+    "blockUserCommentOrRatingOnModelOrProfile": 0,
+    "blockUserCommentOnPost": 0,
+    "blockUserMentionMe": 0
+  },
+  "designCreatorCustomization": {
+    "designHeader": "",
+    "designHeaderTranslated": "",
+    "designFooter": "",
+    "designFooterTranslated": ""
+  },
+  "categories": [
+    {
+      "id": 307,
+      "name": "Other Hobby & DIY",
+      "slug": "",
+      "picUrl": "",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    },
+    {
+      "id": 300,
+      "name": "Hobby & DIY",
+      "slug": "",
+      "picUrl": "https://public-cdn.bambulab.com/category/hobbydiy.svg",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    }
+  ],
+  "modelId": "US92c98403e9eed3",
+  "hasLike": false,
+  "hasDislike": false,
+  "hasCollect": false,
+  "instances": [
+    {
+      "id": 2239142,
+      "profileId": 502497343,
+      "profile2dId": "",
+      "status": 1,
+      "title": "0.2mm layer, 2 walls, 5% infill",
+      "titleTranslated": "",
+      "summary": "",
+      "summaryTranslated": "",
+      "createTime": "2025-12-03T17:57:24Z",
+      "updateTime": "2025-12-08T11:02:57Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "2025-12-03_645a152b75247.png",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US92c98403e9eed3/502497343/instance/2025-12-03_645a152b75247.png",
+              "isRealLifePhoto": -1
+            },
+            {
+              "name": "zorro2.png",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US92c98403e9eed3/502497343/instance/2025-12-03_b2c445b9784428.png",
+              "isRealLifePhoto": 1
+            },
+            {
+              "name": "zorro.png",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US92c98403e9eed3/502497343/instance/2025-12-03_8e883166418c38.png",
+              "isRealLifePhoto": 1
+            },
+            {
+              "name": "Generated Image December 03, 2025 - 12_51PM.png",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US92c98403e9eed3/502497343/instance/2025-12-03_177cfe56612918.png",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "N2S",
+            "devProductName": "A1",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C12",
+              "devProductName": "P1S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US92c98403e9eed3/502497343/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 13687,
+              "weight": 126,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#FF8000",
+                  "usedM": "6.83",
+                  "usedG": "21"
+                },
+                {
+                  "id": "5",
+                  "type": "PLA",
+                  "color": "#804040",
+                  "usedM": "10.65",
+                  "usedG": "33"
+                },
+                {
+                  "id": "7",
+                  "type": "PLA",
+                  "color": "#F85888",
+                  "usedM": "23.90",
+                  "usedG": "72"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 2,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_2.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US92c98403e9eed3/502497343/instance/plate_2.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 13479,
+              "weight": 74,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#FF8000",
+                  "usedM": "24.58",
+                  "usedG": "74"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 3,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_3.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US92c98403e9eed3/502497343/instance/plate_3.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 3776,
+              "weight": 28,
+              "filaments": [
+                {
+                  "id": "7",
+                  "type": "PLA",
+                  "color": "#F85888",
+                  "usedM": "9.08",
+                  "usedG": "28"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 4,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_4.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US92c98403e9eed3/502497343/instance/plate_4.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 1566,
+              "weight": 4,
+              "filaments": [
+                {
+                  "id": "3",
+                  "type": "PLA",
+                  "color": "#808080",
+                  "usedM": "1.32",
+                  "usedG": "4"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 5,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_5.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US92c98403e9eed3/502497343/instance/plate_5.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 1393,
+              "weight": 7,
+              "filaments": [
+                {
+                  "id": "6",
+                  "type": "PLA",
+                  "color": "#EEAC80",
+                  "usedM": "2.03",
+                  "usedG": "7"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 6,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_6.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US92c98403e9eed3/502497343/instance/plate_6.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 1393,
+              "weight": 4,
+              "filaments": [
+                {
+                  "id": "4",
+                  "type": "PLA",
+                  "color": "#00DD00",
+                  "usedM": "1.06",
+                  "usedG": "4"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 7,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_7.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US92c98403e9eed3/502497343/instance/plate_7.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 1132,
+              "weight": 2,
+              "filaments": [
+                {
+                  "id": "2",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "0.60",
+                  "usedG": "2"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 36426,
+      "weight": 245,
+      "instanceCreator": {
+        "uid": 3528239966,
+        "name": "MAXX 3D",
+        "avatar": "https://public-cdn.bblmw.com/avatar/3528239966/2025-12-01_3ec5a91df6039.jpg",
+        "fanCount": 56,
+        "followCount": 15,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "Leandromax",
+        "level": 13,
+        "gradeType": 2,
+        "canBeSubscribed": false,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/US92c98403e9eed3/502497343/instance/2025-12-03_645a152b75247.png",
+      "materialCnt": 7,
+      "isDefault": false,
+      "materialColorCnt": 7,
+      "needAms": true,
+      "instanceFilaments": [
+        {
+          "type": "PLA",
+          "color": "#FF8000",
+          "usedM": "31.41",
+          "usedG": "95"
+        },
+        {
+          "type": "PLA",
+          "color": "#804040",
+          "usedM": "10.65",
+          "usedG": "33"
+        },
+        {
+          "type": "PLA",
+          "color": "#F85888",
+          "usedM": "32.98",
+          "usedG": "100"
+        },
+        {
+          "type": "PLA",
+          "color": "#808080",
+          "usedM": "1.32",
+          "usedG": "4"
+        },
+        {
+          "type": "PLA",
+          "color": "#EEAC80",
+          "usedM": "2.03",
+          "usedG": "7"
+        },
+        {
+          "type": "PLA",
+          "color": "#00DD00",
+          "usedM": "1.06",
+          "usedG": "4"
+        },
+        {
+          "type": "PLA",
+          "color": "#FFFFFF",
+          "usedM": "0.60",
+          "usedG": "2"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-03T18:05:58Z",
+      "downloadCount": 51,
+      "printCount": 4,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "2025-12-03_645a152b75247.png",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US92c98403e9eed3/502497343/instance/2025-12-03_645a152b75247.png",
+          "isRealLifePhoto": -1
+        },
+        {
+          "name": "zorro2.png",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US92c98403e9eed3/502497343/instance/2025-12-03_b2c445b9784428.png",
+          "isRealLifePhoto": 1
+        },
+        {
+          "name": "zorro.png",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US92c98403e9eed3/502497343/instance/2025-12-03_8e883166418c38.png",
+          "isRealLifePhoto": 1
+        },
+        {
+          "name": "Generated Image December 03, 2025 - 12_51PM.png",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US92c98403e9eed3/502497343/instance/2025-12-03_177cfe56612918.png",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    }
+  ],
+  "license": "CC0",
+  "allowReCreation": true,
+  "nsfw": false,
+  "originals": [],
+  "createTime": "2025-12-03T17:57:09Z",
+  "updateTime": "2025-12-08T11:02:57Z",
+  "modelSource": 1,
+  "designExtension": {
+    "design_setting": {
+      "allowOthersProfile": false,
+      "submitAsPrivate": false,
+      "designUpdateMsg": {
+        "noticeInstanceAuthor": false,
+        "noticeDownloadUser": false,
+        "content": "",
+        "images": null
+      },
+      "makerLab": "",
+      "makerLabVersion": ""
+    },
+    "design_pictures": [
+      {
+        "name": "cover",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US92c98403e9eed3/design/2025-12-03_645a152b75247.png",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "zorro2.png",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US92c98403e9eed3/design/2025-12-03_eb144adda85998.png",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "zorro.png",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US92c98403e9eed3/design/2025-12-03_eb73b7c3fb93.png",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "Generated Image December 03, 2025 - 12_51PM.png",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US92c98403e9eed3/design/2025-12-03_bf45ab7e44acd.png",
+        "isRealLifePhoto": 1
+      }
+    ],
+    "design_bom": [],
+    "design_guide": [],
+    "design_other": [],
+    "model_files": [
+      {
+        "thumbnailName": "cabeza naranja.jpeg",
+        "thumbnailSize": 18778,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US92c98403e9eed3/msfile/2025-12-03_aba9ffe4b5087.stl.jpeg?at=1765192856&exp=1765196456&key=af1b1dcf27178fe16a2011ba47efefa2&uid=0",
+        "modelName": "cabeza naranja.stl",
+        "modelSize": 90251584,
+        "modelUrl": "",
+        "modelType": "stl",
+        "modelUpdateTime": "2025-12-03T17:48:47.780Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "1ceb3779-bcb8-4240-9e9e-39fc5ad49af5",
+        "children": null
+      },
+      {
+        "thumbnailName": "cejas.jpeg",
+        "thumbnailSize": 10151,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US92c98403e9eed3/msfile/2025-12-03_e64190650ecaa.stl.jpeg?at=1765192856&exp=1765196456&key=af1b1dcf27178fe16a2011ba47efefa2&uid=0",
+        "modelName": "cejas.stl",
+        "modelSize": 2244984,
+        "modelUrl": "",
+        "modelType": "stl",
+        "modelUpdateTime": "2025-12-03T17:48:47.791Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "f23d81b4-6aa9-4c81-a897-724a858399bf",
+        "children": null
+      },
+      {
+        "thumbnailName": "cola naranja.jpeg",
+        "thumbnailSize": 13913,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US92c98403e9eed3/msfile/2025-12-03_a40f5b04f2d5b.stl.jpeg?at=1765192856&exp=1765196456&key=af1b1dcf27178fe16a2011ba47efefa2&uid=0",
+        "modelName": "cola naranja.stl",
+        "modelSize": 911884,
+        "modelUrl": "",
+        "modelType": "stl",
+        "modelUpdateTime": "2025-12-03T17:48:47.793Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "3fc93f84-e677-4fa7-8288-5228b063f8dc",
+        "children": null
+      },
+      {
+        "thumbnailName": "corbata verde.jpeg",
+        "thumbnailSize": 7306,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US92c98403e9eed3/msfile/2025-12-03_611009458d8f68.stl.jpeg?at=1765192856&exp=1765196456&key=af1b1dcf27178fe16a2011ba47efefa2&uid=0",
+        "modelName": "corbata verde.stl",
+        "modelSize": 2745484,
+        "modelUrl": "",
+        "modelType": "stl",
+        "modelUpdateTime": "2025-12-03T17:48:47.797Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "a1f6eb96-5247-4f47-bf53-b490517bf7e7",
+        "children": null
+      },
+      {
+        "thumbnailName": "nariz.jpeg",
+        "thumbnailSize": 9594,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US92c98403e9eed3/msfile/2025-12-03_f8224da4c1929.stl.jpeg?at=1765192856&exp=1765196456&key=af1b1dcf27178fe16a2011ba47efefa2&uid=0",
+        "modelName": "nariz.stl",
+        "modelSize": 2770284,
+        "modelUrl": "",
+        "modelType": "stl",
+        "modelUpdateTime": "2025-12-03T17:48:47.802Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "021e9af0-13bf-430d-857e-b524bb75ac4f",
+        "children": null
+      },
+      {
+        "thumbnailName": "ojos blancos.jpeg",
+        "thumbnailSize": 8000,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US92c98403e9eed3/msfile/2025-12-03_ea9cffccf7e15.stl.jpeg?at=1765192856&exp=1765196456&key=af1b1dcf27178fe16a2011ba47efefa2&uid=0",
+        "modelName": "ojos blancos.stl",
+        "modelSize": 2408384,
+        "modelUrl": "",
+        "modelType": "stl",
+        "modelUpdateTime": "2025-12-03T17:48:47.806Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "40c80534-0fda-4827-bb2d-20a6b62ffe66",
+        "children": null
+      },
+      {
+        "thumbnailName": "ojos negros.jpeg",
+        "thumbnailSize": 10329,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US92c98403e9eed3/msfile/2025-12-03_f6eb104f4382c.stl.jpeg?at=1765192856&exp=1765196456&key=af1b1dcf27178fe16a2011ba47efefa2&uid=0",
+        "modelName": "ojos negros.stl",
+        "modelSize": 369584,
+        "modelUrl": "",
+        "modelType": "stl",
+        "modelUpdateTime": "2025-12-03T17:48:47.807Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "50ad3510-e0ea-42ed-be39-8d17cb546a92",
+        "children": null
+      },
+      {
+        "thumbnailName": "ojos verdes.jpeg",
+        "thumbnailSize": 7611,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US92c98403e9eed3/msfile/2025-12-03_52729edfabb0f8.stl.jpeg?at=1765192856&exp=1765196456&key=af1b1dcf27178fe16a2011ba47efefa2&uid=0",
+        "modelName": "ojos verdes.stl",
+        "modelSize": 997084,
+        "modelUrl": "",
+        "modelType": "stl",
+        "modelUpdateTime": "2025-12-03T17:48:47.809Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "e3d8c292-ee47-44a0-acc9-ca625d08ad19",
+        "children": null
+      },
+      {
+        "thumbnailName": "tapa.jpeg",
+        "thumbnailSize": 11376,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US92c98403e9eed3/msfile/2025-12-03_d0779145ce935.stl.jpeg?at=1765192856&exp=1765196456&key=af1b1dcf27178fe16a2011ba47efefa2&uid=0",
+        "modelName": "tapa.stl",
+        "modelSize": 3597284,
+        "modelUrl": "",
+        "modelType": "stl",
+        "modelUpdateTime": "2025-12-03T17:48:47.816Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "ae86b423-e1ec-4af9-b53c-bb418aac5337",
+        "children": null
+      },
+      {
+        "thumbnailName": "trompa.jpeg",
+        "thumbnailSize": 7890,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US92c98403e9eed3/msfile/2025-12-03_1dd5b4b0b83bb8.stl.jpeg?at=1765192856&exp=1765196456&key=af1b1dcf27178fe16a2011ba47efefa2&uid=0",
+        "modelName": "trompa.stl",
+        "modelSize": 13062884,
+        "modelUrl": "",
+        "modelType": "stl",
+        "modelUpdateTime": "2025-12-03T17:48:47.848Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "b01f9e5b-07b0-40dd-85d1-76cab96d8a06",
+        "children": null
+      },
+      {
+        "thumbnailName": "vaso zorro 2.jpeg",
+        "thumbnailSize": 14738,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US92c98403e9eed3/msfile/2025-12-03_d72ed91cfbad18.stl.jpeg?at=1765192856&exp=1765196456&key=af1b1dcf27178fe16a2011ba47efefa2&uid=0",
+        "modelName": "vaso zorro 2.stl",
+        "modelSize": 18684184,
+        "modelUrl": "",
+        "modelType": "stl",
+        "modelUpdateTime": "2025-12-03T17:48:47.869Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "ffc30ae8-f272-460f-8063-96ba1522b88e",
+        "children": null
+      }
+    ],
+    "instances_order": [],
+    "boms_needed": false,
+    "boms": [],
+    "boms_of_filaments": [],
+    "boms_of_materials": [],
+    "boms_v2": null,
+    "boms_of_filaments_v2": null,
+    "boms_of_materials_v2": null,
+    "boms_of_other_parts": "",
+    "boms_of_other_part_list": [],
+    "boms_links": [],
+    "preset": {
+      "type": "",
+      "filamentConfig": [],
+      "printerConfig": [],
+      "processConfig": [],
+      "printerSettings": [],
+      "file": {
+        "name": "",
+        "size": 0,
+        "url": ""
+      }
+    },
+    "bomsRegion": {
+      "name": "",
+      "icon": "",
+      "link": "",
+      "countries": null
+    }
+  },
+  "status": 1,
+  "defaultInstanceId": 2239142,
+  "isStaffPicked": false,
+  "pickReason": "",
+  "isPrintable": true,
+  "isOfficial": false,
+  "isPointRedeemable": false,
+  "pointRedeemDetail": {
+    "price": 0,
+    "sku": "",
+    "status": 0
+  },
+  "isAlreadyRedeemed": false,
+  "isExclusive": false,
+  "designCustomizeCount": 0,
+  "customizedByMakerLab": false,
+  "contest": {
+    "contestId": 0,
+    "rank": 0,
+    "status": 0,
+    "contestName": "",
+    "contestStatus": 0,
+    "comment": ""
+  },
+  "categoryByMakerLab": "",
+  "boostInfo": {
+    "total": 4,
+    "boostDesignCnt": 0,
+    "boostDesignUserCnt": 0,
+    "canBoost": false,
+    "availableTotal": 0
+  },
+  "preset": {
+    "type": "",
+    "filamentConfig": [],
+    "printerConfig": [],
+    "processConfig": [],
+    "printerSettings": [],
+    "file": {
+      "name": "",
+      "size": 0,
+      "url": ""
+    }
+  },
+  "coverLandscape": "",
+  "coverPortrait": "https://makerworld.bblmw.com/makerworld/model/US92c98403e9eed3/design/2025-12-03_e19a31e3daf9e8.png",
+  "steps": [],
+  "cyberBrick": {
+    "cyberBrickNeeded": false,
+    "mainControlConfig": {
+      "name": "",
+      "size": 0,
+      "url": "",
+      "uniKey": "",
+      "configName": "",
+      "note": "",
+      "encodeKey": "",
+      "encodeHash": "",
+      "fileCover": "",
+      "fileCoverTitle": "",
+      "checkSumFile": "",
+      "checkSum0": ""
+    },
+    "controlConfig": null,
+    "motionConfig": null,
+    "microPython": null,
+    "microPythonType": "",
+    "isOfficialController": false,
+    "controllerCover": {
+      "isRealLifePhoto": 0
+    },
+    "switchCovers": null,
+    "cyberBrickFramework": "",
+    "firmwareVersion": "",
+    "creationProtection": "",
+    "originMicroPython": null
+  },
+  "cyberBrickNeeded": false,
+  "isFeaturedBoms": false,
+  "isFeaturedCyberBrick": false,
+  "paidSetting": {
+    "isPaid": false,
+    "crowdfunding": 0
+  },
+  "hasBacked": false,
+  "isAIGC": false,
+  "crowdfundingInfo": {
+    "projectId": 0,
+    "rewardItemId": 0,
+    "title": "",
+    "subtitle": "",
+    "image": "",
+    "slug": ""
+  },
+  "abTestVariations": {
+    "bomPositionAndPrice": 0
+  },
+  "relateDesignDetail": null,
+  "relateDesignInfo": null,
+  "licenseDescriptionInfo": {
+    "title": "",
+    "content": ""
+  },
+  "tagsOriginal": []
+}

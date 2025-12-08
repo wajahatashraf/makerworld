@@ -1,0 +1,948 @@
+{
+  "id": 2079669,
+  "designType": 0,
+  "title": "Mini Star Fidget Toy",
+  "slug": "mini-star-fidget-toy",
+  "titleTranslated": "",
+  "coverUrl": "https://makerworld.bblmw.com/makerworld/model/USbb3d494d852003/design/2025-12-05_b53e5c29ad5aa8.jpg",
+  "summary": "<p><span style=\"color: #E14747\">If printing issues occur, reduce print speed to <strong>50%</strong>.</span></p><p><span style=\"color: #E14747\">Use <strong>Arachne mode</strong> and <strong>random seam position</strong> for the best results.</span></p><p>&nbsp;</p><p><strong>Boost me if you like my design! Thank you!</strong></p><boostme><boosttitle>Boost Me</boosttitle><boostcontent>Boost = 43 g of filament :)</boostcontent></boostme><commercialme><commercialtitle>Membership</commercialtitle><commercialcontent>Commercial Licence</commercialcontent></commercialme><p>A tiny star-shaped fidget toy designed for satisfying tactile play anywhere you go.</p><p><br>⭐ Shake it, stretch it slightly, press it, or spin it around your fingers<br>🖐️ Compact size makes it perfect for pockets, desks, and everyday carry<br>✨ Great for stress relief, focus, and sensory satisfaction</p><p>&nbsp;</p><p>A fun little gadget you’ll find yourself playing with all the time!</p>",
+  "summaryTranslated": "",
+  "likeCount": 10,
+  "collectionCount": 26,
+  "shareCount": 0,
+  "printCount": 11,
+  "commentCount": 2,
+  "downloadCount": 14,
+  "rawModelFileDownloadCount": 2,
+  "readCount": 0,
+  "tags": [
+    "mini",
+    "star",
+    "fidget",
+    "toy",
+    "kid",
+    "kids",
+    "play",
+    "game",
+    "fun",
+    "funny",
+    "cute",
+    "miniature",
+    "small",
+    "fast",
+    "quick",
+    "lightweight",
+    "stress relief",
+    "sensory",
+    "home",
+    "office",
+    "desk",
+    "shelf",
+    "toys",
+    "decor",
+    "decoration",
+    "decorative",
+    "tiny"
+  ],
+  "tagsTranslated": [
+    "mini",
+    "star",
+    "fidget",
+    "toy",
+    "kid",
+    "kids",
+    "play",
+    "game",
+    "fun",
+    "funny",
+    "cute",
+    "miniature",
+    "small",
+    "fast",
+    "quick",
+    "lightweight",
+    "stress relief",
+    "sensory",
+    "home",
+    "office",
+    "desk",
+    "shelf",
+    "toys",
+    "decor",
+    "decoration",
+    "decorative",
+    "tiny"
+  ],
+  "designCreator": {
+    "uid": 114078812,
+    "name": "fifindr",
+    "avatar": "https://public-cdn.bblmw.com/avatar/71ebf1f0-aa3d-11ef-b364-bf79cdd4aa1e.jpg",
+    "fanCount": 7623,
+    "followCount": 6,
+    "isFollowed": false,
+    "isBlacklist": false,
+    "certificated": false,
+    "handle": "fifindr",
+    "level": 30,
+    "gradeType": 4,
+    "canBeSubscribed": true,
+    "availableCreatorMembershipLevelCnt": 1,
+    "gotoPersonalHomepage": true,
+    "socialPreferenceMainSwitch": 1,
+    "blockUserChat": 1,
+    "blockUserCommentOrRatingOnModelOrProfile": 0,
+    "blockUserCommentOnPost": 0,
+    "blockUserMentionMe": 0
+  },
+  "designCreatorCustomization": {
+    "designHeader": "",
+    "designHeaderTranslated": "",
+    "designFooter": "",
+    "designFooterTranslated": ""
+  },
+  "categories": [
+    {
+      "id": 805,
+      "name": "Other Toys & Games",
+      "slug": "",
+      "picUrl": "",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    },
+    {
+      "id": 800,
+      "name": "Toys & Games",
+      "slug": "",
+      "picUrl": "https://public-cdn.bambulab.com/category/toygames.svg",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    }
+  ],
+  "modelId": "USbb3d494d852003",
+  "hasLike": false,
+  "hasDislike": false,
+  "hasCollect": false,
+  "instances": [
+    {
+      "id": 2247040,
+      "profileId": 505182521,
+      "profile2dId": "",
+      "status": 1,
+      "title": "Mini Star Fidget Toy - 0.2mm layer, 2 walls, 15% infill",
+      "titleTranslated": "",
+      "summary": "<p><span style=\"color: #E14747\">Use <strong>Arachne wall generator </strong>and <strong>random seam position!</strong></span></p>",
+      "summaryTranslated": "",
+      "createTime": "2025-12-05T14:22:25Z",
+      "updateTime": "2025-12-07T20:03:13Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "2025-12-05_b53e5c29ad5aa8.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/USbb3d494d852003/505182521/instance/2025-12-05_b53e5c29ad5aa8.jpg",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "C12",
+            "devProductName": "P1S",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N2S",
+              "devProductName": "A1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N1",
+              "devProductName": "A1 mini",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USbb3d494d852003/505182521/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 1201,
+              "weight": 5,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#FF9016",
+                  "usedM": "1.38",
+                  "usedG": "5"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 1201,
+      "weight": 5,
+      "instanceCreator": {
+        "uid": 114078812,
+        "name": "fifindr",
+        "avatar": "https://public-cdn.bblmw.com/avatar/71ebf1f0-aa3d-11ef-b364-bf79cdd4aa1e.jpg",
+        "fanCount": 7623,
+        "followCount": 6,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "fifindr",
+        "level": 30,
+        "gradeType": 4,
+        "canBeSubscribed": true,
+        "availableCreatorMembershipLevelCnt": 1,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/USbb3d494d852003/505182521/instance/2025-12-05_b53e5c29ad5aa8.jpg",
+      "materialCnt": 1,
+      "isDefault": false,
+      "materialColorCnt": 1,
+      "needAms": false,
+      "instanceFilaments": [
+        {
+          "type": "PLA",
+          "color": "#FF9016",
+          "usedM": "1.38",
+          "usedG": "5"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-05T14:22:11Z",
+      "downloadCount": 7,
+      "printCount": 6,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "2025-12-05_b53e5c29ad5aa8.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/USbb3d494d852003/505182521/instance/2025-12-05_b53e5c29ad5aa8.jpg",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    },
+    {
+      "id": 2247048,
+      "profileId": 505185413,
+      "profile2dId": "",
+      "status": 1,
+      "title": "Keychain version - 0.2mm layer, 2 walls, 15% infill",
+      "titleTranslated": "",
+      "summary": "<p><span style=\"color: #E14747\">Use <strong>Arachne wall generator </strong>and <strong>random seam position!</strong></span></p>",
+      "summaryTranslated": "",
+      "createTime": "2025-12-05T14:24:25Z",
+      "updateTime": "2025-12-07T03:04:53Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "20251205_110625327_iOS.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/USbb3d494d852003/505185413/instance/2025-12-05_ca6d29935afde8.jpg",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "C12",
+            "devProductName": "P1S",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N1",
+              "devProductName": "A1 mini",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N2S",
+              "devProductName": "A1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USbb3d494d852003/505185413/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 1233,
+              "weight": 5,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "1.41",
+                  "usedG": "5"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 1233,
+      "weight": 5,
+      "instanceCreator": {
+        "uid": 114078812,
+        "name": "fifindr",
+        "avatar": "https://public-cdn.bblmw.com/avatar/71ebf1f0-aa3d-11ef-b364-bf79cdd4aa1e.jpg",
+        "fanCount": 7623,
+        "followCount": 6,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "fifindr",
+        "level": 30,
+        "gradeType": 4,
+        "canBeSubscribed": true,
+        "availableCreatorMembershipLevelCnt": 1,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/USbb3d494d852003/505185413/instance/2025-12-05_ca6d29935afde8.jpg",
+      "materialCnt": 1,
+      "isDefault": false,
+      "materialColorCnt": 1,
+      "needAms": false,
+      "instanceFilaments": [
+        {
+          "type": "PLA",
+          "color": "#FFFFFF",
+          "usedM": "1.41",
+          "usedG": "5"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-05T14:24:25Z",
+      "downloadCount": 5,
+      "printCount": 4,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "20251205_110625327_iOS.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/USbb3d494d852003/505185413/instance/2025-12-05_ca6d29935afde8.jpg",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    }
+  ],
+  "license": "Standard Digital File License",
+  "allowReCreation": false,
+  "nsfw": false,
+  "originals": [],
+  "createTime": "2025-12-05T14:22:10Z",
+  "updateTime": "2025-12-08T07:46:21Z",
+  "modelSource": 1,
+  "designExtension": {
+    "design_setting": {
+      "allowOthersProfile": false,
+      "submitAsPrivate": false,
+      "designUpdateMsg": {
+        "noticeInstanceAuthor": false,
+        "noticeDownloadUser": false,
+        "content": "",
+        "images": null
+      },
+      "makerLab": "",
+      "makerLabVersion": ""
+    },
+    "design_pictures": [
+      {
+        "name": "cover",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USbb3d494d852003/design/2025-12-05_b53e5c29ad5aa8.jpg",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "20251205_113104119_iOS.gif",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USbb3d494d852003/design/2025-12-05_7a168d6ab2ee38.gif",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "20251205_110428824_iOS.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USbb3d494d852003/design/2025-12-05_7a608b20134ee8.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "20251205_110535573_iOS.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USbb3d494d852003/design/2025-12-05_a4b345cb747478.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "20251205_110626601_iOS.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USbb3d494d852003/design/2025-12-05_dbe9d9d756544.jpg",
+        "isRealLifePhoto": 1
+      }
+    ],
+    "design_bom": [],
+    "design_guide": [],
+    "design_other": [],
+    "model_files": [
+      {
+        "thumbnailName": "MiniStarFidgetToy.jpeg",
+        "thumbnailSize": 25916,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USbb3d494d852003/msfile/2025-12-05_2fa15051354a.stl.jpeg?at=1765192896&exp=1765196496&key=ffda2c40c778e8daaaf1cfc63b0e120d&uid=0",
+        "modelName": "MiniStarFidgetToy.stl",
+        "modelSize": 404784,
+        "modelUrl": "",
+        "modelType": "stl",
+        "modelUpdateTime": "2025-12-05T14:08:07.092Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "76c9dd24-7f80-415b-8c62-2690bc9ef6e2",
+        "children": null
+      },
+      {
+        "thumbnailName": "StarFidgetToy_keychain.jpeg",
+        "thumbnailSize": 26208,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USbb3d494d852003/msfile/2025-12-05_df81aef709f1a8.stl.jpeg?at=1765192896&exp=1765196496&key=ffda2c40c778e8daaaf1cfc63b0e120d&uid=0",
+        "modelName": "StarFidgetToy_keychain.stl",
+        "modelSize": 1592084,
+        "modelUrl": "",
+        "modelType": "stl",
+        "modelUpdateTime": "2025-12-05T14:08:07.120Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "2494b9a6-3bf5-4761-ae6b-90d57e5d7d90",
+        "children": null
+      }
+    ],
+    "instances_order": [],
+    "boms_needed": true,
+    "boms": [],
+    "boms_of_filaments": [],
+    "boms_of_materials": [],
+    "boms_v2": [
+      {
+        "sku": "b-ma001",
+        "spuName": "Split Ring Keychain",
+        "handle": "split-ring-keychain",
+        "quantity": 1,
+        "productProperyList": [
+          {
+            "key": "Size",
+            "keyId": "10928281256072",
+            "values": [
+              {
+                "value": "25mm Silver Keychain (10pcs) - MA001",
+                "valueId": "564681905546227712",
+                "colorImage": ""
+              },
+              {
+                "value": "Custom Name Keyring - ZH063",
+                "valueId": "569413418114199553",
+                "colorImage": ""
+              }
+            ]
+          }
+        ],
+        "productSkuList": [
+          {
+            "sku": "b-ma001",
+            "skuId": "42723301228680",
+            "skuName": "25mm Silver Keychain (10pcs) - MA001",
+            "price": 3.49,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/59f2f87509dc42a6a3f85eb234f7a18a/4444484.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10928281256072",
+                "value": "25mm Silver Keychain (10pcs) - MA001",
+                "valueId": "564681905546227712"
+              }
+            ],
+            "priceStr": "$3.49 USD",
+            "promotionInfo": {
+              "price": 2.79,
+              "priceStr": "$2.79 USD",
+              "priceType": 2,
+              "priceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 20,
+                  "valueStr": "20",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 1,
+                  "valueStr": "1"
+                }
+              },
+              "priceDiscount": 20,
+              "lowestPrice": 2.09,
+              "lowestPriceStr": "$2.09",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 5,
+                  "valueStr": "5"
+                }
+              }
+            }
+          },
+          {
+            "sku": "b-zh063",
+            "skuId": "569413418114199554",
+            "skuName": "Custom Name Keyring - ZH063",
+            "price": 3.49,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/ee0c0b5437d244b99c6c08f715704016/ZH063.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10928281256072",
+                "value": "Custom Name Keyring - ZH063",
+                "valueId": "569413418114199553"
+              }
+            ],
+            "priceStr": "$3.49 USD",
+            "promotionInfo": {
+              "price": 2.79,
+              "priceStr": "$2.79 USD",
+              "priceType": 2,
+              "priceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 20,
+                  "valueStr": "20",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 1,
+                  "valueStr": "1"
+                }
+              },
+              "priceDiscount": 20,
+              "lowestPrice": 2.09,
+              "lowestPriceStr": "$2.09",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 5,
+                  "valueStr": "5"
+                }
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "boms_of_filaments_v2": [],
+    "boms_of_materials_v2": [],
+    "boms_of_other_parts": "",
+    "boms_of_other_part_list": [],
+    "boms_links": [],
+    "preset": {
+      "type": "",
+      "filamentConfig": [],
+      "printerConfig": [],
+      "processConfig": [],
+      "printerSettings": [],
+      "file": {
+        "name": "",
+        "size": 0,
+        "url": ""
+      }
+    },
+    "bomsRegion": {
+      "name": "USA",
+      "icon": "https://makerworld.bblmw.com/makerworld/product/public/us.png",
+      "link": "https://us.store.bambulab.com/?skr=yes",
+      "countries": [
+        "United States"
+      ]
+    }
+  },
+  "status": 1,
+  "defaultInstanceId": 2247040,
+  "isStaffPicked": false,
+  "pickReason": "",
+  "isPrintable": true,
+  "isOfficial": false,
+  "isPointRedeemable": false,
+  "pointRedeemDetail": {
+    "price": 0,
+    "sku": "",
+    "status": 0
+  },
+  "isAlreadyRedeemed": false,
+  "isExclusive": false,
+  "designCustomizeCount": 0,
+  "customizedByMakerLab": false,
+  "contest": {
+    "contestId": 0,
+    "rank": 0,
+    "status": 0,
+    "contestName": "",
+    "contestStatus": 0,
+    "comment": ""
+  },
+  "categoryByMakerLab": "",
+  "boostInfo": {
+    "total": 0,
+    "boostDesignCnt": 0,
+    "boostDesignUserCnt": 0,
+    "canBoost": false,
+    "availableTotal": 0
+  },
+  "preset": {
+    "type": "",
+    "filamentConfig": [],
+    "printerConfig": [],
+    "processConfig": [],
+    "printerSettings": [],
+    "file": {
+      "name": "",
+      "size": 0,
+      "url": ""
+    }
+  },
+  "coverLandscape": "",
+  "coverPortrait": "https://makerworld.bblmw.com/makerworld/model/USbb3d494d852003/design/2025-12-05_7a71c1e62dff98.jpg",
+  "steps": [],
+  "cyberBrick": {
+    "cyberBrickNeeded": false,
+    "mainControlConfig": {
+      "name": "",
+      "size": 0,
+      "url": "",
+      "uniKey": "",
+      "configName": "",
+      "note": "",
+      "encodeKey": "",
+      "encodeHash": "",
+      "fileCover": "",
+      "fileCoverTitle": "",
+      "checkSumFile": "",
+      "checkSum0": ""
+    },
+    "controlConfig": null,
+    "motionConfig": null,
+    "microPython": null,
+    "microPythonType": "",
+    "isOfficialController": false,
+    "controllerCover": {
+      "isRealLifePhoto": 0
+    },
+    "switchCovers": null,
+    "cyberBrickFramework": "",
+    "firmwareVersion": "",
+    "creationProtection": "",
+    "originMicroPython": null
+  },
+  "cyberBrickNeeded": false,
+  "isFeaturedBoms": false,
+  "isFeaturedCyberBrick": false,
+  "paidSetting": {
+    "isPaid": false,
+    "crowdfunding": 0
+  },
+  "hasBacked": false,
+  "isAIGC": false,
+  "crowdfundingInfo": {
+    "projectId": 0,
+    "rewardItemId": 0,
+    "title": "",
+    "subtitle": "",
+    "image": "",
+    "slug": ""
+  },
+  "abTestVariations": {
+    "bomPositionAndPrice": 0
+  },
+  "relateDesignDetail": null,
+  "relateDesignInfo": null,
+  "licenseDescriptionInfo": {
+    "title": "This user content is licensed under a Standard Digital File License.",
+    "content": "You shall not share, sub-license, sell, rent, host, transfer, or distribute in any way the digital or 3D printed versions of this object, nor any other derivative work of this object in its digital or physical format (including - but not limited to - remixes of this object, and hosting on other digital platforms). The objects may not be used without permission in any way whatsoever in which you charge money, or collect fees."
+  },
+  "tagsOriginal": [
+    "mini",
+    "star",
+    "fidget",
+    "toy",
+    "kid",
+    "kids",
+    "play",
+    "game",
+    "fun",
+    "funny",
+    "cute",
+    "miniature",
+    "small",
+    "fast",
+    "quick",
+    "lightweight",
+    "stress relief",
+    "sensory",
+    "home",
+    "office",
+    "desk",
+    "shelf",
+    "toys",
+    "decor",
+    "decoration",
+    "decorative",
+    "tiny"
+  ]
+}

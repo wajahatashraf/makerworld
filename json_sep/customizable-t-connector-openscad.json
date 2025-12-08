@@ -1,0 +1,5388 @@
+{
+  "id": 2086852,
+  "designType": 0,
+  "title": "Customizable T-Connector (OpenSCAD)",
+  "slug": "customizable-t-connector-openscad",
+  "titleTranslated": "",
+  "coverUrl": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/design/2025-12-07_5e0d2235dfb29.jpeg",
+  "summary": "<p><strong>A fully customizable T-connector for dowels/rods/tubes — functional, parametric &amp; print-optimized.</strong></p><p>&nbsp;</p><p>This model comes with an included <strong>OpenSCAD file</strong>, allowing you to fully adjust geometry and print-orientation logic.<br>Designed for practical builds, furniture prototypes, STEM projects, garden frames — and for anyone who needs strong, dimension-accurate connectors.</p><h3>✅ <strong>Customizable parameters</strong></h3><p><strong>tube diameter</strong> – internal rod/dowel size<br><strong>wall thickness</strong> – structural strength<br><strong>extra_strength (true/false)</strong> – adds reinforcing ribs<br><strong>horizontal_through_hole (true/false)</strong> – full pass-through of horizontal tube<br><strong>best_print_orientation (true/false)</strong> –<br>• <i>false:</i> standard flat print, horizontal tube on the build plate, vertical tube vertical to build plate<br>• <i>true:</i> connector automatically generates <strong>45° cut ends</strong> so it can be printed “standing” for <strong>maximum mechanical strength</strong></p><h3>🧩 <strong>Geometry variations (auto-generated)</strong></h3><ul><li>With ribs</li><li>Without ribs</li><li>With hollow horizontal tube</li><li>Horizontal tube closed in middle</li><li>Standard print orientation</li><li>45° cut “standing-print” version for strongest layer alignment</li></ul><h3>🖨️ <strong>Print recommendations</strong></h3><ul><li><strong>Strongest:</strong> enable best_print_orientation = true → prints at 45° layer angle</li><li><strong>Standard:</strong> best_print_orientation = false, horizontal tube lying flat</li><li>3–5 walls recommended for mechanical use</li><li>Brim recommended</li></ul><h3>🤝 <strong>Share &amp; boost</strong></h3><p>If you generate your own size or variant, <strong>please share your makes</strong> — it helps others and boosts visibility. 🚀<br> </p><boostme><boosttitle>Boost Me</boosttitle><boostcontent>If you like the model, tap Boost, it means a lot!</boostcontent></boostme>",
+  "summaryTranslated": "",
+  "likeCount": 3,
+  "collectionCount": 12,
+  "shareCount": 0,
+  "printCount": 0,
+  "commentCount": 0,
+  "downloadCount": 2,
+  "rawModelFileDownloadCount": 1,
+  "readCount": 0,
+  "tags": [
+    "t connector",
+    "t-connector",
+    "connector",
+    "tube connector",
+    "dowel connector",
+    "rod connector",
+    "pipe connector",
+    "joint",
+    "furniture connector",
+    "frame connector",
+    "functional print",
+    "OpenSCAD",
+    "customizable",
+    "parametric",
+    "mechanical part"
+  ],
+  "tagsTranslated": [
+    "t connector",
+    "t-connector",
+    "connector",
+    "tube connector",
+    "dowel connector",
+    "rod connector",
+    "pipe connector",
+    "joint",
+    "furniture connector",
+    "frame connector",
+    "functional print",
+    "OpenSCAD",
+    "customizable",
+    "parametric",
+    "mechanical part"
+  ],
+  "designCreator": {
+    "uid": 3522881639,
+    "name": "iw3d",
+    "avatar": "https://public-cdn.bblmw.com/avatar/48236070-746d-11ef-8f1a-71306fc83c77.jpg",
+    "fanCount": 76,
+    "followCount": 38,
+    "isFollowed": false,
+    "isBlacklist": false,
+    "certificated": false,
+    "handle": "iw3d",
+    "level": 19,
+    "gradeType": 3,
+    "canBeSubscribed": false,
+    "availableCreatorMembershipLevelCnt": 0,
+    "gotoPersonalHomepage": true,
+    "socialPreferenceMainSwitch": 1,
+    "blockUserChat": 1,
+    "blockUserCommentOrRatingOnModelOrProfile": 0,
+    "blockUserCommentOnPost": 0,
+    "blockUserMentionMe": 0
+  },
+  "designCreatorCustomization": {
+    "designHeader": "",
+    "designHeaderTranslated": "",
+    "designFooter": "",
+    "designFooterTranslated": ""
+  },
+  "categories": [
+    {
+      "id": 705,
+      "name": "Gadgets",
+      "slug": "",
+      "picUrl": "",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    },
+    {
+      "id": 700,
+      "name": "Tools",
+      "slug": "",
+      "picUrl": "https://public-cdn.bambulab.com/category/tools.svg",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    }
+  ],
+  "modelId": "US3d52bb6127b208",
+  "hasLike": false,
+  "hasDislike": false,
+  "hasCollect": false,
+  "instances": [
+    {
+      "id": 2255485,
+      "profileId": 507914253,
+      "profile2dId": "",
+      "status": 1,
+      "title": "Strongest print orientation with ribs",
+      "titleTranslated": "",
+      "summary": "<p><strong>Rod diameters:</strong> 6, 8, 10, 12, 14, 15, 16, 18, 20, 22 mm</p><p><strong>Clearance:</strong> 0.2 mm</p><p><strong>Wall thickness:</strong> 1.5 mm</p><p><strong>✅ Ribs for extra strength</strong></p><p><strong>✅ Strongest print orientation</strong></p><p><strong>❌ Horizontal through hole</strong></p><p>&nbsp;</p><p>&nbsp;</p>",
+      "summaryTranslated": "",
+      "createTime": "2025-12-07T10:57:38Z",
+      "updateTime": "2025-12-07T18:00:46Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "T-connector-4.jpeg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/507914253/instance/2025-12-07_3af0bd18f7b11.jpeg",
+              "isRealLifePhoto": 1
+            },
+            {
+              "name": "Openscad-7.png",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/507914253/instance/2025-12-07_94986ca056111.png",
+              "isRealLifePhoto": -1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "N1",
+            "devProductName": "A1 mini",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N2S",
+              "devProductName": "A1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C12",
+              "devProductName": "P1S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "22 mm rod",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/507914253/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 6063,
+              "weight": 36,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "11.24",
+                  "usedG": "36"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 2,
+              "name": "20 mm rod",
+              "thumbnail": {
+                "name": "plate_2.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/507914253/instance/plate_2.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 5376,
+              "weight": 30,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "9.32",
+                  "usedG": "30"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 3,
+              "name": "18 mm rod",
+              "thumbnail": {
+                "name": "plate_3.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/507914253/instance/plate_3.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 4675,
+              "weight": 24,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "7.55",
+                  "usedG": "24"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 4,
+              "name": "16 mm rod",
+              "thumbnail": {
+                "name": "plate_4.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/507914253/instance/plate_4.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 4026,
+              "weight": 20,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "5.99",
+                  "usedG": "20"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 5,
+              "name": "15 mm rod",
+              "thumbnail": {
+                "name": "plate_5.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/507914253/instance/plate_5.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 3743,
+              "weight": 17,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "5.29",
+                  "usedG": "17"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 6,
+              "name": "14 mm rod",
+              "thumbnail": {
+                "name": "plate_6.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/507914253/instance/plate_6.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 3454,
+              "weight": 15,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "4.65",
+                  "usedG": "15"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 7,
+              "name": "12 mm rod",
+              "thumbnail": {
+                "name": "plate_7.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/507914253/instance/plate_7.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 2910,
+              "weight": 11,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "3.45",
+                  "usedG": "11"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 8,
+              "name": "10 mm rod",
+              "thumbnail": {
+                "name": "plate_8.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/507914253/instance/plate_8.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 2417,
+              "weight": 8,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "2.47",
+                  "usedG": "8"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 9,
+              "name": "8 mm rod",
+              "thumbnail": {
+                "name": "plate_9.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/507914253/instance/plate_9.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 1971,
+              "weight": 6,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "1.65",
+                  "usedG": "6"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 10,
+              "name": "6 mm rod",
+              "thumbnail": {
+                "name": "plate_10.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/507914253/instance/plate_10.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 1542,
+              "weight": 4,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "1.00",
+                  "usedG": "4"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 36177,
+      "weight": 171,
+      "instanceCreator": {
+        "uid": 3522881639,
+        "name": "iw3d",
+        "avatar": "https://public-cdn.bblmw.com/avatar/48236070-746d-11ef-8f1a-71306fc83c77.jpg",
+        "fanCount": 76,
+        "followCount": 38,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "iw3d",
+        "level": 19,
+        "gradeType": 3,
+        "canBeSubscribed": false,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/507914253/instance/2025-12-07_3af0bd18f7b11.jpeg",
+      "materialCnt": 1,
+      "isDefault": false,
+      "materialColorCnt": 1,
+      "needAms": false,
+      "instanceFilaments": [
+        {
+          "type": "PLA",
+          "color": "#FFFFFF",
+          "usedM": "52.61",
+          "usedG": "171"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-07T11:10:41Z",
+      "downloadCount": 0,
+      "printCount": 0,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "T-connector-4.jpeg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/507914253/instance/2025-12-07_3af0bd18f7b11.jpeg",
+          "isRealLifePhoto": 1
+        },
+        {
+          "name": "Openscad-7.png",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/507914253/instance/2025-12-07_94986ca056111.png",
+          "isRealLifePhoto": -1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    },
+    {
+      "id": 2255547,
+      "profileId": 507913314,
+      "profile2dId": "",
+      "status": 1,
+      "title": "Strongest print orientation, ribs, horizontal through hole",
+      "titleTranslated": "",
+      "summary": "<p><strong>Rod diameters:</strong> 6, 8, 10, 12, 14, 15, 16, 18, 20, 22 mm</p><p><strong>Clearance:</strong> 0.2 mm</p><p><strong>Wall thickness:</strong> 1.5 mm</p><p><strong>✅ Ribs for extra strength</strong></p><p><strong>✅ Strongest print orientation</strong></p><p><strong>✅ Horizontal through hole</strong></p>",
+      "summaryTranslated": "",
+      "createTime": "2025-12-07T11:10:47Z",
+      "updateTime": "2025-12-07T18:00:48Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "T-connector-4.jpeg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/507913314/instance/2025-12-07_b77e4ff930dcc8.jpeg",
+              "isRealLifePhoto": 1
+            },
+            {
+              "name": "Openscad-7.png",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/507913314/instance/2025-12-07_6327042c50155.png",
+              "isRealLifePhoto": -1
+            },
+            {
+              "name": "OpenScad-5.png",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/507913314/instance/2025-12-07_0522b7c639d02.png",
+              "isRealLifePhoto": -1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "N1",
+            "devProductName": "A1 mini",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "C12",
+              "devProductName": "P1S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N2S",
+              "devProductName": "A1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "22 mm rod",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/507913314/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 5843,
+              "weight": 31,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "9.49",
+                  "usedG": "31"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 2,
+              "name": "20 mm rod",
+              "thumbnail": {
+                "name": "plate_2.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/507913314/instance/plate_2.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 5197,
+              "weight": 26,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "7.92",
+                  "usedG": "26"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 3,
+              "name": "18 mm rod",
+              "thumbnail": {
+                "name": "plate_3.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/507913314/instance/plate_3.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 4568,
+              "weight": 21,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "6.46",
+                  "usedG": "21"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 4,
+              "name": "16 mm rod",
+              "thumbnail": {
+                "name": "plate_4.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/507913314/instance/plate_4.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 3947,
+              "weight": 17,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "5.17",
+                  "usedG": "17"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 5,
+              "name": "15 mm rod",
+              "thumbnail": {
+                "name": "plate_5.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/507913314/instance/plate_5.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 3681,
+              "weight": 15,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "4.58",
+                  "usedG": "15"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 6,
+              "name": "14 mm rod",
+              "thumbnail": {
+                "name": "plate_6.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/507913314/instance/plate_6.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 3381,
+              "weight": 13,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "4.03",
+                  "usedG": "13"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 7,
+              "name": "12 mm rod",
+              "thumbnail": {
+                "name": "plate_7.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/507913314/instance/plate_7.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 2868,
+              "weight": 10,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "3.03",
+                  "usedG": "10"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 8,
+              "name": "10 mm rod",
+              "thumbnail": {
+                "name": "plate_8.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/507913314/instance/plate_8.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 2390,
+              "weight": 7,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "2.18",
+                  "usedG": "7"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 9,
+              "name": "8 mm rod",
+              "thumbnail": {
+                "name": "plate_9.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/507913314/instance/plate_9.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 1955,
+              "weight": 5,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "1.48",
+                  "usedG": "5"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 10,
+              "name": "6 mm rod",
+              "thumbnail": {
+                "name": "plate_10.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/507913314/instance/plate_10.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 1537,
+              "weight": 3,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "0.90",
+                  "usedG": "3"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 35367,
+      "weight": 148,
+      "instanceCreator": {
+        "uid": 3522881639,
+        "name": "iw3d",
+        "avatar": "https://public-cdn.bblmw.com/avatar/48236070-746d-11ef-8f1a-71306fc83c77.jpg",
+        "fanCount": 76,
+        "followCount": 38,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "iw3d",
+        "level": 19,
+        "gradeType": 3,
+        "canBeSubscribed": false,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/507913314/instance/2025-12-07_b77e4ff930dcc8.jpeg",
+      "materialCnt": 1,
+      "isDefault": false,
+      "materialColorCnt": 1,
+      "needAms": false,
+      "instanceFilaments": [
+        {
+          "type": "PLA",
+          "color": "#FFFFFF",
+          "usedM": "45.24",
+          "usedG": "148"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-07T11:10:48Z",
+      "downloadCount": 0,
+      "printCount": 0,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "T-connector-4.jpeg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/507913314/instance/2025-12-07_b77e4ff930dcc8.jpeg",
+          "isRealLifePhoto": 1
+        },
+        {
+          "name": "Openscad-7.png",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/507913314/instance/2025-12-07_6327042c50155.png",
+          "isRealLifePhoto": -1
+        },
+        {
+          "name": "OpenScad-5.png",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/507913314/instance/2025-12-07_0522b7c639d02.png",
+          "isRealLifePhoto": -1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    },
+    {
+      "id": 2255573,
+      "profileId": 507919904,
+      "profile2dId": "",
+      "status": 1,
+      "title": "Strongest print orientation, no ribs,horizontal through hole",
+      "titleTranslated": "",
+      "summary": "<p><strong>Rod diameters:</strong> 6, 8, 10, 12, 14, 15, 16, 18, 20, 22 mm</p><p><strong>Clearance:</strong> 0.2 mm</p><p><strong>Wall thickness:</strong> 1.5 mm</p><p><strong>❌ Ribs for extra strength</strong></p><p><strong>✅ Strongest print orientation</strong></p><p><strong>✅ Horizontal through hole</strong></p>",
+      "summaryTranslated": "",
+      "createTime": "2025-12-07T11:15:53Z",
+      "updateTime": "2025-12-07T18:00:44Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "T-connector-5.jpeg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/507919904/instance/2025-12-07_f222950333961.jpeg",
+              "isRealLifePhoto": 1
+            },
+            {
+              "name": "OpenScad-2.png",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/507919904/instance/2025-12-07_1155dfae1dc74.png",
+              "isRealLifePhoto": -1
+            },
+            {
+              "name": "OpenScad-5.png",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/507919904/instance/2025-12-07_947df4f0175ea8.png",
+              "isRealLifePhoto": -1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "N1",
+            "devProductName": "A1 mini",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C12",
+              "devProductName": "P1S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N2S",
+              "devProductName": "A1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "22 mm rod",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/507919904/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 5627,
+              "weight": 30,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "9.20",
+                  "usedG": "30"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 2,
+              "name": "20 mm rod",
+              "thumbnail": {
+                "name": "plate_2.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/507919904/instance/plate_2.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 4966,
+              "weight": 25,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "7.66",
+                  "usedG": "25"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 3,
+              "name": "18 mm rod",
+              "thumbnail": {
+                "name": "plate_3.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/507919904/instance/plate_3.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 4408,
+              "weight": 20,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "6.27",
+                  "usedG": "20"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 4,
+              "name": "16 mm rod",
+              "thumbnail": {
+                "name": "plate_4.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/507919904/instance/plate_4.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 3828,
+              "weight": 16,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "5.02",
+                  "usedG": "16"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 5,
+              "name": "15 mm rod",
+              "thumbnail": {
+                "name": "plate_5.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/507919904/instance/plate_5.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 3550,
+              "weight": 15,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "4.45",
+                  "usedG": "15"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 6,
+              "name": "14 mm rod",
+              "thumbnail": {
+                "name": "plate_6.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/507919904/instance/plate_6.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 3276,
+              "weight": 13,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "3.92",
+                  "usedG": "13"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 7,
+              "name": "12 mm rod",
+              "thumbnail": {
+                "name": "plate_7.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/507919904/instance/plate_7.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 2789,
+              "weight": 10,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "2.95",
+                  "usedG": "10"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 8,
+              "name": "10 mm rod",
+              "thumbnail": {
+                "name": "plate_8.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/507919904/instance/plate_8.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 2338,
+              "weight": 7,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "2.13",
+                  "usedG": "7"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 9,
+              "name": "8 mm rod",
+              "thumbnail": {
+                "name": "plate_9.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/507919904/instance/plate_9.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 1931,
+              "weight": 5,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "1.44",
+                  "usedG": "5"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 10,
+              "name": "6 mm rod",
+              "thumbnail": {
+                "name": "plate_10.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/507919904/instance/plate_10.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 1534,
+              "weight": 3,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "0.89",
+                  "usedG": "3"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 34247,
+      "weight": 144,
+      "instanceCreator": {
+        "uid": 3522881639,
+        "name": "iw3d",
+        "avatar": "https://public-cdn.bblmw.com/avatar/48236070-746d-11ef-8f1a-71306fc83c77.jpg",
+        "fanCount": 76,
+        "followCount": 38,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "iw3d",
+        "level": 19,
+        "gradeType": 3,
+        "canBeSubscribed": false,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/507919904/instance/2025-12-07_f222950333961.jpeg",
+      "materialCnt": 1,
+      "isDefault": false,
+      "materialColorCnt": 1,
+      "needAms": false,
+      "instanceFilaments": [
+        {
+          "type": "PLA",
+          "color": "#FFFFFF",
+          "usedM": "43.93",
+          "usedG": "144"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-07T11:15:54Z",
+      "downloadCount": 0,
+      "printCount": 0,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "T-connector-5.jpeg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/507919904/instance/2025-12-07_f222950333961.jpeg",
+          "isRealLifePhoto": 1
+        },
+        {
+          "name": "OpenScad-2.png",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/507919904/instance/2025-12-07_1155dfae1dc74.png",
+          "isRealLifePhoto": -1
+        },
+        {
+          "name": "OpenScad-5.png",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/507919904/instance/2025-12-07_947df4f0175ea8.png",
+          "isRealLifePhoto": -1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    },
+    {
+      "id": 2255585,
+      "profileId": 507923774,
+      "profile2dId": "",
+      "status": 1,
+      "title": "Standard print orientation with ribs",
+      "titleTranslated": "",
+      "summary": "<p><strong>Rod diameters:</strong> 6, 8, 10, 12, 14, 15, 16, 18, 20, 22 mm</p><p><strong>Clearance:</strong> 0.2 mm</p><p><strong>Wall thickness:</strong> 1.5 mm</p><p><strong>✅ Ribs for extra strength</strong></p><p><strong>❌ Strongest print orientation</strong></p><p><strong>❌ Horizontal through hole</strong></p>",
+      "summaryTranslated": "",
+      "createTime": "2025-12-07T11:18:59Z",
+      "updateTime": "2025-12-07T18:24:53Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "T-connector-7.jpeg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/507923774/instance/2025-12-07_489c78a0a59fe.jpeg",
+              "isRealLifePhoto": 1
+            },
+            {
+              "name": "OpenScad-8.png",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/507923774/instance/2025-12-07_9c3b7389bcf3f8.png",
+              "isRealLifePhoto": -1
+            },
+            {
+              "name": "Openscad-9.png",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/507923774/instance/2025-12-07_12eae2e5678e1.png",
+              "isRealLifePhoto": -1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "N1",
+            "devProductName": "A1 mini",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C12",
+              "devProductName": "P1S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N2S",
+              "devProductName": "A1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "22 mm rod",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/507923774/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 5129,
+              "weight": 31,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "9.66",
+                  "usedG": "31"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 2,
+              "name": "20 mm rod",
+              "thumbnail": {
+                "name": "plate_2.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/507923774/instance/plate_2.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 4387,
+              "weight": 25,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "7.85",
+                  "usedG": "25"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 3,
+              "name": "18 mm rod",
+              "thumbnail": {
+                "name": "plate_3.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/507923774/instance/plate_3.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 3952,
+              "weight": 21,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "6.51",
+                  "usedG": "21"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 4,
+              "name": "16 mm rod",
+              "thumbnail": {
+                "name": "plate_4.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/507923774/instance/plate_4.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 3320,
+              "weight": 17,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "5.07",
+                  "usedG": "17"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 5,
+              "name": "15 mm rod",
+              "thumbnail": {
+                "name": "plate_5.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/507923774/instance/plate_5.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 3104,
+              "weight": 15,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "4.54",
+                  "usedG": "15"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 6,
+              "name": "14 mm rod",
+              "thumbnail": {
+                "name": "plate_6.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/507923774/instance/plate_6.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 2807,
+              "weight": 13,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "3.91",
+                  "usedG": "13"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 7,
+              "name": "12 mm rod",
+              "thumbnail": {
+                "name": "plate_7.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/507923774/instance/plate_7.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 2336,
+              "weight": 10,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "2.94",
+                  "usedG": "10"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 8,
+              "name": "10 mm rod",
+              "thumbnail": {
+                "name": "plate_8.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/507923774/instance/plate_8.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 1896,
+              "weight": 7,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "2.06",
+                  "usedG": "7"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 9,
+              "name": "8 mm rod",
+              "thumbnail": {
+                "name": "plate_9.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/507923774/instance/plate_9.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 1578,
+              "weight": 5,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "1.39",
+                  "usedG": "5"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 10,
+              "name": "6 mm rod",
+              "thumbnail": {
+                "name": "plate_10.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/507923774/instance/plate_10.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 1238,
+              "weight": 3,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "0.84",
+                  "usedG": "3"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 29747,
+      "weight": 147,
+      "instanceCreator": {
+        "uid": 3522881639,
+        "name": "iw3d",
+        "avatar": "https://public-cdn.bblmw.com/avatar/48236070-746d-11ef-8f1a-71306fc83c77.jpg",
+        "fanCount": 76,
+        "followCount": 38,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "iw3d",
+        "level": 19,
+        "gradeType": 3,
+        "canBeSubscribed": false,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/507923774/instance/2025-12-07_489c78a0a59fe.jpeg",
+      "materialCnt": 1,
+      "isDefault": false,
+      "materialColorCnt": 1,
+      "needAms": false,
+      "instanceFilaments": [
+        {
+          "type": "PLA",
+          "color": "#FFFFFF",
+          "usedM": "44.77",
+          "usedG": "147"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-07T11:18:59Z",
+      "downloadCount": 1,
+      "printCount": 0,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "T-connector-7.jpeg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/507923774/instance/2025-12-07_489c78a0a59fe.jpeg",
+          "isRealLifePhoto": 1
+        },
+        {
+          "name": "OpenScad-8.png",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/507923774/instance/2025-12-07_9c3b7389bcf3f8.png",
+          "isRealLifePhoto": -1
+        },
+        {
+          "name": "Openscad-9.png",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/507923774/instance/2025-12-07_12eae2e5678e1.png",
+          "isRealLifePhoto": -1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    },
+    {
+      "id": 2255600,
+      "profileId": 507927193,
+      "profile2dId": "",
+      "status": 1,
+      "title": "Standard print orientation, ribs, horizontal through hole",
+      "titleTranslated": "",
+      "summary": "<p><strong>Rod diameters:</strong> 6, 8, 10, 12, 14, 15, 16, 18, 20, 22 mm</p><p><strong>Clearance:</strong> 0.2 mm</p><p><strong>Wall thickness:</strong> 1.5 mm</p><p><strong>✅ Ribs for extra strength</strong></p><p><strong>❌ Strongest print orientation</strong></p><p><strong>✅ Horizontal through hole</strong></p>",
+      "summaryTranslated": "",
+      "createTime": "2025-12-07T11:22:14Z",
+      "updateTime": "2025-12-07T18:00:37Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "T-connector-7.jpeg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/507927193/instance/2025-12-07_36e89711430fc8.jpeg",
+              "isRealLifePhoto": 1
+            },
+            {
+              "name": "OpenScad-8.png",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/507927193/instance/2025-12-07_efc04b207021a.png",
+              "isRealLifePhoto": -1
+            },
+            {
+              "name": "OpenScad-10.png",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/507927193/instance/2025-12-07_46ba502b6e703.png",
+              "isRealLifePhoto": -1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "N1",
+            "devProductName": "A1 mini",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C12",
+              "devProductName": "P1S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N2S",
+              "devProductName": "A1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "22 mm rod",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/507927193/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 4790,
+              "weight": 26,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "7.90",
+                  "usedG": "26"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 2,
+              "name": "20 mm rod",
+              "thumbnail": {
+                "name": "plate_2.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/507927193/instance/plate_2.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 4175,
+              "weight": 21,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "6.57",
+                  "usedG": "21"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 3,
+              "name": "18 mm rod",
+              "thumbnail": {
+                "name": "plate_3.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/507927193/instance/plate_3.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 3665,
+              "weight": 17,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "5.35",
+                  "usedG": "17"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 4,
+              "name": "16 mm rod",
+              "thumbnail": {
+                "name": "plate_4.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/507927193/instance/plate_4.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 3215,
+              "weight": 14,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "4.33",
+                  "usedG": "14"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 5,
+              "name": "15 mm rod",
+              "thumbnail": {
+                "name": "plate_5.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/507927193/instance/plate_5.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 2971,
+              "weight": 13,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "3.87",
+                  "usedG": "13"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 6,
+              "name": "14 mm rod",
+              "thumbnail": {
+                "name": "plate_6.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/507927193/instance/plate_6.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 2671,
+              "weight": 11,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "3.33",
+                  "usedG": "11"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 7,
+              "name": "12 mm rod",
+              "thumbnail": {
+                "name": "plate_7.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/507927193/instance/plate_7.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 2189,
+              "weight": 8,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "2.48",
+                  "usedG": "8"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 8,
+              "name": "10 mm rod",
+              "thumbnail": {
+                "name": "plate_8.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/507927193/instance/plate_8.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 1869,
+              "weight": 6,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "1.82",
+                  "usedG": "6"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 9,
+              "name": "8 mm rod",
+              "thumbnail": {
+                "name": "plate_9.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/507927193/instance/plate_9.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 1528,
+              "weight": 4,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "1.22",
+                  "usedG": "4"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 10,
+              "name": "6 mm rod",
+              "thumbnail": {
+                "name": "plate_10.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/507927193/instance/plate_10.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 1222,
+              "weight": 3,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "0.75",
+                  "usedG": "3"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 28295,
+      "weight": 123,
+      "instanceCreator": {
+        "uid": 3522881639,
+        "name": "iw3d",
+        "avatar": "https://public-cdn.bblmw.com/avatar/48236070-746d-11ef-8f1a-71306fc83c77.jpg",
+        "fanCount": 76,
+        "followCount": 38,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "iw3d",
+        "level": 19,
+        "gradeType": 3,
+        "canBeSubscribed": false,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/507927193/instance/2025-12-07_36e89711430fc8.jpeg",
+      "materialCnt": 1,
+      "isDefault": false,
+      "materialColorCnt": 1,
+      "needAms": false,
+      "instanceFilaments": [
+        {
+          "type": "PLA",
+          "color": "#FFFFFF",
+          "usedM": "37.62",
+          "usedG": "123"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-07T11:22:14Z",
+      "downloadCount": 0,
+      "printCount": 0,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "T-connector-7.jpeg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/507927193/instance/2025-12-07_36e89711430fc8.jpeg",
+          "isRealLifePhoto": 1
+        },
+        {
+          "name": "OpenScad-8.png",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/507927193/instance/2025-12-07_efc04b207021a.png",
+          "isRealLifePhoto": -1
+        },
+        {
+          "name": "OpenScad-10.png",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/507927193/instance/2025-12-07_46ba502b6e703.png",
+          "isRealLifePhoto": -1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    }
+  ],
+  "license": "Standard Digital File License",
+  "allowReCreation": false,
+  "nsfw": false,
+  "originals": [],
+  "createTime": "2025-12-07T10:57:08Z",
+  "updateTime": "2025-12-08T09:59:37Z",
+  "modelSource": 1,
+  "designExtension": {
+    "design_setting": {
+      "allowOthersProfile": false,
+      "submitAsPrivate": false,
+      "designUpdateMsg": {
+        "noticeInstanceAuthor": false,
+        "noticeDownloadUser": false,
+        "content": "",
+        "images": null
+      },
+      "makerLab": "",
+      "makerLabVersion": ""
+    },
+    "design_pictures": [
+      {
+        "name": "cover",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/design/2025-12-07_5e0d2235dfb29.jpeg",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "T-connector-2.jpeg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/design/2025-12-07_4843ba7559046.jpeg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "T-connector-3.jpeg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/design/2025-12-07_5198b439c5d5b8.jpeg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "T-connector-7.jpeg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/design/2025-12-07_d8a6d182fba668.jpeg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "T-connector-8.jpeg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/design/2025-12-07_ad5dc648c7ceb.jpeg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "T-connector-4.jpeg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/design/2025-12-07_ee1958b0c991f8.jpeg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "T-connector-5.jpeg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/design/2025-12-07_b613e85252e918.jpeg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "Openscad-7.png",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/design/2025-12-07_65dbb62794808.png",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "OpenScad-2.png",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/design/2025-12-07_ab481b2b88a9b8.png",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "OpenScad-5.png",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/design/2025-12-07_7f6d336da990e.png",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "OpenScad-6.png",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/design/2025-12-07_bf0a78a3db44c8.png",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "OpenScad-8.png",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/design/2025-12-07_0a5e8f821ef338.png",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "OpenScad-1.png",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/design/2025-12-07_62c8dfa936d9f8.png",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "OpenScad-3.png",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/design/2025-12-07_5833012367429.png",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "OpenScad-4.png",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/design/2025-12-07_918a9ec5e3fac8.png",
+        "isRealLifePhoto": 0
+      }
+    ],
+    "design_bom": [],
+    "design_guide": [],
+    "design_other": [],
+    "model_files": [
+      {
+        "thumbnailName": "",
+        "thumbnailSize": 0,
+        "thumbnailUrl": "",
+        "modelName": "",
+        "modelSize": 0,
+        "modelUrl": "",
+        "modelType": "",
+        "modelUpdateTime": "",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": true,
+        "dirName": "strongest print orientation with ribs",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "5ec5298b-da82-4534-8946-6381107cee3f",
+        "children": [
+          {
+            "thumbnailName": "rod_diameter_22mm.jpeg",
+            "thumbnailSize": 23036,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/msfile/2025-12-07_62f4792d261b38.stl.jpeg?at=1765189811&exp=1765193411&key=76f22d254a6cd9367b8fda0c9d57903a&uid=0",
+            "modelName": "rod_diameter_22mm.stl",
+            "modelSize": 161284,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-07T08:40:16.751Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "b43dd623-1d16-4b7a-9026-4805a839e6c7",
+            "children": null
+          },
+          {
+            "thumbnailName": "rod_diameter_20mm.jpeg",
+            "thumbnailSize": 23091,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/msfile/2025-12-07_f490cb85b29b7.stl.jpeg?at=1765189811&exp=1765193411&key=76f22d254a6cd9367b8fda0c9d57903a&uid=0",
+            "modelName": "rod_diameter_20mm.stl",
+            "modelSize": 159684,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-07T08:40:16.751Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "fc81003b-7f02-4203-9811-6314930f353a",
+            "children": null
+          },
+          {
+            "thumbnailName": "rod_diameter_18mm.jpeg",
+            "thumbnailSize": 23450,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/msfile/2025-12-07_b3a7cef08f0b2.stl.jpeg?at=1765189811&exp=1765193411&key=76f22d254a6cd9367b8fda0c9d57903a&uid=0",
+            "modelName": "rod_diameter_18mm.stl",
+            "modelSize": 156284,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-07T08:40:16.751Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "d94698f5-a4e0-4aef-9ead-f736124d16f2",
+            "children": null
+          },
+          {
+            "thumbnailName": "rod_diameter_16mm.jpeg",
+            "thumbnailSize": 22923,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/msfile/2025-12-07_95132377e7109.stl.jpeg?at=1765189811&exp=1765193411&key=76f22d254a6cd9367b8fda0c9d57903a&uid=0",
+            "modelName": "rod_diameter_16mm.stl",
+            "modelSize": 157884,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-07T08:40:16.751Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "54fe6b43-2e71-456c-9760-3ffaad9f602c",
+            "children": null
+          },
+          {
+            "thumbnailName": "rod_diameter_15mm.jpeg",
+            "thumbnailSize": 23059,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/msfile/2025-12-07_4fcd8fd5614b08.stl.jpeg?at=1765189811&exp=1765193411&key=76f22d254a6cd9367b8fda0c9d57903a&uid=0",
+            "modelName": "rod_diameter_15mm.stl",
+            "modelSize": 153084,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-07T08:40:16.751Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "01f01569-e532-4817-b362-86c095a04011",
+            "children": null
+          },
+          {
+            "thumbnailName": "rod_diameter_14mm.jpeg",
+            "thumbnailSize": 23213,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/msfile/2025-12-07_412c06c943a42.stl.jpeg?at=1765189811&exp=1765193411&key=76f22d254a6cd9367b8fda0c9d57903a&uid=0",
+            "modelName": "rod_diameter_14mm.stl",
+            "modelSize": 145084,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-07T08:40:16.751Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "5c6d9621-9ae2-491c-a0fe-60623da8aee8",
+            "children": null
+          },
+          {
+            "thumbnailName": "rod_diameter_12mm.jpeg",
+            "thumbnailSize": 23507,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/msfile/2025-12-07_20d42a3c8499d8.stl.jpeg?at=1765189811&exp=1765193411&key=76f22d254a6cd9367b8fda0c9d57903a&uid=0",
+            "modelName": "rod_diameter_12mm.stl",
+            "modelSize": 152684,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-07T08:40:16.751Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "ebde7080-5397-4850-9012-4b26ba141459",
+            "children": null
+          },
+          {
+            "thumbnailName": "rod_diameter_10mm.jpeg",
+            "thumbnailSize": 23574,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/msfile/2025-12-07_0f9f9a06018108.stl.jpeg?at=1765189811&exp=1765193411&key=76f22d254a6cd9367b8fda0c9d57903a&uid=0",
+            "modelName": "rod_diameter_10mm.stl",
+            "modelSize": 158284,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-07T08:40:16.751Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "ae674d60-a7e3-4515-beda-6a5429eca9ab",
+            "children": null
+          },
+          {
+            "thumbnailName": "rod_diameter_8mm.jpeg",
+            "thumbnailSize": 23658,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/msfile/2025-12-07_f6734a3933d9f8.stl.jpeg?at=1765189811&exp=1765193411&key=76f22d254a6cd9367b8fda0c9d57903a&uid=0",
+            "modelName": "rod_diameter_8mm.stl",
+            "modelSize": 153484,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-07T08:40:16.751Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "a88db1dc-f066-4693-b0ae-98b868d47132",
+            "children": null
+          },
+          {
+            "thumbnailName": "rod_diameter_6mm.jpeg",
+            "thumbnailSize": 23632,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/msfile/2025-12-07_e6390f9623d538.stl.jpeg?at=1765189811&exp=1765193411&key=76f22d254a6cd9367b8fda0c9d57903a&uid=0",
+            "modelName": "rod_diameter_6mm.stl",
+            "modelSize": 150684,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-07T08:40:16.751Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "7ac29973-2732-42e2-b1c2-ed6defa22203",
+            "children": null
+          }
+        ]
+      },
+      {
+        "thumbnailName": "",
+        "thumbnailSize": 0,
+        "thumbnailUrl": "",
+        "modelName": "",
+        "modelSize": 0,
+        "modelUrl": "",
+        "modelType": "",
+        "modelUpdateTime": "",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": true,
+        "dirName": "strongest print orientation with ribs with horizontal through hole",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "6e5946fc-d8fb-49dc-aa1d-076f1ded1879",
+        "children": [
+          {
+            "thumbnailName": "rod_diameter_6mm.jpeg",
+            "thumbnailSize": 23644,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/msfile/2025-12-07_e34df3d56d8e98.stl.jpeg?at=1765189811&exp=1765193411&key=76f22d254a6cd9367b8fda0c9d57903a&uid=0",
+            "modelName": "rod_diameter_6mm.stl",
+            "modelSize": 126884,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-07T08:39:44.421Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "e3382749-2323-49ff-a847-874b023df3d0",
+            "children": null
+          },
+          {
+            "thumbnailName": "rod_diameter_8mm.jpeg",
+            "thumbnailSize": 23657,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/msfile/2025-12-07_7104da6ea16038.stl.jpeg?at=1765189811&exp=1765193411&key=76f22d254a6cd9367b8fda0c9d57903a&uid=0",
+            "modelName": "rod_diameter_8mm.stl",
+            "modelSize": 129684,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-07T08:39:44.421Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "21198060-7e1c-4e63-a982-5af057b1970d",
+            "children": null
+          },
+          {
+            "thumbnailName": "rod_diameter_10mm.jpeg",
+            "thumbnailSize": 23555,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/msfile/2025-12-07_4b1fc850fd1bb.stl.jpeg?at=1765189811&exp=1765193411&key=76f22d254a6cd9367b8fda0c9d57903a&uid=0",
+            "modelName": "rod_diameter_10mm.stl",
+            "modelSize": 134484,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-07T08:39:44.421Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "b31fd340-de2c-410c-a56e-837fd92b1660",
+            "children": null
+          },
+          {
+            "thumbnailName": "rod_diameter_12mm.jpeg",
+            "thumbnailSize": 23484,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/msfile/2025-12-07_42001fb3744a3.stl.jpeg?at=1765189811&exp=1765193411&key=76f22d254a6cd9367b8fda0c9d57903a&uid=0",
+            "modelName": "rod_diameter_12mm.stl",
+            "modelSize": 128884,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-07T08:39:44.421Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "96a3013d-6ca7-40f5-82e0-435800091561",
+            "children": null
+          },
+          {
+            "thumbnailName": "rod_diameter_14mm.jpeg",
+            "thumbnailSize": 23224,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/msfile/2025-12-07_20da4031ac35b.stl.jpeg?at=1765189811&exp=1765193411&key=76f22d254a6cd9367b8fda0c9d57903a&uid=0",
+            "modelName": "rod_diameter_14mm.stl",
+            "modelSize": 121284,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-07T08:39:44.421Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "8bc9d9f4-47a2-4d06-a684-72d630a2a394",
+            "children": null
+          },
+          {
+            "thumbnailName": "rod_diameter_15mm.jpeg",
+            "thumbnailSize": 23059,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/msfile/2025-12-07_6a3a6a563deaf.stl.jpeg?at=1765189811&exp=1765193411&key=76f22d254a6cd9367b8fda0c9d57903a&uid=0",
+            "modelName": "rod_diameter_15mm.stl",
+            "modelSize": 129284,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-07T08:39:44.421Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "5496f523-43f2-43b7-aaa1-ab4b7d34d989",
+            "children": null
+          },
+          {
+            "thumbnailName": "rod_diameter_16mm.jpeg",
+            "thumbnailSize": 22922,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/msfile/2025-12-07_189c675425a388.stl.jpeg?at=1765189811&exp=1765193411&key=76f22d254a6cd9367b8fda0c9d57903a&uid=0",
+            "modelName": "rod_diameter_16mm.stl",
+            "modelSize": 134084,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-07T08:39:44.421Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "7a0ad3f4-ebd2-4025-8803-0bb4e0efb18a",
+            "children": null
+          },
+          {
+            "thumbnailName": "rod_diameter_18mm.jpeg",
+            "thumbnailSize": 23448,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/msfile/2025-12-07_000b17bd0b4ae.stl.jpeg?at=1765189811&exp=1765193411&key=76f22d254a6cd9367b8fda0c9d57903a&uid=0",
+            "modelName": "rod_diameter_18mm.stl",
+            "modelSize": 132484,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-07T08:39:44.421Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "dd7f011a-f412-41d0-8568-c5723c4aac50",
+            "children": null
+          },
+          {
+            "thumbnailName": "rod_diameter_20mm.jpeg",
+            "thumbnailSize": 23081,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/msfile/2025-12-07_a4f5453780e938.stl.jpeg?at=1765189811&exp=1765193411&key=76f22d254a6cd9367b8fda0c9d57903a&uid=0",
+            "modelName": "rod_diameter_20mm.stl",
+            "modelSize": 135884,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-07T08:39:44.421Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "4253002f-ee4d-42ad-8aae-a62d8b9dfd7f",
+            "children": null
+          },
+          {
+            "thumbnailName": "rod_diameter_22mm.jpeg",
+            "thumbnailSize": 23027,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/msfile/2025-12-07_250e120f02b7.stl.jpeg?at=1765189811&exp=1765193411&key=76f22d254a6cd9367b8fda0c9d57903a&uid=0",
+            "modelName": "rod_diameter_22mm.stl",
+            "modelSize": 137484,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-07T08:39:44.421Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "b5af3842-a8b5-4045-8fc4-7e81665dedf3",
+            "children": null
+          }
+        ]
+      },
+      {
+        "thumbnailName": "",
+        "thumbnailSize": 0,
+        "thumbnailUrl": "",
+        "modelName": "",
+        "modelSize": 0,
+        "modelUrl": "",
+        "modelType": "",
+        "modelUpdateTime": "",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": true,
+        "dirName": "strongest print orientation without ribs",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "f5d83923-1aa4-4e10-9288-08c0d79f8687",
+        "children": [
+          {
+            "thumbnailName": "rod_diameter_22mm.jpeg",
+            "thumbnailSize": 22717,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/msfile/2025-12-07_9d351411a0dfc.stl.jpeg?at=1765189811&exp=1765193411&key=76f22d254a6cd9367b8fda0c9d57903a&uid=0",
+            "modelName": "rod_diameter_22mm.stl",
+            "modelSize": 119884,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-07T08:57:37.758Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "b4f94424-68c1-4979-b369-52e84528d8a7",
+            "children": null
+          },
+          {
+            "thumbnailName": "rod_diameter_20mm.jpeg",
+            "thumbnailSize": 22798,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/msfile/2025-12-07_0b34ce000edd08.stl.jpeg?at=1765189811&exp=1765193411&key=76f22d254a6cd9367b8fda0c9d57903a&uid=0",
+            "modelName": "rod_diameter_20mm.stl",
+            "modelSize": 119884,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-07T08:57:37.758Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "cb8f72d3-e114-46b3-bc56-11328ad94f8f",
+            "children": null
+          },
+          {
+            "thumbnailName": "rod_diameter_18mm.jpeg",
+            "thumbnailSize": 23139,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/msfile/2025-12-07_164b7c7678c728.stl.jpeg?at=1765189811&exp=1765193411&key=76f22d254a6cd9367b8fda0c9d57903a&uid=0",
+            "modelName": "rod_diameter_18mm.stl",
+            "modelSize": 119884,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-07T08:57:37.758Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "54825c92-2a68-46b9-a114-8b330e9b9d1e",
+            "children": null
+          },
+          {
+            "thumbnailName": "rod_diameter_16mm.jpeg",
+            "thumbnailSize": 22617,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/msfile/2025-12-07_120386514377b8.stl.jpeg?at=1765189811&exp=1765193411&key=76f22d254a6cd9367b8fda0c9d57903a&uid=0",
+            "modelName": "rod_diameter_16mm.stl",
+            "modelSize": 119884,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-07T08:57:37.758Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "23721a50-9949-4a55-85b9-5ec7433ba4c3",
+            "children": null
+          },
+          {
+            "thumbnailName": "rod_diameter_15mm.jpeg",
+            "thumbnailSize": 22766,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/msfile/2025-12-07_a6de61ad5e50f.stl.jpeg?at=1765189811&exp=1765193411&key=76f22d254a6cd9367b8fda0c9d57903a&uid=0",
+            "modelName": "rod_diameter_15mm.stl",
+            "modelSize": 119884,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-07T08:57:37.758Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "913d197b-4557-4088-8f40-58530c555e34",
+            "children": null
+          },
+          {
+            "thumbnailName": "rod_diameter_14mm.jpeg",
+            "thumbnailSize": 22848,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/msfile/2025-12-07_26e3299302bb68.stl.jpeg?at=1765189811&exp=1765193411&key=76f22d254a6cd9367b8fda0c9d57903a&uid=0",
+            "modelName": "rod_diameter_14mm.stl",
+            "modelSize": 119884,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-07T08:57:37.758Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "8f34ae45-4a35-433a-99f5-940546b71ebc",
+            "children": null
+          },
+          {
+            "thumbnailName": "rod_diameter_12mm.jpeg",
+            "thumbnailSize": 23147,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/msfile/2025-12-07_3955d0b5ac15c.stl.jpeg?at=1765189811&exp=1765193411&key=76f22d254a6cd9367b8fda0c9d57903a&uid=0",
+            "modelName": "rod_diameter_12mm.stl",
+            "modelSize": 119884,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-07T08:57:37.758Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "b26163b5-af05-4cee-89a9-ebdb48fc3fc9",
+            "children": null
+          },
+          {
+            "thumbnailName": "rod_diameter_10mm.jpeg",
+            "thumbnailSize": 23181,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/msfile/2025-12-07_7f20ac6e1b4f9.stl.jpeg?at=1765189811&exp=1765193411&key=76f22d254a6cd9367b8fda0c9d57903a&uid=0",
+            "modelName": "rod_diameter_10mm.stl",
+            "modelSize": 119884,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-07T08:57:37.758Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "4b18ea6b-5dd4-4b0b-84a4-004bfd238791",
+            "children": null
+          },
+          {
+            "thumbnailName": "rod_diameter_8mm.jpeg",
+            "thumbnailSize": 23336,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/msfile/2025-12-07_0c2d5093ea8588.stl.jpeg?at=1765189811&exp=1765193411&key=76f22d254a6cd9367b8fda0c9d57903a&uid=0",
+            "modelName": "rod_diameter_8mm.stl",
+            "modelSize": 119884,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-07T08:57:37.758Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "6e3d060a-9e23-4d5d-899d-ab48546aa893",
+            "children": null
+          },
+          {
+            "thumbnailName": "rod_diameter_6mm.jpeg",
+            "thumbnailSize": 23305,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/msfile/2025-12-07_28823cdae6bc5.stl.jpeg?at=1765189811&exp=1765193411&key=76f22d254a6cd9367b8fda0c9d57903a&uid=0",
+            "modelName": "rod_diameter_6mm.stl",
+            "modelSize": 119884,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-07T08:57:37.758Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "d232e876-7942-4d30-90bc-6be4811e4564",
+            "children": null
+          }
+        ]
+      },
+      {
+        "thumbnailName": "",
+        "thumbnailSize": 0,
+        "thumbnailUrl": "",
+        "modelName": "",
+        "modelSize": 0,
+        "modelUrl": "",
+        "modelType": "",
+        "modelUpdateTime": "",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": true,
+        "dirName": "strongest print orientation without ribs with horizontal through hole",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "c6731a70-f6f8-403d-aedb-de369e946d80",
+        "children": [
+          {
+            "thumbnailName": "rod_diameter_22mm.jpeg",
+            "thumbnailSize": 22723,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/msfile/2025-12-07_2a872f4832145.stl.jpeg?at=1765189811&exp=1765193411&key=76f22d254a6cd9367b8fda0c9d57903a&uid=0",
+            "modelName": "rod_diameter_22mm.stl",
+            "modelSize": 96084,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-07T08:42:11.299Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "80de5e64-fe85-4b1f-aee6-ccf747ba183b",
+            "children": null
+          },
+          {
+            "thumbnailName": "rod_diameter_20mm.jpeg",
+            "thumbnailSize": 22790,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/msfile/2025-12-07_425da7caa888c8.stl.jpeg?at=1765189811&exp=1765193411&key=76f22d254a6cd9367b8fda0c9d57903a&uid=0",
+            "modelName": "rod_diameter_20mm.stl",
+            "modelSize": 96084,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-07T08:42:11.299Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "ff216b83-b075-405c-b17d-9dba53139713",
+            "children": null
+          },
+          {
+            "thumbnailName": "rod_diameter_18mm.jpeg",
+            "thumbnailSize": 23143,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/msfile/2025-12-07_4075840fa6fb3.stl.jpeg?at=1765189811&exp=1765193411&key=76f22d254a6cd9367b8fda0c9d57903a&uid=0",
+            "modelName": "rod_diameter_18mm.stl",
+            "modelSize": 96084,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-07T08:42:11.299Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "c0204322-30b8-4796-8806-2afac38f1e8d",
+            "children": null
+          },
+          {
+            "thumbnailName": "rod_diameter_16mm.jpeg",
+            "thumbnailSize": 22612,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/msfile/2025-12-07_6f4f6da8c5b818.stl.jpeg?at=1765189811&exp=1765193411&key=76f22d254a6cd9367b8fda0c9d57903a&uid=0",
+            "modelName": "rod_diameter_16mm.stl",
+            "modelSize": 96084,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-07T08:42:11.299Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "4c87be87-581e-463e-a2a4-6713e9741392",
+            "children": null
+          },
+          {
+            "thumbnailName": "rod_diameter_15mm.jpeg",
+            "thumbnailSize": 22768,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/msfile/2025-12-07_e980cdc2fd46d.stl.jpeg?at=1765189811&exp=1765193411&key=76f22d254a6cd9367b8fda0c9d57903a&uid=0",
+            "modelName": "rod_diameter_15mm.stl",
+            "modelSize": 96084,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-07T08:42:11.299Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "b21c439a-3ca7-4f67-b29a-8a1127a0293f",
+            "children": null
+          },
+          {
+            "thumbnailName": "rod_diameter_14mm.jpeg",
+            "thumbnailSize": 22855,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/msfile/2025-12-07_98980e8fa368d8.stl.jpeg?at=1765189811&exp=1765193411&key=76f22d254a6cd9367b8fda0c9d57903a&uid=0",
+            "modelName": "rod_diameter_14mm.stl",
+            "modelSize": 96084,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-07T08:42:11.299Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "52eff488-ab59-40f6-b4e1-59a55aedf52f",
+            "children": null
+          },
+          {
+            "thumbnailName": "rod_diameter_12mm.jpeg",
+            "thumbnailSize": 23148,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/msfile/2025-12-07_9d8cb801292df.stl.jpeg?at=1765189811&exp=1765193411&key=76f22d254a6cd9367b8fda0c9d57903a&uid=0",
+            "modelName": "rod_diameter_12mm.stl",
+            "modelSize": 96084,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-07T08:42:11.299Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "64e972c7-462c-4978-b0f1-34904b2a4969",
+            "children": null
+          },
+          {
+            "thumbnailName": "rod_diameter_10mm.jpeg",
+            "thumbnailSize": 23178,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/msfile/2025-12-07_b1c932beea859.stl.jpeg?at=1765189811&exp=1765193411&key=76f22d254a6cd9367b8fda0c9d57903a&uid=0",
+            "modelName": "rod_diameter_10mm.stl",
+            "modelSize": 96084,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-07T08:42:11.299Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "27b6d933-e699-491b-bc6b-480a0e973fbb",
+            "children": null
+          },
+          {
+            "thumbnailName": "rod_diameter_8mm.jpeg",
+            "thumbnailSize": 23336,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/msfile/2025-12-07_0428d6106684e.stl.jpeg?at=1765189811&exp=1765193411&key=76f22d254a6cd9367b8fda0c9d57903a&uid=0",
+            "modelName": "rod_diameter_8mm.stl",
+            "modelSize": 96084,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-07T08:42:11.299Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "761bf712-a216-4dae-a5e8-d9b64c897384",
+            "children": null
+          },
+          {
+            "thumbnailName": "rod_diameter_6mm.jpeg",
+            "thumbnailSize": 23289,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/msfile/2025-12-07_c2feaf0a293f98.stl.jpeg?at=1765189811&exp=1765193411&key=76f22d254a6cd9367b8fda0c9d57903a&uid=0",
+            "modelName": "rod_diameter_6mm.stl",
+            "modelSize": 96084,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-07T08:42:11.299Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "b561caca-9eb1-42d2-8e28-dd5db466f953",
+            "children": null
+          }
+        ]
+      },
+      {
+        "thumbnailName": "",
+        "thumbnailSize": 0,
+        "thumbnailUrl": "",
+        "modelName": "",
+        "modelSize": 0,
+        "modelUrl": "",
+        "modelType": "",
+        "modelUpdateTime": "",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": true,
+        "dirName": "standard print orientation with ribs",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "cbe5acd6-ca9f-4ebd-b903-2e5b6a1eac84",
+        "children": [
+          {
+            "thumbnailName": "rod_diameter_6mm.jpeg",
+            "thumbnailSize": 27317,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/msfile/2025-12-07_437aca422b529.stl.jpeg?at=1765189811&exp=1765193411&key=76f22d254a6cd9367b8fda0c9d57903a&uid=0",
+            "modelName": "rod_diameter_6mm.stl",
+            "modelSize": 150684,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-07T08:39:09.643Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "5f8489f6-b479-47c2-8dad-020c7163d720",
+            "children": null
+          },
+          {
+            "thumbnailName": "rod_diameter_8mm.jpeg",
+            "thumbnailSize": 26229,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/msfile/2025-12-07_03e100b3dbe418.stl.jpeg?at=1765189811&exp=1765193411&key=76f22d254a6cd9367b8fda0c9d57903a&uid=0",
+            "modelName": "rod_diameter_8mm.stl",
+            "modelSize": 153484,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-07T08:39:09.643Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "f08f24f3-ad2d-4114-8930-0dafbc1e85c0",
+            "children": null
+          },
+          {
+            "thumbnailName": "rod_diameter_10mm.jpeg",
+            "thumbnailSize": 25636,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/msfile/2025-12-07_38d9d90c49774.stl.jpeg?at=1765189811&exp=1765193411&key=76f22d254a6cd9367b8fda0c9d57903a&uid=0",
+            "modelName": "rod_diameter_10mm.stl",
+            "modelSize": 158284,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-07T08:39:09.643Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "e4d83a5e-fb3f-48a2-b453-6c344d7df9c1",
+            "children": null
+          },
+          {
+            "thumbnailName": "rod_diameter_12mm.jpeg",
+            "thumbnailSize": 25499,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/msfile/2025-12-07_f5d46618c3d6e8.stl.jpeg?at=1765189811&exp=1765193411&key=76f22d254a6cd9367b8fda0c9d57903a&uid=0",
+            "modelName": "rod_diameter_12mm.stl",
+            "modelSize": 152684,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-07T08:39:09.643Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "09f894e2-6609-48c5-9153-8982f23e4b25",
+            "children": null
+          },
+          {
+            "thumbnailName": "rod_diameter_14mm.jpeg",
+            "thumbnailSize": 24688,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/msfile/2025-12-07_af64d6cf2bf6f.stl.jpeg?at=1765189811&exp=1765193411&key=76f22d254a6cd9367b8fda0c9d57903a&uid=0",
+            "modelName": "rod_diameter_14mm.stl",
+            "modelSize": 145084,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-07T08:39:09.643Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "456a84b5-cf9a-4ab1-94dd-fa858f37ae1c",
+            "children": null
+          },
+          {
+            "thumbnailName": "rod_diameter_15mm.jpeg",
+            "thumbnailSize": 24702,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/msfile/2025-12-07_4392c98cebd998.stl.jpeg?at=1765189811&exp=1765193411&key=76f22d254a6cd9367b8fda0c9d57903a&uid=0",
+            "modelName": "rod_diameter_15mm.stl",
+            "modelSize": 153084,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-07T08:39:09.643Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "f84c0908-f05e-4bd4-b90b-c48dc655ca5c",
+            "children": null
+          },
+          {
+            "thumbnailName": "rod_diameter_16mm.jpeg",
+            "thumbnailSize": 24688,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/msfile/2025-12-07_c7f5c878d0db18.stl.jpeg?at=1765189811&exp=1765193411&key=76f22d254a6cd9367b8fda0c9d57903a&uid=0",
+            "modelName": "rod_diameter_16mm.stl",
+            "modelSize": 157884,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-07T08:39:09.643Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "ea193979-1e0b-4e5d-be7a-5abee021c3b2",
+            "children": null
+          },
+          {
+            "thumbnailName": "rod_diameter_18mm.jpeg",
+            "thumbnailSize": 24449,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/msfile/2025-12-07_41558a51e333d8.stl.jpeg?at=1765189811&exp=1765193411&key=76f22d254a6cd9367b8fda0c9d57903a&uid=0",
+            "modelName": "rod_diameter_18mm.stl",
+            "modelSize": 156284,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-07T08:39:09.643Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "930f584a-b1d7-479f-991b-0f9c3f00a45e",
+            "children": null
+          },
+          {
+            "thumbnailName": "rod_diameter_20mm.jpeg",
+            "thumbnailSize": 24270,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/msfile/2025-12-07_47a67fc300a92.stl.jpeg?at=1765189811&exp=1765193411&key=76f22d254a6cd9367b8fda0c9d57903a&uid=0",
+            "modelName": "rod_diameter_20mm.stl",
+            "modelSize": 159684,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-07T08:39:09.643Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "0d98d7b9-2088-49ef-9ae3-fff75f3722b8",
+            "children": null
+          },
+          {
+            "thumbnailName": "rod_diameter_22mm.jpeg",
+            "thumbnailSize": 23948,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/msfile/2025-12-07_ca03c095fbe56.stl.jpeg?at=1765189811&exp=1765193411&key=76f22d254a6cd9367b8fda0c9d57903a&uid=0",
+            "modelName": "rod_diameter_22mm.stl",
+            "modelSize": 161284,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-07T08:39:09.643Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "1f5f108e-860f-48d0-afaa-3e5f9cfb6a5f",
+            "children": null
+          }
+        ]
+      },
+      {
+        "thumbnailName": "",
+        "thumbnailSize": 0,
+        "thumbnailUrl": "",
+        "modelName": "",
+        "modelSize": 0,
+        "modelUrl": "",
+        "modelType": "",
+        "modelUpdateTime": "",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": true,
+        "dirName": "standard print orientation with ribs with horizontal through hole",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "aac6921d-a901-446b-9207-a9a851f0c25f",
+        "children": [
+          {
+            "thumbnailName": "rod_diameter_22mm.jpeg",
+            "thumbnailSize": 23943,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/msfile/2025-12-07_d7f4c767f919d.stl.jpeg?at=1765189811&exp=1765193411&key=76f22d254a6cd9367b8fda0c9d57903a&uid=0",
+            "modelName": "rod_diameter_22mm.stl",
+            "modelSize": 137484,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-07T08:38:52.321Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "078040bf-bde3-44ee-86c0-0b25c6533284",
+            "children": null
+          },
+          {
+            "thumbnailName": "rod_diameter_20mm.jpeg",
+            "thumbnailSize": 24270,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/msfile/2025-12-07_9a8797c7ec4aa.stl.jpeg?at=1765189811&exp=1765193411&key=76f22d254a6cd9367b8fda0c9d57903a&uid=0",
+            "modelName": "rod_diameter_20mm.stl",
+            "modelSize": 135884,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-07T08:38:52.321Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "2bfbd29d-5c9d-4bac-959d-5e5d3b1bcf69",
+            "children": null
+          },
+          {
+            "thumbnailName": "rod_diameter_18mm.jpeg",
+            "thumbnailSize": 24445,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/msfile/2025-12-07_3bf52c9b7853c.stl.jpeg?at=1765189811&exp=1765193411&key=76f22d254a6cd9367b8fda0c9d57903a&uid=0",
+            "modelName": "rod_diameter_18mm.stl",
+            "modelSize": 132484,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-07T08:38:52.321Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "6f4659ac-07c0-439f-92e7-cae3202aee12",
+            "children": null
+          },
+          {
+            "thumbnailName": "rod_diameter_16mm.jpeg",
+            "thumbnailSize": 24683,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/msfile/2025-12-07_24536381833f8.stl.jpeg?at=1765189811&exp=1765193411&key=76f22d254a6cd9367b8fda0c9d57903a&uid=0",
+            "modelName": "rod_diameter_16mm.stl",
+            "modelSize": 134084,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-07T08:38:52.321Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "4d4825c7-47ac-44fc-a535-b7c9a1a7ebba",
+            "children": null
+          },
+          {
+            "thumbnailName": "rod_diameter_15mm.jpeg",
+            "thumbnailSize": 24702,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/msfile/2025-12-07_09e8fb1f1259a8.stl.jpeg?at=1765189811&exp=1765193411&key=76f22d254a6cd9367b8fda0c9d57903a&uid=0",
+            "modelName": "rod_diameter_15mm.stl",
+            "modelSize": 129284,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-07T08:38:52.321Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "0fbde9d5-ecc3-4288-9893-bc7583346717",
+            "children": null
+          },
+          {
+            "thumbnailName": "rod_diameter_14mm.jpeg",
+            "thumbnailSize": 24688,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/msfile/2025-12-07_26cd8060bebad.stl.jpeg?at=1765189811&exp=1765193411&key=76f22d254a6cd9367b8fda0c9d57903a&uid=0",
+            "modelName": "rod_diameter_14mm.stl",
+            "modelSize": 121284,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-07T08:38:52.321Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "56f484c4-4940-42ae-9caf-63a0f61c5354",
+            "children": null
+          },
+          {
+            "thumbnailName": "rod_diameter_12mm.jpeg",
+            "thumbnailSize": 25499,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/msfile/2025-12-07_c832f7e8f687b8.stl.jpeg?at=1765189811&exp=1765193411&key=76f22d254a6cd9367b8fda0c9d57903a&uid=0",
+            "modelName": "rod_diameter_12mm.stl",
+            "modelSize": 128884,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-07T08:38:52.321Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "5a9e158c-a4c3-4d1f-a7f3-44820307a3e1",
+            "children": null
+          },
+          {
+            "thumbnailName": "rod_diameter_10mm.jpeg",
+            "thumbnailSize": 25637,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/msfile/2025-12-07_db034ca954ebe.stl.jpeg?at=1765189811&exp=1765193411&key=76f22d254a6cd9367b8fda0c9d57903a&uid=0",
+            "modelName": "rod_diameter_10mm.stl",
+            "modelSize": 134484,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-07T08:38:52.321Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "daee8d10-7068-4899-bf1e-e2f6f3e32600",
+            "children": null
+          },
+          {
+            "thumbnailName": "rod_diameter_8mm.jpeg",
+            "thumbnailSize": 26229,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/msfile/2025-12-07_c298225cca6fa.stl.jpeg?at=1765189811&exp=1765193411&key=76f22d254a6cd9367b8fda0c9d57903a&uid=0",
+            "modelName": "rod_diameter_8mm.stl",
+            "modelSize": 129684,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-07T08:38:52.321Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "b3e3229d-dfd4-4d41-b6fa-acd8903d0b88",
+            "children": null
+          },
+          {
+            "thumbnailName": "rod_diameter_6mm.jpeg",
+            "thumbnailSize": 27311,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/msfile/2025-12-07_eb2cb33c3652a.stl.jpeg?at=1765189811&exp=1765193411&key=76f22d254a6cd9367b8fda0c9d57903a&uid=0",
+            "modelName": "rod_diameter_6mm.stl",
+            "modelSize": 126884,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-07T08:38:52.321Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "93210fa3-7cb8-4014-80e2-b9e577bc05a5",
+            "children": null
+          }
+        ]
+      },
+      {
+        "thumbnailName": "",
+        "thumbnailSize": 0,
+        "thumbnailUrl": "",
+        "modelName": "",
+        "modelSize": 0,
+        "modelUrl": "",
+        "modelType": "",
+        "modelUpdateTime": "",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": true,
+        "dirName": "standard print orientation without ribs",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "4b87f6a9-e1ab-484a-a8ba-e80462729cb4",
+        "children": [
+          {
+            "thumbnailName": "rod_diameter_6mm.jpeg",
+            "thumbnailSize": 26243,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/msfile/2025-12-07_56b5a30463c9d8.stl.jpeg?at=1765189811&exp=1765193411&key=76f22d254a6cd9367b8fda0c9d57903a&uid=0",
+            "modelName": "rod_diameter_6mm.stl",
+            "modelSize": 119884,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-07T09:02:14.391Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "aaf5ecdf-da31-4757-be55-9b98bc9af278",
+            "children": null
+          },
+          {
+            "thumbnailName": "rod_diameter_8mm.jpeg",
+            "thumbnailSize": 25181,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/msfile/2025-12-07_64e0a12e5a0e18.stl.jpeg?at=1765189811&exp=1765193411&key=76f22d254a6cd9367b8fda0c9d57903a&uid=0",
+            "modelName": "rod_diameter_8mm.stl",
+            "modelSize": 119884,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-07T09:02:14.391Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "25109db7-50e8-4ccc-b65c-5e55d1bdd285",
+            "children": null
+          },
+          {
+            "thumbnailName": "rod_diameter_10mm.jpeg",
+            "thumbnailSize": 24583,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/msfile/2025-12-07_81ba4a3b11568.stl.jpeg?at=1765189811&exp=1765193411&key=76f22d254a6cd9367b8fda0c9d57903a&uid=0",
+            "modelName": "rod_diameter_10mm.stl",
+            "modelSize": 119884,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-07T09:02:14.391Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "d8c304df-f10d-4210-b87c-cecdf986190a",
+            "children": null
+          },
+          {
+            "thumbnailName": "rod_diameter_12mm.jpeg",
+            "thumbnailSize": 24440,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/msfile/2025-12-07_c37998b96b8758.stl.jpeg?at=1765189811&exp=1765193411&key=76f22d254a6cd9367b8fda0c9d57903a&uid=0",
+            "modelName": "rod_diameter_12mm.stl",
+            "modelSize": 119884,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-07T09:02:14.391Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "88d6ce4c-91ae-46b4-a299-573ba9b0b665",
+            "children": null
+          },
+          {
+            "thumbnailName": "rod_diameter_14mm.jpeg",
+            "thumbnailSize": 23712,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/msfile/2025-12-07_42e877f974203.stl.jpeg?at=1765189811&exp=1765193411&key=76f22d254a6cd9367b8fda0c9d57903a&uid=0",
+            "modelName": "rod_diameter_14mm.stl",
+            "modelSize": 119884,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-07T09:02:14.391Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "998115d0-fa5f-4bd6-8ac5-895aa62bce70",
+            "children": null
+          },
+          {
+            "thumbnailName": "rod_diameter_15mm.jpeg",
+            "thumbnailSize": 23714,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/msfile/2025-12-07_0c26fa5abe783.stl.jpeg?at=1765189811&exp=1765193411&key=76f22d254a6cd9367b8fda0c9d57903a&uid=0",
+            "modelName": "rod_diameter_15mm.stl",
+            "modelSize": 119884,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-07T09:02:14.391Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "f65e2061-8a07-4c1b-82d2-452b5820a0eb",
+            "children": null
+          },
+          {
+            "thumbnailName": "rod_diameter_16mm.jpeg",
+            "thumbnailSize": 23743,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/msfile/2025-12-07_534dbe4946878.stl.jpeg?at=1765189811&exp=1765193411&key=76f22d254a6cd9367b8fda0c9d57903a&uid=0",
+            "modelName": "rod_diameter_16mm.stl",
+            "modelSize": 119884,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-07T09:02:14.391Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "5d4b55d8-41f0-4c24-9218-216ae833edcf",
+            "children": null
+          },
+          {
+            "thumbnailName": "rod_diameter_18mm.jpeg",
+            "thumbnailSize": 23431,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/msfile/2025-12-07_9431cb0672e268.stl.jpeg?at=1765189811&exp=1765193411&key=76f22d254a6cd9367b8fda0c9d57903a&uid=0",
+            "modelName": "rod_diameter_18mm.stl",
+            "modelSize": 119884,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-07T09:02:14.391Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "0aafd3b0-0d78-4fdb-bbce-9a364f2f1a67",
+            "children": null
+          },
+          {
+            "thumbnailName": "rod_diameter_22mm.jpeg",
+            "thumbnailSize": 23005,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/msfile/2025-12-07_0d8988429606c8.stl.jpeg?at=1765189811&exp=1765193411&key=76f22d254a6cd9367b8fda0c9d57903a&uid=0",
+            "modelName": "rod_diameter_22mm.stl",
+            "modelSize": 119884,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-07T09:02:14.391Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "9eea1032-ce73-434f-8872-96ebeebbaa3d",
+            "children": null
+          },
+          {
+            "thumbnailName": "rod_diameter_20mm.jpeg",
+            "thumbnailSize": 23246,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/msfile/2025-12-07_6d5f68a6b779c8.stl.jpeg?at=1765189811&exp=1765193411&key=76f22d254a6cd9367b8fda0c9d57903a&uid=0",
+            "modelName": "rod_diameter_20mm.stl",
+            "modelSize": 119884,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-07T09:02:14.391Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "81f74ce0-b347-4609-9b58-f0d89d842a2c",
+            "children": null
+          }
+        ]
+      },
+      {
+        "thumbnailName": "",
+        "thumbnailSize": 0,
+        "thumbnailUrl": "",
+        "modelName": "",
+        "modelSize": 0,
+        "modelUrl": "",
+        "modelType": "",
+        "modelUpdateTime": "",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": true,
+        "dirName": "standard print orientation without ribs with horizontal through hole",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "244b8241-a902-42eb-8d4c-e9506bab525f",
+        "children": [
+          {
+            "thumbnailName": "rod_diameter_22mm.jpeg",
+            "thumbnailSize": 23008,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/msfile/2025-12-07_6539ce988979d.stl.jpeg?at=1765189811&exp=1765193411&key=76f22d254a6cd9367b8fda0c9d57903a&uid=0",
+            "modelName": "rod_diameter_22mm.stl",
+            "modelSize": 96084,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-07T09:08:59.134Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "afca6b3b-e6a9-44fd-b37f-95b554896755",
+            "children": null
+          },
+          {
+            "thumbnailName": "rod_diameter_20mm.jpeg",
+            "thumbnailSize": 23246,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/msfile/2025-12-07_7ddba214e0d5b.stl.jpeg?at=1765189811&exp=1765193411&key=76f22d254a6cd9367b8fda0c9d57903a&uid=0",
+            "modelName": "rod_diameter_20mm.stl",
+            "modelSize": 96084,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-07T09:08:59.134Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "2e50c16b-d79b-4cdb-aeda-e672f3a5b453",
+            "children": null
+          },
+          {
+            "thumbnailName": "rod_diameter_18mm.jpeg",
+            "thumbnailSize": 23419,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/msfile/2025-12-07_b61fa099a9ec38.stl.jpeg?at=1765189811&exp=1765193411&key=76f22d254a6cd9367b8fda0c9d57903a&uid=0",
+            "modelName": "rod_diameter_18mm.stl",
+            "modelSize": 96084,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-07T09:08:59.134Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "24e2b3e7-59e8-47f3-9532-1853d58fe6fd",
+            "children": null
+          },
+          {
+            "thumbnailName": "rod_diameter_16mm.jpeg",
+            "thumbnailSize": 23745,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/msfile/2025-12-07_da99d879f2fe38.stl.jpeg?at=1765189811&exp=1765193411&key=76f22d254a6cd9367b8fda0c9d57903a&uid=0",
+            "modelName": "rod_diameter_16mm.stl",
+            "modelSize": 96084,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-07T09:08:59.134Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "bc90b1f2-5106-454d-b06b-13331aab2f6d",
+            "children": null
+          },
+          {
+            "thumbnailName": "rod_diameter_15mm.jpeg",
+            "thumbnailSize": 23714,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/msfile/2025-12-07_8a88897227a6b8.stl.jpeg?at=1765189811&exp=1765193411&key=76f22d254a6cd9367b8fda0c9d57903a&uid=0",
+            "modelName": "rod_diameter_15mm.stl",
+            "modelSize": 96084,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-07T09:08:59.134Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "d536ddcf-12cf-4141-8283-141f56dfe65f",
+            "children": null
+          },
+          {
+            "thumbnailName": "rod_diameter_14mm.jpeg",
+            "thumbnailSize": 23712,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/msfile/2025-12-07_a6967701fbf3f8.stl.jpeg?at=1765189811&exp=1765193411&key=76f22d254a6cd9367b8fda0c9d57903a&uid=0",
+            "modelName": "rod_diameter_14mm.stl",
+            "modelSize": 96084,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-07T09:08:59.134Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "4018d107-eedf-4c04-8850-668e2e67e783",
+            "children": null
+          },
+          {
+            "thumbnailName": "rod_diameter_12mm.jpeg",
+            "thumbnailSize": 24440,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/msfile/2025-12-07_a7be646547b378.stl.jpeg?at=1765189811&exp=1765193411&key=76f22d254a6cd9367b8fda0c9d57903a&uid=0",
+            "modelName": "rod_diameter_12mm.stl",
+            "modelSize": 96084,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-07T09:08:59.134Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "7b7f141e-f2bb-45df-b813-827607f6cf53",
+            "children": null
+          },
+          {
+            "thumbnailName": "rod_diameter_10mm.jpeg",
+            "thumbnailSize": 24581,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/msfile/2025-12-07_0b6576c306f218.stl.jpeg?at=1765189811&exp=1765193411&key=76f22d254a6cd9367b8fda0c9d57903a&uid=0",
+            "modelName": "rod_diameter_10mm.stl",
+            "modelSize": 96084,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-07T09:08:59.134Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "ccc55063-8de0-4d5a-8991-4cd0d554ec23",
+            "children": null
+          },
+          {
+            "thumbnailName": "rod_diameter_8mm.jpeg",
+            "thumbnailSize": 25181,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/msfile/2025-12-07_d765d920af8af8.stl.jpeg?at=1765189811&exp=1765193411&key=76f22d254a6cd9367b8fda0c9d57903a&uid=0",
+            "modelName": "rod_diameter_8mm.stl",
+            "modelSize": 96084,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-07T09:08:59.134Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "c8fb1c8b-0e0d-43ed-b574-0044c4090ba1",
+            "children": null
+          },
+          {
+            "thumbnailName": "rod_diameter_6mm.jpeg",
+            "thumbnailSize": 26243,
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/msfile/2025-12-07_06d7e546fb52f8.stl.jpeg?at=1765189811&exp=1765193411&key=76f22d254a6cd9367b8fda0c9d57903a&uid=0",
+            "modelName": "rod_diameter_6mm.stl",
+            "modelSize": 96084,
+            "modelUrl": "",
+            "modelType": "stl",
+            "modelUpdateTime": "2025-12-07T09:08:59.134Z",
+            "modelFileName": "",
+            "scadStatus": 0,
+            "scadConfig": "",
+            "fusionF3D": {
+              "status": "",
+              "parameters": "",
+              "parametersUrl": "",
+              "f3DUrn": "",
+              "fusionId": ""
+            },
+            "note": "",
+            "isDir": false,
+            "dirName": "",
+            "isAutoGenerated": false,
+            "protected": false,
+            "unikey": "42155961-1241-4254-a03f-a4c61686db00",
+            "children": null
+          }
+        ]
+      },
+      {
+        "thumbnailName": "T-connector.jpeg",
+        "thumbnailSize": 23134,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US3d52bb6127b208/msfile/2025-12-07_77c74fa602875.scad.jpeg?at=1765189811&exp=1765193411&key=76f22d254a6cd9367b8fda0c9d57903a&uid=0",
+        "modelName": "T-connector.scad",
+        "modelSize": 4452,
+        "modelUrl": "",
+        "modelType": "scad",
+        "modelUpdateTime": "2025-12-07T10:46:49.968Z",
+        "modelFileName": "",
+        "scadStatus": 2,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "b12a1ab3-0de3-4417-af62-8d30aa6221ec",
+        "children": null
+      }
+    ],
+    "instances_order": [],
+    "boms_needed": false,
+    "boms": [],
+    "boms_of_filaments": [],
+    "boms_of_materials": [],
+    "boms_v2": null,
+    "boms_of_filaments_v2": null,
+    "boms_of_materials_v2": null,
+    "boms_of_other_parts": "",
+    "boms_of_other_part_list": [],
+    "boms_links": [],
+    "preset": {
+      "type": "",
+      "filamentConfig": [],
+      "printerConfig": [],
+      "processConfig": [],
+      "printerSettings": [],
+      "file": {
+        "name": "",
+        "size": 0,
+        "url": ""
+      }
+    },
+    "bomsRegion": {
+      "name": "",
+      "icon": "",
+      "link": "",
+      "countries": null
+    }
+  },
+  "status": 1,
+  "defaultInstanceId": 2255485,
+  "isStaffPicked": false,
+  "pickReason": "",
+  "isPrintable": true,
+  "isOfficial": false,
+  "isPointRedeemable": false,
+  "pointRedeemDetail": {
+    "price": 0,
+    "sku": "",
+    "status": 0
+  },
+  "isAlreadyRedeemed": false,
+  "isExclusive": true,
+  "designCustomizeCount": 13,
+  "customizedByMakerLab": true,
+  "contest": {
+    "contestId": 0,
+    "rank": 0,
+    "status": 0,
+    "contestName": "",
+    "contestStatus": 0,
+    "comment": ""
+  },
+  "categoryByMakerLab": "",
+  "boostInfo": {
+    "total": 0,
+    "boostDesignCnt": 0,
+    "boostDesignUserCnt": 0,
+    "canBoost": false,
+    "availableTotal": 0
+  },
+  "preset": {
+    "type": "",
+    "filamentConfig": [],
+    "printerConfig": [],
+    "processConfig": [],
+    "printerSettings": [],
+    "file": {
+      "name": "",
+      "size": 0,
+      "url": ""
+    }
+  },
+  "coverLandscape": "",
+  "coverPortrait": "",
+  "steps": [],
+  "cyberBrick": {
+    "cyberBrickNeeded": false,
+    "mainControlConfig": {
+      "name": "",
+      "size": 0,
+      "url": "",
+      "uniKey": "",
+      "configName": "",
+      "note": "",
+      "encodeKey": "",
+      "encodeHash": "",
+      "fileCover": "",
+      "fileCoverTitle": "",
+      "checkSumFile": "",
+      "checkSum0": ""
+    },
+    "controlConfig": null,
+    "motionConfig": null,
+    "microPython": null,
+    "microPythonType": "",
+    "isOfficialController": false,
+    "controllerCover": {
+      "isRealLifePhoto": 0
+    },
+    "switchCovers": null,
+    "cyberBrickFramework": "",
+    "firmwareVersion": "",
+    "creationProtection": "",
+    "originMicroPython": null
+  },
+  "cyberBrickNeeded": false,
+  "isFeaturedBoms": false,
+  "isFeaturedCyberBrick": false,
+  "paidSetting": {
+    "isPaid": false,
+    "crowdfunding": 0
+  },
+  "hasBacked": false,
+  "isAIGC": false,
+  "crowdfundingInfo": {
+    "projectId": 0,
+    "rewardItemId": 0,
+    "title": "",
+    "subtitle": "",
+    "image": "",
+    "slug": ""
+  },
+  "abTestVariations": {
+    "bomPositionAndPrice": 0
+  },
+  "relateDesignDetail": null,
+  "relateDesignInfo": null,
+  "licenseDescriptionInfo": {
+    "title": "This user content is licensed under a Standard Digital File License.",
+    "content": "You shall not share, sub-license, sell, rent, host, transfer, or distribute in any way the digital or 3D printed versions of this object, nor any other derivative work of this object in its digital or physical format (including - but not limited to - remixes of this object, and hosting on other digital platforms). The objects may not be used without permission in any way whatsoever in which you charge money, or collect fees."
+  },
+  "tagsOriginal": [
+    "t connector",
+    "t-connector",
+    "connector",
+    "tube connector",
+    "dowel connector",
+    "rod connector",
+    "pipe connector",
+    "joint",
+    "furniture connector",
+    "frame connector",
+    "functional print",
+    "OpenSCAD",
+    "customizable",
+    "parametric",
+    "mechanical part"
+  ]
+}

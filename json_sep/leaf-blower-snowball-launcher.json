@@ -1,0 +1,796 @@
+{
+  "id": 2065766,
+  "designType": 0,
+  "title": "leaf blower snowball launcher",
+  "slug": "leaf-blower-snowball-launcher",
+  "titleTranslated": "",
+  "coverUrl": "https://makerworld.bblmw.com/makerworld/model/US9a52b245804073/design/2025-12-01_8b25e2bf1cb7d.jpg",
+  "summary": "<p>This was inspired by mark Robers snowball machine gun. <a target=\"_blank\" rel=\"noopener noreferrer ugc\" href=\"https://www.youtube.com/watch?v=JinpVA6p8Mo&amp;t=154s\">https://www.youtube.com/watch?v=JinpVA6p8Mo&amp;t=154s</a></p><p>&nbsp;</p><p>The leaf blower snowball launcher is modular so if you need to travel with it, it is compact.</p><p>Since it is modular the barrel can be extended, So the snowballs have more time to accelerate therefore making them go faster.</p><p>This launcher also fits tennis balls, so if you are playing with your dog, or practicing tennis and you need consistency this may be a solution.</p><p>&nbsp;</p><p>The snowballs produced by the snowball maker are 66 mm in diameter.</p><p>&nbsp;</p><p>Here are the important dimensions of the Leaf blower blower tube.</p><p><img class=\"image_resized\" style=\"width: 60.67%\" src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002065766/design/2025-12-01_ac2afbab87dc5.jpg\"></p><p><img class=\"image_resized\" style=\"width: 60.57%\" src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002065766/design/2025-12-01_f77b3ceb2dd0f.jpg\"></p><p>&nbsp;</p><p>&nbsp;</p><p>Disclaimers </p><p>I am not responsible for any injuries that may occur in a snowball fight where this launcher is used.</p><p>Snowballs may not always come out whole.</p><p>This Model may not fit all leaf blowers.</p>",
+  "summaryTranslated": "",
+  "likeCount": 50,
+  "collectionCount": 61,
+  "shareCount": 0,
+  "printCount": 1,
+  "commentCount": 8,
+  "downloadCount": 15,
+  "rawModelFileDownloadCount": 8,
+  "readCount": 0,
+  "tags": [
+    "leaf blower snowball launcher",
+    "snowball launcher",
+    "snowball",
+    "launcher",
+    "leaf blower",
+    "leaf blower adapter",
+    "leaf blower attachment",
+    "leaf blower mount",
+    "leaf blower nozzle",
+    "snowball battle",
+    "snowball fight",
+    "fight"
+  ],
+  "tagsTranslated": [
+    "leaf blower snowball launcher",
+    "snowball launcher",
+    "snowball",
+    "launcher",
+    "leaf blower",
+    "leaf blower adapter",
+    "leaf blower attachment",
+    "leaf blower mount",
+    "leaf blower nozzle",
+    "snowball battle",
+    "snowball fight",
+    "fight"
+  ],
+  "designCreator": {
+    "uid": 53755339,
+    "name": "RAPT Designs",
+    "avatar": "https://public-cdn.bblmw.com/avatar/53755339/2025-11-07_937a55aec1e838.png",
+    "fanCount": 129,
+    "followCount": 1,
+    "isFollowed": false,
+    "isBlacklist": false,
+    "certificated": false,
+    "handle": "RAPT_Designs",
+    "level": 22,
+    "gradeType": 3,
+    "canBeSubscribed": false,
+    "availableCreatorMembershipLevelCnt": 0,
+    "gotoPersonalHomepage": true,
+    "socialPreferenceMainSwitch": 1,
+    "blockUserChat": 1,
+    "blockUserCommentOrRatingOnModelOrProfile": 0,
+    "blockUserCommentOnPost": 0,
+    "blockUserMentionMe": 0
+  },
+  "designCreatorCustomization": {
+    "designHeader": "",
+    "designHeaderTranslated": "",
+    "designFooter": "",
+    "designFooterTranslated": ""
+  },
+  "categories": [
+    {
+      "id": 803,
+      "name": "Outdoor Toys",
+      "slug": "",
+      "picUrl": "",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    },
+    {
+      "id": 800,
+      "name": "Toys & Games",
+      "slug": "",
+      "picUrl": "https://public-cdn.bambulab.com/category/toygames.svg",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    }
+  ],
+  "modelId": "US9a52b245804073",
+  "hasLike": false,
+  "hasDislike": false,
+  "hasCollect": false,
+  "instances": [
+    {
+      "id": 2230782,
+      "profileId": 499780989,
+      "profile2dId": "",
+      "status": 1,
+      "title": "0.24mm layer, 2 walls, 10% infill",
+      "titleTranslated": "",
+      "summary": "",
+      "summaryTranslated": "",
+      "createTime": "2025-12-01T21:20:47Z",
+      "updateTime": "2025-12-08T06:54:57Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "IMG_1275.JPG",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US9a52b245804073/499780989/instance/2025-12-01_3bb1d5a687cc48.jpg",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "N2S",
+            "devProductName": "A1",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US9a52b245804073/499780989/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 15012,
+              "weight": 146,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#000000",
+                  "usedM": "47.93",
+                  "usedG": "146"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 2,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_2.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US9a52b245804073/499780989/instance/plate_2.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 13889,
+              "weight": 144,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#000000",
+                  "usedM": "47.37",
+                  "usedG": "144"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 3,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_3.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US9a52b245804073/499780989/instance/plate_3.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 14096,
+              "weight": 144,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#000000",
+                  "usedM": "47.33",
+                  "usedG": "144"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 4,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_4.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US9a52b245804073/499780989/instance/plate_4.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 11914,
+              "weight": 86,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#000000",
+                  "usedM": "28.30",
+                  "usedG": "86"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 5,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_5.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US9a52b245804073/499780989/instance/plate_5.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 5653,
+              "weight": 43,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#000000",
+                  "usedM": "13.61",
+                  "usedG": "42"
+                },
+                {
+                  "id": "4",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "0.26",
+                  "usedG": "1"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 60564,
+      "weight": 563,
+      "instanceCreator": {
+        "uid": 53755339,
+        "name": "RAPT Designs",
+        "avatar": "https://public-cdn.bblmw.com/avatar/53755339/2025-11-07_937a55aec1e838.png",
+        "fanCount": 129,
+        "followCount": 1,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "RAPT_Designs",
+        "level": 22,
+        "gradeType": 3,
+        "canBeSubscribed": false,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/US9a52b245804073/499780989/instance/2025-12-01_3bb1d5a687cc48.jpg",
+      "materialCnt": 2,
+      "isDefault": false,
+      "materialColorCnt": 2,
+      "needAms": true,
+      "instanceFilaments": [
+        {
+          "type": "PLA",
+          "color": "#000000",
+          "usedM": "184.54",
+          "usedG": "562"
+        },
+        {
+          "type": "PLA",
+          "color": "#FFFFFF",
+          "usedM": "0.26",
+          "usedG": "1"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-01T21:20:40Z",
+      "downloadCount": 7,
+      "printCount": 1,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "IMG_1275.JPG",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US9a52b245804073/499780989/instance/2025-12-01_3bb1d5a687cc48.jpg",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    }
+  ],
+  "license": "BY-NC",
+  "allowReCreation": true,
+  "nsfw": false,
+  "originals": [],
+  "createTime": "2025-12-01T21:20:40Z",
+  "updateTime": "2025-12-08T06:54:57Z",
+  "modelSource": 1,
+  "designExtension": {
+    "design_setting": {
+      "allowOthersProfile": false,
+      "submitAsPrivate": false,
+      "designUpdateMsg": {
+        "noticeInstanceAuthor": false,
+        "noticeDownloadUser": false,
+        "content": "",
+        "images": null
+      },
+      "makerLab": "",
+      "makerLabVersion": ""
+    },
+    "design_pictures": [
+      {
+        "name": "cover",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US9a52b245804073/design/2025-12-01_8b25e2bf1cb7d.jpg",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "GOPR0698 - Trim (1).gif",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US9a52b245804073/design/2025-12-01_7f4292f0c3bc28.gif",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "IMG_E1261.JPG",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US9a52b245804073/design/2025-12-01_88a485950a1578.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "IMG_1262.JPG",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US9a52b245804073/design/2025-12-01_5d0c357cb4baf.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "IMG_1264.JPG",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US9a52b245804073/design/2025-12-01_a47be3c4b000d.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "IMG_1273[1].gif",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US9a52b245804073/design/2025-12-01_215c38e88d7b88.gif",
+        "isRealLifePhoto": 1
+      }
+    ],
+    "design_bom": [],
+    "design_guide": [],
+    "design_other": [],
+    "model_files": [
+      {
+        "thumbnailName": "leaf blower snowball launcher blower nozzle.jpeg",
+        "thumbnailSize": 14163,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US9a52b245804073/msfile/2025-12-01_b9d91df8c5fbc8.stl.jpeg?at=1765192914&exp=1765196514&key=817961e5fcf45001ec42804f3e2f9a1d&uid=0",
+        "modelName": "leaf blower snowball launcher blower nozzle.stl",
+        "modelSize": 959484,
+        "modelUrl": "",
+        "modelType": "stl",
+        "modelUpdateTime": "2025-12-01T20:22:21.033Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "bcb496ff-af27-4383-a805-4b5a1d17698f",
+        "children": null
+      },
+      {
+        "thumbnailName": "leaf blower snowball launcher Snowball maker (1).jpeg",
+        "thumbnailSize": 14376,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US9a52b245804073/msfile/2025-12-01_1f315b4c9f438.stl.jpeg?at=1765192914&exp=1765196514&key=817961e5fcf45001ec42804f3e2f9a1d&uid=0",
+        "modelName": "leaf blower snowball launcher Snowball maker (1).stl",
+        "modelSize": 619884,
+        "modelUrl": "",
+        "modelType": "stl",
+        "modelUpdateTime": "2025-12-01T20:22:21.036Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "fbc2fb39-b334-4859-926b-0fb7b6a74ee2",
+        "children": null
+      },
+      {
+        "thumbnailName": "leaf blower snowball launcher Snowball maker.jpeg",
+        "thumbnailSize": 17857,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US9a52b245804073/msfile/2025-12-01_f1ba1eb33f5d2.stl.jpeg?at=1765192914&exp=1765196514&key=817961e5fcf45001ec42804f3e2f9a1d&uid=0",
+        "modelName": "leaf blower snowball launcher Snowball maker.stl",
+        "modelSize": 2310484,
+        "modelUrl": "",
+        "modelType": "stl",
+        "modelUpdateTime": "2025-12-01T20:22:21.046Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "e39ddb8a-93f1-4636-8991-00062f7883ba",
+        "children": null
+      },
+      {
+        "thumbnailName": "leaf blower snowball launcher ball holder.jpeg",
+        "thumbnailSize": 14988,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US9a52b245804073/msfile/2025-12-01_acfbb9a4058bb.stl.jpeg?at=1765192914&exp=1765196514&key=817961e5fcf45001ec42804f3e2f9a1d&uid=0",
+        "modelName": "leaf blower snowball launcher ball holder.stl",
+        "modelSize": 1101784,
+        "modelUrl": "",
+        "modelType": "stl",
+        "modelUpdateTime": "2025-12-01T20:22:21.051Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "98230084-dc9a-42ac-9a30-8fcdef67f8a1",
+        "children": null
+      },
+      {
+        "thumbnailName": "leaf blower snowball launcher barrel tip.jpeg",
+        "thumbnailSize": 11986,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US9a52b245804073/msfile/2025-12-01_4e9d6d9068fef.stl.jpeg?at=1765192914&exp=1765196514&key=817961e5fcf45001ec42804f3e2f9a1d&uid=0",
+        "modelName": "leaf blower snowball launcher barrel tip.stl",
+        "modelSize": 598284,
+        "modelUrl": "",
+        "modelType": "stl",
+        "modelUpdateTime": "2025-12-01T20:22:21.054Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "35f1cec3-8a7e-45a0-a2dc-2af13882a08d",
+        "children": null
+      },
+      {
+        "thumbnailName": "leaf blower snowball launcher barrel.jpeg",
+        "thumbnailSize": 12368,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US9a52b245804073/msfile/2025-12-01_7accfbbe0203d8.stl.jpeg?at=1765192914&exp=1765196514&key=817961e5fcf45001ec42804f3e2f9a1d&uid=0",
+        "modelName": "leaf blower snowball launcher barrel.stl",
+        "modelSize": 634584,
+        "modelUrl": "",
+        "modelType": "stl",
+        "modelUpdateTime": "2025-12-01T20:22:21.057Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "0345366d-1474-4695-b370-010377fc0ded",
+        "children": null
+      }
+    ],
+    "instances_order": [],
+    "boms_needed": false,
+    "boms": [],
+    "boms_of_filaments": [],
+    "boms_of_materials": [],
+    "boms_v2": null,
+    "boms_of_filaments_v2": null,
+    "boms_of_materials_v2": null,
+    "boms_of_other_parts": "",
+    "boms_of_other_part_list": [
+      {
+        "name": "Cub cadet leaf blower ",
+        "nameTranslated": "",
+        "quantity": 1,
+        "note": ""
+      }
+    ],
+    "boms_links": [],
+    "preset": {
+      "type": "",
+      "filamentConfig": [],
+      "printerConfig": [],
+      "processConfig": [],
+      "printerSettings": [],
+      "file": {
+        "name": "",
+        "size": 0,
+        "url": ""
+      }
+    },
+    "bomsRegion": {
+      "name": "",
+      "icon": "",
+      "link": "",
+      "countries": null
+    }
+  },
+  "status": 1,
+  "defaultInstanceId": 2230782,
+  "isStaffPicked": false,
+  "pickReason": "",
+  "isPrintable": true,
+  "isOfficial": false,
+  "isPointRedeemable": false,
+  "pointRedeemDetail": {
+    "price": 0,
+    "sku": "",
+    "status": 0
+  },
+  "isAlreadyRedeemed": false,
+  "isExclusive": false,
+  "designCustomizeCount": 0,
+  "customizedByMakerLab": false,
+  "contest": {
+    "contestId": 121,
+    "rank": 0,
+    "status": 1,
+    "contestName": "Snowball Fight",
+    "contestStatus": 2,
+    "comment": ""
+  },
+  "categoryByMakerLab": "",
+  "boostInfo": {
+    "total": 2,
+    "boostDesignCnt": 0,
+    "boostDesignUserCnt": 0,
+    "canBoost": false,
+    "availableTotal": 0
+  },
+  "preset": {
+    "type": "",
+    "filamentConfig": [],
+    "printerConfig": [],
+    "processConfig": [],
+    "printerSettings": [],
+    "file": {
+      "name": "",
+      "size": 0,
+      "url": ""
+    }
+  },
+  "coverLandscape": "",
+  "coverPortrait": "https://makerworld.bblmw.com/makerworld/model/US9a52b245804073/design/2025-12-01_c9044cb510a5c.jpg",
+  "steps": [],
+  "cyberBrick": {
+    "cyberBrickNeeded": false,
+    "mainControlConfig": {
+      "name": "",
+      "size": 0,
+      "url": "",
+      "uniKey": "",
+      "configName": "",
+      "note": "",
+      "encodeKey": "",
+      "encodeHash": "",
+      "fileCover": "",
+      "fileCoverTitle": "",
+      "checkSumFile": "",
+      "checkSum0": ""
+    },
+    "controlConfig": null,
+    "motionConfig": null,
+    "microPython": null,
+    "microPythonType": "",
+    "isOfficialController": false,
+    "controllerCover": {
+      "isRealLifePhoto": 0
+    },
+    "switchCovers": null,
+    "cyberBrickFramework": "",
+    "firmwareVersion": "",
+    "creationProtection": "",
+    "originMicroPython": null
+  },
+  "cyberBrickNeeded": false,
+  "isFeaturedBoms": false,
+  "isFeaturedCyberBrick": false,
+  "paidSetting": {
+    "isPaid": false,
+    "crowdfunding": 0
+  },
+  "hasBacked": false,
+  "isAIGC": false,
+  "crowdfundingInfo": {
+    "projectId": 0,
+    "rewardItemId": 0,
+    "title": "",
+    "subtitle": "",
+    "image": "",
+    "slug": ""
+  },
+  "abTestVariations": {
+    "bomPositionAndPrice": 0
+  },
+  "relateDesignDetail": null,
+  "relateDesignInfo": null,
+  "licenseDescriptionInfo": {
+    "title": "",
+    "content": ""
+  },
+  "tagsOriginal": [
+    "leaf blower snowball launcher",
+    "snowball launcher",
+    "snowball",
+    "launcher",
+    "leaf blower",
+    "leaf blower adapter",
+    "leaf blower attachment",
+    "leaf blower mount",
+    "leaf blower nozzle",
+    "snowball battle",
+    "snowball fight",
+    "fight"
+  ]
+}

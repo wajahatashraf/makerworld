@@ -1,0 +1,573 @@
+{
+  "id": 2090744,
+  "designType": 0,
+  "title": "Giant Brick Torch (5V LED inside)",
+  "slug": "giant-brick-torch-5v-led-inside",
+  "titleTranslated": "",
+  "coverUrl": "https://makerworld.bblmw.com/makerworld/model/US4592d3e0463edd/design/2025-12-07_cfebde243f416.png",
+  "summary": "<boostme><boosttitle>Boost Me</boosttitle><boostcontent>Hey makers! If you like my designs, please give them a boost, it really helps them reach more people and keeps me motivated to keep creating and sharing new stuff. Thanks for the support! </boostcontent></boostme><h2>Giant Brick Torch (with 5V LED Light!)</h2><p>Bring some oversized Brick magic into your room with this <strong>Giant Brick Torch</strong>!<br>This model recreates the iconic Brick flame element at a much larger scale and turns it into a functional LED lamp. Perfect as a display piece, cosplay prop, night light, or just a fun eye-catcher on your desk.</p><p>&nbsp;</p><p><strong>Features</strong></p><ul><li><p><strong>Huge Brick-style flame</strong> with hollow interior for lighting.</p><p>&nbsp;</p></li><li><p><strong>5V LED strip inside</strong> (USB-powered): You can use any 10mm wide LED-strip.</p><p>&nbsp;</p></li><li><strong>Two display modes</strong><ul><li>Hold it in your hand like a real torch</li><li><p>Place it in the included stand to let it shine upright</p><p>&nbsp;</p></li></ul></li><li><p>Designed for easy printing and simple assembly</p><p>&nbsp;</p></li><li>Flame prints in translucent filament for maximum glow effect </li></ul><p><strong>Ideal for:</strong></p><ul><li>Brick fans</li><li>Room decoration</li><li>Cosplay prop</li><li>Mood lighting</li><li>Kids’ rooms (safe cool LEDs)</li></ul><p>&nbsp;</p>",
+  "summaryTranslated": "",
+  "likeCount": 8,
+  "collectionCount": 5,
+  "shareCount": 0,
+  "printCount": 1,
+  "commentCount": 0,
+  "downloadCount": 1,
+  "rawModelFileDownloadCount": 0,
+  "readCount": 0,
+  "tags": [
+    "giant brick",
+    "torch",
+    "flame",
+    "Lamp",
+    "Light",
+    "LED",
+    "kids room light",
+    "kidsroom",
+    "led torch",
+    "usb lamp",
+    "cosplay prop",
+    "3d printed lamp",
+    "decor",
+    "mood light",
+    "translucent print",
+    "display",
+    "Stand",
+    "led strip",
+    "lamp",
+    "lamp toy",
+    "toy replica",
+    "oversized",
+    "oversized brick part",
+    "building brick",
+    "building bricks",
+    "contest",
+    "contest bambu",
+    "contest bambulab"
+  ],
+  "tagsTranslated": [
+    "giant brick",
+    "torch",
+    "flame",
+    "Lamp",
+    "Light",
+    "LED",
+    "kids room light",
+    "kidsroom",
+    "led torch",
+    "usb lamp",
+    "cosplay prop",
+    "3d printed lamp",
+    "decor",
+    "mood light",
+    "translucent print",
+    "display",
+    "Stand",
+    "led strip",
+    "lamp",
+    "lamp toy",
+    "toy replica",
+    "oversized",
+    "oversized brick part",
+    "building brick",
+    "building bricks",
+    "contest",
+    "contest bambu",
+    "contest bambulab"
+  ],
+  "designCreator": {
+    "uid": 4130187085,
+    "name": "VG-Designs",
+    "avatar": "https://public-cdn.bblmw.com/avatar/4130187085/2025-11-07_7f55d71d8d2a08.png",
+    "fanCount": 22,
+    "followCount": 7,
+    "isFollowed": false,
+    "isBlacklist": false,
+    "certificated": false,
+    "handle": "VG_Designs",
+    "level": 11,
+    "gradeType": 1,
+    "canBeSubscribed": false,
+    "availableCreatorMembershipLevelCnt": 0,
+    "gotoPersonalHomepage": true,
+    "socialPreferenceMainSwitch": 1,
+    "blockUserChat": 1,
+    "blockUserCommentOrRatingOnModelOrProfile": 0,
+    "blockUserCommentOnPost": 0,
+    "blockUserMentionMe": 0
+  },
+  "designCreatorCustomization": {
+    "designHeader": "",
+    "designHeaderTranslated": "",
+    "designFooter": "",
+    "designFooterTranslated": ""
+  },
+  "categories": [
+    {
+      "id": 1004,
+      "name": "Other Props & Cosplays",
+      "slug": "",
+      "picUrl": "",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    },
+    {
+      "id": 1000,
+      "name": "Props & Cosplays",
+      "slug": "",
+      "picUrl": "https://public-cdn.bambulab.com/category/propscosplays.svg",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    }
+  ],
+  "modelId": "US4592d3e0463edd",
+  "hasLike": false,
+  "hasDislike": false,
+  "hasCollect": false,
+  "instances": [
+    {
+      "id": 2260021,
+      "profileId": 509267277,
+      "profile2dId": "",
+      "status": 1,
+      "title": "0.2mm layer, 2 walls, 15% infill",
+      "titleTranslated": "",
+      "summary": "<p>The handle and the stand needs support, the rest doesn&#39;t.</p>",
+      "summaryTranslated": "",
+      "createTime": "2025-12-08T07:00:29Z",
+      "updateTime": "2025-12-08T09:50:55Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "2025-12-07_cfebde243f416.png",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US4592d3e0463edd/509267277/instance/2025-12-07_cfebde243f416.png",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "N7",
+            "devProductName": "P2S",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N2S",
+              "devProductName": "A1",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US4592d3e0463edd/509267277/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 25927,
+              "weight": 263,
+              "filaments": [
+                {
+                  "id": "3",
+                  "type": "PLA",
+                  "color": "#000000",
+                  "usedM": "86.68",
+                  "usedG": "263"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 2,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_2.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US4592d3e0463edd/509267277/instance/plate_2.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 6242,
+              "weight": 78,
+              "filaments": [
+                {
+                  "id": "6",
+                  "type": "PLA",
+                  "color": "#FF9016",
+                  "usedM": "25.66",
+                  "usedG": "78"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 32169,
+      "weight": 341,
+      "instanceCreator": {
+        "uid": 4130187085,
+        "name": "VG-Designs",
+        "avatar": "https://public-cdn.bblmw.com/avatar/4130187085/2025-11-07_7f55d71d8d2a08.png",
+        "fanCount": 22,
+        "followCount": 7,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "VG_Designs",
+        "level": 11,
+        "gradeType": 1,
+        "canBeSubscribed": false,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/US4592d3e0463edd/509267277/instance/2025-12-07_cfebde243f416.png",
+      "materialCnt": 2,
+      "isDefault": false,
+      "materialColorCnt": 2,
+      "needAms": false,
+      "instanceFilaments": [
+        {
+          "type": "PLA",
+          "color": "#000000",
+          "usedM": "86.68",
+          "usedG": "263"
+        },
+        {
+          "type": "PLA",
+          "color": "#FF9016",
+          "usedM": "25.66",
+          "usedG": "78"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-08T07:00:28Z",
+      "downloadCount": 1,
+      "printCount": 1,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "2025-12-07_cfebde243f416.png",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US4592d3e0463edd/509267277/instance/2025-12-07_cfebde243f416.png",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    }
+  ],
+  "license": "Standard Digital File License",
+  "allowReCreation": false,
+  "nsfw": false,
+  "originals": [],
+  "createTime": "2025-12-08T07:00:27Z",
+  "updateTime": "2025-12-08T11:14:26Z",
+  "modelSource": 1,
+  "designExtension": {
+    "design_setting": {
+      "allowOthersProfile": false,
+      "submitAsPrivate": false,
+      "designUpdateMsg": {
+        "noticeInstanceAuthor": false,
+        "noticeDownloadUser": false,
+        "content": "",
+        "images": null
+      },
+      "makerLab": "",
+      "makerLabVersion": ""
+    },
+    "design_pictures": [
+      {
+        "name": "cover",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US4592d3e0463edd/design/2025-12-07_cfebde243f416.png",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "IMG20251207114953.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US4592d3e0463edd/design/2025-12-07_fdeba6e7d952d8.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "IMG20251207184333rerwre.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US4592d3e0463edd/design/2025-12-07_5f05deff9624e.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "jhgfds.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US4592d3e0463edd/design/2025-12-07_345db77d0b83b.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "jkjhgfd.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US4592d3e0463edd/design/2025-12-07_47034faefd8ff8.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "IMG20251207184926.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US4592d3e0463edd/design/2025-12-07_c4970a8da42ca.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "Schermafbeelding 2025-12-07 215316.png",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US4592d3e0463edd/design/2025-12-07_e59cee4bdfb7c8.png",
+        "isRealLifePhoto": 0
+      }
+    ],
+    "design_bom": [],
+    "design_guide": [],
+    "design_other": [],
+    "model_files": [],
+    "instances_order": [],
+    "boms_needed": false,
+    "boms": [],
+    "boms_of_filaments": [],
+    "boms_of_materials": [],
+    "boms_v2": null,
+    "boms_of_filaments_v2": null,
+    "boms_of_materials_v2": null,
+    "boms_of_other_parts": "",
+    "boms_of_other_part_list": [],
+    "boms_links": [],
+    "preset": {
+      "type": "",
+      "filamentConfig": [],
+      "printerConfig": [],
+      "processConfig": [],
+      "printerSettings": [],
+      "file": {
+        "name": "",
+        "size": 0,
+        "url": ""
+      }
+    },
+    "bomsRegion": {
+      "name": "",
+      "icon": "",
+      "link": "",
+      "countries": null
+    }
+  },
+  "status": 1,
+  "defaultInstanceId": 2260021,
+  "isStaffPicked": false,
+  "pickReason": "",
+  "isPrintable": true,
+  "isOfficial": false,
+  "isPointRedeemable": false,
+  "pointRedeemDetail": {
+    "price": 0,
+    "sku": "",
+    "status": 0
+  },
+  "isAlreadyRedeemed": false,
+  "isExclusive": false,
+  "designCustomizeCount": 0,
+  "customizedByMakerLab": false,
+  "contest": {
+    "contestId": 122,
+    "rank": 0,
+    "status": 1,
+    "contestName": "Torch",
+    "contestStatus": 2,
+    "comment": ""
+  },
+  "categoryByMakerLab": "",
+  "boostInfo": {
+    "total": 0,
+    "boostDesignCnt": 0,
+    "boostDesignUserCnt": 0,
+    "canBoost": false,
+    "availableTotal": 0
+  },
+  "preset": {
+    "type": "",
+    "filamentConfig": [],
+    "printerConfig": [],
+    "processConfig": [],
+    "printerSettings": [],
+    "file": {
+      "name": "",
+      "size": 0,
+      "url": ""
+    }
+  },
+  "coverLandscape": "",
+  "coverPortrait": "https://makerworld.bblmw.com/makerworld/model/US4592d3e0463edd/design/2025-12-07_046dab11a46608.png",
+  "steps": [],
+  "cyberBrick": {
+    "cyberBrickNeeded": false,
+    "mainControlConfig": {
+      "name": "",
+      "size": 0,
+      "url": "",
+      "uniKey": "",
+      "configName": "",
+      "note": "",
+      "encodeKey": "",
+      "encodeHash": "",
+      "fileCover": "",
+      "fileCoverTitle": "",
+      "checkSumFile": "",
+      "checkSum0": ""
+    },
+    "controlConfig": null,
+    "motionConfig": null,
+    "microPython": null,
+    "microPythonType": "",
+    "isOfficialController": false,
+    "controllerCover": {
+      "isRealLifePhoto": 0
+    },
+    "switchCovers": null,
+    "cyberBrickFramework": "",
+    "firmwareVersion": "",
+    "creationProtection": "",
+    "originMicroPython": null
+  },
+  "cyberBrickNeeded": false,
+  "isFeaturedBoms": false,
+  "isFeaturedCyberBrick": false,
+  "paidSetting": {
+    "isPaid": false,
+    "crowdfunding": 0
+  },
+  "hasBacked": false,
+  "isAIGC": false,
+  "crowdfundingInfo": {
+    "projectId": 0,
+    "rewardItemId": 0,
+    "title": "",
+    "subtitle": "",
+    "image": "",
+    "slug": ""
+  },
+  "abTestVariations": {
+    "bomPositionAndPrice": 0
+  },
+  "relateDesignDetail": null,
+  "relateDesignInfo": null,
+  "licenseDescriptionInfo": {
+    "title": "This user content is licensed under a Standard Digital File License.",
+    "content": "You shall not share, sub-license, sell, rent, host, transfer, or distribute in any way the digital or 3D printed versions of this object, nor any other derivative work of this object in its digital or physical format (including - but not limited to - remixes of this object, and hosting on other digital platforms). The objects may not be used without permission in any way whatsoever in which you charge money, or collect fees."
+  },
+  "tagsOriginal": [
+    "giant brick",
+    "torch",
+    "flame",
+    "Lamp",
+    "Light",
+    "LED",
+    "kids room light",
+    "kidsroom",
+    "led torch",
+    "usb lamp",
+    "cosplay prop",
+    "3d printed lamp",
+    "decor",
+    "mood light",
+    "translucent print",
+    "display",
+    "Stand",
+    "led strip",
+    "lamp",
+    "lamp toy",
+    "toy replica",
+    "oversized",
+    "oversized brick part",
+    "building brick",
+    "building bricks",
+    "contest",
+    "contest bambu",
+    "contest bambulab"
+  ]
+}

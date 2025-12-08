@@ -1,0 +1,848 @@
+{
+  "id": 2070765,
+  "designType": 0,
+  "title": "Spice Invaders — The Zero-Drill Spice Rack System",
+  "slug": "spice-invaders-the-zero-drill-spice-rack-system",
+  "titleTranslated": "",
+  "coverUrl": "https://makerworld.bblmw.com/makerworld/model/US26a5fa5b9160ae/design/2025-12-03_8e4acf93c436c.png",
+  "summary": "<p>&nbsp;</p><figure class=\"image image_resized\" style=\"width: 70.12%\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002070765/design/2025-12-04_a43fc99211e97.png\"></figure><p>&nbsp;</p><p>Your spice cabinet is probably a war zone — bottles stacked, toppled, hiding in the shadows… silently conspiring to make you buy smoked paprika for the sixth time. Mine definitely was.</p><p>&nbsp;</p><p>The final straw? I lost my beloved <strong>Jane’s Krazy Mixed-Up Garlic</strong> (the chunky one!) right when I needed it for pizza. After tearing the cabinet apart like a man searching for buried treasure, I snapped. I wanted order. I wanted visibility. I wanted… <strong>Spice Invaders</strong>.</p><p>&nbsp;</p><p>I searched for printable shelf systems, but everything required <strong>drilling holes</strong> in cabinets.<br>Absolutely not! I avoid holes in walls like spicy food avoids toddlers.</p><p>&nbsp;</p><p>So this design became my mission from the moment I got my printer — but I wasn’t skilled enough… until now. Now the system is real, it prints beautifully <strong>with zero supports</strong>, and it installs using <a target=\"_blank\" rel=\"noopener noreferrer ugc\" href=\"https://amzn.to/445k2Qz\"><strong>3M Command Strips</strong></a> only. No screws. No damage. No sadness.</p><p>&nbsp;</p><p>All shelves are <strong>modular, connect using clever locking pegs</strong>, and can be arranged in straight runs, corners, or full U-shapes. There are no needless dividers, allowing you to slide the spices around to squeeze a new spice where ever you please. The columns on the straight shelves auto-calculate their spacing based on width, so the look stays consistent even if you resize. Everything is parametric, customizable, and designed so your cabinet becomes a smooth, glowing (yes, glowing — I use a <a target=\"_blank\" rel=\"noopener noreferrer ugc\" href=\"https://amzn.to/444zY5G\"><strong>motion-activated light</strong></a>!) alphabetized spice library.</p><p>&nbsp;</p><p>When you’re done, your bottles line up like tiny retro aliens marching across the shelf — thus the name: <strong>Spice Invaders</strong>.</p><h2>The System Includes</h2><ul><li>Straight shelves</li><li>Corner shelves</li><li>End caps</li><li>Joining pegs - 2 variations</li></ul><h2><strong>Customizable Parameters</strong></h2><p><img class=\"image_resized\" style=\"width: 18.82%\" src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002070765/design/2025-12-02_339874d9a1d96.png\"></p><p>&nbsp;</p><p>Use the same settings for each model to ensure that all pieces fit together.</p><p>&nbsp;</p><p><strong>commandStripHeight:</strong></p><p>Controls the height of the back of the shelf and sets the top guide line for placing the <a target=\"_blank\" rel=\"noopener noreferrer ugc\" href=\"https://amzn.to/445k2Qz\"><strong>3M Command strip</strong></a>.</p><p>&nbsp;</p><p>Note: Because a portion of the strip’s adhesive is to be wrapped under the shelf to hide the lower edge, the shelf back will be 24 mm shorter than the strip height.</p><p>&nbsp;</p><p><strong>commandStripWidth:</strong></p><p>Sets the left and right guide lines for placing the 3M Command strip so users know exactly where to stick it.</p><p>&nbsp;</p><p><strong>maxBottleDiameter:</strong></p><p>Controls the shelf depth so the largest spice bottle you plan to store fits comfortably behind the rail without tipping.</p><p>&nbsp;</p><p><strong>railHeight:</strong></p><p>Controls the height of the front safety rail. A taller rail keeps bottles more secure but may obscure some labels; a shorter rail keeps the design lighter and more open.</p><p>&nbsp;</p><p><strong>railColumnTargetPitch:</strong></p><p>Sets the target spacing used with shelfWidth to determine how many rail columns appear on straight shelves. Corner shelves always use a fixed layout of three center columns with half columns at each end.</p><p>&nbsp;</p><p>Smaller values produce more columns; larger values produce fewer, but the final spacing is always recalculated so the columns remain evenly distributed.</p><p>&nbsp;</p><p><strong>shelfWidth:</strong></p><p>Sets the total shelf width. This value is also used, along with railColumnTargetPitch, to calculate how many front rail columns are created on straight shelves.</p><h2><strong>Instructions</strong></h2><h3><strong>Printing</strong></h3><ul><li><strong>No supports are required</strong> for any part. The models are already oriented to avoid supports while maximizing strength.</li><li>When calculating the width of your straight shelves, subtract the widths of the corner shelves (184.8 mm) and end caps (6 mm) from the total width you need to ensure a perfect fit.</li><li>If your straight shelf width exceeds your printer’s build volume, divide the shelf width into 2 or 3 shorter widths that fit and enter it into  <strong>shelfWidth</strong> parameter. <strong>Do not</strong> print a single long shelf and split it in your slicer — you will lose the pre-designed peg holes needed to join the straight shelves together.</li><li><span style=\"color: #E14747\">Print the <strong>pegs </strong>— they are included in the plates in the print profile.</span></li><li>Use the <strong>Customize</strong> button here on Maker World to adjust settings for your shelves. Take note of your settings so you can reuse them for any additional shelves in this system.</li><li><strong>Recommended:</strong> print corner shelves first to see the fixed column spacing, then after setting the <strong>shelfWidth</strong>, match your straight shelf column spacing using the <strong>railColumnTargetPitch </strong>setting.</li><li>Reduce all overhang print speed settings to about half to ensure clean prints.</li></ul><h3><strong>Installation Prep</strong></h3><ul><li>Use <a target=\"_blank\" rel=\"noopener noreferrer ugc\" href=\"https://amzn.to/445k2Qz\"><strong>Medium 3M Command Strips</strong></a>. Two medium strips can support far more than a full shelf of spice bottles.</li><li>I also include a small <strong>lower fin</strong> in the design to eliminate peel forces so the Command Strips only take shear loads (exactly what they’re meant for).</li><li>To perfectly align your shelves, use a <strong>level</strong>, or simply place a long straight object (wood piece, 3D-printed rectangle, box, etc.) on the cabinet floor and rest each shelf on it as you stick it to the wall.</li><li>Make sure you leave enough space to fit the tallest spice bottle you wish to accommodate. In my case, I my tallest spice bottle is 142 mm tall, so I made sure I used that bottle when installing my first shelf. Make sure to take into account the height of the rail that it would need to go over.</li></ul><h3><strong>Shelf + Corner Joining</strong></h3><p>The system uses custom-designed joining pegs:</p><p>&nbsp;</p><p><strong>Corner Shelf (two-piece):</strong></p><ul><li>Uses 4 pegs containing channels on both short sides and fully rounded corners.</li><li>Insert them into one half with the <strong>channel and indentation </strong><span style=\"color: #E14747\"><strong>facing upward</strong></span>, then press the halves together until they lock.</li><li>Insert 4 pegs containing channels facing the long edge with rounded corners with the <strong>channel and indentation </strong><span style=\"color: #E14747\"><strong>facing upward</strong> </span>to both sides before attaching to the cabinet.</li><li>Place Command Strips on the back using the built-in guide lines.</li><li>Apply strong pressure on the Command Strips area for 30 seconds.</li><li>Wrap the bottom tab of the strip under the shelf (this hides it from view).</li></ul><p><strong>Straight Shelves:</strong></p><ul><li>On the back edge: peg holes have directional cones.<ul><li>Insert 2 pegs containing channels facing the long edge with rounded corners with the <strong>channel and indentation </strong><span style=\"color: #E14747\"><strong>facing upward</strong> </span>to one side before attaching to the cabinet. If you are not connecting the shelf to another, you will need to ad 2 more pegs to the other side.</li><li>Place Command Strips on the back using the built-in guide lines.</li><li>Apply strong pressure on the Command Strips area for 30 seconds.</li><li>Wrap the bottom tab of the strip under the shelf (this hides it from view).</li></ul></li><li>When connecting the next shelf:<ul><li>Insert pegs on the opposite side from where you’re joining.</li><li>Place Command Strips on the back using the built-in guide lines.</li><li>Apply strong pressure on the Command Strips area for 30 seconds.</li><li>Wrap the bottom tab of the strip under the shelf (this hides it from view).</li><li>Slide the shelf into the neighbor until the back cones snap in.</li><li>Add 1 peg containing channels facing the long edge with rounded corners to the bottom (<strong>channel and indentation </strong><span style=\"color: #E14747\"><strong>facing toward the back</strong></span><strong> this time</strong>).</li></ul></li></ul><p><strong>End Caps:</strong></p><ul><li>Added last to keep bottles from sliding out the sides.</li><li>They slide onto the back pegs just like the shelves.</li><li>Add 1 peg containing channels facing the long edge with rounded corners to the bottom (<strong>channel and indentation </strong><span style=\"color: #E14747\"><strong>facing toward the back</strong></span>).</li><li><strong>No Command Strips</strong> required for end caps.</li></ul><h3><strong>Recommended Order</strong></h3><ol><li>Install both <strong>corner shelves</strong> first.</li><li>Install the <strong>straight shelf</strong> between them.</li><li>Install additional shelves outward from the center.</li><li>Finish with the <strong>end caps</strong>.</li></ol><h3><strong>Tuning Your Custom Sizes</strong></h3><ul><li>Corner shelves are static — start by printing them so you know their column spacing.</li><li>Set your straight shelf width.</li><li>Adjust <strong>railColumnTargetPitch</strong> until the straight shelf column spacing look visually similar to the corner shelves.</li><li>Auto-calculation ensures everything remains evenly spaced.</li></ul><h3>Materials List</h3><ul><li><a target=\"_blank\" rel=\"noopener noreferrer ugc\" href=\"https://amzn.to/44IsTYA\"><strong>Rock Stone Color PLA filament</strong></a></li><li><a target=\"_blank\" rel=\"noopener noreferrer ugc\" href=\"https://amzn.to/445k2Qz\"><strong>Medium 3M Command Strips</strong></a></li></ul><h3><strong>Finishing Touch</strong></h3><p>Once installed, wait <strong>24 hours</strong> for full Command Strip adhesion.</p><p>&nbsp;</p><p>Optional but amazing: add a <a target=\"_blank\" rel=\"noopener noreferrer ugc\" href=\"https://amzn.to/444zY5G\"><strong>motion-activated light</strong></a> under the cabinet shelf above — your spices will light up like a tiny museum display.<br><br>- <i>Deploy your defenses, commander — the Spice Invaders are finally under control.</i></p><p>&nbsp;</p><boostme><boosttitle>Boost Me</boosttitle><boostcontent>If I have helped you defeat your Spice Invaders, give this project a Boost! <br>Every Boost equals 1 dead Spice Invader.<br>Help fuel my next design mission.<br><br>Thanks and enjoy!</boostcontent></boostme>",
+  "summaryTranslated": "",
+  "likeCount": 56,
+  "collectionCount": 123,
+  "shareCount": 0,
+  "printCount": 2,
+  "commentCount": 0,
+  "downloadCount": 27,
+  "rawModelFileDownloadCount": 5,
+  "readCount": 0,
+  "tags": [
+    "spice rack",
+    "spicerack",
+    "spicerackorganizer",
+    "spice",
+    "spice organizer",
+    "storage",
+    "modular",
+    "modular organizer",
+    "kitchen",
+    "'kitchen",
+    "kitchenorganizer",
+    "kitchenorganization",
+    "kitchen organizer",
+    "kitchen organization",
+    "organization",
+    "custamizable",
+    "commandstrip",
+    "command strip",
+    "3M",
+    "3m command strip",
+    "no drill",
+    "spice shelf",
+    "shelf",
+    "cabinet",
+    "cabinetorganizer",
+    "cabinet organizer",
+    "cabinet accessory",
+    "kitchen upgrade",
+    "household",
+    "food",
+    "food accessories",
+    "food organizer"
+  ],
+  "tagsTranslated": [
+    "spice rack",
+    "spicerack",
+    "spicerackorganizer",
+    "spice",
+    "spice organizer",
+    "storage",
+    "modular",
+    "modular organizer",
+    "kitchen",
+    "'kitchen",
+    "kitchenorganizer",
+    "kitchenorganization",
+    "kitchen organizer",
+    "kitchen organization",
+    "organization",
+    "custamizable",
+    "commandstrip",
+    "command strip",
+    "3M",
+    "3m command strip",
+    "no drill",
+    "spice shelf",
+    "shelf",
+    "cabinet",
+    "cabinetorganizer",
+    "cabinet organizer",
+    "cabinet accessory",
+    "kitchen upgrade",
+    "household",
+    "food",
+    "food accessories",
+    "food organizer"
+  ],
+  "designCreator": {
+    "uid": 2484949637,
+    "name": "noelitonoelito",
+    "avatar": "https://public-cdn.bblmw.com/avatar/2484949637/2025-08-09_79864acbdf2ea8.png",
+    "fanCount": 13,
+    "followCount": 23,
+    "isFollowed": false,
+    "isBlacklist": false,
+    "certificated": false,
+    "handle": "noelitonoelito",
+    "level": 16,
+    "gradeType": 2,
+    "canBeSubscribed": false,
+    "availableCreatorMembershipLevelCnt": 0,
+    "gotoPersonalHomepage": true,
+    "socialPreferenceMainSwitch": 1,
+    "blockUserChat": 1,
+    "blockUserCommentOrRatingOnModelOrProfile": 0,
+    "blockUserCommentOnPost": 0,
+    "blockUserMentionMe": 0
+  },
+  "designCreatorCustomization": {
+    "designHeader": "",
+    "designHeaderTranslated": "",
+    "designFooter": "",
+    "designFooterTranslated": ""
+  },
+  "categories": [
+    {
+      "id": 701,
+      "name": "Organizers",
+      "slug": "",
+      "picUrl": "",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    },
+    {
+      "id": 700,
+      "name": "Tools",
+      "slug": "",
+      "picUrl": "https://public-cdn.bambulab.com/category/tools.svg",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    }
+  ],
+  "modelId": "US26a5fa5b9160ae",
+  "hasLike": false,
+  "hasDislike": false,
+  "hasCollect": false,
+  "instances": [
+    {
+      "id": 2236557,
+      "profileId": 501681512,
+      "profile2dId": "",
+      "status": 1,
+      "title": "Print Pegs Only, Use Customize Button For Everything  Else",
+      "titleTranslated": "",
+      "summary": "<ul><li>Fits 58 mm diameter bottles</li><li>Designed for a cabinet with a width of 19 ¾&#34; and a depth of 24 ½&#34;</li><li>Print 1 back straight shelf, 4 side straight shelves, 2 corners, 2 end caps, and pegs</li></ul>",
+      "summaryTranslated": "",
+      "createTime": "2025-12-03T03:23:59Z",
+      "updateTime": "2025-12-08T06:24:42Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "PXL_20251129_131716412.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US26a5fa5b9160ae/501681512/instance/2025-12-02_168eee504b85e8.jpg",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "C12",
+            "devProductName": "P1S",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N2S",
+              "devProductName": "A1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "cornerShelves",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US26a5fa5b9160ae/501681512/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 17772,
+              "weight": 160,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#804000",
+                  "usedM": "53.39",
+                  "usedG": "160"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 2,
+              "name": "straightShelves_ForBack_133mm",
+              "thumbnail": {
+                "name": "plate_2.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US26a5fa5b9160ae/501681512/instance/plate_2.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 6345,
+              "weight": 47,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#804000",
+                  "usedM": "15.45",
+                  "usedG": "47"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 3,
+              "name": "straightShelves_ForSides_215mm",
+              "thumbnail": {
+                "name": "plate_3.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US26a5fa5b9160ae/501681512/instance/plate_3.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 9332,
+              "weight": 72,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#804000",
+                  "usedM": "23.97",
+                  "usedG": "72"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 4,
+              "name": "endCaps",
+              "thumbnail": {
+                "name": "plate_4.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US26a5fa5b9160ae/501681512/instance/plate_4.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 2249,
+              "weight": 16,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#804000",
+                  "usedM": "5.33",
+                  "usedG": "16"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 5,
+              "name": "pegsToJoinStraightShelves",
+              "thumbnail": {
+                "name": "plate_5.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US26a5fa5b9160ae/501681512/instance/plate_5.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 1306,
+              "weight": 3,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#804000",
+                  "usedM": "0.76",
+                  "usedG": "3"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 6,
+              "name": "pegsToJoinCornerHalves",
+              "thumbnail": {
+                "name": "plate_6.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US26a5fa5b9160ae/501681512/instance/plate_6.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 721,
+              "weight": 1,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#804000",
+                  "usedM": "0.24",
+                  "usedG": "1"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 37725,
+      "weight": 299,
+      "instanceCreator": {
+        "uid": 2484949637,
+        "name": "noelitonoelito",
+        "avatar": "https://public-cdn.bblmw.com/avatar/2484949637/2025-08-09_79864acbdf2ea8.png",
+        "fanCount": 13,
+        "followCount": 23,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "noelitonoelito",
+        "level": 16,
+        "gradeType": 2,
+        "canBeSubscribed": false,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/US26a5fa5b9160ae/501681512/instance/2025-12-02_168eee504b85e8.jpg",
+      "materialCnt": 1,
+      "isDefault": false,
+      "materialColorCnt": 1,
+      "needAms": false,
+      "instanceFilaments": [
+        {
+          "type": "PLA",
+          "color": "#804000",
+          "usedM": "99.14",
+          "usedG": "299"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-03T04:38:38Z",
+      "downloadCount": 22,
+      "printCount": 2,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "PXL_20251129_131716412.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US26a5fa5b9160ae/501681512/instance/2025-12-02_168eee504b85e8.jpg",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    }
+  ],
+  "license": "Standard Digital File License",
+  "allowReCreation": false,
+  "nsfw": false,
+  "originals": [],
+  "createTime": "2025-12-03T03:23:57Z",
+  "updateTime": "2025-12-08T10:51:59Z",
+  "modelSource": 1,
+  "designExtension": {
+    "design_setting": {
+      "allowOthersProfile": false,
+      "submitAsPrivate": false,
+      "designUpdateMsg": {
+        "noticeInstanceAuthor": false,
+        "noticeDownloadUser": false,
+        "content": "",
+        "images": null
+      },
+      "makerLab": "",
+      "makerLabVersion": ""
+    },
+    "design_pictures": [
+      {
+        "name": "cover",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US26a5fa5b9160ae/design/2025-12-03_8e4acf93c436c.png",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "PXL_20251129_144119406.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US26a5fa5b9160ae/design/2025-12-02_4a086ecd22acc8.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "PXL_20251129_141853610.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US26a5fa5b9160ae/design/2025-12-02_d7306a6492a718.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "PXL_20251129_134137871.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US26a5fa5b9160ae/design/2025-12-02_501f4cc625098.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "PXL_20251129_134817633.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US26a5fa5b9160ae/design/2025-12-02_001dbaa47f9c8.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "PXL_20251129_131758990.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US26a5fa5b9160ae/design/2025-12-02_f56359aa506f4.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "PXL_20251129_131716412.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US26a5fa5b9160ae/design/2025-12-02_ecee501aa0b9d8.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "PXL_20251129_131519932.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US26a5fa5b9160ae/design/2025-12-02_e7d8de4c01fc2.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "PXL_20251129_132939184.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US26a5fa5b9160ae/design/2025-12-02_170f7cd620f68.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "PXL_20251129_131611011.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US26a5fa5b9160ae/design/2025-12-02_721b9db44da5e8.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "PXL_20251129_131536302.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US26a5fa5b9160ae/design/2025-12-02_483d4db4b7d018.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "PXL_20251129_153820982.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US26a5fa5b9160ae/design/2025-12-02_6614cc82ab16b.jpg",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "PXL_20251129_154019473.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US26a5fa5b9160ae/design/2025-12-06_5bc6f238b2781.jpg",
+        "isRealLifePhoto": 0
+      }
+    ],
+    "design_bom": [],
+    "design_guide": [],
+    "design_other": [],
+    "model_files": [
+      {
+        "thumbnailName": "spiceInvadersStraightShelf.jpeg",
+        "thumbnailSize": 14307,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US26a5fa5b9160ae/msfile/2025-12-02_bcd6a5886e8b2.f3d.jpeg?at=1765192781&exp=1765196381&key=e22b3631ff7f7ffdb17ed966f18584e6&uid=0",
+        "modelName": "straightShelf.f3d",
+        "modelSize": 849383,
+        "modelUrl": "",
+        "modelType": "f3d",
+        "modelUpdateTime": "2025-12-03T02:04:10.266Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "success",
+          "parameters": "parametersObject:{\"userParameters\":{\"railHeight\":{\"expression\":\"17 mm\",\"unit\":\"mm\",\"isFavorite\":true},\"shelfWidth\":{\"expression\":\"215 mm\",\"unit\":\"mm\",\"isFavorite\":true},\"maxBottleDiameter\":{\"expression\":\"58 mm\",\"unit\":\"mm\",\"isFavorite\":true},\"railColumnTargetPitch\":{\"expression\":\"50 mm\",\"unit\":\"mm\",\"isFavorite\":true},\"commandStripHeight\":{\"expression\":\"70 mm\",\"unit\":\"mm\",\"isFavorite\":true},\"commandStripWidth\":{\"expression\":\"15 mm\",\"unit\":\"mm\",\"isFavorite\":true}},\"allParameters\":{\"railHeight\":{\"expression\":\"17 mm\",\"unit\":\"mm\",\"name\":\"railHeight\",\"comment\":\"Controls the height of the front safety rail. A taller rail keeps bottles more secure but may obscure some labels; a shorter rail keeps the design lighter and more open.\",\"isFavorite\":true},\"shelfWidth\":{\"expression\":\"215 mm\",\"unit\":\"mm\",\"name\":\"shelfWidth\",\"comment\":\"Sets the total shelf width. This value is also used, along with railColumnTargetPitch, to calculate how many front rail columns are created on straight shelves.\",\"isFavorite\":true},\"maxBottleDiameter\":{\"expression\":\"58 mm\",\"unit\":\"mm\",\"name\":\"maxBottleDiameter\",\"comment\":\"Controls the shelf depth so the largest spice bottle you plan to store fits comfortably behind the rail without tipping.\",\"isFavorite\":true},\"railColumnTargetPitch\":{\"expression\":\"50 mm\",\"unit\":\"mm\",\"name\":\"railColumnTargetPitch\",\"comment\":\"Sets the target spacing used with shelfWidth to determine how many rail columns appear on straight shelves. Corner shelves always use a fixed layout of three center columns with half columns at each end.\\n\\nSmaller values produce more columns; larger values produce fewer, but the final spacing is always recalculated so the columns remain evenly distributed.\",\"isFavorite\":true},\"commandStripHeight\":{\"expression\":\"70 mm\",\"unit\":\"mm\",\"name\":\"commandStripHeight\",\"comment\":\"Controls the height of the back of the shelf and sets the top guide line for placing the 3M Command strip.\\n\\nNote: Because a portion of the strip’s adhesive is to be wrapped under the shelf to hide the lower edge, the shelf back will be 24 mm shorter than the strip height.\",\"isFavorite\":true},\"commandStripWidth\":{\"expression\":\"15 mm\",\"unit\":\"mm\",\"name\":\"commandStripWidth\",\"comment\":\"Sets the left and right guide lines for placing the 3M Command strip so users know exactly where to stick it.\",\"isFavorite\":true}}}",
+          "parametersUrl": "",
+          "f3DUrn": "urn:adsk.wipprod:dm.lineage:zKnxMneZSGyZ-IVLV125sQ",
+          "fusionId": "ODQ5NzVlNmMtNGIwZC00Y2FkLWIwZTktYTdkZGI5OTM2ODVhOjE3NjQ3Mjc0NTE0MDg6MjQ4NDk0OTYzNw=="
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "c1375ea1-08c5-49c9-8245-300af72886b0",
+        "children": null
+      },
+      {
+        "thumbnailName": "spiceInvadersCornerShelf.jpeg",
+        "thumbnailSize": 20249,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US26a5fa5b9160ae/msfile/2025-12-02_6af333d2f18fd8.f3d.jpeg?at=1765192781&exp=1765196381&key=e22b3631ff7f7ffdb17ed966f18584e6&uid=0",
+        "modelName": "cornerShelf.f3d",
+        "modelSize": 857476,
+        "modelUrl": "",
+        "modelType": "f3d",
+        "modelUpdateTime": "2025-12-03T04:04:46.529Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "success",
+          "parameters": "parametersObject:{\"userParameters\":{\"railHeight\":{\"expression\":\"17 mm\",\"unit\":\"mm\",\"isFavorite\":true},\"shelfWidth\":{\"expression\":\"215 mm\",\"unit\":\"mm\",\"isFavorite\":true},\"maxBottleDiameter\":{\"expression\":\"58 mm\",\"unit\":\"mm\",\"isFavorite\":true},\"railColumnTargetPitch\":{\"expression\":\"50 mm\",\"unit\":\"mm\",\"isFavorite\":true},\"commandStripHeight\":{\"expression\":\"70 mm\",\"unit\":\"mm\",\"isFavorite\":true},\"commandStripWidth\":{\"expression\":\"15 mm\",\"unit\":\"mm\",\"isFavorite\":true}},\"allParameters\":{\"railHeight\":{\"expression\":\"17 mm\",\"unit\":\"mm\",\"name\":\"railHeight\",\"comment\":\"Controls the height of the front safety rail. A taller rail keeps bottles more secure but may obscure some labels; a shorter rail keeps the design lighter and more open.\",\"isFavorite\":true},\"shelfWidth\":{\"expression\":\"215 mm\",\"unit\":\"mm\",\"name\":\"shelfWidth\",\"comment\":\"Sets the total shelf width. This value is also used, along with railColumnTargetPitch, to calculate how many front rail columns are created on straight shelves.\",\"isFavorite\":true},\"maxBottleDiameter\":{\"expression\":\"58 mm\",\"unit\":\"mm\",\"name\":\"maxBottleDiameter\",\"comment\":\"Controls the shelf depth so the largest spice bottle you plan to store fits comfortably behind the rail without tipping.\",\"isFavorite\":true},\"railColumnTargetPitch\":{\"expression\":\"50 mm\",\"unit\":\"mm\",\"name\":\"railColumnTargetPitch\",\"comment\":\"Sets the target spacing used with shelfWidth to determine how many rail columns appear on straight shelves. Corner shelves always use a fixed layout of three center columns with half columns at each end.\\n\\nSmaller values produce more columns; larger values produce fewer, but the final spacing is always recalculated so the columns remain evenly distributed.\",\"isFavorite\":true},\"commandStripHeight\":{\"expression\":\"70 mm\",\"unit\":\"mm\",\"name\":\"commandStripHeight\",\"comment\":\"Controls the height of the back of the shelf and sets the top guide line for placing the 3M Command strip.\\n\\nNote: Because a portion of the strip’s adhesive is to be wrapped under the shelf to hide the lower edge, the shelf back will be 24 mm shorter than the strip height.\",\"isFavorite\":true},\"commandStripWidth\":{\"expression\":\"15 mm\",\"unit\":\"mm\",\"name\":\"commandStripWidth\",\"comment\":\"Sets the left and right guide lines for placing the 3M Command strip so users know exactly where to stick it.\",\"isFavorite\":true}}}",
+          "parametersUrl": "",
+          "f3DUrn": "urn:adsk.wipprod:dm.lineage:0JeqArjzRoWoawDrY5_R-A",
+          "fusionId": "NzVjOTQ2OWEtZmQyNy00ODRhLTk0YTItNzdjMmUxYzQxZGJkOjE3NjQ3MzQ2ODgyNDY6MjQ4NDk0OTYzNw=="
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "7dcefb65-44fb-47b4-a880-cdf85cffe834",
+        "children": null
+      },
+      {
+        "thumbnailName": "spiceInvadersEndCaps.jpeg",
+        "thumbnailSize": 14497,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US26a5fa5b9160ae/msfile/2025-12-02_db9f93ca76c9f.f3d.jpeg?at=1765192781&exp=1765196381&key=e22b3631ff7f7ffdb17ed966f18584e6&uid=0",
+        "modelName": "EndCaps.f3d",
+        "modelSize": 851332,
+        "modelUrl": "",
+        "modelType": "f3d",
+        "modelUpdateTime": "2025-12-03T04:04:56.279Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "success",
+          "parameters": "parametersObject:{\"userParameters\":{\"railHeight\":{\"expression\":\"17 mm\",\"unit\":\"mm\",\"isFavorite\":true},\"shelfWidth\":{\"expression\":\"215 mm\",\"unit\":\"mm\",\"isFavorite\":true},\"maxBottleDiameter\":{\"expression\":\"58 mm\",\"unit\":\"mm\",\"isFavorite\":true},\"railColumnTargetPitch\":{\"expression\":\"50 mm\",\"unit\":\"mm\",\"isFavorite\":true},\"commandStripHeight\":{\"expression\":\"70 mm\",\"unit\":\"mm\",\"isFavorite\":true},\"commandStripWidth\":{\"expression\":\"15 mm\",\"unit\":\"mm\",\"isFavorite\":true}},\"allParameters\":{\"railHeight\":{\"expression\":\"17 mm\",\"unit\":\"mm\",\"name\":\"railHeight\",\"comment\":\"Controls the height of the front safety rail. A taller rail keeps bottles more secure but may obscure some labels; a shorter rail keeps the design lighter and more open.\",\"isFavorite\":true},\"shelfWidth\":{\"expression\":\"215 mm\",\"unit\":\"mm\",\"name\":\"shelfWidth\",\"comment\":\"Sets the total shelf width. This value is also used, along with railColumnTargetPitch, to calculate how many front rail columns are created on straight shelves.\",\"isFavorite\":true},\"maxBottleDiameter\":{\"expression\":\"58 mm\",\"unit\":\"mm\",\"name\":\"maxBottleDiameter\",\"comment\":\"Controls the shelf depth so the largest spice bottle you plan to store fits comfortably behind the rail without tipping.\",\"isFavorite\":true},\"railColumnTargetPitch\":{\"expression\":\"50 mm\",\"unit\":\"mm\",\"name\":\"railColumnTargetPitch\",\"comment\":\"Sets the target spacing used with shelfWidth to determine how many rail columns appear on straight shelves. Corner shelves always use a fixed layout of three center columns with half columns at each end.\\n\\nSmaller values produce more columns; larger values produce fewer, but the final spacing is always recalculated so the columns remain evenly distributed.\",\"isFavorite\":true},\"commandStripHeight\":{\"expression\":\"70 mm\",\"unit\":\"mm\",\"name\":\"commandStripHeight\",\"comment\":\"Controls the height of the back of the shelf and sets the top guide line for placing the 3M Command strip.\\n\\nNote: Because a portion of the strip’s adhesive is to be wrapped under the shelf to hide the lower edge, the shelf back will be 24 mm shorter than the strip height.\",\"isFavorite\":true},\"commandStripWidth\":{\"expression\":\"15 mm\",\"unit\":\"mm\",\"name\":\"commandStripWidth\",\"comment\":\"Sets the left and right guide lines for placing the 3M Command strip so users know exactly where to stick it.\",\"isFavorite\":true}}}",
+          "parametersUrl": "",
+          "f3DUrn": "urn:adsk.wipprod:dm.lineage:tH5HDctoTMqgEiRC4kO3uA",
+          "fusionId": "ZmNiMWM4MGEtZjRiZi00MGNkLTgxZWQtNTNjYzY5N2MxNzUzOjE3NjQ3MzQ2OTc2OTU6MjQ4NDk0OTYzNw=="
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "d182214a-5d8d-48ac-a858-c6c633bbbe1c",
+        "children": null
+      }
+    ],
+    "instances_order": [],
+    "boms_needed": false,
+    "boms": [],
+    "boms_of_filaments": [],
+    "boms_of_materials": [],
+    "boms_v2": null,
+    "boms_of_filaments_v2": null,
+    "boms_of_materials_v2": null,
+    "boms_of_other_parts": "",
+    "boms_of_other_part_list": [],
+    "boms_links": [],
+    "preset": {
+      "type": "",
+      "filamentConfig": [],
+      "printerConfig": [],
+      "processConfig": [],
+      "printerSettings": [],
+      "file": {
+        "name": "",
+        "size": 0,
+        "url": ""
+      }
+    },
+    "bomsRegion": {
+      "name": "",
+      "icon": "",
+      "link": "",
+      "countries": null
+    }
+  },
+  "status": 1,
+  "defaultInstanceId": 2236557,
+  "isStaffPicked": false,
+  "pickReason": "",
+  "isPrintable": true,
+  "isOfficial": false,
+  "isPointRedeemable": false,
+  "pointRedeemDetail": {
+    "price": 0,
+    "sku": "",
+    "status": 0
+  },
+  "isAlreadyRedeemed": false,
+  "isExclusive": true,
+  "designCustomizeCount": 255,
+  "customizedByMakerLab": true,
+  "contest": {
+    "contestId": 0,
+    "rank": 0,
+    "status": 0,
+    "contestName": "",
+    "contestStatus": 0,
+    "comment": ""
+  },
+  "categoryByMakerLab": "",
+  "boostInfo": {
+    "total": 0,
+    "boostDesignCnt": 0,
+    "boostDesignUserCnt": 0,
+    "canBoost": false,
+    "availableTotal": 0
+  },
+  "preset": {
+    "type": "",
+    "filamentConfig": [],
+    "printerConfig": [],
+    "processConfig": [],
+    "printerSettings": [],
+    "file": {
+      "name": "",
+      "size": 0,
+      "url": ""
+    }
+  },
+  "coverLandscape": "",
+  "coverPortrait": "https://makerworld.bblmw.com/makerworld/model/US26a5fa5b9160ae/design/2025-12-03_a23b628025fac8.png",
+  "steps": [],
+  "cyberBrick": {
+    "cyberBrickNeeded": false,
+    "mainControlConfig": {
+      "name": "",
+      "size": 0,
+      "url": "",
+      "uniKey": "",
+      "configName": "",
+      "note": "",
+      "encodeKey": "",
+      "encodeHash": "",
+      "fileCover": "",
+      "fileCoverTitle": "",
+      "checkSumFile": "",
+      "checkSum0": ""
+    },
+    "controlConfig": null,
+    "motionConfig": null,
+    "microPython": null,
+    "microPythonType": "",
+    "isOfficialController": false,
+    "controllerCover": {
+      "isRealLifePhoto": 0
+    },
+    "switchCovers": null,
+    "cyberBrickFramework": "",
+    "firmwareVersion": "",
+    "creationProtection": "",
+    "originMicroPython": null
+  },
+  "cyberBrickNeeded": false,
+  "isFeaturedBoms": false,
+  "isFeaturedCyberBrick": false,
+  "paidSetting": {
+    "isPaid": false,
+    "crowdfunding": 0
+  },
+  "hasBacked": false,
+  "isAIGC": false,
+  "crowdfundingInfo": {
+    "projectId": 0,
+    "rewardItemId": 0,
+    "title": "",
+    "subtitle": "",
+    "image": "",
+    "slug": ""
+  },
+  "abTestVariations": {
+    "bomPositionAndPrice": 0
+  },
+  "relateDesignDetail": null,
+  "relateDesignInfo": null,
+  "licenseDescriptionInfo": {
+    "title": "This user content is licensed under a Standard Digital File License.",
+    "content": "You shall not share, sub-license, sell, rent, host, transfer, or distribute in any way the digital or 3D printed versions of this object, nor any other derivative work of this object in its digital or physical format (including - but not limited to - remixes of this object, and hosting on other digital platforms). The objects may not be used without permission in any way whatsoever in which you charge money, or collect fees."
+  },
+  "tagsOriginal": [
+    "spice rack",
+    "spicerack",
+    "spicerackorganizer",
+    "spice",
+    "spice organizer",
+    "storage",
+    "modular",
+    "modular organizer",
+    "kitchen",
+    "'kitchen",
+    "kitchenorganizer",
+    "kitchenorganization",
+    "kitchen organizer",
+    "kitchen organization",
+    "organization",
+    "custamizable",
+    "commandstrip",
+    "command strip",
+    "3M",
+    "3m command strip",
+    "no drill",
+    "spice shelf",
+    "shelf",
+    "cabinet",
+    "cabinetorganizer",
+    "cabinet organizer",
+    "cabinet accessory",
+    "kitchen upgrade",
+    "household",
+    "food",
+    "food accessories",
+    "food organizer"
+  ]
+}

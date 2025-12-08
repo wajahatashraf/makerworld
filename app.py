@@ -1,23 +1,22 @@
 from flask import Flask, render_template, request, abort
-import psycopg2
-import psycopg2.extras
 import math
-import json
 from datetime import datetime, timezone, timedelta
-import pytz
+import time
+import glob
+import cloudscraper
+import json
+import os
+import re
+from concurrent.futures import ThreadPoolExecutor, as_completed
+from flask import Response
+import threading
+import queue
+import os
 
 app = Flask(__name__)
 
-DB_CONFIG = {
-    "host": "localhost",
-    "dbname": "scraper",
-    "user": "postgres",
-    "password": "admin123"
-}
-
-
-def get_db():
-    return psycopg2.connect(**DB_CONFIG)
+# Configuration
+JSON_FOLDER = "json_sep"  # Folder containing JSON files
 
 
 # -----------------------------
@@ -50,7 +49,7 @@ def get_designer_info(design):
     }
 
 
-def calculate_metrics(design, scraped_at):
+def calculate_metrics(design, current_date=None):
     """Calculate age and download rates"""
     create_time_str = design.get("createTime", design.get("publishTime", ""))
     download_count = design.get("downloadCount", 0)
@@ -70,12 +69,10 @@ def calculate_metrics(design, scraped_at):
             else:
                 create_date = create_date.astimezone(timezone.utc)
 
-            # Use scraped_at if available, otherwise current time
-            if scraped_at:
-                if isinstance(scraped_at, str):
-                    current_date = datetime.fromisoformat(scraped_at.replace('Z', '+00:00'))
-                else:
-                    current_date = scraped_at
+            # Use provided current_date or current time
+            if current_date:
+                if isinstance(current_date, str):
+                    current_date = datetime.fromisoformat(current_date.replace('Z', '+00:00'))
             else:
                 current_date = datetime.now(timezone.utc)
 
@@ -96,39 +93,64 @@ def calculate_metrics(design, scraped_at):
     }
 
 
-def get_all_categories_and_tags(conn):
-    """Get all unique categories and tags from database"""
-    cur = conn.cursor(cursor_factory=psycopg2.extras.RealDictCursor)
+def get_all_categories_and_tags():
+    """Get all unique categories and tags from all JSON files"""
+    all_categories = set()
+    all_tags = set()
 
-    # Get all categories using a different approach
-    cur.execute("""
-        WITH categories_data AS (
-            SELECT 
-                jsonb_array_elements(detail_json->'pageProps'->'design'->'categories')->>'name' as category
-            FROM makerworld_models
-        )
-        SELECT DISTINCT category 
-        FROM categories_data 
-        WHERE category IS NOT NULL AND category != ''
-        ORDER BY category
-    """)
-    all_categories = [row["category"] for row in cur.fetchall()]
+    # Get all JSON files in the folder
+    json_files = glob.glob(os.path.join(JSON_FOLDER, "*.json"))
 
-    # Get all tags using a different approach
-    cur.execute("""
-        WITH tags_data AS (
-            SELECT 
-                jsonb_array_elements_text(detail_json->'pageProps'->'design'->'tags') as tag
-            FROM makerworld_models
-        )
-        SELECT DISTINCT tag 
-        FROM tags_data 
-        WHERE tag IS NOT NULL AND tag != ''
-        ORDER BY tag
-    """)
-    all_tags = [row["tag"] for row in cur.fetchall()]
+    for json_file in json_files:
+        try:
+            with open(json_file, 'r', encoding='utf-8') as f:
+                data = json.load(f)
 
-    return all_categories, all_tags
+                # Extract categories
+                categories = data.get("categories", [])
+                for cat in categories:
+                    cat_name = cat.get("name", "").strip()
+                    if cat_name:
+                        all_categories.add(cat_name)
+
+                # Extract tags
+                tags = data.get("tags", [])
+                for tag in tags:
+                    tag_name = tag.strip() if isinstance(tag, str) else ""
+                    if tag_name:
+                        all_tags.add(tag_name)
+
+        except Exception as e:
+            print(f"Error reading {json_file}: {e}")
+
+    return sorted(list(all_categories)), sorted(list(all_tags))
+
+
+def load_all_models():
+    """Load all models from JSON files"""
+    all_models = []
+    json_files = glob.glob(os.path.join(JSON_FOLDER, "*.json"))
+
+    for json_file in json_files:
+        try:
+            with open(json_file, 'r', encoding='utf-8') as f:
+                data = json.load(f)
+                # Use filename without extension as slug
+                slug = os.path.splitext(os.path.basename(json_file))[0]
+
+                # Calculate current metrics
+                metrics = calculate_metrics(data, datetime.now(timezone.utc))
+
+                all_models.append({
+                    "data": data,
+                    "slug": slug,
+                    "age_days": metrics["age_days"]
+                })
+
+        except Exception as e:
+            print(f"Error loading {json_file}: {e}")
+
+    return all_models
 
 
 # -----------------------------
@@ -155,113 +177,97 @@ def analysis():
     category_filter = request.args.get("category", "")
     tag_filter = request.args.get("tag", "")
 
-    conn = get_db()
-    cur = conn.cursor(cursor_factory=psycopg2.extras.RealDictCursor)
+    # Load all models
+    all_models_data = load_all_models()
 
-    # Build WHERE clause based on filters
-    where_conditions = []
-    params = []
+    # Filter models based on criteria
+    filtered_models = []
 
-    # Minimum downloads filter
-    if min_downloads and min_downloads != "0":
-        where_conditions.append("(detail_json->'pageProps'->'design'->>'downloadCount')::int >= %s")
-        params.append(int(min_downloads))
+    for model_info in all_models_data:
+        design = model_info["data"]
 
-    # Minimum likes filter
-    if min_likes and min_likes != "0":
-        where_conditions.append("(detail_json->'pageProps'->'design'->>'likeCount')::int >= %s")
-        params.append(int(min_likes))
+        # Apply filters
+        include = True
 
-    # Minimum comments filter
-    if min_comments and min_comments != "0":
-        where_conditions.append("(detail_json->'pageProps'->'design'->>'commentCount')::int >= %s")
-        params.append(int(min_comments))
+        # Minimum downloads filter
+        if min_downloads and min_downloads != "0":
+            if design.get("downloadCount", 0) < int(min_downloads):
+                include = False
 
-    # Minimum collections filter
-    if min_collections and min_collections != "0":
-        where_conditions.append("(detail_json->'pageProps'->'design'->>'collectionCount')::int >= %s")
-        params.append(int(min_collections))
+        # Minimum likes filter
+        if include and min_likes and min_likes != "0":
+            if design.get("likeCount", 0) < int(min_likes):
+                include = False
 
-    # Category filter - using JSON containment operator
-    if category_filter:
-        where_conditions.append("detail_json->'pageProps'->'design'->'categories' @> %s::jsonb")
-        params.append(json.dumps([{"name": category_filter}]))
+        # Minimum comments filter
+        if include and min_comments and min_comments != "0":
+            if design.get("commentCount", 0) < int(min_comments):
+                include = False
 
-    # Tag filter - using JSON containment operator for arrays
-    if tag_filter:
-        # Check if the tag exists in the tags array
-        where_conditions.append("detail_json->'pageProps'->'design'->'tags' @> %s::jsonb")
-        params.append(json.dumps([tag_filter]))
+        # Minimum collections filter
+        if include and min_collections and min_collections != "0":
+            if design.get("collectionCount", 0) < int(min_collections):
+                include = False
 
-    # Calculate date for max_age_days filter
-    if max_age_days and max_age_days != "":
-        try:
-            max_age_date = (datetime.now(timezone.utc) - timedelta(days=int(max_age_days))).isoformat()
-            where_conditions.append("detail_json->'pageProps'->'design'->>'createTime' >= %s")
-            params.append(max_age_date)
-        except:
-            pass
+        # Maximum age filter
+        if include and max_age_days and max_age_days != "":
+            if model_info["age_days"] > int(max_age_days):
+                include = False
 
-    # Date range filter (between two dates)
-    if start_date and end_date:
-        try:
-            # Convert dates to ISO format for comparison
-            start_iso = datetime.strptime(start_date, "%Y-%m-%d").isoformat() + "T00:00:00"
-            end_iso = datetime.strptime(end_date, "%Y-%m-%d").isoformat() + "T23:59:59"
+        # Category filter
+        if include and category_filter:
+            categories = [cat.get("name", "").strip() for cat in design.get("categories", [])]
+            if category_filter not in categories:
+                include = False
 
-            where_conditions.append("detail_json->'pageProps'->'design'->>'createTime' >= %s")
-            params.append(start_iso)
-            where_conditions.append("detail_json->'pageProps'->'design'->>'createTime' <= %s")
-            params.append(end_iso)
-        except Exception as e:
-            print(f"Error processing date range: {e}")
+        # Tag filter
+        if include and tag_filter:
+            tags = [tag.strip() if isinstance(tag, str) else "" for tag in design.get("tags", [])]
+            if tag_filter not in tags:
+                include = False
 
-    # Build the base query
-    base_query = """
-        SELECT id,
-            detail_json->'pageProps'->'design' AS design,
-            slug,
-            scraped_at
-        FROM makerworld_models
-    """
+        # Date range filter
+        if include and start_date and end_date:
+            try:
+                create_time = design.get("createTime", design.get("publishTime", ""))
+                if create_time:
+                    # Parse create time
+                    create_time_str = create_time.replace('Z', '+00:00')
+                    create_date = datetime.fromisoformat(create_time_str)
 
-    # Add WHERE clause if filters exist
-    if where_conditions:
-        base_query += " WHERE " + " AND ".join(where_conditions)
+                    # Parse filter dates
+                    start_dt = datetime.strptime(start_date, "%Y-%m-%d")
+                    end_dt = datetime.strptime(end_date, "%Y-%m-%d")
 
-    # Count total rows - simpler approach
-    count_query = "SELECT COUNT(*) as count FROM makerworld_models"
-    if where_conditions:
-        count_query += " WHERE " + " AND ".join(where_conditions)
+                    # Check if create date is within range
+                    create_date_only = create_date.date()
+                    if not (start_dt.date() <= create_date_only <= end_dt.date()):
+                        include = False
+            except:
+                include = False
 
-    cur.execute(count_query, params)
-    result = cur.fetchone()
-    total_rows = result["count"] if result and "count" in result else 0
+        if include:
+            filtered_models.append(model_info)
+
+    # Sort by download count (descending)
+    filtered_models.sort(key=lambda x: x["data"].get("downloadCount", 0), reverse=True)
+
+    # Apply pagination
+    total_rows = len(filtered_models)
     total_pages = math.ceil(total_rows / limit) if total_rows > 0 else 1
 
-    # Build the main query with pagination
-    main_query = base_query + " ORDER BY (detail_json->'pageProps'->'design'->>'downloadCount')::int DESC LIMIT %s OFFSET %s"
-    main_params = params.copy()
-    main_params.extend([limit, offset])
+    # Get slice for current page
+    start_idx = offset
+    end_idx = offset + limit
+    paginated_models = filtered_models[start_idx:end_idx]
 
-    # Execute main query
-    cur.execute(main_query, main_params)
-    rows = cur.fetchall()
-
-    # Process results
+    # Process results for template
     data = []
-    for row in rows:
-        design = row["design"]
-        slug = row["slug"]
-        scraped_at = row["scraped_at"]
-
-        if not design:
-            continue
-        if isinstance(design, str):
-            design = json.loads(design)
+    for model_info in paginated_models:
+        design = model_info["data"]
+        slug = model_info["slug"]
 
         # Extract basic info
-        db_id = row["id"]
         title = design.get("title", "No Title")
         download_count = design.get("downloadCount", 0)
         like_count = design.get("likeCount", 0)
@@ -271,14 +277,14 @@ def analysis():
         create_time = design.get("createTime", design.get("publishTime", ""))
         model_id = design.get("modelId", "")
 
+        # Use id field as db_id
+        db_id = design.get("id", "")
+
         # Get designer info
         designer = get_designer_info(design)
 
         # Get categories and tags
         cat_tags = extract_categories_and_tags(design)
-
-        # Calculate metrics
-        metrics = calculate_metrics(design, scraped_at)
 
         # Get cover image
         cover_url = design.get("coverUrl", "")
@@ -287,7 +293,7 @@ def analysis():
             cover_url = pictures[0]["url"] if pictures else ""
 
         # Build model URL
-        model_url = f"https://makerworld.com/en/models/{db_id}-{slug}" if slug and db_id else "#"
+        model_url = f"https://makerworld.com/en/models/{db_id}-{slug}" if slug else "#"
 
         data.append({
             "id": db_id,
@@ -301,7 +307,7 @@ def analysis():
             "comment_count": comment_count,
             "collection_count": collection_count,
             "print_count": print_count,
-            "age_days": metrics["age_days"],
+            "age_days": model_info["age_days"],
             "categories": cat_tags["categories"],
             "tags": cat_tags["tags"],
             "designer_name": designer["name"],
@@ -312,8 +318,7 @@ def analysis():
         })
 
     # Get unique categories and tags for filter dropdowns
-    all_categories, all_tags = get_all_categories_and_tags(conn)
-    conn.close()
+    all_categories, all_tags = get_all_categories_and_tags()
 
     # Pass filter values back to template
     filter_values = {
@@ -342,25 +347,17 @@ def analysis():
 # -----------------------------
 @app.route("/model/<slug>")
 def model_detail(slug):
-    conn = get_db()
-    cur = conn.cursor(cursor_factory=psycopg2.extras.RealDictCursor)
+    json_file = os.path.join(JSON_FOLDER, f"{slug}.json")
 
-    cur.execute("""
-        SELECT detail_json->'pageProps'->'design' AS design
-        FROM makerworld_models
-        WHERE slug=%s
-        LIMIT 1
-    """, (slug,))
-
-    row = cur.fetchone()
-    conn.close()
-
-    if not row or not row["design"]:
+    if not os.path.exists(json_file):
         abort(404)
 
-    design = row["design"]
-    if isinstance(design, str):
-        design = json.loads(design)
+    try:
+        with open(json_file, 'r', encoding='utf-8') as f:
+            design = json.load(f)
+    except Exception as e:
+        print(f"Error loading {json_file}: {e}")
+        abort(404)
 
     title = design.get("title", "No Title")
     summary = design.get("summary", "")
@@ -413,31 +410,26 @@ def home():
     limit = 20
     offset = (page - 1) * limit
 
-    conn = get_db()
-    cur = conn.cursor(cursor_factory=psycopg2.extras.RealDictCursor)
+    # Load all models
+    all_models_data = load_all_models()
 
-    cur.execute("SELECT COUNT(*) as count FROM makerworld_models")
-    total_rows = cur.fetchone()["count"]
-    total_pages = math.ceil(total_rows / limit)
+    # Sort by creation date (newest first)
+    all_models_data.sort(key=lambda x: x["data"].get("createTime", ""), reverse=True)
 
-    cur.execute("""
-        SELECT detail_json->'pageProps'->'design' AS design, slug
-        FROM makerworld_models
-        ORDER BY scraped_at DESC
-        LIMIT %s OFFSET %s
-    """, (limit, offset))
+    # Apply pagination
+    total_rows = len(all_models_data)
+    total_pages = math.ceil(total_rows / limit) if total_rows > 0 else 1
 
-    rows = cur.fetchall()
-    conn.close()
+    # Get slice for current page
+    start_idx = offset
+    end_idx = offset + limit
+    paginated_models = all_models_data[start_idx:end_idx]
 
     data = []
-    for row in rows:
-        design = row["design"]
-        slug = row["slug"]
-        if not design:
-            continue
-        if isinstance(design, str):
-            design = json.loads(design)
+    for model_info in paginated_models:
+        design = model_info["data"]
+        slug = model_info["slug"]
+        model_id = design.get("id", "")
 
         title = design.get("title", "No Title")
         download_count = design.get("downloadCount", 0)
@@ -453,11 +445,279 @@ def home():
             "slug": slug,
             "cover": cover_url,
             "download_count": download_count,
-            "model_url": f"https://makerworld.com/en/models/{slug}" if slug else "#"
+            "model_url": f"https://makerworld.com/en/models/{model_id}-{slug}" if slug else "#"
         })
 
     return render_template("home.html", data=data, page=page, total_pages=total_pages)
 
 
+# -----------------------------
+# SCAPER
+# -----------------------------
+def get_ssg_hash():
+    url = "https://makerworld.com/en/3d-models"
+    scraper = cloudscraper.create_scraper()
+    html = scraper.get(url).text
+
+    match = re.search(r'/static/([^/]+)/_ssgManifest\.js', html)
+    if match:
+        return match.group(1)
+    return None
+
+
+# ----------------------------------------
+#  FETCH API JSON
+# ----------------------------------------
+def fetch_json(url, scraper):
+    try:
+        r = scraper.get(url)
+        return r.json()
+    except Exception as e:
+        print(f"❌ Failed to fetch JSON from {url}: {e}")
+        return None
+
+
+# ----------------------------------------
+#  FETCH DETAIL JSON FOR 1 MODEL
+# ----------------------------------------
+def fetch_model_detail(model, ssg_hash, scraper, folder="json_sep"):
+    model_id = model.get("id")
+    slug = model.get("slug")
+    if not model_id or not slug:
+        return
+
+    detail_url = (
+        f"https://makerworld.com/_next/data/{ssg_hash}/en/"
+        f"models/{model_id}-{slug}.json?designId={model_id}-{slug}"
+    )
+
+    print(f"➡ Fetching detail JSON: {detail_url}")
+    detail_json = fetch_json(detail_url, scraper)
+    if not detail_json:
+        print(f"   ❌ Failed to fetch detail JSON for {slug}")
+        return
+
+    try:
+        design = detail_json["pageProps"]["design"]
+        os.makedirs(folder, exist_ok=True)
+        file_path = f"{folder}/{slug}.json"
+        with open(file_path, "w", encoding="utf-8") as f:
+            json.dump(design, f, indent=2, ensure_ascii=False)
+        print(f"   💾 Saved design JSON: {file_path}")
+    except KeyError:
+        print(f"   ❌ Missing design key for {slug}")
+        return
+
+
+# ----------------------------------------
+#  GET TOTAL MODELS COUNT
+# ----------------------------------------
+def get_total_models(scraper):
+    """Get total number of models available from the API"""
+    total_url = (
+        "https://makerworld.com/api/v1/search-service/select/design2"
+        "?categories=&designCreateSince=7&orderBy=hotScore&limit=0&offset=0&includeStats=true"
+    )
+
+    try:
+        print(f"📊 Fetching total models count from: {total_url}")
+        response = scraper.get(total_url)
+        if response.status_code == 200:
+            data = response.json()
+            total = data.get("total", 0)
+            print(f"📊 Total models available: {total}")
+            return total
+        else:
+            print(f"❌ Failed to get total models, status code: {response.status_code}")
+    except Exception as e:
+        print(f"❌ Failed to get total models: {e}")
+
+    return 0
+
+
+# ----------------------------------------
+#  SCRAPE 1 BATCH (20 MODELS) WITH THREADING
+# ----------------------------------------
+def scrape_batch(offset, ssg_hash, scraper, max_threads=5):
+    print(f"\n🚀 Starting batch offset = {offset}")
+
+    API_URL = (
+        f"https://makerworld.com/api/v1/search-service/select/design2"
+        f"?categories=&designCreateSince=7&orderBy=hotScore&limit=20&offset={offset}"
+    )
+    print(f"🌐 Fetching API: {API_URL}")
+    api_json = fetch_json(API_URL, scraper)
+
+    if not api_json or "hits" not in api_json or len(api_json["hits"]) == 0:
+        print("🎉 No more data. Finished this batch.")
+        return False
+
+    models = api_json["hits"]
+    print(f"📦 Got {len(models)} models.")
+
+    # Use ThreadPoolExecutor to fetch detail JSONs in parallel
+    with ThreadPoolExecutor(max_workers=max_threads) as executor:
+        futures = [executor.submit(fetch_model_detail, model, ssg_hash, scraper) for model in models]
+        for future in as_completed(futures):
+            pass  # results are saved in fetch_model_detail function
+
+    return True
+
+
+# -----------------------------
+# SCRAPER LOG QUEUE (LIVE LOGS)
+# -----------------------------
+log_queue = queue.Queue()
+scraping_running = False
+total_models = 0  # Global variable to store total models
+models_processed = 0  # Global variable to track processed models
+
+
+def log(msg):
+    """Push logs to the queue + print on terminal"""
+    timestamp = datetime.now().strftime("%H:%M:%S")
+    entry = f"[{timestamp}] {msg}"
+    print(entry)
+    log_queue.put(entry)
+
+
+# -----------------------------
+# STREAM LIVE LOGS TO FRONTEND
+# -----------------------------
+@app.route("/scrape-stream")
+def scrape_stream():
+    def generate():
+        while True:
+            msg = log_queue.get()
+            yield f"data: {msg}\n\n"
+
+    return Response(generate(), mimetype="text/event-stream")
+
+
+# ======================================================
+#        🔥  SCRAPER RUNNER (YOUR CODE WRAPPED)  🔥
+# ======================================================
+
+def scraper_thread():
+    global scraping_running, total_models, models_processed
+    scraping_running = True
+    models_processed = 0
+
+    log("Getting dynamic hash...")
+
+    # Create scraper instance
+    scraper = cloudscraper.create_scraper()
+
+    # Get total models count first
+    total_models = get_total_models(scraper)
+    if total_models == 0:
+        log("❌ Could not determine total models. Exiting.")
+        scraping_running = False
+        return
+
+    log(f"📊 Total models to fetch: {total_models}")
+
+    # Get ssg hash
+    ssg_hash = get_ssg_hash()
+    if not ssg_hash:
+        log("❌ Could not find _ssgManifest hash. Exiting.")
+        scraping_running = False
+        return
+
+    log(f"✅ Hash found: {ssg_hash}")
+
+    offset = 0
+    batch_size = 20
+
+    while scraping_running and offset < total_models:
+        # Calculate progress
+        progress = min(100, (offset / total_models) * 100)
+        log(f"📈 Progress: {progress:.1f}% ({offset}/{total_models} models)")
+
+        ok = scrape_batch(offset, ssg_hash, scraper, max_threads=10)
+
+        if not ok:
+            log("🎉 No more data available.")
+            break
+
+        offset += batch_size
+        models_processed = offset
+
+        # Update progress
+        progress = min(100, (offset / total_models) * 100)
+        log(f"✅ Batch completed. Progress: {progress:.1f}%")
+
+        # Small delay to avoid rate limiting
+        time.sleep(1)
+
+    # Final progress
+    final_progress = min(100, (models_processed / total_models) * 100)
+    log(f"🏁 Scraping completed! Final progress: {final_progress:.1f}%")
+    log(f"📊 Total models processed: {models_processed}/{total_models}")
+
+    scraping_running = False
+
+
+# ======================================================
+#             💥  SCRAPE ENDPOINT  💥
+# ======================================================
+@app.route("/scrape", methods=["GET", "POST"])
+def scrape():
+    global scraping_running
+
+    if request.method == "POST":
+        if not scraping_running:
+            log("⚡ Starting scraper...")
+            t = threading.Thread(target=scraper_thread)
+            t.start()
+        else:
+            log("⚠️ Scraper is already running!")
+
+        return render_template("scrape.html", running=True)
+
+    return render_template("scrape.html", running=scraping_running)
+
+
+# ======================================================
+#             🛑  STOP ENDPOINT  🛑
+# ======================================================
+@app.route("/stop", methods=["POST"])
+def stop_scraper():
+    global scraping_running
+    scraping_running = False
+    log("🛑 Scraper stop requested by user")
+    return {"status": "success", "message": "Scraper stop requested"}
+
+
+# ======================================================
+#             📊  GET STATS ENDPOINT  📊
+# ======================================================
+@app.route("/scrape-stats")
+def get_scrape_stats():
+    global total_models, models_processed, scraping_running
+
+    # Count existing JSON files
+    json_files = glob.glob(os.path.join(JSON_FOLDER, "*.json"))
+    existing_files = len(json_files)
+
+    progress = 0
+    if total_models > 0:
+        progress = min(100, (models_processed / total_models) * 100)
+
+    return {
+        "running": scraping_running,
+        "total_models": total_models,
+        "models_processed": models_processed,
+        "existing_files": existing_files,
+        "progress": progress
+    }
+
+
 if __name__ == "__main__":
-    app.run(debug=True, port=5001)
+    # Create JSON folder if it doesn't exist
+    if not os.path.exists(JSON_FOLDER):
+        os.makedirs(JSON_FOLDER)
+        print(f"Created {JSON_FOLDER} folder. Please add your JSON files there.")
+
+    port = int(os.environ.get("PORT", 5000))
+    app.run(host="0.0.0.0", port=port)

@@ -1,0 +1,525 @@
+{
+  "id": 2065220,
+  "designType": 0,
+  "title": "Aqua Shelf - Sink Drainer",
+  "slug": "aqua-shelf-sink-drainer",
+  "titleTranslated": "",
+  "coverUrl": "https://makerworld.bblmw.com/makerworld/model/US4f80407f716707/design/2025-12-01_ccdb5987eb3978.jpg",
+  "summary": "<p>Meet <strong>The Aqua Shelf</strong>, your new sink-side essential. Designed for everyday simplicity, this compact drainer gives your sponge, scrubber, or soap a clean, elevated place to dry — keeping your counters tidy and helping everything last longer.</p><p>&nbsp;</p><p>The removable grid lifts out in seconds, making it easy to rinse, clean, or replace. No more slimy buildup, no more awkward balancing acts at the edge of the sink. Just a clean, purposeful little platform that works in both the kitchen and the bathroom.</p><p>&nbsp;</p><p>Print it once, use it everywhere — at the sink, beside the tub, in the workshop, or anywhere something needs to dry quickly and neatly. With its small footprint and reliable drip-through design, <strong>The Aqua Shelf</strong> is the kind of tool that quietly improves your routine every single day.</p><p>&nbsp;</p><p><strong>Why print it?</strong></p><ul><li>Keeps sponges and soap dry and fresh</li><li>Stops moisture from pooling around your sink</li><li>Removable/replaceable grid for easy cleaning</li><li>Compact, stable, and fits on most sink edges</li><li>Works in kitchens, bathrooms, and utility areas</li><li>Clean, modern design that prints easily in almost any material</li></ul><p>Simple. Useful. Worth having.</p>",
+  "summaryTranslated": "",
+  "likeCount": 34,
+  "collectionCount": 74,
+  "shareCount": 0,
+  "printCount": 4,
+  "commentCount": 2,
+  "downloadCount": 15,
+  "rawModelFileDownloadCount": 0,
+  "readCount": 0,
+  "tags": [
+    "sink",
+    "sponge",
+    "drainer",
+    "drain",
+    "liquid",
+    "water",
+    "aqua",
+    "bathroom",
+    "soap",
+    "dish",
+    "tray",
+    "shelf",
+    "shelves",
+    "aqua shelf",
+    "eternity labs"
+  ],
+  "tagsTranslated": [
+    "sink",
+    "sponge",
+    "drainer",
+    "drain",
+    "liquid",
+    "water",
+    "aqua",
+    "bathroom",
+    "soap",
+    "dish",
+    "tray",
+    "shelf",
+    "shelves",
+    "aqua shelf",
+    "eternity labs"
+  ],
+  "designCreator": {
+    "uid": 754090037,
+    "name": "Eternity Labs",
+    "avatar": "https://public-cdn.bblmw.com/avatar/754090037/2024-04-29_4aa161a225302.jpg",
+    "fanCount": 22666,
+    "followCount": 51,
+    "isFollowed": false,
+    "isBlacklist": false,
+    "certificated": true,
+    "handle": "EternityLabs",
+    "level": 30,
+    "gradeType": 4,
+    "canBeSubscribed": true,
+    "availableCreatorMembershipLevelCnt": 2,
+    "gotoPersonalHomepage": true,
+    "socialPreferenceMainSwitch": 1,
+    "blockUserChat": 1,
+    "blockUserCommentOrRatingOnModelOrProfile": 0,
+    "blockUserCommentOnPost": 0,
+    "blockUserMentionMe": 0
+  },
+  "designCreatorCustomization": {
+    "designHeader": "<p><strong>Welcome to Eternity Labs – where peace is engineered and chaos is a feature, not a bug.</strong><br>🔬 Discover more delightfully odd things to print: <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://makerworld.com/en/@EternityLabs/upload\">My MakerWorld Profile</a><br>🛐 Check out my patreon here - I might lick you if you click this! &nbsp;(and get exclusive stuff): <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://patreon.com/EternityLabs?utm_medium=unknown&amp;utm_source=join_link&amp;utm_campaign=creatorshare_creator&amp;utm_content=copyLink\">patreon.com/EternityLabs</a></p><p>&nbsp;</p><p>&nbsp;</p>",
+    "designHeaderTranslated": "",
+    "designFooter": "",
+    "designFooterTranslated": ""
+  },
+  "categories": [
+    {
+      "id": 706,
+      "name": "Other Tools",
+      "slug": "",
+      "picUrl": "",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    },
+    {
+      "id": 700,
+      "name": "Tools",
+      "slug": "",
+      "picUrl": "https://public-cdn.bambulab.com/category/tools.svg",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    }
+  ],
+  "modelId": "US4f80407f716707",
+  "hasLike": false,
+  "hasDislike": false,
+  "hasCollect": false,
+  "instances": [
+    {
+      "id": 2230146,
+      "profileId": 499602247,
+      "profile2dId": "",
+      "status": 1,
+      "title": "Drainer & Grid",
+      "titleTranslated": "",
+      "summary": "",
+      "summaryTranslated": "",
+      "createTime": "2025-12-01T19:05:16Z",
+      "updateTime": "2025-12-07T17:02:03Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "2025-12-01_ccdb5987eb3978.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US4f80407f716707/499602247/instance/2025-12-01_ccdb5987eb3978.jpg",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "N2S",
+            "devProductName": "A1",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C12",
+              "devProductName": "P1S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US4f80407f716707/499602247/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 20184,
+              "weight": 163,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#000000",
+                  "usedM": "53.55",
+                  "usedG": "163"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 20184,
+      "weight": 163,
+      "instanceCreator": {
+        "uid": 754090037,
+        "name": "Eternity Labs",
+        "avatar": "https://public-cdn.bblmw.com/avatar/754090037/2024-04-29_4aa161a225302.jpg",
+        "fanCount": 22666,
+        "followCount": 51,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": true,
+        "handle": "EternityLabs",
+        "level": 30,
+        "gradeType": 4,
+        "canBeSubscribed": true,
+        "availableCreatorMembershipLevelCnt": 2,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/US4f80407f716707/499602247/instance/2025-12-01_ccdb5987eb3978.jpg",
+      "materialCnt": 1,
+      "isDefault": false,
+      "materialColorCnt": 1,
+      "needAms": false,
+      "instanceFilaments": [
+        {
+          "type": "PLA",
+          "color": "#000000",
+          "usedM": "53.55",
+          "usedG": "163"
+        }
+      ],
+      "ratingScoreTotal": 5,
+      "ratingCount": 1,
+      "score": 0.42647560559535996,
+      "publishTime": "2025-12-01T19:05:02Z",
+      "downloadCount": 17,
+      "printCount": 4,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "2025-12-01_ccdb5987eb3978.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US4f80407f716707/499602247/instance/2025-12-01_ccdb5987eb3978.jpg",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    }
+  ],
+  "license": "Standard Digital File License",
+  "allowReCreation": false,
+  "nsfw": false,
+  "originals": [],
+  "createTime": "2025-12-01T19:05:02Z",
+  "updateTime": "2025-12-08T11:14:01Z",
+  "modelSource": 1,
+  "designExtension": {
+    "design_setting": {
+      "allowOthersProfile": false,
+      "submitAsPrivate": false,
+      "designUpdateMsg": {
+        "noticeInstanceAuthor": false,
+        "noticeDownloadUser": false,
+        "content": "",
+        "images": null
+      },
+      "makerLab": "",
+      "makerLabVersion": ""
+    },
+    "design_pictures": [
+      {
+        "name": "cover",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US4f80407f716707/design/2025-12-01_ccdb5987eb3978.jpg",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "20251201_184223418_iOS.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US4f80407f716707/design/2025-12-01_1f3a62b0d6667.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "20251201_184250925_iOS.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US4f80407f716707/design/2025-12-01_505681076fa788.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "20251201_184303248_iOS.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US4f80407f716707/design/2025-12-01_93e0f1b9186b58.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "20251201_184312319_iOS.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US4f80407f716707/design/2025-12-01_7dffb97c935078.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "20251201_184340409_iOS.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US4f80407f716707/design/2025-12-01_f6e56031f4bfc8.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "20251201_184344984_iOS.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US4f80407f716707/design/2025-12-01_a811784617c97.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "20251201_184540141_iOS.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US4f80407f716707/design/2025-12-01_19702a8f083b5.jpg",
+        "isRealLifePhoto": 1
+      }
+    ],
+    "design_bom": [],
+    "design_guide": [],
+    "design_other": [],
+    "model_files": [],
+    "instances_order": [],
+    "boms_needed": false,
+    "boms": [],
+    "boms_of_filaments": [],
+    "boms_of_materials": [],
+    "boms_v2": null,
+    "boms_of_filaments_v2": null,
+    "boms_of_materials_v2": null,
+    "boms_of_other_parts": "",
+    "boms_of_other_part_list": [],
+    "boms_links": [],
+    "preset": {
+      "type": "",
+      "filamentConfig": [],
+      "printerConfig": [],
+      "processConfig": [],
+      "printerSettings": [],
+      "file": {
+        "name": "",
+        "size": 0,
+        "url": ""
+      }
+    },
+    "bomsRegion": {
+      "name": "",
+      "icon": "",
+      "link": "",
+      "countries": null
+    }
+  },
+  "status": 1,
+  "defaultInstanceId": 2230146,
+  "isStaffPicked": false,
+  "pickReason": "",
+  "isPrintable": true,
+  "isOfficial": false,
+  "isPointRedeemable": false,
+  "pointRedeemDetail": {
+    "price": 0,
+    "sku": "",
+    "status": 0
+  },
+  "isAlreadyRedeemed": false,
+  "isExclusive": true,
+  "designCustomizeCount": 0,
+  "customizedByMakerLab": false,
+  "contest": {
+    "contestId": 0,
+    "rank": 0,
+    "status": 0,
+    "contestName": "",
+    "contestStatus": 0,
+    "comment": ""
+  },
+  "categoryByMakerLab": "",
+  "boostInfo": {
+    "total": 1,
+    "boostDesignCnt": 0,
+    "boostDesignUserCnt": 0,
+    "canBoost": false,
+    "availableTotal": 0
+  },
+  "preset": {
+    "type": "",
+    "filamentConfig": [],
+    "printerConfig": [],
+    "processConfig": [],
+    "printerSettings": [],
+    "file": {
+      "name": "",
+      "size": 0,
+      "url": ""
+    }
+  },
+  "coverLandscape": "",
+  "coverPortrait": "",
+  "steps": [],
+  "cyberBrick": {
+    "cyberBrickNeeded": false,
+    "mainControlConfig": {
+      "name": "",
+      "size": 0,
+      "url": "",
+      "uniKey": "",
+      "configName": "",
+      "note": "",
+      "encodeKey": "",
+      "encodeHash": "",
+      "fileCover": "",
+      "fileCoverTitle": "",
+      "checkSumFile": "",
+      "checkSum0": ""
+    },
+    "controlConfig": null,
+    "motionConfig": null,
+    "microPython": null,
+    "microPythonType": "",
+    "isOfficialController": false,
+    "controllerCover": {
+      "isRealLifePhoto": 0
+    },
+    "switchCovers": null,
+    "cyberBrickFramework": "",
+    "firmwareVersion": "",
+    "creationProtection": "",
+    "originMicroPython": null
+  },
+  "cyberBrickNeeded": false,
+  "isFeaturedBoms": false,
+  "isFeaturedCyberBrick": false,
+  "paidSetting": {
+    "isPaid": false,
+    "crowdfunding": 0
+  },
+  "hasBacked": false,
+  "isAIGC": false,
+  "crowdfundingInfo": {
+    "projectId": 0,
+    "rewardItemId": 0,
+    "title": "",
+    "subtitle": "",
+    "image": "",
+    "slug": ""
+  },
+  "abTestVariations": {
+    "bomPositionAndPrice": 0
+  },
+  "relateDesignDetail": null,
+  "relateDesignInfo": null,
+  "licenseDescriptionInfo": {
+    "title": "This user content is licensed under a Standard Digital File License.",
+    "content": "You shall not share, sub-license, sell, rent, host, transfer, or distribute in any way the digital or 3D printed versions of this object, nor any other derivative work of this object in its digital or physical format (including - but not limited to - remixes of this object, and hosting on other digital platforms). The objects may not be used without permission in any way whatsoever in which you charge money, or collect fees."
+  },
+  "tagsOriginal": [
+    "sink",
+    "sponge",
+    "drainer",
+    "drain",
+    "liquid",
+    "water",
+    "aqua",
+    "bathroom",
+    "soap",
+    "dish",
+    "tray",
+    "shelf",
+    "shelves",
+    "aqua shelf",
+    "eternity labs"
+  ]
+}

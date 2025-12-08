@@ -1,0 +1,775 @@
+{
+  "id": 2072295,
+  "designType": 0,
+  "title": "Flexi Milk Cow – 3D Printable Articulated Toy",
+  "slug": "flexi-milk-cow-3d-printable-articulated-toy",
+  "titleTranslated": "",
+  "coverUrl": "https://makerworld.bblmw.com/makerworld/model/US50f77ef5a6516/design/2025-12-03_38784e280945e.png",
+  "summary": "<h2>🐄 Flexi Milk Cow – 3D Printable Articulated Toy</h2><p><strong>Description:</strong> Meet the adorable Flexi Milk Cow! This articulated, print-in-place design wiggles, bends, and brings a touch of farmyard fun to your collection. Perfect for kids, collectors, or anyone who loves whimsical animals, this cow is designed with smooth joints for satisfying flexibility and playful charm.</p><p>&nbsp;</p><p>We offer full commercial rights to our online maker world files with the following requirements:</p><p>&nbsp;</p><ol><li>Use your own photos.  Please do not use our photos with the watermarks.  I have found multiple businesses doing this and we do all the work, all we ask is you actually print out the designs and take your own photos.  Plus, they likely look nicer than the ones we take anyways.</li><li>Give the designer credit.  Please use a hashtag of #designzbyrach  We like to interact with your tiktoks, youtubes, etc.  </li><li>If you have any boosts and you love our product we would be ever so grateful for boosts.  It&#39;s what allows us to continue to offer these files at no cost to you.  </li></ol>",
+  "summaryTranslated": "",
+  "likeCount": 50,
+  "collectionCount": 81,
+  "shareCount": 0,
+  "printCount": 8,
+  "commentCount": 3,
+  "downloadCount": 37,
+  "rawModelFileDownloadCount": 0,
+  "readCount": 0,
+  "tags": [
+    "cow",
+    "moo moo",
+    "moo",
+    "milk",
+    "flexi",
+    "fidget",
+    "farm",
+    "animal",
+    "toy",
+    "cute",
+    "adorable"
+  ],
+  "tagsTranslated": [
+    "cow",
+    "moo moo",
+    "moo",
+    "milk",
+    "flexi",
+    "fidget",
+    "farm",
+    "animal",
+    "toy",
+    "cute",
+    "adorable"
+  ],
+  "designCreator": {
+    "uid": 93782899,
+    "name": "Designz by Rach",
+    "avatar": "https://public-cdn.bblmw.com/avatar/93782899/2025-08-17_44892b5f0fe618.png",
+    "fanCount": 2912,
+    "followCount": 40,
+    "isFollowed": false,
+    "isBlacklist": false,
+    "certificated": false,
+    "handle": "DesignzbyRach",
+    "level": 29,
+    "gradeType": 4,
+    "canBeSubscribed": false,
+    "availableCreatorMembershipLevelCnt": 0,
+    "gotoPersonalHomepage": true,
+    "socialPreferenceMainSwitch": 1,
+    "blockUserChat": 1,
+    "blockUserCommentOrRatingOnModelOrProfile": 0,
+    "blockUserCommentOnPost": 0,
+    "blockUserMentionMe": 0
+  },
+  "designCreatorCustomization": {
+    "designHeader": "",
+    "designHeaderTranslated": "",
+    "designFooter": "",
+    "designFooterTranslated": ""
+  },
+  "categories": [
+    {
+      "id": 805,
+      "name": "Other Toys & Games",
+      "slug": "",
+      "picUrl": "",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    },
+    {
+      "id": 800,
+      "name": "Toys & Games",
+      "slug": "",
+      "picUrl": "https://public-cdn.bambulab.com/category/toygames.svg",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    }
+  ],
+  "modelId": "US50f77ef5a6516",
+  "hasLike": false,
+  "hasDislike": false,
+  "hasCollect": false,
+  "instances": [
+    {
+      "id": 2238363,
+      "profileId": 502216774,
+      "profile2dId": "",
+      "status": 1,
+      "title": "Single Print Profile",
+      "titleTranslated": "",
+      "summary": "",
+      "summaryTranslated": "",
+      "createTime": "2025-12-03T14:41:59Z",
+      "updateTime": "2025-12-07T11:48:12Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "2025-12-03_38784e280945e.png",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US50f77ef5a6516/502216774/instance/2025-12-03_38784e280945e.png",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "N2S",
+            "devProductName": "A1",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N1",
+              "devProductName": "A1 mini",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C12",
+              "devProductName": "P1S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US50f77ef5a6516/502216774/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 17287,
+              "weight": 63,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "9.83",
+                  "usedG": "30"
+                },
+                {
+                  "id": "2",
+                  "type": "PLA",
+                  "color": "#FF80C0",
+                  "usedM": "1.50",
+                  "usedG": "5"
+                },
+                {
+                  "id": "3",
+                  "type": "PLA",
+                  "color": "#000000",
+                  "usedM": "4.38",
+                  "usedG": "14"
+                },
+                {
+                  "id": "4",
+                  "type": "PLA",
+                  "color": "#F7E6DE",
+                  "usedM": "4.48",
+                  "usedG": "14"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 17287,
+      "weight": 63,
+      "instanceCreator": {
+        "uid": 93782899,
+        "name": "Designz by Rach",
+        "avatar": "https://public-cdn.bblmw.com/avatar/93782899/2025-08-17_44892b5f0fe618.png",
+        "fanCount": 2912,
+        "followCount": 40,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "DesignzbyRach",
+        "level": 29,
+        "gradeType": 4,
+        "canBeSubscribed": false,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/US50f77ef5a6516/502216774/instance/2025-12-03_38784e280945e.png",
+      "materialCnt": 4,
+      "isDefault": false,
+      "materialColorCnt": 4,
+      "needAms": true,
+      "instanceFilaments": [
+        {
+          "type": "PLA",
+          "color": "#FFFFFF",
+          "usedM": "9.83",
+          "usedG": "30"
+        },
+        {
+          "type": "PLA",
+          "color": "#FF80C0",
+          "usedM": "1.50",
+          "usedG": "5"
+        },
+        {
+          "type": "PLA",
+          "color": "#000000",
+          "usedM": "4.38",
+          "usedG": "14"
+        },
+        {
+          "type": "PLA",
+          "color": "#F7E6DE",
+          "usedM": "4.48",
+          "usedG": "14"
+        }
+      ],
+      "ratingScoreTotal": 5,
+      "ratingCount": 1,
+      "score": 0.42647560559535996,
+      "publishTime": "2025-12-03T14:41:58Z",
+      "downloadCount": 29,
+      "printCount": 6,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "2025-12-03_38784e280945e.png",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US50f77ef5a6516/502216774/instance/2025-12-03_38784e280945e.png",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    },
+    {
+      "id": 2238377,
+      "profileId": 502225721,
+      "profile2dId": "",
+      "status": 1,
+      "title": "Cow Fidget 12 fidgets on plate",
+      "titleTranslated": "",
+      "summary": "",
+      "summaryTranslated": "",
+      "createTime": "2025-12-03T14:49:18Z",
+      "updateTime": "2025-12-07T23:53:46Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "3.png",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US50f77ef5a6516/502225721/instance/2025-12-03_40e2a920d3622.png",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "C12",
+            "devProductName": "P1S",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N2S",
+              "devProductName": "A1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US50f77ef5a6516/502225721/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 42024,
+              "weight": 215,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "45.81",
+                  "usedG": "139"
+                },
+                {
+                  "id": "2",
+                  "type": "PLA",
+                  "color": "#FF80C0",
+                  "usedM": "2.30",
+                  "usedG": "7"
+                },
+                {
+                  "id": "3",
+                  "type": "PLA",
+                  "color": "#000000",
+                  "usedM": "13.57",
+                  "usedG": "42"
+                },
+                {
+                  "id": "4",
+                  "type": "PLA",
+                  "color": "#F7E6DE",
+                  "usedM": "8.78",
+                  "usedG": "27"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 42024,
+      "weight": 215,
+      "instanceCreator": {
+        "uid": 93782899,
+        "name": "Designz by Rach",
+        "avatar": "https://public-cdn.bblmw.com/avatar/93782899/2025-08-17_44892b5f0fe618.png",
+        "fanCount": 2912,
+        "followCount": 40,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "DesignzbyRach",
+        "level": 29,
+        "gradeType": 4,
+        "canBeSubscribed": false,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/US50f77ef5a6516/502225721/instance/2025-12-03_40e2a920d3622.png",
+      "materialCnt": 4,
+      "isDefault": false,
+      "materialColorCnt": 4,
+      "needAms": true,
+      "instanceFilaments": [
+        {
+          "type": "PLA",
+          "color": "#FFFFFF",
+          "usedM": "45.81",
+          "usedG": "139"
+        },
+        {
+          "type": "PLA",
+          "color": "#FF80C0",
+          "usedM": "2.30",
+          "usedG": "7"
+        },
+        {
+          "type": "PLA",
+          "color": "#000000",
+          "usedM": "13.57",
+          "usedG": "42"
+        },
+        {
+          "type": "PLA",
+          "color": "#F7E6DE",
+          "usedM": "8.78",
+          "usedG": "27"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-03T14:49:19Z",
+      "downloadCount": 8,
+      "printCount": 2,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "3.png",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US50f77ef5a6516/502225721/instance/2025-12-03_40e2a920d3622.png",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    }
+  ],
+  "license": "BY-ND",
+  "allowReCreation": false,
+  "nsfw": false,
+  "originals": [],
+  "createTime": "2025-12-03T14:41:58Z",
+  "updateTime": "2025-12-08T03:26:37Z",
+  "modelSource": 1,
+  "designExtension": {
+    "design_setting": {
+      "allowOthersProfile": false,
+      "submitAsPrivate": false,
+      "designUpdateMsg": {
+        "noticeInstanceAuthor": false,
+        "noticeDownloadUser": false,
+        "content": "",
+        "images": null
+      },
+      "makerLab": "",
+      "makerLabVersion": ""
+    },
+    "design_pictures": [
+      {
+        "name": "cover",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US50f77ef5a6516/design/2025-12-03_38784e280945e.png",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "3.png",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US50f77ef5a6516/design/2025-12-03_0b34eaf3c31798.png",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "4.png",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US50f77ef5a6516/design/2025-12-03_67b75a4c5d0c38.png",
+        "isRealLifePhoto": 1
+      }
+    ],
+    "design_bom": [],
+    "design_guide": [],
+    "design_other": [],
+    "model_files": [],
+    "instances_order": [],
+    "boms_needed": false,
+    "boms": [],
+    "boms_of_filaments": [],
+    "boms_of_materials": [],
+    "boms_v2": null,
+    "boms_of_filaments_v2": null,
+    "boms_of_materials_v2": null,
+    "boms_of_other_parts": "",
+    "boms_of_other_part_list": [],
+    "boms_links": [],
+    "preset": {
+      "type": "",
+      "filamentConfig": [],
+      "printerConfig": [],
+      "processConfig": [],
+      "printerSettings": [],
+      "file": {
+        "name": "",
+        "size": 0,
+        "url": ""
+      }
+    },
+    "bomsRegion": {
+      "name": "",
+      "icon": "",
+      "link": "",
+      "countries": null
+    }
+  },
+  "status": 1,
+  "defaultInstanceId": 2238363,
+  "isStaffPicked": false,
+  "pickReason": "",
+  "isPrintable": true,
+  "isOfficial": false,
+  "isPointRedeemable": false,
+  "pointRedeemDetail": {
+    "price": 0,
+    "sku": "",
+    "status": 0
+  },
+  "isAlreadyRedeemed": false,
+  "isExclusive": false,
+  "designCustomizeCount": 0,
+  "customizedByMakerLab": false,
+  "contest": {
+    "contestId": 0,
+    "rank": 0,
+    "status": 0,
+    "contestName": "",
+    "contestStatus": 0,
+    "comment": ""
+  },
+  "categoryByMakerLab": "",
+  "boostInfo": {
+    "total": 2,
+    "boostDesignCnt": 0,
+    "boostDesignUserCnt": 0,
+    "canBoost": false,
+    "availableTotal": 0
+  },
+  "preset": {
+    "type": "",
+    "filamentConfig": [],
+    "printerConfig": [],
+    "processConfig": [],
+    "printerSettings": [],
+    "file": {
+      "name": "",
+      "size": 0,
+      "url": ""
+    }
+  },
+  "coverLandscape": "",
+  "coverPortrait": "https://makerworld.bblmw.com/makerworld/model/US50f77ef5a6516/design/2025-12-03_4aad166d2b0978.png",
+  "steps": [],
+  "cyberBrick": {
+    "cyberBrickNeeded": false,
+    "mainControlConfig": {
+      "name": "",
+      "size": 0,
+      "url": "",
+      "uniKey": "",
+      "configName": "",
+      "note": "",
+      "encodeKey": "",
+      "encodeHash": "",
+      "fileCover": "",
+      "fileCoverTitle": "",
+      "checkSumFile": "",
+      "checkSum0": ""
+    },
+    "controlConfig": null,
+    "motionConfig": null,
+    "microPython": null,
+    "microPythonType": "",
+    "isOfficialController": false,
+    "controllerCover": {
+      "isRealLifePhoto": 0
+    },
+    "switchCovers": null,
+    "cyberBrickFramework": "",
+    "firmwareVersion": "",
+    "creationProtection": "",
+    "originMicroPython": null
+  },
+  "cyberBrickNeeded": false,
+  "isFeaturedBoms": false,
+  "isFeaturedCyberBrick": false,
+  "paidSetting": {
+    "isPaid": false,
+    "crowdfunding": 0
+  },
+  "hasBacked": false,
+  "isAIGC": false,
+  "crowdfundingInfo": {
+    "projectId": 0,
+    "rewardItemId": 0,
+    "title": "",
+    "subtitle": "",
+    "image": "",
+    "slug": ""
+  },
+  "abTestVariations": {
+    "bomPositionAndPrice": 0
+  },
+  "relateDesignDetail": null,
+  "relateDesignInfo": null,
+  "licenseDescriptionInfo": {
+    "title": "",
+    "content": ""
+  },
+  "tagsOriginal": [
+    "cow",
+    "moo moo",
+    "moo",
+    "milk",
+    "flexi",
+    "fidget",
+    "farm",
+    "animal",
+    "toy",
+    "cute",
+    "adorable"
+  ]
+}

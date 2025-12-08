@@ -1,0 +1,750 @@
+{
+  "id": 2065759,
+  "designType": 0,
+  "title": "Sugarflake Ornament Collection",
+  "slug": "sugarflake-ornament-collection",
+  "titleTranslated": "",
+  "coverUrl": "https://makerworld.bblmw.com/makerworld/model/USc57d28db858ce7/design/2025-12-01_0b0730d50f8668.png",
+  "summary": "<p><strong>Bring soft winter magic to your holiday tree with this unique ornament collection!</strong><br>Each bauble in this set features a unique sculpted texture — from geometric facets to ribbed patterns and frosted surfaces — designed to print beautifully on any 3D printe. Modern Christmas aesthetic perfect for any festive setup.</p><p>These ornaments are lightweight, fast to print, and ideal for customizing your Christmas décor. Whether you prefer glossy filaments, silky pastels, or sparkling glitter PLA, the shapes catch light beautifully and stand out on the tree.</p><p>Perfect for holiday crafting, gift sets, or decorating your entire home with handmade charm. <br><br>Please consider to check my another unique collection of Christmas red hats. 11x stl including Grinch bauble on cults3d/3derek<br><br>Tip - if you print on your own, for a better adhesion make the model go little under the plate in slicer<br>Tip 2 - if you want print just selected models and still want use my profile just delete others</p>",
+  "summaryTranslated": "",
+  "likeCount": 57,
+  "collectionCount": 120,
+  "shareCount": 0,
+  "printCount": 9,
+  "commentCount": 0,
+  "downloadCount": 41,
+  "rawModelFileDownloadCount": 8,
+  "readCount": 0,
+  "tags": [
+    "Christmas",
+    "xmas",
+    "ornaments",
+    "baubles",
+    "holidaydecor",
+    "3dprintedornaments",
+    "- 3dprint",
+    "festive",
+    "winterdecor",
+    "homedecor",
+    "christmas2025",
+    "christmasornaments"
+  ],
+  "tagsTranslated": [
+    "Christmas",
+    "xmas",
+    "ornaments",
+    "baubles",
+    "holidaydecor",
+    "3dprintedornaments",
+    "- 3dprint",
+    "festive",
+    "winterdecor",
+    "homedecor",
+    "christmas2025",
+    "christmasornaments"
+  ],
+  "designCreator": {
+    "uid": 2475387339,
+    "name": "3Derek",
+    "avatar": "https://public-cdn.bblmw.com/avatar/1d4ae630-5229-11f0-9e53-47846265f969.jpg",
+    "fanCount": 13,
+    "followCount": 1,
+    "isFollowed": false,
+    "isBlacklist": false,
+    "certificated": false,
+    "handle": "3Derek28",
+    "level": 11,
+    "gradeType": 1,
+    "canBeSubscribed": false,
+    "availableCreatorMembershipLevelCnt": 0,
+    "gotoPersonalHomepage": true,
+    "socialPreferenceMainSwitch": 1,
+    "blockUserChat": 1,
+    "blockUserCommentOrRatingOnModelOrProfile": 0,
+    "blockUserCommentOnPost": 0,
+    "blockUserMentionMe": 0
+  },
+  "designCreatorCustomization": {
+    "designHeader": "",
+    "designHeaderTranslated": "",
+    "designFooter": "",
+    "designFooterTranslated": ""
+  },
+  "categories": [
+    {
+      "id": 401,
+      "name": "Decor",
+      "slug": "",
+      "picUrl": "",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    },
+    {
+      "id": 400,
+      "name": "Household",
+      "slug": "",
+      "picUrl": "https://public-cdn.bambulab.com/category/household.svg",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    }
+  ],
+  "modelId": "USc57d28db858ce7",
+  "hasLike": false,
+  "hasDislike": false,
+  "hasCollect": false,
+  "instances": [
+    {
+      "id": 2230776,
+      "profileId": 499776004,
+      "profile2dId": "",
+      "status": 1,
+      "title": "0.1mm layer, 2 walls, 4% infill",
+      "titleTranslated": "",
+      "summary": "",
+      "summaryTranslated": "",
+      "createTime": "2025-12-01T21:19:43Z",
+      "updateTime": "2025-12-08T01:34:02Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "2025-12-01_0b0730d50f8668.png",
+              "url": "https://makerworld.bblmw.com/makerworld/model/USc57d28db858ce7/499776004/instance/2025-12-01_0b0730d50f8668.png",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "N2S",
+            "devProductName": "A1",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USc57d28db858ce7/499776004/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 40966,
+              "weight": 107,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#808080",
+                  "usedM": "35.71",
+                  "usedG": "107"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 40966,
+      "weight": 107,
+      "instanceCreator": {
+        "uid": 2475387339,
+        "name": "3Derek",
+        "avatar": "https://public-cdn.bblmw.com/avatar/1d4ae630-5229-11f0-9e53-47846265f969.jpg",
+        "fanCount": 13,
+        "followCount": 1,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "3Derek28",
+        "level": 11,
+        "gradeType": 1,
+        "canBeSubscribed": false,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/USc57d28db858ce7/499776004/instance/2025-12-01_0b0730d50f8668.png",
+      "materialCnt": 1,
+      "isDefault": false,
+      "materialColorCnt": 1,
+      "needAms": false,
+      "instanceFilaments": [
+        {
+          "type": "PLA",
+          "color": "#808080",
+          "usedM": "35.71",
+          "usedG": "107"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-01T21:19:14Z",
+      "downloadCount": 34,
+      "printCount": 9,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "2025-12-01_0b0730d50f8668.png",
+          "url": "https://makerworld.bblmw.com/makerworld/model/USc57d28db858ce7/499776004/instance/2025-12-01_0b0730d50f8668.png",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    }
+  ],
+  "license": "Standard Digital File License",
+  "allowReCreation": false,
+  "nsfw": false,
+  "originals": [],
+  "createTime": "2025-12-01T21:19:13Z",
+  "updateTime": "2025-12-08T05:40:39Z",
+  "modelSource": 1,
+  "designExtension": {
+    "design_setting": {
+      "allowOthersProfile": false,
+      "submitAsPrivate": false,
+      "designUpdateMsg": {
+        "noticeInstanceAuthor": false,
+        "noticeDownloadUser": false,
+        "content": "",
+        "images": null
+      },
+      "makerLab": "",
+      "makerLabVersion": ""
+    },
+    "design_pictures": [
+      {
+        "name": "cover",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USc57d28db858ce7/design/2025-12-01_0b0730d50f8668.png",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "d0ea75f6-af6c-48e3-be16-4e1ef725f306.jfif",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USc57d28db858ce7/design/2025-12-01_8173ac754355d.jfif",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "d16ba046-e25d-4e41-a35c-0621cbdfe2bc.jfif",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USc57d28db858ce7/design/2025-12-01_9994e150647cb.jfif",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "f496f38f-f37a-416b-8b01-6b1a3e824cab.jfif",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USc57d28db858ce7/design/2025-12-01_f07215d12aa94.jfif",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "d2fe5dba-7872-4220-bb0b-29c1800b7bc6.jfif",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USc57d28db858ce7/design/2025-12-01_a801bb83cef798.jfif",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "109eb0a8-79ef-45c2-b92e-7a3c4d294150.jfif",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USc57d28db858ce7/design/2025-12-01_52658a142c10a8.jfif",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "ed553080-b2ec-46da-b8a9-9cc5b857956e.jfif",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USc57d28db858ce7/design/2025-12-01_e449223c5add18.jfif",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "3bc41b99-2e58-497f-84a9-5db77d1fb10a.jfif",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USc57d28db858ce7/design/2025-12-01_99c0305fd986b.jfif",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "60445cbd-b5c4-402d-b015-ced285de772a.jfif",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USc57d28db858ce7/design/2025-12-01_fe852706181708.jfif",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "da10efbc-8df6-4853-aa2d-ca2e20d86f10.jfif",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USc57d28db858ce7/design/2025-12-01_84d679c726ba.jfif",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "ac83897e-ae61-4326-8931-aff20f5317ea.jfif",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USc57d28db858ce7/design/2025-12-01_77f2081b42d7a.jfif",
+        "isRealLifePhoto": 1
+      }
+    ],
+    "design_bom": [],
+    "design_guide": [],
+    "design_other": [],
+    "model_files": [
+      {
+        "thumbnailName": "bauble .jpeg",
+        "thumbnailSize": 16962,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USc57d28db858ce7/msfile/2025-12-01_588ae77b12fc3.stl.jpeg?at=1765192829&exp=1765196429&key=1ee8acfae6fa5dd3cbd2c8122820fd7a&uid=0",
+        "modelName": "bauble .stl",
+        "modelSize": 24979184,
+        "modelUrl": "",
+        "modelType": "stl",
+        "modelUpdateTime": "2025-12-01T21:04:14.876Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "f774c363-7e84-4a5b-beea-5b63e8b2d2cc",
+        "children": null
+      },
+      {
+        "thumbnailName": "bauble 2.jpeg",
+        "thumbnailSize": 18573,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USc57d28db858ce7/msfile/2025-12-01_5326fc503085f.stl.jpeg?at=1765192829&exp=1765196429&key=1ee8acfae6fa5dd3cbd2c8122820fd7a&uid=0",
+        "modelName": "bauble 2.stl",
+        "modelSize": 49992584,
+        "modelUrl": "",
+        "modelType": "stl",
+        "modelUpdateTime": "2025-12-01T21:04:15.382Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "1dfec77d-6bab-44fb-8c86-1de5810ea22d",
+        "children": null
+      },
+      {
+        "thumbnailName": "bauble 3.jpeg",
+        "thumbnailSize": 13789,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USc57d28db858ce7/msfile/2025-12-01_65516b9e38ef88.stl.jpeg?at=1765192829&exp=1765196429&key=1ee8acfae6fa5dd3cbd2c8122820fd7a&uid=0",
+        "modelName": "bauble 3.stl",
+        "modelSize": 25000084,
+        "modelUrl": "",
+        "modelType": "stl",
+        "modelUpdateTime": "2025-12-01T21:04:17.116Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "9cde7e41-c1bc-4d28-b36b-35d6f84fdd54",
+        "children": null
+      },
+      {
+        "thumbnailName": "bauble 4.jpeg",
+        "thumbnailSize": 10417,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USc57d28db858ce7/msfile/2025-12-01_fc8c2d18d887c.stl.jpeg?at=1765192829&exp=1765196429&key=1ee8acfae6fa5dd3cbd2c8122820fd7a&uid=0",
+        "modelName": "bauble 4.stl",
+        "modelSize": 25000084,
+        "modelUrl": "",
+        "modelType": "stl",
+        "modelUpdateTime": "2025-12-01T21:04:21.403Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "72d900e6-74fd-4406-b8c8-3cde262b032d",
+        "children": null
+      },
+      {
+        "thumbnailName": "bauble 5.jpeg",
+        "thumbnailSize": 13247,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USc57d28db858ce7/msfile/2025-12-01_68e09d1e2bcc38.stl.jpeg?at=1765192829&exp=1765196429&key=1ee8acfae6fa5dd3cbd2c8122820fd7a&uid=0",
+        "modelName": "bauble 5.stl",
+        "modelSize": 49980184,
+        "modelUrl": "",
+        "modelType": "stl",
+        "modelUpdateTime": "2025-12-01T21:04:22.071Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "04b35a75-9d9d-494f-bf80-2eba34a49882",
+        "children": null
+      },
+      {
+        "thumbnailName": "bauble 6.jpeg",
+        "thumbnailSize": 17164,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USc57d28db858ce7/msfile/2025-12-01_cf6943618fbec8.stl.jpeg?at=1765192829&exp=1765196429&key=1ee8acfae6fa5dd3cbd2c8122820fd7a&uid=0",
+        "modelName": "bauble 6.stl",
+        "modelSize": 25000084,
+        "modelUrl": "",
+        "modelType": "stl",
+        "modelUpdateTime": "2025-12-01T21:04:26.311Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "458fb0f2-f959-4aee-8e92-5eb6d52f6775",
+        "children": null
+      },
+      {
+        "thumbnailName": "bauble 7.jpeg",
+        "thumbnailSize": 17149,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USc57d28db858ce7/msfile/2025-12-01_556445fde05068.stl.jpeg?at=1765192829&exp=1765196429&key=1ee8acfae6fa5dd3cbd2c8122820fd7a&uid=0",
+        "modelName": "bauble 7.stl",
+        "modelSize": 49991284,
+        "modelUrl": "",
+        "modelType": "stl",
+        "modelUpdateTime": "2025-12-01T21:04:26.441Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "bcb99cce-92ed-4c4e-85f4-49c00eb07a6d",
+        "children": null
+      },
+      {
+        "thumbnailName": "bauble 8.jpeg",
+        "thumbnailSize": 14042,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USc57d28db858ce7/msfile/2025-12-01_bcf39ef285056.stl.jpeg?at=1765192829&exp=1765196429&key=1ee8acfae6fa5dd3cbd2c8122820fd7a&uid=0",
+        "modelName": "bauble 8.stl",
+        "modelSize": 25000084,
+        "modelUrl": "",
+        "modelType": "stl",
+        "modelUpdateTime": "2025-12-01T21:04:26.493Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "09dca103-96f2-41ee-8872-53525e668895",
+        "children": null
+      },
+      {
+        "thumbnailName": "bauble 9.jpeg",
+        "thumbnailSize": 11031,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USc57d28db858ce7/msfile/2025-12-01_67e88d0c143ff.stl.jpeg?at=1765192829&exp=1765196429&key=1ee8acfae6fa5dd3cbd2c8122820fd7a&uid=0",
+        "modelName": "bauble 9.stl",
+        "modelSize": 25000084,
+        "modelUrl": "",
+        "modelType": "stl",
+        "modelUpdateTime": "2025-12-01T21:04:26.545Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "487b053f-7b2c-475b-a647-9d008027e6c1",
+        "children": null
+      }
+    ],
+    "instances_order": [],
+    "boms_needed": false,
+    "boms": [],
+    "boms_of_filaments": [],
+    "boms_of_materials": [],
+    "boms_v2": null,
+    "boms_of_filaments_v2": null,
+    "boms_of_materials_v2": null,
+    "boms_of_other_parts": "",
+    "boms_of_other_part_list": [],
+    "boms_links": [],
+    "preset": {
+      "type": "",
+      "filamentConfig": [],
+      "printerConfig": [],
+      "processConfig": [],
+      "printerSettings": [],
+      "file": {
+        "name": "",
+        "size": 0,
+        "url": ""
+      }
+    },
+    "bomsRegion": {
+      "name": "",
+      "icon": "",
+      "link": "",
+      "countries": null
+    }
+  },
+  "status": 1,
+  "defaultInstanceId": 2230776,
+  "isStaffPicked": false,
+  "pickReason": "",
+  "isPrintable": true,
+  "isOfficial": false,
+  "isPointRedeemable": false,
+  "pointRedeemDetail": {
+    "price": 0,
+    "sku": "",
+    "status": 0
+  },
+  "isAlreadyRedeemed": false,
+  "isExclusive": false,
+  "designCustomizeCount": 0,
+  "customizedByMakerLab": false,
+  "contest": {
+    "contestId": 0,
+    "rank": 0,
+    "status": 0,
+    "contestName": "",
+    "contestStatus": 0,
+    "comment": ""
+  },
+  "categoryByMakerLab": "",
+  "boostInfo": {
+    "total": 0,
+    "boostDesignCnt": 0,
+    "boostDesignUserCnt": 0,
+    "canBoost": false,
+    "availableTotal": 0
+  },
+  "preset": {
+    "type": "",
+    "filamentConfig": [],
+    "printerConfig": [],
+    "processConfig": [],
+    "printerSettings": [],
+    "file": {
+      "name": "",
+      "size": 0,
+      "url": ""
+    }
+  },
+  "coverLandscape": "",
+  "coverPortrait": "https://makerworld.bblmw.com/makerworld/model/USc57d28db858ce7/design/2025-12-01_b0d56b8c984708.png",
+  "steps": [],
+  "cyberBrick": {
+    "cyberBrickNeeded": false,
+    "mainControlConfig": {
+      "name": "",
+      "size": 0,
+      "url": "",
+      "uniKey": "",
+      "configName": "",
+      "note": "",
+      "encodeKey": "",
+      "encodeHash": "",
+      "fileCover": "",
+      "fileCoverTitle": "",
+      "checkSumFile": "",
+      "checkSum0": ""
+    },
+    "controlConfig": null,
+    "motionConfig": null,
+    "microPython": null,
+    "microPythonType": "",
+    "isOfficialController": false,
+    "controllerCover": {
+      "isRealLifePhoto": 0
+    },
+    "switchCovers": null,
+    "cyberBrickFramework": "",
+    "firmwareVersion": "",
+    "creationProtection": "",
+    "originMicroPython": null
+  },
+  "cyberBrickNeeded": false,
+  "isFeaturedBoms": false,
+  "isFeaturedCyberBrick": false,
+  "paidSetting": {
+    "isPaid": false,
+    "crowdfunding": 0
+  },
+  "hasBacked": false,
+  "isAIGC": false,
+  "crowdfundingInfo": {
+    "projectId": 0,
+    "rewardItemId": 0,
+    "title": "",
+    "subtitle": "",
+    "image": "",
+    "slug": ""
+  },
+  "abTestVariations": {
+    "bomPositionAndPrice": 0
+  },
+  "relateDesignDetail": null,
+  "relateDesignInfo": null,
+  "licenseDescriptionInfo": {
+    "title": "This user content is licensed under a Standard Digital File License.",
+    "content": "You shall not share, sub-license, sell, rent, host, transfer, or distribute in any way the digital or 3D printed versions of this object, nor any other derivative work of this object in its digital or physical format (including - but not limited to - remixes of this object, and hosting on other digital platforms). The objects may not be used without permission in any way whatsoever in which you charge money, or collect fees."
+  },
+  "tagsOriginal": [
+    "Christmas",
+    "xmas",
+    "ornaments",
+    "baubles",
+    "holidaydecor",
+    "3dprintedornaments",
+    "- 3dprint",
+    "festive",
+    "winterdecor",
+    "homedecor",
+    "christmas2025",
+    "christmasornaments"
+  ]
+}

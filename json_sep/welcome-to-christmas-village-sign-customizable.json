@@ -1,0 +1,1285 @@
+{
+  "id": 2077652,
+  "designType": 0,
+  "title": "Welcome to Christmas village sign - Customizable",
+  "slug": "welcome-to-christmas-village-sign-customizable",
+  "titleTranslated": "",
+  "coverUrl": "https://makerworld.bblmw.com/makerworld/model/USac10a33fab5637/design/2025-12-04_a564e50cd8ffe8.jpeg",
+  "summary": "<p>Set up a sign to welcome everyone to your Christmas village! 🎁🎄</p><p>&nbsp;</p><p>You can modify the text according to your preferences by double clicking on it directly from bambu studio.</p><p>&nbsp;</p><p>The sign is assembled with the poles by two press fit connectors.</p><p>&nbsp;</p><p>Please note that the print profile named <strong>“Small sign 0,2 mm nozzle NO AMS” </strong>which is 95 mm x 70 mm and is designed to be printed with a 0,2 mm nozzle! The sign is designed to be printed without AMS and I added a pause at the start of layer 26. The print will pause and you can manually change filament in order to print the text in another colour. Once you changed the filament you can resume the printing process to print the text.</p><p>If you want to use AMS you have to choose the print profile named <strong>“Small sign 0,2 mm nozzle AMS”</strong></p><p>&nbsp;</p><p>If you want to print the model with a 0,4 mm nozzle you have to choose the model named “<strong>Big sign 0,4 mm nozzle NO AMS” </strong>which is 140 mm x 100 mm. The sign is designed to be printed without AMS and I added a pause at the start of layer 37. The print will pause and you can manually change filament in order to print the text in another colour. Once you changed the filament you can resume the printing process to print the text.</p><p>If you want to use AMS you have to choose the print profile named <strong>“Big sign 0,4 mm nozzle AMS”</strong></p><p>&nbsp;</p><boostme><boosttitle>Boost Me</boosttitle><boostcontent>Please give me a boost if you like this design and if you want to see more models like this</boostcontent></boostme>",
+  "summaryTranslated": "",
+  "likeCount": 11,
+  "collectionCount": 27,
+  "shareCount": 0,
+  "printCount": 7,
+  "commentCount": 4,
+  "downloadCount": 15,
+  "rawModelFileDownloadCount": 0,
+  "readCount": 0,
+  "tags": [
+    "sign",
+    "christmasvillage",
+    "welcomesign",
+    "welcome",
+    "village",
+    "customizable"
+  ],
+  "tagsTranslated": [
+    "sign",
+    "christmasvillage",
+    "welcomesign",
+    "welcome",
+    "village",
+    "customizable"
+  ],
+  "designCreator": {
+    "uid": 2248414067,
+    "name": "DL 3D LAB",
+    "avatar": "https://public-cdn.bblmw.com/avatar/e24429a0-036a-11f0-8c7e-7b02c032570d.jpg",
+    "fanCount": 301,
+    "followCount": 28,
+    "isFollowed": false,
+    "isBlacklist": false,
+    "certificated": false,
+    "handle": "DL_3DLAB",
+    "level": 19,
+    "gradeType": 3,
+    "canBeSubscribed": false,
+    "availableCreatorMembershipLevelCnt": 0,
+    "gotoPersonalHomepage": true,
+    "socialPreferenceMainSwitch": 1,
+    "blockUserChat": 1,
+    "blockUserCommentOrRatingOnModelOrProfile": 0,
+    "blockUserCommentOnPost": 0,
+    "blockUserMentionMe": 0
+  },
+  "designCreatorCustomization": {
+    "designHeader": "",
+    "designHeaderTranslated": "",
+    "designFooter": "",
+    "designFooterTranslated": ""
+  },
+  "categories": [
+    {
+      "id": 403,
+      "name": "Festivities",
+      "slug": "",
+      "picUrl": "",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    },
+    {
+      "id": 400,
+      "name": "Household",
+      "slug": "",
+      "picUrl": "https://public-cdn.bambulab.com/category/household.svg",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    }
+  ],
+  "modelId": "USac10a33fab5637",
+  "hasLike": false,
+  "hasDislike": false,
+  "hasCollect": false,
+  "instances": [
+    {
+      "id": 2244774,
+      "profileId": 507220236,
+      "profile2dId": "",
+      "status": 1,
+      "title": "Big sign 0,4 mm nozzle AMS",
+      "titleTranslated": "",
+      "summary": "<p>This model is 140 mm x 100 mm. The sign is designed to be printed with AMS </p>",
+      "summaryTranslated": "",
+      "createTime": "2025-12-04T22:58:02Z",
+      "updateTime": "2025-12-08T09:15:07Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "WhatsApp Image 2025-12-04 at 21.59.07.jpeg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/USac10a33fab5637/507220236/instance/2025-12-04_6bf9b350b928c8.jpeg",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "N1",
+            "devProductName": "A1 mini",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C12",
+              "devProductName": "P1S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N2S",
+              "devProductName": "A1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USac10a33fab5637/507220236/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 10844,
+              "weight": 38,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#E8DBB7",
+                  "usedM": "9.40",
+                  "usedG": "30"
+                },
+                {
+                  "id": "2",
+                  "type": "PLA",
+                  "color": "#4D3324",
+                  "usedM": "2.41",
+                  "usedG": "8"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 2,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_2.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USac10a33fab5637/507220236/instance/plate_2.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 11907,
+              "weight": 15,
+              "filaments": [
+                {
+                  "id": "2",
+                  "type": "PLA",
+                  "color": "#4D3324",
+                  "usedM": "4.64",
+                  "usedG": "15"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 22751,
+      "weight": 53,
+      "instanceCreator": {
+        "uid": 2248414067,
+        "name": "DL 3D LAB",
+        "avatar": "https://public-cdn.bblmw.com/avatar/e24429a0-036a-11f0-8c7e-7b02c032570d.jpg",
+        "fanCount": 301,
+        "followCount": 28,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "DL_3DLAB",
+        "level": 19,
+        "gradeType": 3,
+        "canBeSubscribed": false,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/USac10a33fab5637/507220236/instance/2025-12-04_6bf9b350b928c8.jpeg",
+      "materialCnt": 2,
+      "isDefault": false,
+      "materialColorCnt": 2,
+      "needAms": true,
+      "instanceFilaments": [
+        {
+          "type": "PLA",
+          "color": "#E8DBB7",
+          "usedM": "9.40",
+          "usedG": "30"
+        },
+        {
+          "type": "PLA",
+          "color": "#4D3324",
+          "usedM": "7.05",
+          "usedG": "23"
+        }
+      ],
+      "ratingScoreTotal": 5,
+      "ratingCount": 1,
+      "score": 0.42647560559535996,
+      "publishTime": "2025-12-06T21:29:05Z",
+      "downloadCount": 13,
+      "printCount": 3,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "WhatsApp Image 2025-12-04 at 21.59.07.jpeg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/USac10a33fab5637/507220236/instance/2025-12-04_6bf9b350b928c8.jpeg",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    },
+    {
+      "id": 2244744,
+      "profileId": 504365586,
+      "profile2dId": "",
+      "status": 1,
+      "title": "Small sign 0,2 mm nozzle NO AMS",
+      "titleTranslated": "",
+      "summary": "<p>This print profile named <strong>“Small sign 0,2 mm nozzle NO AMS”</strong> is 95 mm x 70 mm</p><p>The sign is designed to be printed without AMS and I added a pause at the start of layer 26. The print will pause and you can manually change filament in order to print the text in another colour. Once you changed the filament you can resume the printing process to print the text.</p><p>&nbsp;</p>",
+      "summaryTranslated": "",
+      "createTime": "2025-12-04T22:50:03Z",
+      "updateTime": "2025-12-06T15:22:33Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "WhatsApp Image 2025-12-04 at 21.59.07.jpeg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/USac10a33fab5637/504365586/instance/2025-12-04_217d17b82f3bf8.jpeg",
+              "isRealLifePhoto": 1
+            },
+            {
+              "name": "2025-12-04_a564e50cd8ffe8.jpeg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/USac10a33fab5637/504365586/instance/2025-12-04_a564e50cd8ffe8.jpeg",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "N1",
+            "devProductName": "A1 mini",
+            "nozzleDiameter": 0.2
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.2
+            },
+            {
+              "devModelName": "N2S",
+              "devProductName": "A1",
+              "nozzleDiameter": 0.2
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.2
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.2
+            },
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.2
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.2
+            },
+            {
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
+              "nozzleDiameter": 0.2
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.2
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.2
+            },
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.2
+            },
+            {
+              "devModelName": "C12",
+              "devProductName": "P1S",
+              "nozzleDiameter": 0.2
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USac10a33fab5637/504365586/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 9051,
+              "weight": 13,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#E8DBB7",
+                  "usedM": "3.85",
+                  "usedG": "13"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 2,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_2.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USac10a33fab5637/504365586/instance/plate_2.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 9423,
+              "weight": 6,
+              "filaments": [
+                {
+                  "id": "2",
+                  "type": "PLA",
+                  "color": "#4D3324",
+                  "usedM": "1.80",
+                  "usedG": "6"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 18474,
+      "weight": 19,
+      "instanceCreator": {
+        "uid": 2248414067,
+        "name": "DL 3D LAB",
+        "avatar": "https://public-cdn.bblmw.com/avatar/e24429a0-036a-11f0-8c7e-7b02c032570d.jpg",
+        "fanCount": 301,
+        "followCount": 28,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "DL_3DLAB",
+        "level": 19,
+        "gradeType": 3,
+        "canBeSubscribed": false,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/USac10a33fab5637/504365586/instance/2025-12-04_217d17b82f3bf8.jpeg",
+      "materialCnt": 2,
+      "isDefault": false,
+      "materialColorCnt": 2,
+      "needAms": false,
+      "instanceFilaments": [
+        {
+          "type": "PLA",
+          "color": "#E8DBB7",
+          "usedM": "3.85",
+          "usedG": "13"
+        },
+        {
+          "type": "PLA",
+          "color": "#4D3324",
+          "usedM": "1.80",
+          "usedG": "6"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-04T22:50:03Z",
+      "downloadCount": 1,
+      "printCount": 0,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "WhatsApp Image 2025-12-04 at 21.59.07.jpeg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/USac10a33fab5637/504365586/instance/2025-12-04_217d17b82f3bf8.jpeg",
+          "isRealLifePhoto": 1
+        },
+        {
+          "name": "2025-12-04_a564e50cd8ffe8.jpeg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/USac10a33fab5637/504365586/instance/2025-12-04_a564e50cd8ffe8.jpeg",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    },
+    {
+      "id": 2244757,
+      "profileId": 504368974,
+      "profile2dId": "",
+      "status": 1,
+      "title": "Small sign 0,2 mm nozzle AMS",
+      "titleTranslated": "",
+      "summary": "<p>This print profile named <strong>“Small sign 0,2 mm nozzle AMS” </strong> is 95 mm x 70 mm and is designed to be printed with a 0,2 mm nozzle!</p><p>&nbsp;</p><p>The sign is designed to be printed AMS</p>",
+      "summaryTranslated": "",
+      "createTime": "2025-12-04T22:53:11Z",
+      "updateTime": "2025-12-06T10:37:43Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "WhatsApp Image 2025-12-04 at 21.59.07.jpeg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/USac10a33fab5637/504368974/instance/2025-12-04_5cf8ad53fe1ea8.jpeg",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "N1",
+            "devProductName": "A1 mini",
+            "nozzleDiameter": 0.2
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.2
+            },
+            {
+              "devModelName": "N2S",
+              "devProductName": "A1",
+              "nozzleDiameter": 0.2
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.2
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.2
+            },
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.2
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.2
+            },
+            {
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
+              "nozzleDiameter": 0.2
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.2
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.2
+            },
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.2
+            },
+            {
+              "devModelName": "C12",
+              "devProductName": "P1S",
+              "nozzleDiameter": 0.2
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USac10a33fab5637/504368974/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 9939,
+              "weight": 14,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#E8DBB7",
+                  "usedM": "3.37",
+                  "usedG": "11"
+                },
+                {
+                  "id": "2",
+                  "type": "PLA",
+                  "color": "#4D3324",
+                  "usedM": "0.74",
+                  "usedG": "3"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 2,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_2.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USac10a33fab5637/504368974/instance/plate_2.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 9424,
+              "weight": 6,
+              "filaments": [
+                {
+                  "id": "2",
+                  "type": "PLA",
+                  "color": "#4D3324",
+                  "usedM": "1.80",
+                  "usedG": "6"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 19363,
+      "weight": 20,
+      "instanceCreator": {
+        "uid": 2248414067,
+        "name": "DL 3D LAB",
+        "avatar": "https://public-cdn.bblmw.com/avatar/e24429a0-036a-11f0-8c7e-7b02c032570d.jpg",
+        "fanCount": 301,
+        "followCount": 28,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "DL_3DLAB",
+        "level": 19,
+        "gradeType": 3,
+        "canBeSubscribed": false,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/USac10a33fab5637/504368974/instance/2025-12-04_5cf8ad53fe1ea8.jpeg",
+      "materialCnt": 2,
+      "isDefault": false,
+      "materialColorCnt": 2,
+      "needAms": true,
+      "instanceFilaments": [
+        {
+          "type": "PLA",
+          "color": "#E8DBB7",
+          "usedM": "3.37",
+          "usedG": "11"
+        },
+        {
+          "type": "PLA",
+          "color": "#4D3324",
+          "usedM": "2.54",
+          "usedG": "9"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-04T22:53:12Z",
+      "downloadCount": 1,
+      "printCount": 3,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "WhatsApp Image 2025-12-04 at 21.59.07.jpeg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/USac10a33fab5637/504368974/instance/2025-12-04_5cf8ad53fe1ea8.jpeg",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    },
+    {
+      "id": 2244765,
+      "profileId": 507221647,
+      "profile2dId": "",
+      "status": 1,
+      "title": "Big sign 0,4 mm nozzle NO AMS",
+      "titleTranslated": "",
+      "summary": "<p>This print profile named “<strong>Big sign 0,4 mm nozzle NO AMS” </strong>which is 140 mm x 100 mm. The sign is designed to be printed without AMS and I added a pause at the start of layer 37. The print will pause and you can manually change filament in order to print the text in another colour. Once you changed the filament you can resume the printing process to print the text.</p><p>&nbsp;</p>",
+      "summaryTranslated": "",
+      "createTime": "2025-12-04T22:55:31Z",
+      "updateTime": "2025-12-07T12:47:01Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "WhatsApp Image 2025-12-04 at 21.59.07.jpeg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/USac10a33fab5637/507221647/instance/2025-12-04_a3677ea6e1c7d8.jpeg",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "N1",
+            "devProductName": "A1 mini",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N2S",
+              "devProductName": "A1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C12",
+              "devProductName": "P1S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USac10a33fab5637/507221647/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 10705,
+              "weight": 39,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#E8DBB7",
+                  "usedM": "12.01",
+                  "usedG": "39"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 2,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_2.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USac10a33fab5637/507221647/instance/plate_2.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 11908,
+              "weight": 15,
+              "filaments": [
+                {
+                  "id": "2",
+                  "type": "PLA",
+                  "color": "#4D3324",
+                  "usedM": "4.64",
+                  "usedG": "15"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 22613,
+      "weight": 54,
+      "instanceCreator": {
+        "uid": 2248414067,
+        "name": "DL 3D LAB",
+        "avatar": "https://public-cdn.bblmw.com/avatar/e24429a0-036a-11f0-8c7e-7b02c032570d.jpg",
+        "fanCount": 301,
+        "followCount": 28,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "DL_3DLAB",
+        "level": 19,
+        "gradeType": 3,
+        "canBeSubscribed": false,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/USac10a33fab5637/507221647/instance/2025-12-04_a3677ea6e1c7d8.jpeg",
+      "materialCnt": 2,
+      "isDefault": false,
+      "materialColorCnt": 2,
+      "needAms": false,
+      "instanceFilaments": [
+        {
+          "type": "PLA",
+          "color": "#E8DBB7",
+          "usedM": "12.01",
+          "usedG": "39"
+        },
+        {
+          "type": "PLA",
+          "color": "#4D3324",
+          "usedM": "4.64",
+          "usedG": "15"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-06T21:30:06Z",
+      "downloadCount": 0,
+      "printCount": 1,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "WhatsApp Image 2025-12-04 at 21.59.07.jpeg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/USac10a33fab5637/507221647/instance/2025-12-04_a3677ea6e1c7d8.jpeg",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    }
+  ],
+  "license": "Standard Digital File License",
+  "allowReCreation": false,
+  "nsfw": false,
+  "originals": [],
+  "createTime": "2025-12-04T22:50:02Z",
+  "updateTime": "2025-12-08T09:15:07Z",
+  "modelSource": 1,
+  "designExtension": {
+    "design_setting": {
+      "allowOthersProfile": false,
+      "submitAsPrivate": false,
+      "designUpdateMsg": {
+        "noticeInstanceAuthor": false,
+        "noticeDownloadUser": false,
+        "content": "",
+        "images": null
+      },
+      "makerLab": "",
+      "makerLabVersion": ""
+    },
+    "design_pictures": [
+      {
+        "name": "cover",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USac10a33fab5637/design/2025-12-04_a564e50cd8ffe8.jpeg",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "WhatsApp Image 2025-12-04 at 21.59.06.jpeg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USac10a33fab5637/design/2025-12-04_d03f4460a59d1.jpeg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "WhatsApp Image 2025-12-04 at 21.59.07.jpeg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USac10a33fab5637/design/2025-12-04_ed2c0afcecf79.jpeg",
+        "isRealLifePhoto": 1
+      }
+    ],
+    "design_bom": [],
+    "design_guide": [],
+    "design_other": [],
+    "model_files": [],
+    "instances_order": [],
+    "boms_needed": false,
+    "boms": [],
+    "boms_of_filaments": [],
+    "boms_of_materials": [],
+    "boms_v2": null,
+    "boms_of_filaments_v2": null,
+    "boms_of_materials_v2": null,
+    "boms_of_other_parts": "",
+    "boms_of_other_part_list": [],
+    "boms_links": [],
+    "preset": {
+      "type": "",
+      "filamentConfig": [],
+      "printerConfig": [],
+      "processConfig": [],
+      "printerSettings": [],
+      "file": {
+        "name": "",
+        "size": 0,
+        "url": ""
+      }
+    },
+    "bomsRegion": {
+      "name": "",
+      "icon": "",
+      "link": "",
+      "countries": null
+    }
+  },
+  "status": 1,
+  "defaultInstanceId": 2244744,
+  "isStaffPicked": false,
+  "pickReason": "",
+  "isPrintable": true,
+  "isOfficial": false,
+  "isPointRedeemable": false,
+  "pointRedeemDetail": {
+    "price": 0,
+    "sku": "",
+    "status": 0
+  },
+  "isAlreadyRedeemed": false,
+  "isExclusive": true,
+  "designCustomizeCount": 0,
+  "customizedByMakerLab": false,
+  "contest": {
+    "contestId": 120,
+    "rank": 0,
+    "status": 1,
+    "contestName": "Printmas 2025",
+    "contestStatus": 2,
+    "comment": ""
+  },
+  "categoryByMakerLab": "",
+  "boostInfo": {
+    "total": 1,
+    "boostDesignCnt": 0,
+    "boostDesignUserCnt": 0,
+    "canBoost": false,
+    "availableTotal": 0
+  },
+  "preset": {
+    "type": "",
+    "filamentConfig": [],
+    "printerConfig": [],
+    "processConfig": [],
+    "printerSettings": [],
+    "file": {
+      "name": "",
+      "size": 0,
+      "url": ""
+    }
+  },
+  "coverLandscape": "",
+  "coverPortrait": "https://makerworld.bblmw.com/makerworld/model/USac10a33fab5637/design/2025-12-04_45091fc3ea515.jpeg",
+  "steps": [],
+  "cyberBrick": {
+    "cyberBrickNeeded": false,
+    "mainControlConfig": {
+      "name": "",
+      "size": 0,
+      "url": "",
+      "uniKey": "",
+      "configName": "",
+      "note": "",
+      "encodeKey": "",
+      "encodeHash": "",
+      "fileCover": "",
+      "fileCoverTitle": "",
+      "checkSumFile": "",
+      "checkSum0": ""
+    },
+    "controlConfig": null,
+    "motionConfig": null,
+    "microPython": null,
+    "microPythonType": "",
+    "isOfficialController": false,
+    "controllerCover": {
+      "isRealLifePhoto": 0
+    },
+    "switchCovers": null,
+    "cyberBrickFramework": "",
+    "firmwareVersion": "",
+    "creationProtection": "",
+    "originMicroPython": null
+  },
+  "cyberBrickNeeded": false,
+  "isFeaturedBoms": false,
+  "isFeaturedCyberBrick": false,
+  "paidSetting": {
+    "isPaid": false,
+    "crowdfunding": 0
+  },
+  "hasBacked": false,
+  "isAIGC": false,
+  "crowdfundingInfo": {
+    "projectId": 0,
+    "rewardItemId": 0,
+    "title": "",
+    "subtitle": "",
+    "image": "",
+    "slug": ""
+  },
+  "abTestVariations": {
+    "bomPositionAndPrice": 0
+  },
+  "relateDesignDetail": null,
+  "relateDesignInfo": null,
+  "licenseDescriptionInfo": {
+    "title": "This user content is licensed under a Standard Digital File License.",
+    "content": "You shall not share, sub-license, sell, rent, host, transfer, or distribute in any way the digital or 3D printed versions of this object, nor any other derivative work of this object in its digital or physical format (including - but not limited to - remixes of this object, and hosting on other digital platforms). The objects may not be used without permission in any way whatsoever in which you charge money, or collect fees."
+  },
+  "tagsOriginal": [
+    "sign",
+    "christmasvillage",
+    "welcomesign",
+    "welcome",
+    "village",
+    "customizable"
+  ]
+}

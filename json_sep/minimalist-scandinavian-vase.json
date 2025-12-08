@@ -1,0 +1,609 @@
+{
+  "id": 2075596,
+  "designType": 0,
+  "title": "Minimalist Scandinavian Vase",
+  "slug": "minimalist-scandinavian-vase",
+  "titleTranslated": "",
+  "coverUrl": "https://makerworld.bblmw.com/makerworld/model/USbfd914bfd489f7/design/2025-12-04_779cb3cb91644.jpg",
+  "summary": "<p>Stylish vases with a minimalist feel. The set includes two sizes that complement each other perfectly. They will look great in any interior.</p><h4>Features:</h4><ul><li>Thick wall version</li><li>Vase mode version</li><li>High-Resolution topology</li><li>Easy to print</li><li>No supports</li></ul><boostme><boosttitle>Boost Me</boosttitle><boostcontent>Do you like my models? Boosting helps develop my future projects.</boostcontent></boostme>",
+  "summaryTranslated": "",
+  "likeCount": 233,
+  "collectionCount": 660,
+  "shareCount": 0,
+  "printCount": 46,
+  "commentCount": 1,
+  "downloadCount": 199,
+  "rawModelFileDownloadCount": 37,
+  "readCount": 0,
+  "tags": [],
+  "tagsTranslated": [],
+  "designCreator": {
+    "uid": 1298779906,
+    "name": "Retron Print",
+    "avatar": "https://public-cdn.bblmw.com/avatar/1298779906/2025-12-07_c0895e3e1295d.jpg",
+    "fanCount": 1445,
+    "followCount": 0,
+    "isFollowed": false,
+    "isBlacklist": false,
+    "certificated": false,
+    "handle": "RetronPrint",
+    "level": 11,
+    "gradeType": 1,
+    "canBeSubscribed": true,
+    "availableCreatorMembershipLevelCnt": 3,
+    "gotoPersonalHomepage": true,
+    "socialPreferenceMainSwitch": 1,
+    "blockUserChat": 1,
+    "blockUserCommentOrRatingOnModelOrProfile": 0,
+    "blockUserCommentOnPost": 0,
+    "blockUserMentionMe": 0
+  },
+  "designCreatorCustomization": {
+    "designHeader": "",
+    "designHeaderTranslated": "",
+    "designFooter": "",
+    "designFooterTranslated": ""
+  },
+  "categories": [
+    {
+      "id": 401,
+      "name": "Decor",
+      "slug": "",
+      "picUrl": "",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    },
+    {
+      "id": 400,
+      "name": "Household",
+      "slug": "",
+      "picUrl": "https://public-cdn.bambulab.com/category/household.svg",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    }
+  ],
+  "modelId": "USbfd914bfd489f7",
+  "hasLike": false,
+  "hasDislike": false,
+  "hasCollect": false,
+  "instances": [
+    {
+      "id": 2242195,
+      "profileId": 503523035,
+      "profile2dId": "",
+      "status": 1,
+      "title": "0.2mm layer, 2 walls, 15% infill",
+      "titleTranslated": "",
+      "summary": "",
+      "summaryTranslated": "",
+      "createTime": "2025-12-04T11:54:50Z",
+      "updateTime": "2025-12-08T10:10:44Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "2025-12-04_779cb3cb91644.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/USbfd914bfd489f7/503523035/instance/2025-12-04_779cb3cb91644.jpg",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "N1",
+            "devProductName": "A1 mini",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N2S",
+              "devProductName": "A1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C12",
+              "devProductName": "P1S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USbfd914bfd489f7/503523035/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 34565,
+              "weight": 135,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#000000",
+                  "usedM": "44.23",
+                  "usedG": "135"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 2,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_2.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USbfd914bfd489f7/503523035/instance/plate_2.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 24570,
+              "weight": 128,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#000000",
+                  "usedM": "42.12",
+                  "usedG": "128"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 59135,
+      "weight": 263,
+      "instanceCreator": {
+        "uid": 1298779906,
+        "name": "Retron Print",
+        "avatar": "https://public-cdn.bblmw.com/avatar/1298779906/2025-12-07_c0895e3e1295d.jpg",
+        "fanCount": 1445,
+        "followCount": 0,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "RetronPrint",
+        "level": 11,
+        "gradeType": 1,
+        "canBeSubscribed": true,
+        "availableCreatorMembershipLevelCnt": 3,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/USbfd914bfd489f7/503523035/instance/2025-12-04_779cb3cb91644.jpg",
+      "materialCnt": 1,
+      "isDefault": false,
+      "materialColorCnt": 1,
+      "needAms": false,
+      "instanceFilaments": [
+        {
+          "type": "PLA",
+          "color": "#000000",
+          "usedM": "86.35",
+          "usedG": "263"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-04T11:54:31Z",
+      "downloadCount": 163,
+      "printCount": 46,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "2025-12-04_779cb3cb91644.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/USbfd914bfd489f7/503523035/instance/2025-12-04_779cb3cb91644.jpg",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    }
+  ],
+  "license": "Standard Digital File License",
+  "allowReCreation": false,
+  "nsfw": false,
+  "originals": [],
+  "createTime": "2025-12-04T11:54:31Z",
+  "updateTime": "2025-12-08T11:12:27Z",
+  "modelSource": 1,
+  "designExtension": {
+    "design_setting": {
+      "allowOthersProfile": false,
+      "submitAsPrivate": false,
+      "designUpdateMsg": {
+        "noticeInstanceAuthor": false,
+        "noticeDownloadUser": false,
+        "content": "",
+        "images": null
+      },
+      "makerLab": "",
+      "makerLabVersion": ""
+    },
+    "design_pictures": [
+      {
+        "name": "cover",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USbfd914bfd489f7/design/2025-12-04_779cb3cb91644.jpg",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "Japandi Vase 3D Print.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USbfd914bfd489f7/design/2025-12-04_35faab316303.jpg",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "Scandinavian vase 3D Print.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USbfd914bfd489f7/design/2025-12-04_54c0ef3cc47fa.jpg",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "Clean vases 3d Print.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USbfd914bfd489f7/design/2025-12-04_f98b931602c0f8.jpg",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "DSC_8519.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USbfd914bfd489f7/design/2025-12-04_264a250687b19.jpg",
+        "isRealLifePhoto": 1
+      }
+    ],
+    "design_bom": [],
+    "design_guide": [],
+    "design_other": [],
+    "model_files": [
+      {
+        "thumbnailName": "RP_Vase_02_A_vm.jpeg",
+        "thumbnailSize": 21603,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USbfd914bfd489f7/msfile/2025-12-04_971302a9ebfa.stl.jpeg?at=1765192650&exp=1765196250&key=630598b7f012bcf40eb6b83fa800d23b&uid=0",
+        "modelName": "RP_Vase_02_A_vm.STL",
+        "modelSize": 8059084,
+        "modelUrl": "",
+        "modelType": "stl",
+        "modelUpdateTime": "2025-12-04T11:49:05.191Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "e50fd6e0-25a0-4c81-8a30-59b36360794a",
+        "children": null
+      },
+      {
+        "thumbnailName": "RP_Vase_02_B_vm.jpeg",
+        "thumbnailSize": 20897,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USbfd914bfd489f7/msfile/2025-12-04_8ca028c6897ce8.stl.jpeg?at=1765192650&exp=1765196250&key=630598b7f012bcf40eb6b83fa800d23b&uid=0",
+        "modelName": "RP_Vase_02_B_vm.STL",
+        "modelSize": 5556684,
+        "modelUrl": "",
+        "modelType": "stl",
+        "modelUpdateTime": "2025-12-04T11:49:05.199Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "fdcc97c1-1856-48b7-9fee-e7c7ae7f7e01",
+        "children": null
+      },
+      {
+        "thumbnailName": "RP_Vase_02_B.jpeg",
+        "thumbnailSize": 21785,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USbfd914bfd489f7/msfile/2025-12-04_13d05573dbfe08.stl.jpeg?at=1765192650&exp=1765196250&key=630598b7f012bcf40eb6b83fa800d23b&uid=0",
+        "modelName": "RP_Vase_02_B.STL",
+        "modelSize": 6090284,
+        "modelUrl": "",
+        "modelType": "stl",
+        "modelUpdateTime": "2025-12-04T11:49:05.207Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "9caa09d2-f6b8-46ad-af0d-ceb7aa1aa281",
+        "children": null
+      },
+      {
+        "thumbnailName": "RP_Vase_02_A.jpeg",
+        "thumbnailSize": 21686,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USbfd914bfd489f7/msfile/2025-12-04_7e3eeaeebedae8.stl.jpeg?at=1765192650&exp=1765196250&key=630598b7f012bcf40eb6b83fa800d23b&uid=0",
+        "modelName": "RP_Vase_02_A.STL",
+        "modelSize": 9052684,
+        "modelUrl": "",
+        "modelType": "stl",
+        "modelUpdateTime": "2025-12-04T11:49:05.218Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "bbee38d2-b02b-43c2-8820-e07405767569",
+        "children": null
+      }
+    ],
+    "instances_order": [],
+    "boms_needed": false,
+    "boms": [],
+    "boms_of_filaments": [],
+    "boms_of_materials": [],
+    "boms_v2": null,
+    "boms_of_filaments_v2": null,
+    "boms_of_materials_v2": null,
+    "boms_of_other_parts": "",
+    "boms_of_other_part_list": [],
+    "boms_links": [],
+    "preset": {
+      "type": "",
+      "filamentConfig": [],
+      "printerConfig": [],
+      "processConfig": [],
+      "printerSettings": [],
+      "file": {
+        "name": "",
+        "size": 0,
+        "url": ""
+      }
+    },
+    "bomsRegion": {
+      "name": "",
+      "icon": "",
+      "link": "",
+      "countries": null
+    }
+  },
+  "status": 1,
+  "defaultInstanceId": 2242195,
+  "isStaffPicked": false,
+  "pickReason": "",
+  "isPrintable": true,
+  "isOfficial": false,
+  "isPointRedeemable": false,
+  "pointRedeemDetail": {
+    "price": 0,
+    "sku": "",
+    "status": 0
+  },
+  "isAlreadyRedeemed": false,
+  "isExclusive": true,
+  "designCustomizeCount": 0,
+  "customizedByMakerLab": false,
+  "contest": {
+    "contestId": 0,
+    "rank": 0,
+    "status": 0,
+    "contestName": "",
+    "contestStatus": 0,
+    "comment": ""
+  },
+  "categoryByMakerLab": "",
+  "boostInfo": {
+    "total": 3,
+    "boostDesignCnt": 0,
+    "boostDesignUserCnt": 0,
+    "canBoost": false,
+    "availableTotal": 0
+  },
+  "preset": {
+    "type": "",
+    "filamentConfig": [],
+    "printerConfig": [],
+    "processConfig": [],
+    "printerSettings": [],
+    "file": {
+      "name": "",
+      "size": 0,
+      "url": ""
+    }
+  },
+  "coverLandscape": "",
+  "coverPortrait": "https://makerworld.bblmw.com/makerworld/model/USbfd914bfd489f7/design/2025-12-04_7e550acc6165d.jpg",
+  "steps": [],
+  "cyberBrick": {
+    "cyberBrickNeeded": false,
+    "mainControlConfig": {
+      "name": "",
+      "size": 0,
+      "url": "",
+      "uniKey": "",
+      "configName": "",
+      "note": "",
+      "encodeKey": "",
+      "encodeHash": "",
+      "fileCover": "",
+      "fileCoverTitle": "",
+      "checkSumFile": "",
+      "checkSum0": ""
+    },
+    "controlConfig": null,
+    "motionConfig": null,
+    "microPython": null,
+    "microPythonType": "",
+    "isOfficialController": false,
+    "controllerCover": {
+      "isRealLifePhoto": 0
+    },
+    "switchCovers": null,
+    "cyberBrickFramework": "",
+    "firmwareVersion": "",
+    "creationProtection": "",
+    "originMicroPython": null
+  },
+  "cyberBrickNeeded": false,
+  "isFeaturedBoms": false,
+  "isFeaturedCyberBrick": false,
+  "paidSetting": {
+    "isPaid": false,
+    "crowdfunding": 0
+  },
+  "hasBacked": false,
+  "isAIGC": false,
+  "crowdfundingInfo": {
+    "projectId": 0,
+    "rewardItemId": 0,
+    "title": "",
+    "subtitle": "",
+    "image": "",
+    "slug": ""
+  },
+  "abTestVariations": {
+    "bomPositionAndPrice": 0
+  },
+  "relateDesignDetail": null,
+  "relateDesignInfo": null,
+  "licenseDescriptionInfo": {
+    "title": "This user content is licensed under a Standard Digital File License.",
+    "content": "You shall not share, sub-license, sell, rent, host, transfer, or distribute in any way the digital or 3D printed versions of this object, nor any other derivative work of this object in its digital or physical format (including - but not limited to - remixes of this object, and hosting on other digital platforms). The objects may not be used without permission in any way whatsoever in which you charge money, or collect fees."
+  },
+  "tagsOriginal": []
+}

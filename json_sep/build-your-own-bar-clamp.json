@@ -1,0 +1,658 @@
+{
+  "id": 2082735,
+  "designType": 0,
+  "title": "Build your own bar clamp",
+  "slug": "build-your-own-bar-clamp",
+  "titleTranslated": "",
+  "coverUrl": "https://makerworld.bblmw.com/makerworld/model/USa328154bf55faa/design/2025-12-06_7be31c244d5698.jpg",
+  "summary": "<p>This project came about with a need for more bar clamps than I owned, and being a guy who would rather make something than buy it, I decided to draw these up and see how they would work. The pad slides into a track on the body and is moved by a cam lever with a positive stop to keep it tight. The clamp parts are designed to use  one ¼ inch x 20tpi bolt 2-½ inches long, one ¼ inch x 20tpi bolt 2 inches long, two washers for ¼ inch bolts, one ¼ inch x 20tpi nylock hex nut, and one ¼ inch x20tpi wing nut. The wood I used for the bar was milled to ¾ inch thick, and 2 inches wide. Holes I put into my bars are 5/16 inch diameter for clearance in straight lines, 1 inch apart down the bar, and ½ inch apart top to bottom in straight lines. One person who I sent parts for testing used screws into a scrap board to hold the body where he wanted, but over time cracked and separated the layers so I do not recommend that method. </p>",
+  "summaryTranslated": "",
+  "likeCount": 25,
+  "collectionCount": 58,
+  "shareCount": 0,
+  "printCount": 1,
+  "commentCount": 2,
+  "downloadCount": 10,
+  "rawModelFileDownloadCount": 2,
+  "readCount": 0,
+  "tags": [
+    "clamp",
+    "bar clamp",
+    "woodworking",
+    "woodworking accessory"
+  ],
+  "tagsTranslated": [
+    "clamp",
+    "bar clamp",
+    "woodworking",
+    "woodworking accessory"
+  ],
+  "designCreator": {
+    "uid": 3917206768,
+    "name": "UncleTimWorkshop",
+    "avatar": "https://public-cdn.bblmw.com/avatar/fa0eeb00-26c1-11ef-b88e-3be1314211cf.jpg",
+    "fanCount": 7,
+    "followCount": 2,
+    "isFollowed": false,
+    "isBlacklist": false,
+    "certificated": false,
+    "handle": "UncleTim1991",
+    "level": 14,
+    "gradeType": 2,
+    "canBeSubscribed": false,
+    "availableCreatorMembershipLevelCnt": 0,
+    "gotoPersonalHomepage": true,
+    "socialPreferenceMainSwitch": 1,
+    "blockUserChat": 1,
+    "blockUserCommentOrRatingOnModelOrProfile": 0,
+    "blockUserCommentOnPost": 0,
+    "blockUserMentionMe": 0
+  },
+  "designCreatorCustomization": {
+    "designHeader": "",
+    "designHeaderTranslated": "",
+    "designFooter": "",
+    "designFooterTranslated": ""
+  },
+  "categories": [
+    {
+      "id": 703,
+      "name": "Hand Tools",
+      "slug": "",
+      "picUrl": "",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    },
+    {
+      "id": 700,
+      "name": "Tools",
+      "slug": "",
+      "picUrl": "https://public-cdn.bambulab.com/category/tools.svg",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    }
+  ],
+  "modelId": "USa328154bf55faa",
+  "hasLike": false,
+  "hasDislike": false,
+  "hasCollect": false,
+  "instances": [
+    {
+      "id": 2250791,
+      "profileId": 506441427,
+      "profile2dId": "",
+      "status": 1,
+      "title": "0.2mm layer, 6 walls, 25% infill",
+      "titleTranslated": "",
+      "summary": "<p>On this project I have successfully used the default Bambulab .2mm strength settings with supports enabled for the holes in the pads and body. Filaments I have tested this with include Bambulab PetG translucent, Sunlu PetG, and Sunlu PLA.</p>",
+      "summaryTranslated": "",
+      "createTime": "2025-12-06T11:21:54Z",
+      "updateTime": "2025-12-08T05:00:01Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "2025-12-06_7be31c244d5698.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/USa328154bf55faa/506441427/instance/2025-12-06_7be31c244d5698.jpg",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "N2S",
+            "devProductName": "A1",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C12",
+              "devProductName": "P1S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N1",
+              "devProductName": "A1 mini",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "All Parts",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USa328154bf55faa/506441427/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 20900,
+              "weight": 175,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#000000",
+                  "usedM": "58.43",
+                  "usedG": "175"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 2,
+              "name": "Body",
+              "thumbnail": {
+                "name": "plate_2.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USa328154bf55faa/506441427/instance/plate_2.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 13267,
+              "weight": 107,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#000000",
+                  "usedM": "35.59",
+                  "usedG": "107"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 3,
+              "name": "Pad",
+              "thumbnail": {
+                "name": "plate_3.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USa328154bf55faa/506441427/instance/plate_3.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 5025,
+              "weight": 35,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#000000",
+                  "usedM": "11.66",
+                  "usedG": "35"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 4,
+              "name": "Cam Lever",
+              "thumbnail": {
+                "name": "plate_4.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USa328154bf55faa/506441427/instance/plate_4.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 4106,
+              "weight": 34,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#000000",
+                  "usedM": "11.22",
+                  "usedG": "34"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 43298,
+      "weight": 351,
+      "instanceCreator": {
+        "uid": 3917206768,
+        "name": "UncleTimWorkshop",
+        "avatar": "https://public-cdn.bblmw.com/avatar/fa0eeb00-26c1-11ef-b88e-3be1314211cf.jpg",
+        "fanCount": 7,
+        "followCount": 2,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "UncleTim1991",
+        "level": 14,
+        "gradeType": 2,
+        "canBeSubscribed": false,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/USa328154bf55faa/506441427/instance/2025-12-06_7be31c244d5698.jpg",
+      "materialCnt": 1,
+      "isDefault": false,
+      "materialColorCnt": 1,
+      "needAms": false,
+      "instanceFilaments": [
+        {
+          "type": "PLA",
+          "color": "#000000",
+          "usedM": "116.90",
+          "usedG": "351"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-06T11:21:53Z",
+      "downloadCount": 8,
+      "printCount": 1,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "2025-12-06_7be31c244d5698.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/USa328154bf55faa/506441427/instance/2025-12-06_7be31c244d5698.jpg",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    }
+  ],
+  "license": "BY-NC",
+  "allowReCreation": true,
+  "nsfw": false,
+  "originals": [],
+  "createTime": "2025-12-06T11:21:53Z",
+  "updateTime": "2025-12-08T10:27:45Z",
+  "modelSource": 1,
+  "designExtension": {
+    "design_setting": {
+      "allowOthersProfile": false,
+      "submitAsPrivate": false,
+      "designUpdateMsg": {
+        "noticeInstanceAuthor": false,
+        "noticeDownloadUser": false,
+        "content": "",
+        "images": null
+      },
+      "makerLab": "",
+      "makerLabVersion": ""
+    },
+    "design_pictures": [
+      {
+        "name": "cover",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USa328154bf55faa/design/2025-12-06_7be31c244d5698.jpg",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "20251206_050033.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USa328154bf55faa/design/2025-12-06_9c1a0b9f0059a8.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "20251206_050038.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USa328154bf55faa/design/2025-12-06_d6400982976bd8.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "20251206_050213.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USa328154bf55faa/design/2025-12-06_6ffd7e4b4eb298.jpg",
+        "isRealLifePhoto": 1
+      }
+    ],
+    "design_bom": [],
+    "design_guide": [],
+    "design_other": [],
+    "model_files": [
+      {
+        "thumbnailName": "Body 2.jpeg",
+        "thumbnailSize": 12973,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USa328154bf55faa/msfile/2025-12-06_5f7439f39b3fd8.stl.jpeg?at=1765192741&exp=1765196341&key=51a14f6f8d25905335d1f6d8c5376a60&uid=0",
+        "modelName": "Body 2.STL",
+        "modelSize": 46284,
+        "modelUrl": "",
+        "modelType": "stl",
+        "modelUpdateTime": "2025-12-06T10:57:57.520Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "de05a490-40d9-4127-bdc3-5cdf307cee38",
+        "children": null
+      },
+      {
+        "thumbnailName": "Cam 2.jpeg",
+        "thumbnailSize": 7894,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USa328154bf55faa/msfile/2025-12-06_1dbaa1ee262c08.stl.jpeg?at=1765192741&exp=1765196341&key=51a14f6f8d25905335d1f6d8c5376a60&uid=0",
+        "modelName": "Cam 2.STL",
+        "modelSize": 18084,
+        "modelUrl": "",
+        "modelType": "stl",
+        "modelUpdateTime": "2025-12-06T10:57:57.522Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "d73242b2-e7af-4f65-93df-6d60b10d7113",
+        "children": null
+      },
+      {
+        "thumbnailName": "Pad 2.jpeg",
+        "thumbnailSize": 14927,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USa328154bf55faa/msfile/2025-12-06_97bbb27f38d328.stl.jpeg?at=1765192741&exp=1765196341&key=51a14f6f8d25905335d1f6d8c5376a60&uid=0",
+        "modelName": "Pad 2.STL",
+        "modelSize": 21484,
+        "modelUrl": "",
+        "modelType": "stl",
+        "modelUpdateTime": "2025-12-06T10:57:57.523Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "0e4ae224-f335-4b13-9fac-994d9c01a10b",
+        "children": null
+      }
+    ],
+    "instances_order": [],
+    "boms_needed": false,
+    "boms": [],
+    "boms_of_filaments": [],
+    "boms_of_materials": [],
+    "boms_v2": null,
+    "boms_of_filaments_v2": null,
+    "boms_of_materials_v2": null,
+    "boms_of_other_parts": "",
+    "boms_of_other_part_list": [],
+    "boms_links": [],
+    "preset": {
+      "type": "",
+      "filamentConfig": [],
+      "printerConfig": [],
+      "processConfig": [],
+      "printerSettings": [],
+      "file": {
+        "name": "",
+        "size": 0,
+        "url": ""
+      }
+    },
+    "bomsRegion": {
+      "name": "",
+      "icon": "",
+      "link": "",
+      "countries": null
+    }
+  },
+  "status": 1,
+  "defaultInstanceId": 2250791,
+  "isStaffPicked": false,
+  "pickReason": "",
+  "isPrintable": true,
+  "isOfficial": false,
+  "isPointRedeemable": false,
+  "pointRedeemDetail": {
+    "price": 0,
+    "sku": "",
+    "status": 0
+  },
+  "isAlreadyRedeemed": false,
+  "isExclusive": false,
+  "designCustomizeCount": 0,
+  "customizedByMakerLab": false,
+  "contest": {
+    "contestId": 0,
+    "rank": 0,
+    "status": 0,
+    "contestName": "",
+    "contestStatus": 0,
+    "comment": ""
+  },
+  "categoryByMakerLab": "",
+  "boostInfo": {
+    "total": 1,
+    "boostDesignCnt": 0,
+    "boostDesignUserCnt": 0,
+    "canBoost": false,
+    "availableTotal": 0
+  },
+  "preset": {
+    "type": "",
+    "filamentConfig": [],
+    "printerConfig": [],
+    "processConfig": [],
+    "printerSettings": [],
+    "file": {
+      "name": "",
+      "size": 0,
+      "url": ""
+    }
+  },
+  "coverLandscape": "",
+  "coverPortrait": "https://makerworld.bblmw.com/makerworld/model/USa328154bf55faa/design/2025-12-06_d88bb2f4bc157.jpg",
+  "steps": [],
+  "cyberBrick": {
+    "cyberBrickNeeded": false,
+    "mainControlConfig": {
+      "name": "",
+      "size": 0,
+      "url": "",
+      "uniKey": "",
+      "configName": "",
+      "note": "",
+      "encodeKey": "",
+      "encodeHash": "",
+      "fileCover": "",
+      "fileCoverTitle": "",
+      "checkSumFile": "",
+      "checkSum0": ""
+    },
+    "controlConfig": null,
+    "motionConfig": null,
+    "microPython": null,
+    "microPythonType": "",
+    "isOfficialController": false,
+    "controllerCover": {
+      "isRealLifePhoto": 0
+    },
+    "switchCovers": null,
+    "cyberBrickFramework": "",
+    "firmwareVersion": "",
+    "creationProtection": "",
+    "originMicroPython": null
+  },
+  "cyberBrickNeeded": false,
+  "isFeaturedBoms": false,
+  "isFeaturedCyberBrick": false,
+  "paidSetting": {
+    "isPaid": false,
+    "crowdfunding": 0
+  },
+  "hasBacked": false,
+  "isAIGC": false,
+  "crowdfundingInfo": {
+    "projectId": 0,
+    "rewardItemId": 0,
+    "title": "",
+    "subtitle": "",
+    "image": "",
+    "slug": ""
+  },
+  "abTestVariations": {
+    "bomPositionAndPrice": 0
+  },
+  "relateDesignDetail": null,
+  "relateDesignInfo": null,
+  "licenseDescriptionInfo": {
+    "title": "",
+    "content": ""
+  },
+  "tagsOriginal": [
+    "clamp",
+    "bar clamp",
+    "woodworking",
+    "woodworking accessory"
+  ]
+}

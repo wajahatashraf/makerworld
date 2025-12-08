@@ -1,0 +1,2283 @@
+{
+  "id": 2066524,
+  "designType": 0,
+  "title": "Super Spinning Ring",
+  "slug": "super-spinning-ring",
+  "titleTranslated": "",
+  "coverUrl": "https://makerworld.bblmw.com/makerworld/model/USe6c2809b815151/design/2025-12-01_fc09ff60003e38.jpg",
+  "summary": "<h4>The only 3D printable spinning ring that behaves like a pocket flywheel of pure momentum. <br> </h4><p><br>I designed the Super Spinning Ring to help me focus when brainstorming new ideas. I can be easily distracted at times with a wondering mind, but slowly spinning this Super Spinning Ring while brainstorming has helped me stay focus. It allowed me to expand and explore my creativity with deep focus thinking. Also I enjoy trying to spin it as fast as I can. <br> </p><figure class=\"media\"><oembed url=\"https://youtube.com/shorts/3VwNb-Ms4bI?si=3oaDyPQajHFwKSV2\"></oembed></figure><h2>Features:<br> </h2><p><br>-The Super Spinning Ring consists of two parts, an inner ring and an outer ring. <br><br>-The inner and outer ring can be 3D printed in place or separately. The inner ring is able to pop into the outer ring when aligned perpendicularly. This will allow you to print each ring in different colours if you wish with minimum colour changes reducing print time. </p><figure class=\"image image_resized\" style=\"width: 20.34%\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002066524/design/2025-12-01_2d64333c24339.jpg\"><figcaption>Aligned inner ring inside outer ring</figcaption></figure><h4><br>- The inner and outer ring has a loose fit that enables it to spin more freely. With constant consistent input force, it can spin fast like a flywheel. <br> </h4><h2> Printing Instructions:</h2><p>&nbsp;</p><h4 style=\"text-align: center\"><u>Ring Sizing Table</u></h4><figure class=\"table\"><table><tbody><tr><td>US Ring Size</td><td>Ring Inner Diameter (mm)</td><td>US Ring Size</td><td>Ring Inner Diameter (mm)</td></tr><tr><td>5</td><td>15.7</td><td>14</td><td>23.0</td></tr><tr><td>6</td><td>16.5</td><td><span style=\"color: #E14747\">Original Size</span></td><td><span style=\"color: #E14747\">20.0</span></td></tr><tr><td>7</td><td>17.3</td><td> </td><td> </td></tr><tr><td>8</td><td>18.1</td><td> </td><td> </td></tr><tr><td>9</td><td>18.9</td><td> </td><td> </td></tr><tr><td>10</td><td>19.8</td><td> </td><td> </td></tr><tr><td>11</td><td>20.6</td><td> </td><td> </td></tr><tr><td>12</td><td>21.4</td><td> </td><td> </td></tr><tr><td>13</td><td>22.2</td><td> </td><td> </td></tr></tbody></table></figure><p><br>- The first print profile features the standard US ring sizes from size 5 -14 across multiple plates. The ring size table above has the corresponding diameter dimensions in mm for each US standard ring size. Also, there is a 3d printable ring sizer in the first print profile if you want to test which size fits before 3d printing the final ring. </p><p>&nbsp;</p><p>- If none of the standard sizes fit, use the formula below to scale the ring to the exact dimensions you need. </p><p style=\"text-align: center\"><br><br><span style=\"color: #E14747\">Scale Value</span> =(((<u>Target Value -</u><span style=\"color: #E14747\"><u> Original Value</u></span>) / Original Value) × 100) + 100 </p><p style=\"text-align: center\">  </p><p style=\"text-align: center\"><span style=\"color: #E14747\">**Target Value = Your measured finger size.</span></p><p style=\"text-align: center\"><span style=\"color: #E14747\">Original Value = 20mm**</span></p><p><br>- Input the calculated <span style=\"color: #E14747\">scale value</span> into Bambu studio scaling feature to resize the original 20mm internal diameter ring. <br><br>- The second print profile is the original ring size for scaling as required. The ring inner diameter is 20mm. Make sure to scale both the inner and outer ring as one whole piece first before separating if deciding to print in multi colour. <br><br>- The third print profile features the standard US ring sizes from size 5 -14 and is set up for multi colour print. The inner and outer rings are separated to print by object sequence. </p>",
+  "summaryTranslated": "",
+  "likeCount": 14,
+  "collectionCount": 39,
+  "shareCount": 0,
+  "printCount": 8,
+  "commentCount": 0,
+  "downloadCount": 15,
+  "rawModelFileDownloadCount": 0,
+  "readCount": 0,
+  "tags": [
+    "ring",
+    "spinner",
+    "fidget",
+    "fidgetring",
+    "relax fidget",
+    "relax",
+    "calm",
+    "Focus",
+    "focus aid",
+    "fashion accessories",
+    "PETG"
+  ],
+  "tagsTranslated": [
+    "ring",
+    "spinner",
+    "fidget",
+    "fidgetring",
+    "relax fidget",
+    "relax",
+    "calm",
+    "Focus",
+    "focus aid",
+    "fashion accessories",
+    "PETG"
+  ],
+  "designCreator": {
+    "uid": 2086706080,
+    "name": "Devo4D",
+    "avatar": "https://public-cdn.bblmw.com/avatar/2086706080/2025-03-18_ce15ae96ecc89.png",
+    "fanCount": 125,
+    "followCount": 0,
+    "isFollowed": false,
+    "isBlacklist": false,
+    "certificated": false,
+    "handle": "Devo4D",
+    "level": 12,
+    "gradeType": 1,
+    "canBeSubscribed": false,
+    "availableCreatorMembershipLevelCnt": 0,
+    "gotoPersonalHomepage": true,
+    "socialPreferenceMainSwitch": 1,
+    "blockUserChat": 1,
+    "blockUserCommentOrRatingOnModelOrProfile": 0,
+    "blockUserCommentOnPost": 0,
+    "blockUserMentionMe": 0
+  },
+  "designCreatorCustomization": {
+    "designHeader": "",
+    "designHeaderTranslated": "",
+    "designFooter": "",
+    "designFooterTranslated": ""
+  },
+  "categories": [
+    {
+      "id": 805,
+      "name": "Other Toys & Games",
+      "slug": "",
+      "picUrl": "",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    },
+    {
+      "id": 800,
+      "name": "Toys & Games",
+      "slug": "",
+      "picUrl": "https://public-cdn.bambulab.com/category/toygames.svg",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    }
+  ],
+  "modelId": "USe6c2809b815151",
+  "hasLike": false,
+  "hasDislike": false,
+  "hasCollect": false,
+  "instances": [
+    {
+      "id": 2231657,
+      "profileId": 503138913,
+      "profile2dId": "",
+      "status": 1,
+      "title": "Spinning Rings US Sizes 5 - 14",
+      "titleTranslated": "",
+      "summary": "<ul><li>12 plates with US standard ring sizes (5-14) and 1 ring sizer. See table in description for corresponding dimensions in mm. </li><li>0.16mm layer, 2 walls, 15% infill</li><li>PETG</li></ul><p>&nbsp;</p><p>&nbsp;</p>",
+      "summaryTranslated": "",
+      "createTime": "2025-12-02T02:22:26Z",
+      "updateTime": "2025-12-07T04:18:14Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "20251201_181023.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/USe6c2809b815151/503138913/instance/2025-12-01_771cc0791e033.jpg",
+              "isRealLifePhoto": 1
+            },
+            {
+              "name": "2025-12-01_fc09ff60003e38.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/USe6c2809b815151/503138913/instance/2025-12-01_fc09ff60003e38.jpg",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "C12",
+            "devProductName": "P1S",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N2S",
+              "devProductName": "A1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "RING SIZE 15.7mm US SIZE 5",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USe6c2809b815151/503138913/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 1306,
+              "weight": 3,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PETG",
+                  "color": "#FF0000",
+                  "usedM": "0.81",
+                  "usedG": "3"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 2,
+              "name": "RING SIZE 16.5mm US SIZE 6",
+              "thumbnail": {
+                "name": "plate_2.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USe6c2809b815151/503138913/instance/plate_2.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 1380,
+              "weight": 3,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PETG",
+                  "color": "#FF0000",
+                  "usedM": "0.93",
+                  "usedG": "3"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 3,
+              "name": "RING SIZE 17.3mm US SIZE 7",
+              "thumbnail": {
+                "name": "plate_3.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USe6c2809b815151/503138913/instance/plate_3.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 1415,
+              "weight": 4,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PETG",
+                  "color": "#FF0000",
+                  "usedM": "1.05",
+                  "usedG": "4"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 4,
+              "name": "RING SIZE 18.1mm US SIZE 8",
+              "thumbnail": {
+                "name": "plate_4.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USe6c2809b815151/503138913/instance/plate_4.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 1489,
+              "weight": 4,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PETG",
+                  "color": "#FF0000",
+                  "usedM": "1.18",
+                  "usedG": "4"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 5,
+              "name": "RING SIZE 18.9mm US SIZE 9",
+              "thumbnail": {
+                "name": "plate_5.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USe6c2809b815151/503138913/instance/plate_5.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 1553,
+              "weight": 5,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PETG",
+                  "color": "#FF0000",
+                  "usedM": "1.34",
+                  "usedG": "5"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 6,
+              "name": "RING SIZE 19.8mm US SIZE 10",
+              "thumbnail": {
+                "name": "plate_6.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USe6c2809b815151/503138913/instance/plate_6.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 1613,
+              "weight": 5,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PETG",
+                  "color": "#FF0000",
+                  "usedM": "1.53",
+                  "usedG": "5"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 7,
+              "name": "RING SIZE 20.6mm US SIZE 11",
+              "thumbnail": {
+                "name": "plate_7.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USe6c2809b815151/503138913/instance/plate_7.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 1659,
+              "weight": 6,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PETG",
+                  "color": "#FF0000",
+                  "usedM": "1.70",
+                  "usedG": "6"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 8,
+              "name": "RING SIZE 21.4mm US SIZE 12",
+              "thumbnail": {
+                "name": "plate_8.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USe6c2809b815151/503138913/instance/plate_8.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 1716,
+              "weight": 6,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PETG",
+                  "color": "#FF0000",
+                  "usedM": "1.90",
+                  "usedG": "6"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 9,
+              "name": "RING SIZE 22.2mm US SIZE 13",
+              "thumbnail": {
+                "name": "plate_9.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USe6c2809b815151/503138913/instance/plate_9.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 1772,
+              "weight": 7,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PETG",
+                  "color": "#FF0000",
+                  "usedM": "2.10",
+                  "usedG": "7"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 10,
+              "name": "RING SIZE 23.0mm US SIZE 14",
+              "thumbnail": {
+                "name": "plate_10.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USe6c2809b815151/503138913/instance/plate_10.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 1856,
+              "weight": 8,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PETG",
+                  "color": "#FF0000",
+                  "usedM": "2.30",
+                  "usedG": "8"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 11,
+              "name": "RING SIZER US 5-12",
+              "thumbnail": {
+                "name": "plate_11.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USe6c2809b815151/503138913/instance/plate_11.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 816,
+              "weight": 3,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PETG",
+                  "color": "#FF0000",
+                  "usedM": "0.83",
+                  "usedG": "3"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 12,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_12.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USe6c2809b815151/503138913/instance/plate_12.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 1630,
+              "weight": 5,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PETG",
+                  "color": "#FF0000",
+                  "usedM": "1.57",
+                  "usedG": "5"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 18205,
+      "weight": 59,
+      "instanceCreator": {
+        "uid": 2086706080,
+        "name": "Devo4D",
+        "avatar": "https://public-cdn.bblmw.com/avatar/2086706080/2025-03-18_ce15ae96ecc89.png",
+        "fanCount": 125,
+        "followCount": 0,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "Devo4D",
+        "level": 12,
+        "gradeType": 1,
+        "canBeSubscribed": false,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/USe6c2809b815151/503138913/instance/2025-12-01_771cc0791e033.jpg",
+      "materialCnt": 1,
+      "isDefault": false,
+      "materialColorCnt": 1,
+      "needAms": false,
+      "instanceFilaments": [
+        {
+          "type": "PETG",
+          "color": "#FF0000",
+          "usedM": "17.24",
+          "usedG": "59"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-04T03:49:12Z",
+      "downloadCount": 11,
+      "printCount": 6,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "20251201_181023.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/USe6c2809b815151/503138913/instance/2025-12-01_771cc0791e033.jpg",
+          "isRealLifePhoto": 1
+        },
+        {
+          "name": "2025-12-01_fc09ff60003e38.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/USe6c2809b815151/503138913/instance/2025-12-01_fc09ff60003e38.jpg",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    },
+    {
+      "id": 2231668,
+      "profileId": 503143660,
+      "profile2dId": "",
+      "status": 1,
+      "title": "Original Spinning Ring For Scaling",
+      "titleTranslated": "",
+      "summary": "<ul><li>PETG</li><li>0.16mm layer, 2 walls, 15% infill</li></ul><p>&nbsp;</p>",
+      "summaryTranslated": "",
+      "createTime": "2025-12-02T02:26:55Z",
+      "updateTime": "2025-12-05T18:44:12Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "20251201_005435.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/USe6c2809b815151/503143660/instance/2025-12-01_15afffa4dda458.jpg",
+              "isRealLifePhoto": 1
+            },
+            {
+              "name": "20251201_181023.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/USe6c2809b815151/503143660/instance/2025-12-01_8d426fec4b2c5.jpg",
+              "isRealLifePhoto": -1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "C12",
+            "devProductName": "P1S",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N2S",
+              "devProductName": "A1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "ORIGINAL RING SIZE 20.0mm",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USe6c2809b815151/503143660/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 1630,
+              "weight": 5,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PETG",
+                  "color": "#FF0000",
+                  "usedM": "1.57",
+                  "usedG": "5"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 1630,
+      "weight": 5,
+      "instanceCreator": {
+        "uid": 2086706080,
+        "name": "Devo4D",
+        "avatar": "https://public-cdn.bblmw.com/avatar/2086706080/2025-03-18_ce15ae96ecc89.png",
+        "fanCount": 125,
+        "followCount": 0,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "Devo4D",
+        "level": 12,
+        "gradeType": 1,
+        "canBeSubscribed": false,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/USe6c2809b815151/503143660/instance/2025-12-01_15afffa4dda458.jpg",
+      "materialCnt": 1,
+      "isDefault": false,
+      "materialColorCnt": 1,
+      "needAms": false,
+      "instanceFilaments": [
+        {
+          "type": "PETG",
+          "color": "#FF0000",
+          "usedM": "1.57",
+          "usedG": "5"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-04T03:54:45Z",
+      "downloadCount": 4,
+      "printCount": 1,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "20251201_005435.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/USe6c2809b815151/503143660/instance/2025-12-01_15afffa4dda458.jpg",
+          "isRealLifePhoto": 1
+        },
+        {
+          "name": "20251201_181023.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/USe6c2809b815151/503143660/instance/2025-12-01_8d426fec4b2c5.jpg",
+          "isRealLifePhoto": -1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    },
+    {
+      "id": 2231693,
+      "profileId": 503153885,
+      "profile2dId": "",
+      "status": 1,
+      "title": "Spinning Ring Multi colour A1",
+      "titleTranslated": "",
+      "summary": "<ul><li>12 Plates with US standard ring sizes (5-14). See description for corresponding dimensions in mm.</li><li>Rings separated for Multi colour printing. </li><li>PETG</li><li>0.16mm layer, 2 walls, 15% infill</li></ul>",
+      "summaryTranslated": "",
+      "createTime": "2025-12-02T02:32:20Z",
+      "updateTime": "2025-12-04T04:14:34Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "20251201_181023.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/USe6c2809b815151/503153885/instance/2025-12-01_6db1b8e6556548.jpg",
+              "isRealLifePhoto": -1
+            },
+            {
+              "name": "20251201_005435.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/USe6c2809b815151/503153885/instance/2025-12-01_9278583fe8629.jpg",
+              "isRealLifePhoto": 1
+            },
+            {
+              "name": "20251130_182651.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/USe6c2809b815151/503153885/instance/2025-12-01_8e3e7c5acbcb5.jpg",
+              "isRealLifePhoto": -1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "N2S",
+            "devProductName": "A1",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [],
+          "plates": [
+            {
+              "index": 1,
+              "name": "RING SIZE 15.7mm US SIZE 5",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USe6c2809b815151/503153885/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 2187,
+              "weight": 4,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PETG",
+                  "color": "#FF0000",
+                  "usedM": "0.52",
+                  "usedG": "2"
+                },
+                {
+                  "id": "2",
+                  "type": "PETG",
+                  "color": "#FFFF00",
+                  "usedM": "0.51",
+                  "usedG": "2"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 2,
+              "name": "RING SIZE 16.5mm US SIZE 6",
+              "thumbnail": {
+                "name": "plate_2.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USe6c2809b815151/503153885/instance/plate_2.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 2290,
+              "weight": 4,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PETG",
+                  "color": "#FF0000",
+                  "usedM": "0.60",
+                  "usedG": "2"
+                },
+                {
+                  "id": "2",
+                  "type": "PETG",
+                  "color": "#FFFF00",
+                  "usedM": "0.56",
+                  "usedG": "2"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 3,
+              "name": "RING SIZE 17.3mm US SIZE 7",
+              "thumbnail": {
+                "name": "plate_3.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USe6c2809b815151/503153885/instance/plate_3.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 2370,
+              "weight": 5,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PETG",
+                  "color": "#FF0000",
+                  "usedM": "0.67",
+                  "usedG": "3"
+                },
+                {
+                  "id": "2",
+                  "type": "PETG",
+                  "color": "#FFFF00",
+                  "usedM": "0.60",
+                  "usedG": "2"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 4,
+              "name": "RING SIZE 18.1mm US SIZE 8",
+              "thumbnail": {
+                "name": "plate_4.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USe6c2809b815151/503153885/instance/plate_4.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 2467,
+              "weight": 5,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PETG",
+                  "color": "#FF0000",
+                  "usedM": "0.75",
+                  "usedG": "3"
+                },
+                {
+                  "id": "2",
+                  "type": "PETG",
+                  "color": "#FFFF00",
+                  "usedM": "0.65",
+                  "usedG": "2"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 5,
+              "name": "RING SIZE 18.9mm US SIZE 9",
+              "thumbnail": {
+                "name": "plate_5.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USe6c2809b815151/503153885/instance/plate_5.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 2585,
+              "weight": 6,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PETG",
+                  "color": "#FF0000",
+                  "usedM": "0.85",
+                  "usedG": "3"
+                },
+                {
+                  "id": "2",
+                  "type": "PETG",
+                  "color": "#FFFF00",
+                  "usedM": "0.71",
+                  "usedG": "3"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 6,
+              "name": "RING SIZE 19.8mm US SIZE 10",
+              "thumbnail": {
+                "name": "plate_6.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USe6c2809b815151/503153885/instance/plate_6.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 2678,
+              "weight": 6,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PETG",
+                  "color": "#FF0000",
+                  "usedM": "0.97",
+                  "usedG": "3"
+                },
+                {
+                  "id": "2",
+                  "type": "PETG",
+                  "color": "#FFFF00",
+                  "usedM": "0.78",
+                  "usedG": "3"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 7,
+              "name": "RING SIZE 20.6mm US SIZE 11",
+              "thumbnail": {
+                "name": "plate_7.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USe6c2809b815151/503153885/instance/plate_7.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 2754,
+              "weight": 7,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PETG",
+                  "color": "#FF0000",
+                  "usedM": "1.08",
+                  "usedG": "4"
+                },
+                {
+                  "id": "2",
+                  "type": "PETG",
+                  "color": "#FFFF00",
+                  "usedM": "0.84",
+                  "usedG": "3"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 8,
+              "name": "RING SIZE 21.4mm US SIZE 12",
+              "thumbnail": {
+                "name": "plate_8.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USe6c2809b815151/503153885/instance/plate_8.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 2856,
+              "weight": 7,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PETG",
+                  "color": "#FF0000",
+                  "usedM": "1.20",
+                  "usedG": "4"
+                },
+                {
+                  "id": "2",
+                  "type": "PETG",
+                  "color": "#FFFF00",
+                  "usedM": "0.91",
+                  "usedG": "3"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 9,
+              "name": "RING SIZE 22.2mm US SIZE 13",
+              "thumbnail": {
+                "name": "plate_9.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USe6c2809b815151/503153885/instance/plate_9.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 2945,
+              "weight": 9,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PETG",
+                  "color": "#FF0000",
+                  "usedM": "1.33",
+                  "usedG": "5"
+                },
+                {
+                  "id": "2",
+                  "type": "PETG",
+                  "color": "#FFFF00",
+                  "usedM": "0.99",
+                  "usedG": "4"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 10,
+              "name": "RING SIZE 23.0mm US SIZE 14",
+              "thumbnail": {
+                "name": "plate_10.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USe6c2809b815151/503153885/instance/plate_10.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 3091,
+              "weight": 9,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PETG",
+                  "color": "#FF0000",
+                  "usedM": "1.47",
+                  "usedG": "5"
+                },
+                {
+                  "id": "2",
+                  "type": "PETG",
+                  "color": "#FFFF00",
+                  "usedM": "1.05",
+                  "usedG": "4"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 11,
+              "name": "ORIGINAL SIZE 20mm",
+              "thumbnail": {
+                "name": "plate_11.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USe6c2809b815151/503153885/instance/plate_11.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 2700,
+              "weight": 7,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PETG",
+                  "color": "#FF0000",
+                  "usedM": "0.99",
+                  "usedG": "4"
+                },
+                {
+                  "id": "2",
+                  "type": "PETG",
+                  "color": "#FFFF00",
+                  "usedM": "0.80",
+                  "usedG": "3"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 28923,
+      "weight": 69,
+      "instanceCreator": {
+        "uid": 2086706080,
+        "name": "Devo4D",
+        "avatar": "https://public-cdn.bblmw.com/avatar/2086706080/2025-03-18_ce15ae96ecc89.png",
+        "fanCount": 125,
+        "followCount": 0,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "Devo4D",
+        "level": 12,
+        "gradeType": 1,
+        "canBeSubscribed": false,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/USe6c2809b815151/503153885/instance/2025-12-01_6db1b8e6556548.jpg",
+      "materialCnt": 2,
+      "isDefault": false,
+      "materialColorCnt": 2,
+      "needAms": true,
+      "instanceFilaments": [
+        {
+          "type": "PETG",
+          "color": "#FF0000",
+          "usedM": "10.43",
+          "usedG": "38"
+        },
+        {
+          "type": "PETG",
+          "color": "#FFFF00",
+          "usedM": "8.40",
+          "usedG": "31"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-04T04:09:12Z",
+      "downloadCount": 0,
+      "printCount": 0,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "20251201_181023.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/USe6c2809b815151/503153885/instance/2025-12-01_6db1b8e6556548.jpg",
+          "isRealLifePhoto": -1
+        },
+        {
+          "name": "20251201_005435.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/USe6c2809b815151/503153885/instance/2025-12-01_9278583fe8629.jpg",
+          "isRealLifePhoto": 1
+        },
+        {
+          "name": "20251130_182651.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/USe6c2809b815151/503153885/instance/2025-12-01_8e3e7c5acbcb5.jpg",
+          "isRealLifePhoto": -1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    },
+    {
+      "id": 2241106,
+      "profileId": 503158563,
+      "profile2dId": "",
+      "status": 1,
+      "title": "Spinning Ring Multi colour P1,X1 Series",
+      "titleTranslated": "",
+      "summary": "<ul><li>12 Plates with US standard ring sizes (5-14). See description for corresponding dimensions in mm.</li><li>Rings separated for Multi colour printing. </li><li>PETG</li><li>0.16mm layer, 2 walls, 15% infill</li></ul>",
+      "summaryTranslated": "",
+      "createTime": "2025-12-04T04:04:53Z",
+      "updateTime": "2025-12-05T02:12:40Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "20251201_181023.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/USe6c2809b815151/503158563/instance/2025-12-03_cd5dc3b7250468.jpg",
+              "isRealLifePhoto": 1
+            },
+            {
+              "name": "20251201_005435.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/USe6c2809b815151/503158563/instance/2025-12-03_68490ee90ebef.jpg",
+              "isRealLifePhoto": 1
+            },
+            {
+              "name": "20251130_182651.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/USe6c2809b815151/503158563/instance/2025-12-03_d95e92ede7c7d.jpg",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "C12",
+            "devProductName": "P1S",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "RING SIZE 15.7mm US SIZE 5",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USe6c2809b815151/503158563/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 2108,
+              "weight": 4,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PETG",
+                  "color": "#FF0000",
+                  "usedM": "0.56",
+                  "usedG": "2"
+                },
+                {
+                  "id": "2",
+                  "type": "PETG",
+                  "color": "#FFFF00",
+                  "usedM": "0.40",
+                  "usedG": "2"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 2,
+              "name": "RING SIZE 16.5mm US SIZE 6",
+              "thumbnail": {
+                "name": "plate_2.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USe6c2809b815151/503158563/instance/plate_2.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 2243,
+              "weight": 4,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PETG",
+                  "color": "#FF0000",
+                  "usedM": "0.62",
+                  "usedG": "2"
+                },
+                {
+                  "id": "2",
+                  "type": "PETG",
+                  "color": "#FFFF00",
+                  "usedM": "0.57",
+                  "usedG": "2"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 3,
+              "name": "RING SIZE 17.3mm US SIZE 7",
+              "thumbnail": {
+                "name": "plate_3.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USe6c2809b815151/503158563/instance/plate_3.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 2319,
+              "weight": 5,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PETG",
+                  "color": "#FF0000",
+                  "usedM": "0.70",
+                  "usedG": "3"
+                },
+                {
+                  "id": "2",
+                  "type": "PETG",
+                  "color": "#FFFF00",
+                  "usedM": "0.62",
+                  "usedG": "2"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 4,
+              "name": "RING SIZE 18.1mm US SIZE 8",
+              "thumbnail": {
+                "name": "plate_4.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USe6c2809b815151/503158563/instance/plate_4.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 2414,
+              "weight": 6,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PETG",
+                  "color": "#FF0000",
+                  "usedM": "0.78",
+                  "usedG": "3"
+                },
+                {
+                  "id": "2",
+                  "type": "PETG",
+                  "color": "#FFFF00",
+                  "usedM": "0.67",
+                  "usedG": "3"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 5,
+              "name": "RING SIZE 18.9mm US SIZE 9",
+              "thumbnail": {
+                "name": "plate_5.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USe6c2809b815151/503158563/instance/plate_5.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 2523,
+              "weight": 6,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PETG",
+                  "color": "#FF0000",
+                  "usedM": "0.87",
+                  "usedG": "3"
+                },
+                {
+                  "id": "2",
+                  "type": "PETG",
+                  "color": "#FFFF00",
+                  "usedM": "0.73",
+                  "usedG": "3"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 6,
+              "name": "RING SIZE 19.8mm US SIZE 10",
+              "thumbnail": {
+                "name": "plate_6.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USe6c2809b815151/503158563/instance/plate_6.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 2575,
+              "weight": 7,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PETG",
+                  "color": "#FF0000",
+                  "usedM": "1.01",
+                  "usedG": "4"
+                },
+                {
+                  "id": "2",
+                  "type": "PETG",
+                  "color": "#FFFF00",
+                  "usedM": "0.67",
+                  "usedG": "3"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 7,
+              "name": "RING SIZE 20.6mm US SIZE 11",
+              "thumbnail": {
+                "name": "plate_7.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USe6c2809b815151/503158563/instance/plate_7.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 2686,
+              "weight": 7,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PETG",
+                  "color": "#FF0000",
+                  "usedM": "1.10",
+                  "usedG": "4"
+                },
+                {
+                  "id": "2",
+                  "type": "PETG",
+                  "color": "#FFFF00",
+                  "usedM": "0.86",
+                  "usedG": "3"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 8,
+              "name": "RING SIZE 21.4mm US SIZE 12",
+              "thumbnail": {
+                "name": "plate_8.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USe6c2809b815151/503158563/instance/plate_8.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 2776,
+              "weight": 7,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PETG",
+                  "color": "#FF0000",
+                  "usedM": "1.23",
+                  "usedG": "4"
+                },
+                {
+                  "id": "2",
+                  "type": "PETG",
+                  "color": "#FFFF00",
+                  "usedM": "0.93",
+                  "usedG": "3"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 9,
+              "name": "RING SIZE 22.2mm US SIZE 13",
+              "thumbnail": {
+                "name": "plate_9.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USe6c2809b815151/503158563/instance/plate_9.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 2827,
+              "weight": 8,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PETG",
+                  "color": "#FF0000",
+                  "usedM": "1.37",
+                  "usedG": "5"
+                },
+                {
+                  "id": "2",
+                  "type": "PETG",
+                  "color": "#FFFF00",
+                  "usedM": "0.88",
+                  "usedG": "3"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 10,
+              "name": "RING SIZE 23.0mm US SIZE 14",
+              "thumbnail": {
+                "name": "plate_10.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USe6c2809b815151/503158563/instance/plate_10.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 2958,
+              "weight": 8,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PETG",
+                  "color": "#FF0000",
+                  "usedM": "1.51",
+                  "usedG": "5"
+                },
+                {
+                  "id": "2",
+                  "type": "PETG",
+                  "color": "#FFFF00",
+                  "usedM": "0.94",
+                  "usedG": "3"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 11,
+              "name": "ORIGINAL SIZE 20mm",
+              "thumbnail": {
+                "name": "plate_11.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USe6c2809b815151/503158563/instance/plate_11.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 2601,
+              "weight": 7,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PETG",
+                  "color": "#FF0000",
+                  "usedM": "1.04",
+                  "usedG": "4"
+                },
+                {
+                  "id": "2",
+                  "type": "PETG",
+                  "color": "#FFFF00",
+                  "usedM": "0.68",
+                  "usedG": "3"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 28030,
+      "weight": 69,
+      "instanceCreator": {
+        "uid": 2086706080,
+        "name": "Devo4D",
+        "avatar": "https://public-cdn.bblmw.com/avatar/2086706080/2025-03-18_ce15ae96ecc89.png",
+        "fanCount": 125,
+        "followCount": 0,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "Devo4D",
+        "level": 12,
+        "gradeType": 1,
+        "canBeSubscribed": false,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/USe6c2809b815151/503158563/instance/2025-12-03_cd5dc3b7250468.jpg",
+      "materialCnt": 2,
+      "isDefault": false,
+      "materialColorCnt": 2,
+      "needAms": true,
+      "instanceFilaments": [
+        {
+          "type": "PETG",
+          "color": "#FF0000",
+          "usedM": "10.79",
+          "usedG": "39"
+        },
+        {
+          "type": "PETG",
+          "color": "#FFFF00",
+          "usedM": "7.95",
+          "usedG": "30"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-04T04:15:36Z",
+      "downloadCount": 1,
+      "printCount": 1,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "20251201_181023.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/USe6c2809b815151/503158563/instance/2025-12-03_cd5dc3b7250468.jpg",
+          "isRealLifePhoto": 1
+        },
+        {
+          "name": "20251201_005435.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/USe6c2809b815151/503158563/instance/2025-12-03_68490ee90ebef.jpg",
+          "isRealLifePhoto": 1
+        },
+        {
+          "name": "20251130_182651.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/USe6c2809b815151/503158563/instance/2025-12-03_d95e92ede7c7d.jpg",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    }
+  ],
+  "license": "Standard Digital File License",
+  "allowReCreation": false,
+  "nsfw": false,
+  "originals": [],
+  "createTime": "2025-12-02T02:22:24Z",
+  "updateTime": "2025-12-08T09:46:23Z",
+  "modelSource": 1,
+  "designExtension": {
+    "design_setting": {
+      "allowOthersProfile": false,
+      "submitAsPrivate": false,
+      "designUpdateMsg": {
+        "noticeInstanceAuthor": false,
+        "noticeDownloadUser": false,
+        "content": "",
+        "images": null
+      },
+      "makerLab": "",
+      "makerLabVersion": ""
+    },
+    "design_pictures": [
+      {
+        "name": "cover",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USe6c2809b815151/design/2025-12-01_fc09ff60003e38.jpg",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "20251201_005227.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USe6c2809b815151/design/2025-12-01_04c9f5b77c7cd8.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "20251201_005245.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USe6c2809b815151/design/2025-12-01_ddbead6ab2ec38.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "20251201_005547.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USe6c2809b815151/design/2025-12-01_660476b82983c8.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "20251201_181023.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USe6c2809b815151/design/2025-12-01_b5bd63b62479f8.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "20251130_182651.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USe6c2809b815151/design/2025-12-01_692d8f4d296be.jpg",
+        "isRealLifePhoto": 1
+      }
+    ],
+    "design_bom": [],
+    "design_guide": [],
+    "design_other": [],
+    "model_files": [],
+    "instances_order": [],
+    "boms_needed": false,
+    "boms": [],
+    "boms_of_filaments": [],
+    "boms_of_materials": [],
+    "boms_v2": null,
+    "boms_of_filaments_v2": null,
+    "boms_of_materials_v2": null,
+    "boms_of_other_parts": "",
+    "boms_of_other_part_list": [],
+    "boms_links": [],
+    "preset": {
+      "type": "",
+      "filamentConfig": [],
+      "printerConfig": [],
+      "processConfig": [],
+      "printerSettings": [],
+      "file": {
+        "name": "",
+        "size": 0,
+        "url": ""
+      }
+    },
+    "bomsRegion": {
+      "name": "",
+      "icon": "",
+      "link": "",
+      "countries": null
+    }
+  },
+  "status": 1,
+  "defaultInstanceId": 2231657,
+  "isStaffPicked": false,
+  "pickReason": "",
+  "isPrintable": true,
+  "isOfficial": false,
+  "isPointRedeemable": false,
+  "pointRedeemDetail": {
+    "price": 0,
+    "sku": "",
+    "status": 0
+  },
+  "isAlreadyRedeemed": false,
+  "isExclusive": true,
+  "designCustomizeCount": 0,
+  "customizedByMakerLab": false,
+  "contest": {
+    "contestId": 0,
+    "rank": 0,
+    "status": 0,
+    "contestName": "",
+    "contestStatus": 0,
+    "comment": ""
+  },
+  "categoryByMakerLab": "",
+  "boostInfo": {
+    "total": 0,
+    "boostDesignCnt": 0,
+    "boostDesignUserCnt": 0,
+    "canBoost": false,
+    "availableTotal": 0
+  },
+  "preset": {
+    "type": "",
+    "filamentConfig": [],
+    "printerConfig": [],
+    "processConfig": [],
+    "printerSettings": [],
+    "file": {
+      "name": "",
+      "size": 0,
+      "url": ""
+    }
+  },
+  "coverLandscape": "",
+  "coverPortrait": "https://makerworld.bblmw.com/makerworld/model/USe6c2809b815151/design/2025-12-01_237e5b0b96b87.jpg",
+  "steps": [],
+  "cyberBrick": {
+    "cyberBrickNeeded": false,
+    "mainControlConfig": {
+      "name": "",
+      "size": 0,
+      "url": "",
+      "uniKey": "",
+      "configName": "",
+      "note": "",
+      "encodeKey": "",
+      "encodeHash": "",
+      "fileCover": "",
+      "fileCoverTitle": "",
+      "checkSumFile": "",
+      "checkSum0": ""
+    },
+    "controlConfig": null,
+    "motionConfig": null,
+    "microPython": null,
+    "microPythonType": "",
+    "isOfficialController": false,
+    "controllerCover": {
+      "isRealLifePhoto": 0
+    },
+    "switchCovers": null,
+    "cyberBrickFramework": "",
+    "firmwareVersion": "",
+    "creationProtection": "",
+    "originMicroPython": null
+  },
+  "cyberBrickNeeded": false,
+  "isFeaturedBoms": false,
+  "isFeaturedCyberBrick": false,
+  "paidSetting": {
+    "isPaid": false,
+    "crowdfunding": 0
+  },
+  "hasBacked": false,
+  "isAIGC": false,
+  "crowdfundingInfo": {
+    "projectId": 0,
+    "rewardItemId": 0,
+    "title": "",
+    "subtitle": "",
+    "image": "",
+    "slug": ""
+  },
+  "abTestVariations": {
+    "bomPositionAndPrice": 0
+  },
+  "relateDesignDetail": null,
+  "relateDesignInfo": null,
+  "licenseDescriptionInfo": {
+    "title": "This user content is licensed under a Standard Digital File License.",
+    "content": "You shall not share, sub-license, sell, rent, host, transfer, or distribute in any way the digital or 3D printed versions of this object, nor any other derivative work of this object in its digital or physical format (including - but not limited to - remixes of this object, and hosting on other digital platforms). The objects may not be used without permission in any way whatsoever in which you charge money, or collect fees."
+  },
+  "tagsOriginal": [
+    "ring",
+    "spinner",
+    "fidget",
+    "fidgetring",
+    "relax fidget",
+    "relax",
+    "calm",
+    "Focus",
+    "focus aid",
+    "fashion accessories",
+    "PETG"
+  ]
+}

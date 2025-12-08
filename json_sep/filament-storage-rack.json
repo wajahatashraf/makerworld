@@ -1,0 +1,1782 @@
+{
+  "id": 2063898,
+  "designType": 0,
+  "title": "Filament Storage Rack",
+  "slug": "filament-storage-rack",
+  "titleTranslated": "",
+  "coverUrl": "https://makerworld.bblmw.com/makerworld/model/US266fc5b59da5f1/design/2025-12-01_46d7ebaeb5019.png",
+  "summary": "<figure class=\"image\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002063898/design/2025-12-01_6208dc91600678.jpg\"></figure><p>I have so many filaments, I decided to design a Filament Storage Rack to display my filaments in order. Then I made it.</p><p>&nbsp;</p><p>I bought some Aluminum tubes（Outer Diameter 20mm, Inner Diameter 15mm）, 1 meter in length as the crossbar(You can customize the length to your needs, but I didn&#39;t test the aluminum tube that exceeds 1 meter), and printed the rack model in PLA-CF, the foot in TPU to avoid scratching the desktop(Whether you need this part or not is up to you).</p><p>&nbsp;</p><p>The first level needs 2 Aluminum tubes, PLA-CF 668g(Shelves on both sides), TPU 52g( foot), and add 1 level needs  2 Aluminum tubes, PLA-CF 668g(Shelves on both sides),  140g PLA-CF(For filaments with spool) or 270g PLA-CF(For filaments with package). Because the filaments with packages need a higher height.</p><figure class=\"image\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002063898/design/2025-12-01_f128470bd7c41.png\"></figure>",
+  "summaryTranslated": "",
+  "likeCount": 135,
+  "collectionCount": 325,
+  "shareCount": 0,
+  "printCount": 8,
+  "commentCount": 1,
+  "downloadCount": 386,
+  "rawModelFileDownloadCount": 32,
+  "readCount": 0,
+  "tags": [
+    "filament",
+    "filamentrack",
+    "rack",
+    "storage"
+  ],
+  "tagsTranslated": [
+    "filament",
+    "filamentrack",
+    "rack",
+    "storage"
+  ],
+  "designCreator": {
+    "uid": 2112721175,
+    "name": "wuguigui",
+    "avatar": "https://public-cdn.bblmw.com/avatar/473db1e0-167e-11ee-a4c5-7f27103a7fe0.jpg",
+    "fanCount": 10298,
+    "followCount": 56,
+    "isFollowed": false,
+    "isBlacklist": false,
+    "certificated": true,
+    "handle": "wuguigui",
+    "level": 24,
+    "gradeType": 3,
+    "canBeSubscribed": true,
+    "availableCreatorMembershipLevelCnt": 2,
+    "gotoPersonalHomepage": true,
+    "socialPreferenceMainSwitch": 1,
+    "blockUserChat": 1,
+    "blockUserCommentOrRatingOnModelOrProfile": 0,
+    "blockUserCommentOnPost": 0,
+    "blockUserMentionMe": 0
+  },
+  "designCreatorCustomization": {
+    "designHeader": "<boostme><boosttitle>Boost Me</boosttitle><boostcontent>Thank you for inspiring me to create more and more lovely models</boostcontent></boostme><p>&nbsp;</p>",
+    "designHeaderTranslated": "",
+    "designFooter": "<commercialme><commercialtitle>Membership</commercialtitle><commercialcontent>Thank you for inspiring me to create more and more lovely models</commercialcontent></commercialme><p>&nbsp;</p>",
+    "designFooterTranslated": ""
+  },
+  "categories": [
+    {
+      "id": 901,
+      "name": "3D Printer Accessories",
+      "slug": "",
+      "picUrl": "",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    },
+    {
+      "id": 900,
+      "name": "3D Printer",
+      "slug": "",
+      "picUrl": "https://public-cdn.bambulab.com/category/3Dprinters.svg",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    }
+  ],
+  "modelId": "US266fc5b59da5f1",
+  "hasLike": false,
+  "hasDislike": false,
+  "hasCollect": false,
+  "instances": [
+    {
+      "id": 2228609,
+      "profileId": 499082871,
+      "profile2dId": "",
+      "status": 1,
+      "title": "Filament Storage Rack",
+      "titleTranslated": "",
+      "summary": "",
+      "summaryTranslated": "",
+      "createTime": "2025-12-01T12:20:08Z",
+      "updateTime": "2025-12-08T11:20:19Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "2025-12-01_46d7ebaeb5019.png",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US266fc5b59da5f1/499082871/instance/2025-12-01_46d7ebaeb5019.png",
+              "isRealLifePhoto": 1
+            },
+            {
+              "name": "微信图片_20251201195941_358_845.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US266fc5b59da5f1/499082871/instance/2025-12-01_9f21985f02c18.jpg",
+              "isRealLifePhoto": -1
+            },
+            {
+              "name": "微信图片_20251201195945_359_845.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US266fc5b59da5f1/499082871/instance/2025-12-01_8d57251f07d7c8.jpg",
+              "isRealLifePhoto": -1
+            },
+            {
+              "name": "Filament Storage Rack-002.png",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US266fc5b59da5f1/499082871/instance/2025-12-01_6ec478ae42e268.png",
+              "isRealLifePhoto": -1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "C11",
+            "devProductName": "P1P",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "C12",
+              "devProductName": "P1S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N2S",
+              "devProductName": "A1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US266fc5b59da5f1/499082871/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 26988,
+              "weight": 334,
+              "filaments": [
+                {
+                  "id": "2",
+                  "type": "PLA-CF",
+                  "color": "#161616",
+                  "usedM": "113.77",
+                  "usedG": "334"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 2,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_2.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US266fc5b59da5f1/499082871/instance/plate_2.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 27004,
+              "weight": 334,
+              "filaments": [
+                {
+                  "id": "2",
+                  "type": "PLA-CF",
+                  "color": "#161616",
+                  "usedM": "113.78",
+                  "usedG": "334"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 3,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_3.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US266fc5b59da5f1/499082871/instance/plate_3.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 26565,
+              "weight": 270,
+              "filaments": [
+                {
+                  "id": "2",
+                  "type": "PLA-CF",
+                  "color": "#161616",
+                  "usedM": "91.74",
+                  "usedG": "270"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 4,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_4.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US266fc5b59da5f1/499082871/instance/plate_4.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 12720,
+              "weight": 52,
+              "filaments": [
+                {
+                  "id": "5",
+                  "type": "TPU",
+                  "color": "#000000",
+                  "usedM": "17.59",
+                  "usedG": "52"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 5,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_5.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US266fc5b59da5f1/499082871/instance/plate_5.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 13859,
+              "weight": 141,
+              "filaments": [
+                {
+                  "id": "2",
+                  "type": "PLA-CF",
+                  "color": "#161616",
+                  "usedM": "48.00",
+                  "usedG": "141"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 107136,
+      "weight": 1131,
+      "instanceCreator": {
+        "uid": 2112721175,
+        "name": "wuguigui",
+        "avatar": "https://public-cdn.bblmw.com/avatar/473db1e0-167e-11ee-a4c5-7f27103a7fe0.jpg",
+        "fanCount": 10298,
+        "followCount": 56,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": true,
+        "handle": "wuguigui",
+        "level": 24,
+        "gradeType": 3,
+        "canBeSubscribed": true,
+        "availableCreatorMembershipLevelCnt": 2,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/US266fc5b59da5f1/499082871/instance/2025-12-01_46d7ebaeb5019.png",
+      "materialCnt": 2,
+      "isDefault": false,
+      "materialColorCnt": 2,
+      "needAms": false,
+      "instanceFilaments": [
+        {
+          "type": "PLA-CF",
+          "color": "#161616",
+          "usedM": "367.29",
+          "usedG": "1079"
+        },
+        {
+          "type": "TPU",
+          "color": "#000000",
+          "usedM": "17.59",
+          "usedG": "52"
+        }
+      ],
+      "ratingScoreTotal": 5,
+      "ratingCount": 1,
+      "score": 0.42647560559535996,
+      "publishTime": "2025-12-01T12:19:58Z",
+      "downloadCount": 356,
+      "printCount": 8,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "2025-12-01_46d7ebaeb5019.png",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US266fc5b59da5f1/499082871/instance/2025-12-01_46d7ebaeb5019.png",
+          "isRealLifePhoto": 1
+        },
+        {
+          "name": "微信图片_20251201195941_358_845.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US266fc5b59da5f1/499082871/instance/2025-12-01_9f21985f02c18.jpg",
+          "isRealLifePhoto": -1
+        },
+        {
+          "name": "微信图片_20251201195945_359_845.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US266fc5b59da5f1/499082871/instance/2025-12-01_8d57251f07d7c8.jpg",
+          "isRealLifePhoto": -1
+        },
+        {
+          "name": "Filament Storage Rack-002.png",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US266fc5b59da5f1/499082871/instance/2025-12-01_6ec478ae42e268.png",
+          "isRealLifePhoto": -1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    }
+  ],
+  "license": "BY-NC-SA",
+  "allowReCreation": true,
+  "nsfw": false,
+  "originals": [],
+  "createTime": "2025-12-01T12:19:57Z",
+  "updateTime": "2025-12-08T11:20:19Z",
+  "modelSource": 1,
+  "designExtension": {
+    "design_setting": {
+      "allowOthersProfile": false,
+      "submitAsPrivate": false,
+      "designUpdateMsg": {
+        "noticeInstanceAuthor": false,
+        "noticeDownloadUser": false,
+        "content": "",
+        "images": null
+      },
+      "makerLab": "",
+      "makerLabVersion": ""
+    },
+    "design_pictures": [
+      {
+        "name": "cover",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US266fc5b59da5f1/design/2025-12-01_46d7ebaeb5019.png",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "Filament Storage Rack01.png",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US266fc5b59da5f1/design/2025-12-01_02039db741ca.png",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "Filament Storage Rack02.png",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US266fc5b59da5f1/design/2025-12-01_3c45154264734.png",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "微信图片_20251201195941_358_845.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US266fc5b59da5f1/design/2025-12-01_f9ee1f8f5110a8.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "微信图片_20251201195945_359_845.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US266fc5b59da5f1/design/2025-12-01_0a51d39ff5777.jpg",
+        "isRealLifePhoto": 1
+      }
+    ],
+    "design_bom": [],
+    "design_guide": [],
+    "design_other": [],
+    "model_files": [
+      {
+        "thumbnailName": "Filament Storage Rack.jpeg",
+        "thumbnailSize": 0,
+        "thumbnailUrl": "",
+        "modelName": "Filament Storage Rack.zip",
+        "modelSize": 6555812,
+        "modelUrl": "",
+        "modelType": "zip",
+        "modelUpdateTime": "2025-12-01T11:56:07.443Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "de91eb44-21fe-44d2-b5b0-9e5576c568cf",
+        "children": null
+      }
+    ],
+    "instances_order": [],
+    "boms_needed": false,
+    "boms": [],
+    "boms_of_filaments": [],
+    "boms_of_materials": [],
+    "boms_v2": [],
+    "boms_of_filaments_v2": [
+      {
+        "sku": "a50-k0-1.75-1000-spl",
+        "spuName": "PLA-CF",
+        "handle": "pla-cf",
+        "quantity": 1,
+        "productProperyList": [
+          {
+            "key": "Color",
+            "keyId": "9330304909448",
+            "values": [
+              {
+                "value": "Burgundy Red (14200)",
+                "valueId": "564681978921381900",
+                "colorImage": "https://store.bblcdn.com/s7/default/9624af6eecf44578bd98ce15f5336e9e/cb83cbc2c0ce4b9ba880fae0fe3da6d3.media"
+              },
+              {
+                "value": "Matcha Green (14500)",
+                "valueId": "564681978921381901",
+                "colorImage": "https://store.bblcdn.com/s7/default/32944000c05c4e91992f4119bc1a771d/7a48a6eb3abb4680b9e96f203978a6a0.media"
+              },
+              {
+                "value": "Lava Gray (14101)",
+                "valueId": "564681978921381902",
+                "colorImage": "https://store.bblcdn.com/s7/default/ac6112026f4946d3915747bc14f30a43/427503a66a8a4b2e8f0749fef1b2f3e9.media"
+              },
+              {
+                "value": "Jeans Blue (14600)",
+                "valueId": "564681978921381903",
+                "colorImage": "https://store.bblcdn.com/s7/default/81e61c8c21574f68b670ed4543a0ca95/2810ecde580944ed9bba6c9ca6d3dcfe.media"
+              },
+              {
+                "value": "Black (14100)",
+                "valueId": "564681978921381904",
+                "colorImage": "https://store.bblcdn.com/s7/default/948c6df0d0e449afb439809159ebfa1a/b2d934cd445b4367a75ff49a809f263e.media"
+              },
+              {
+                "value": "Royal Blue (14601)",
+                "valueId": "564681978921381905",
+                "colorImage": "https://store.bblcdn.com/s7/default/2a6911f259444e7dbe4a630559495a4d/87dfd4142d2e4ac6bd01b74a47692eaa.media"
+              },
+              {
+                "value": "Iris Purple (14700)",
+                "valueId": "564681978921381906",
+                "colorImage": "https://store.bblcdn.com/s7/default/8027d6ff74c34ed59fb070cf6541b92c/f083b00e1558419aa16d73b02e9ae91e.media"
+              }
+            ]
+          },
+          {
+            "key": "Type",
+            "keyId": "9330304843912",
+            "values": [
+              {
+                "value": "Filament with spool",
+                "valueId": "564681978921381907",
+                "colorImage": ""
+              },
+              {
+                "value": "Refill",
+                "valueId": "564681978921381908",
+                "colorImage": ""
+              }
+            ]
+          },
+          {
+            "key": "Size",
+            "keyId": "9330304876680",
+            "values": [
+              {
+                "value": "1 kg",
+                "valueId": "564681978921381909",
+                "colorImage": ""
+              }
+            ]
+          }
+        ],
+        "productSkuList": [
+          {
+            "sku": "a50-k0-1.75-1000-spl",
+            "skuId": "41003202248840",
+            "skuName": "Black (14100) / Filament with spool / 1 kg",
+            "price": 34.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/b1948cb933824fd394e6071042ff6d00/PLA-CFBlack.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "9330304909448",
+                "value": "Black (14100)",
+                "valueId": "564681978921381904"
+              },
+              {
+                "key": "Type",
+                "keyId": "9330304843912",
+                "value": "Filament with spool",
+                "valueId": "564681978921381907"
+              },
+              {
+                "key": "Size",
+                "keyId": "9330304876680",
+                "value": "1 kg",
+                "valueId": "564681978921381909"
+              }
+            ],
+            "priceStr": "$34.99 USD",
+            "promotionInfo": {
+              "price": 27.99,
+              "priceStr": "$27.99 USD",
+              "priceType": 2,
+              "priceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 20,
+                  "valueStr": "20",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 1,
+                  "valueStr": "1"
+                }
+              },
+              "priceDiscount": 20,
+              "lowestPrice": 20.99,
+              "lowestPriceStr": "$20.99",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 4,
+                  "valueStr": "4"
+                }
+              }
+            }
+          },
+          {
+            "sku": "a50-b9-1.75-1000-spl",
+            "skuId": "41145212043400",
+            "skuName": "Jeans Blue (14600) / Filament with spool / 1 kg",
+            "price": 34.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/6fa666034cc043a0a323587d5aca64bc/5330081a75ef62e73afe0929195b72b8_e3169191-4769-42c4-9caa-6c68bf3ee57b.png",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "9330304909448",
+                "value": "Jeans Blue (14600)",
+                "valueId": "564681978921381903"
+              },
+              {
+                "key": "Type",
+                "keyId": "9330304843912",
+                "value": "Filament with spool",
+                "valueId": "564681978921381907"
+              },
+              {
+                "key": "Size",
+                "keyId": "9330304876680",
+                "value": "1 kg",
+                "valueId": "564681978921381909"
+              }
+            ],
+            "priceStr": "$34.99 USD",
+            "promotionInfo": {
+              "price": 27.99,
+              "priceStr": "$27.99 USD",
+              "priceType": 2,
+              "priceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 20,
+                  "valueStr": "20",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 1,
+                  "valueStr": "1"
+                }
+              },
+              "priceDiscount": 20,
+              "lowestPrice": 20.99,
+              "lowestPriceStr": "$20.99",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 4,
+                  "valueStr": "4"
+                }
+              }
+            }
+          },
+          {
+            "sku": "a50-r4-1.75-1000-spl",
+            "skuId": "41145212076168",
+            "skuName": "Burgundy Red (14200) / Filament with spool / 1 kg",
+            "price": 34.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/1b92f2d8468940af912e3b693a2f1514/a607d88492630a4fc0e1169570fcd150_8739bab5-48f4-48a1-9471-199c1e334f3d.png",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "9330304909448",
+                "value": "Burgundy Red (14200)",
+                "valueId": "564681978921381900"
+              },
+              {
+                "key": "Type",
+                "keyId": "9330304843912",
+                "value": "Filament with spool",
+                "valueId": "564681978921381907"
+              },
+              {
+                "key": "Size",
+                "keyId": "9330304876680",
+                "value": "1 kg",
+                "valueId": "564681978921381909"
+              }
+            ],
+            "priceStr": "$34.99 USD",
+            "promotionInfo": {
+              "price": 27.99,
+              "priceStr": "$27.99 USD",
+              "priceType": 2,
+              "priceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 20,
+                  "valueStr": "20",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 1,
+                  "valueStr": "1"
+                }
+              },
+              "priceDiscount": 20,
+              "lowestPrice": 20.99,
+              "lowestPriceStr": "$20.99",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 4,
+                  "valueStr": "4"
+                }
+              }
+            }
+          },
+          {
+            "sku": "a50-d6-1.75-1000-spl",
+            "skuId": "41145212108936",
+            "skuName": "Lava Gray (14101) / Filament with spool / 1 kg",
+            "price": 34.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/d31d066b74fe46f5a2650df891d25472/83c1bc164a2861ecc083568a0b017ba0_6703fb22-ad79-40f6-b4bf-6053c8d1d9ed.png",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "9330304909448",
+                "value": "Lava Gray (14101)",
+                "valueId": "564681978921381902"
+              },
+              {
+                "key": "Type",
+                "keyId": "9330304843912",
+                "value": "Filament with spool",
+                "valueId": "564681978921381907"
+              },
+              {
+                "key": "Size",
+                "keyId": "9330304876680",
+                "value": "1 kg",
+                "valueId": "564681978921381909"
+              }
+            ],
+            "priceStr": "$34.99 USD",
+            "promotionInfo": {
+              "price": 27.99,
+              "priceStr": "$27.99 USD",
+              "priceType": 2,
+              "priceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 20,
+                  "valueStr": "20",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 1,
+                  "valueStr": "1"
+                }
+              },
+              "priceDiscount": 20,
+              "lowestPrice": 20.99,
+              "lowestPriceStr": "$20.99",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 4,
+                  "valueStr": "4"
+                }
+              }
+            }
+          },
+          {
+            "sku": "a50-g7-1.75-1000-spl",
+            "skuId": "41158283591816",
+            "skuName": "Matcha Green (14500) / Filament with spool / 1 kg",
+            "price": 34.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/2bb97e74199a40799302931dc10646cc/c0f99c4f6c04f5422dcd8db2da060392.png",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "9330304909448",
+                "value": "Matcha Green (14500)",
+                "valueId": "564681978921381901"
+              },
+              {
+                "key": "Type",
+                "keyId": "9330304843912",
+                "value": "Filament with spool",
+                "valueId": "564681978921381907"
+              },
+              {
+                "key": "Size",
+                "keyId": "9330304876680",
+                "value": "1 kg",
+                "valueId": "564681978921381909"
+              }
+            ],
+            "priceStr": "$34.99 USD",
+            "promotionInfo": {
+              "price": 27.99,
+              "priceStr": "$27.99 USD",
+              "priceType": 2,
+              "priceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 20,
+                  "valueStr": "20",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 1,
+                  "valueStr": "1"
+                }
+              },
+              "priceDiscount": 20,
+              "lowestPrice": 20.99,
+              "lowestPriceStr": "$20.99",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 4,
+                  "valueStr": "4"
+                }
+              }
+            }
+          },
+          {
+            "sku": "a50-p7-1.75-1000-spl",
+            "skuId": "41286543245448",
+            "skuName": "Iris Purple (14700) / Filament with spool / 1 kg",
+            "price": 34.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/5e1c40f42cb04b09a052af4cb57dd4cb/PLA-CFIrisPurple.png",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "9330304909448",
+                "value": "Iris Purple (14700)",
+                "valueId": "564681978921381906"
+              },
+              {
+                "key": "Type",
+                "keyId": "9330304843912",
+                "value": "Filament with spool",
+                "valueId": "564681978921381907"
+              },
+              {
+                "key": "Size",
+                "keyId": "9330304876680",
+                "value": "1 kg",
+                "valueId": "564681978921381909"
+              }
+            ],
+            "priceStr": "$34.99 USD",
+            "promotionInfo": {
+              "price": 27.99,
+              "priceStr": "$27.99 USD",
+              "priceType": 2,
+              "priceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 20,
+                  "valueStr": "20",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 1,
+                  "valueStr": "1"
+                }
+              },
+              "priceDiscount": 20,
+              "lowestPrice": 20.99,
+              "lowestPriceStr": "$20.99",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 4,
+                  "valueStr": "4"
+                }
+              }
+            }
+          },
+          {
+            "sku": "a50-b6-1.75-1000-spl",
+            "skuId": "41286543278216",
+            "skuName": "Royal Blue (14601) / Filament with spool / 1 kg",
+            "price": 34.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/5d3e6d130d204874ab0597a696532885/20250710-180051.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "9330304909448",
+                "value": "Royal Blue (14601)",
+                "valueId": "564681978921381905"
+              },
+              {
+                "key": "Type",
+                "keyId": "9330304843912",
+                "value": "Filament with spool",
+                "valueId": "564681978921381907"
+              },
+              {
+                "key": "Size",
+                "keyId": "9330304876680",
+                "value": "1 kg",
+                "valueId": "564681978921381909"
+              }
+            ],
+            "priceStr": "$34.99 USD",
+            "promotionInfo": {
+              "price": 27.99,
+              "priceStr": "$27.99 USD",
+              "priceType": 2,
+              "priceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 20,
+                  "valueStr": "20",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 1,
+                  "valueStr": "1"
+                }
+              },
+              "priceDiscount": 20,
+              "lowestPrice": 20.99,
+              "lowestPriceStr": "$20.99",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 4,
+                  "valueStr": "4"
+                }
+              }
+            }
+          },
+          {
+            "sku": "a50-d6-1.75-1000-splfree",
+            "skuId": "42831855714440",
+            "skuName": "Lava Gray (14101) / Refill / 1 kg",
+            "price": 31.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/d31d066b74fe46f5a2650df891d25472/83c1bc164a2861ecc083568a0b017ba0_6703fb22-ad79-40f6-b4bf-6053c8d1d9ed.png",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "9330304909448",
+                "value": "Lava Gray (14101)",
+                "valueId": "564681978921381902"
+              },
+              {
+                "key": "Type",
+                "keyId": "9330304843912",
+                "value": "Refill",
+                "valueId": "564681978921381908"
+              },
+              {
+                "key": "Size",
+                "keyId": "9330304876680",
+                "value": "1 kg",
+                "valueId": "564681978921381909"
+              }
+            ],
+            "priceStr": "$31.99 USD",
+            "promotionInfo": {
+              "price": 25.59,
+              "priceStr": "$25.59 USD",
+              "priceType": 2,
+              "priceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 20,
+                  "valueStr": "20",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 1,
+                  "valueStr": "1"
+                }
+              },
+              "priceDiscount": 20,
+              "lowestPrice": 19.19,
+              "lowestPriceStr": "$19.19",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 4,
+                  "valueStr": "4"
+                }
+              }
+            }
+          },
+          {
+            "sku": "a50-k0-1.75-1000-splfree",
+            "skuId": "42831855747208",
+            "skuName": "Black (14100) / Refill / 1 kg",
+            "price": 31.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/b1948cb933824fd394e6071042ff6d00/PLA-CFBlack.jpg",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "9330304909448",
+                "value": "Black (14100)",
+                "valueId": "564681978921381904"
+              },
+              {
+                "key": "Type",
+                "keyId": "9330304843912",
+                "value": "Refill",
+                "valueId": "564681978921381908"
+              },
+              {
+                "key": "Size",
+                "keyId": "9330304876680",
+                "value": "1 kg",
+                "valueId": "564681978921381909"
+              }
+            ],
+            "priceStr": "$31.99 USD",
+            "promotionInfo": {
+              "price": 25.59,
+              "priceStr": "$25.59 USD",
+              "priceType": 2,
+              "priceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 20,
+                  "valueStr": "20",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 1,
+                  "valueStr": "1"
+                }
+              },
+              "priceDiscount": 20,
+              "lowestPrice": 19.19,
+              "lowestPriceStr": "$19.19",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 4,
+                  "valueStr": "4"
+                }
+              }
+            }
+          }
+        ]
+      },
+      {
+        "sku": "u00-k0-1.75-1000-spl",
+        "spuName": "TPU 95A HF",
+        "handle": "tpu-95a-hf",
+        "quantity": 1,
+        "productProperyList": [
+          {
+            "key": "Color",
+            "keyId": "10051869900936",
+            "values": [
+              {
+                "value": "White (51102)",
+                "valueId": "564681959094906888",
+                "colorImage": "https://store.bblcdn.com/s7/default/f5d0fa0a95e843bdadbe46f2888fa338/56a0c5fbcaba433ab446292169114622.media"
+              },
+              {
+                "value": "Gray (51101)",
+                "valueId": "564681959094906889",
+                "colorImage": "https://store.bblcdn.com/s7/default/570af064dc0a4dc4a25b9a8128aae8e5/0dd0d24a2c12482e9e9c5ee8dd1e4d80.media"
+              },
+              {
+                "value": "Yellow (51400)",
+                "valueId": "564681959094906890",
+                "colorImage": "https://store.bblcdn.com/s7/default/fd6644cb3958455db9df9622b323b11c/e95a1f33bb46426da4291d5c4935f4af.media"
+              },
+              {
+                "value": "Blue (51600)",
+                "valueId": "564681959094906891",
+                "colorImage": "https://store.bblcdn.com/s7/default/63c4cc00f4274736b9c6b1d1d48b199f/ec223ae1407c4c8d85763da803f86d3c.media"
+              },
+              {
+                "value": "Red (51200)",
+                "valueId": "564681959094906892",
+                "colorImage": "https://store.bblcdn.com/s7/default/fdef6117016647b3b6a21e8f043a61d5/6da700ce7ba244dca2d677bf2b456880.media"
+              },
+              {
+                "value": "Black (51100)",
+                "valueId": "564681959094906893",
+                "colorImage": "https://store.bblcdn.com/s7/default/105698ef4f594b199643eaa538db257a/6c00c3fb2a5b4267913b5fa09b2092cf.media"
+              }
+            ]
+          },
+          {
+            "key": "Type",
+            "keyId": "10051869835400",
+            "values": [
+              {
+                "value": "Filament with spool",
+                "valueId": "564681959094906894",
+                "colorImage": ""
+              }
+            ]
+          },
+          {
+            "key": "Size",
+            "keyId": "10051869868168",
+            "values": [
+              {
+                "value": "1 kg",
+                "valueId": "564681959094906895",
+                "colorImage": ""
+              }
+            ]
+          }
+        ],
+        "productSkuList": [
+          {
+            "sku": "u00-k0-1.75-1000-spl",
+            "skuId": "41469410377864",
+            "skuName": "Black (51100) / Filament with spool / 1 kg",
+            "price": 41.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/a14122e8825044f4b976028fdfd5781c/TPUHF_2.png",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "10051869900936",
+                "value": "Black (51100)",
+                "valueId": "564681959094906893"
+              },
+              {
+                "key": "Type",
+                "keyId": "10051869835400",
+                "value": "Filament with spool",
+                "valueId": "564681959094906894"
+              },
+              {
+                "key": "Size",
+                "keyId": "10051869868168",
+                "value": "1 kg",
+                "valueId": "564681959094906895"
+              }
+            ],
+            "priceStr": "$41.99 USD",
+            "promotionInfo": {
+              "price": 33.59,
+              "priceStr": "$33.59 USD",
+              "priceType": 2,
+              "priceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 20,
+                  "valueStr": "20",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 1,
+                  "valueStr": "1"
+                }
+              },
+              "priceDiscount": 20,
+              "lowestPrice": 25.19,
+              "lowestPriceStr": "$25.19",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 4,
+                  "valueStr": "4"
+                }
+              }
+            }
+          },
+          {
+            "sku": "u00-w0-1.75-1000-spl",
+            "skuId": "41469410508936",
+            "skuName": "White (51102) / Filament with spool / 1 kg",
+            "price": 41.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/681f386ccce64332b2eca2cab35dc75d/TPUHF_1.png",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "10051869900936",
+                "value": "White (51102)",
+                "valueId": "564681959094906888"
+              },
+              {
+                "key": "Type",
+                "keyId": "10051869835400",
+                "value": "Filament with spool",
+                "valueId": "564681959094906894"
+              },
+              {
+                "key": "Size",
+                "keyId": "10051869868168",
+                "value": "1 kg",
+                "valueId": "564681959094906895"
+              }
+            ],
+            "priceStr": "$41.99 USD",
+            "promotionInfo": {
+              "price": 33.59,
+              "priceStr": "$33.59 USD",
+              "priceType": 2,
+              "priceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 20,
+                  "valueStr": "20",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 1,
+                  "valueStr": "1"
+                }
+              },
+              "priceDiscount": 20,
+              "lowestPrice": 25.19,
+              "lowestPriceStr": "$25.19",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 4,
+                  "valueStr": "4"
+                }
+              }
+            }
+          },
+          {
+            "sku": "u00-d0-1.75-1000-spl",
+            "skuId": "41469410541704",
+            "skuName": "Gray (51101) / Filament with spool / 1 kg",
+            "price": 41.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/0e136af548474bbaa23252794d9735de/TPUHF_5.png",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "10051869900936",
+                "value": "Gray (51101)",
+                "valueId": "564681959094906889"
+              },
+              {
+                "key": "Type",
+                "keyId": "10051869835400",
+                "value": "Filament with spool",
+                "valueId": "564681959094906894"
+              },
+              {
+                "key": "Size",
+                "keyId": "10051869868168",
+                "value": "1 kg",
+                "valueId": "564681959094906895"
+              }
+            ],
+            "priceStr": "$41.99 USD",
+            "promotionInfo": {
+              "price": 33.59,
+              "priceStr": "$33.59 USD",
+              "priceType": 2,
+              "priceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 20,
+                  "valueStr": "20",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 1,
+                  "valueStr": "1"
+                }
+              },
+              "priceDiscount": 20,
+              "lowestPrice": 25.19,
+              "lowestPriceStr": "$25.19",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 4,
+                  "valueStr": "4"
+                }
+              }
+            }
+          },
+          {
+            "sku": "u00-y0-1.75-1000-spl",
+            "skuId": "41469410574472",
+            "skuName": "Yellow (51400) / Filament with spool / 1 kg",
+            "price": 41.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/d5f858a8a60d456a8ff2a498cc925804/TPUHF_4.png",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "10051869900936",
+                "value": "Yellow (51400)",
+                "valueId": "564681959094906890"
+              },
+              {
+                "key": "Type",
+                "keyId": "10051869835400",
+                "value": "Filament with spool",
+                "valueId": "564681959094906894"
+              },
+              {
+                "key": "Size",
+                "keyId": "10051869868168",
+                "value": "1 kg",
+                "valueId": "564681959094906895"
+              }
+            ],
+            "priceStr": "$41.99 USD",
+            "promotionInfo": {
+              "price": 33.59,
+              "priceStr": "$33.59 USD",
+              "priceType": 2,
+              "priceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 20,
+                  "valueStr": "20",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 1,
+                  "valueStr": "1"
+                }
+              },
+              "priceDiscount": 20,
+              "lowestPrice": 25.19,
+              "lowestPriceStr": "$25.19",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 4,
+                  "valueStr": "4"
+                }
+              }
+            }
+          },
+          {
+            "sku": "u00-b0-1.75-1000-spl",
+            "skuId": "41469410607240",
+            "skuName": "Blue (51600) / Filament with spool / 1 kg",
+            "price": 41.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/e08c4d516f3d41fbacb3e9eeaa1c04bd/TPUHF_6.png",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "10051869900936",
+                "value": "Blue (51600)",
+                "valueId": "564681959094906891"
+              },
+              {
+                "key": "Type",
+                "keyId": "10051869835400",
+                "value": "Filament with spool",
+                "valueId": "564681959094906894"
+              },
+              {
+                "key": "Size",
+                "keyId": "10051869868168",
+                "value": "1 kg",
+                "valueId": "564681959094906895"
+              }
+            ],
+            "priceStr": "$41.99 USD",
+            "promotionInfo": {
+              "price": 33.59,
+              "priceStr": "$33.59 USD",
+              "priceType": 2,
+              "priceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 20,
+                  "valueStr": "20",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 1,
+                  "valueStr": "1"
+                }
+              },
+              "priceDiscount": 20,
+              "lowestPrice": 25.19,
+              "lowestPriceStr": "$25.19",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 4,
+                  "valueStr": "4"
+                }
+              }
+            }
+          },
+          {
+            "sku": "u00-r0-1.75-1000-spl",
+            "skuId": "41469410640008",
+            "skuName": "Red (51200) / Filament with spool / 1 kg",
+            "price": 41.99,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/382af03dfdbd4aeeb73308d2ac502edc/TPUHF_3.png",
+            "productProperties": [
+              {
+                "key": "Color",
+                "keyId": "10051869900936",
+                "value": "Red (51200)",
+                "valueId": "564681959094906892"
+              },
+              {
+                "key": "Type",
+                "keyId": "10051869835400",
+                "value": "Filament with spool",
+                "valueId": "564681959094906894"
+              },
+              {
+                "key": "Size",
+                "keyId": "10051869868168",
+                "value": "1 kg",
+                "valueId": "564681959094906895"
+              }
+            ],
+            "priceStr": "$41.99 USD",
+            "promotionInfo": {
+              "price": 33.59,
+              "priceStr": "$33.59 USD",
+              "priceType": 2,
+              "priceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 20,
+                  "valueStr": "20",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 1,
+                  "valueStr": "1"
+                }
+              },
+              "priceDiscount": 20,
+              "lowestPrice": 25.19,
+              "lowestPriceStr": "$25.19",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 40,
+                  "valueStr": "40",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 4,
+                  "valueStr": "4"
+                }
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "boms_of_materials_v2": [],
+    "boms_of_other_parts": "",
+    "boms_of_other_part_list": [],
+    "boms_links": [],
+    "preset": {
+      "type": "",
+      "filamentConfig": [],
+      "printerConfig": [],
+      "processConfig": [],
+      "printerSettings": [],
+      "file": {
+        "name": "",
+        "size": 0,
+        "url": ""
+      }
+    },
+    "bomsRegion": {
+      "name": "USA",
+      "icon": "https://makerworld.bblmw.com/makerworld/product/public/us.png",
+      "link": "https://us.store.bambulab.com/?skr=yes",
+      "countries": [
+        "United States"
+      ]
+    }
+  },
+  "status": 1,
+  "defaultInstanceId": 2228609,
+  "isStaffPicked": false,
+  "pickReason": "",
+  "isPrintable": true,
+  "isOfficial": false,
+  "isPointRedeemable": false,
+  "pointRedeemDetail": {
+    "price": 0,
+    "sku": "",
+    "status": 0
+  },
+  "isAlreadyRedeemed": false,
+  "isExclusive": false,
+  "designCustomizeCount": 0,
+  "customizedByMakerLab": false,
+  "contest": {
+    "contestId": 0,
+    "rank": 0,
+    "status": 0,
+    "contestName": "",
+    "contestStatus": 0,
+    "comment": ""
+  },
+  "categoryByMakerLab": "",
+  "boostInfo": {
+    "total": 6,
+    "boostDesignCnt": 0,
+    "boostDesignUserCnt": 0,
+    "canBoost": false,
+    "availableTotal": 0
+  },
+  "preset": {
+    "type": "",
+    "filamentConfig": [],
+    "printerConfig": [],
+    "processConfig": [],
+    "printerSettings": [],
+    "file": {
+      "name": "",
+      "size": 0,
+      "url": ""
+    }
+  },
+  "coverLandscape": "",
+  "coverPortrait": "https://makerworld.bblmw.com/makerworld/model/US266fc5b59da5f1/design/2025-12-01_9f74ffee452f2.png",
+  "steps": [],
+  "cyberBrick": {
+    "cyberBrickNeeded": false,
+    "mainControlConfig": {
+      "name": "",
+      "size": 0,
+      "url": "",
+      "uniKey": "",
+      "configName": "",
+      "note": "",
+      "encodeKey": "",
+      "encodeHash": "",
+      "fileCover": "",
+      "fileCoverTitle": "",
+      "checkSumFile": "",
+      "checkSum0": ""
+    },
+    "controlConfig": null,
+    "motionConfig": null,
+    "microPython": null,
+    "microPythonType": "",
+    "isOfficialController": false,
+    "controllerCover": {
+      "isRealLifePhoto": 0
+    },
+    "switchCovers": null,
+    "cyberBrickFramework": "",
+    "firmwareVersion": "",
+    "creationProtection": "",
+    "originMicroPython": null
+  },
+  "cyberBrickNeeded": false,
+  "isFeaturedBoms": false,
+  "isFeaturedCyberBrick": false,
+  "paidSetting": {
+    "isPaid": false,
+    "crowdfunding": 0
+  },
+  "hasBacked": false,
+  "isAIGC": false,
+  "crowdfundingInfo": {
+    "projectId": 0,
+    "rewardItemId": 0,
+    "title": "",
+    "subtitle": "",
+    "image": "",
+    "slug": ""
+  },
+  "abTestVariations": {
+    "bomPositionAndPrice": 0
+  },
+  "relateDesignDetail": null,
+  "relateDesignInfo": null,
+  "licenseDescriptionInfo": {
+    "title": "",
+    "content": ""
+  },
+  "tagsOriginal": [
+    "filament",
+    "filamentrack",
+    "rack",
+    "storage"
+  ]
+}

@@ -1,0 +1,784 @@
+{
+  "id": 2084616,
+  "designType": 0,
+  "title": "Upright Spring Button Fidget (Print in Place)",
+  "slug": "upright-spring-button-fidget-print-in-place",
+  "titleTranslated": "",
+  "coverUrl": "https://makerworld.bblmw.com/makerworld/model/US2d3461dc3ba429/design/2025-12-06_eb0b01856a0078.png",
+  "summary": "<p>This is my <strong>fully print in place upright button fidget</strong>. As I learned about making <strong>3D printed springs </strong>from youtube, I was told to <strong>never</strong> print standard upright coil springs. But then I saw another fidget that was a <strong>print in place button</strong>. I went in to the slicer and found out that they just used a standard coil spring. This surprised me and I was <strong>inspired</strong> to make this fidget toy. It uses carefully <strong>calculated clearances</strong> and a mix of <strong>printable angles</strong> to achieve full<strong> print in place</strong> functionality. <strong>Cutouts</strong> were placed on the sides of the button so you can see the interesting spring inside, as well as saving some of your <strong>precious filament</strong>. (if you see some weird stuff on the underside of your spring, don&#39;t worry, it shouldn&#39;t effect it&#39;s functionality). Taking only <strong>10.95 grams of filament </strong>and <strong>less than 44 minutes</strong> to print, this is the<strong> perfect button toy</strong> for anyone who likes to fidget.</p><boostme><boosttitle>Boost Me</boosttitle><boostcontent>If you like this model, please consider boosting it! It helps out a ton :)</boostcontent></boostme><p><span style=\"color: #000000\"><strong>Printing Instructions:</strong></span></p><ol><li><span style=\"color: #000000\"><strong>Prepare the Print Bed</strong></span><ul><li><span style=\"color: #000000\">Clean the print bed thoroughly with isopropyl alcohol to ensure proper adhesion.</span></li><li><span style=\"color: #000000\">Additional adhesive for the print bed is highly recommended! I suggest using 3D-Lac spray or a glue stick.</span><br><span style=\"color: #000000\"> </span></li></ul></li><li><span style=\"color: #000000\"><strong>Download the Print Profile</strong></span><ul><li><span style=\"color: #000000\">Send the pre-configured print profile to your Bambu Lab printer through the Bambu Handy app or Download and open the pre-configured print profile in Bambu Studio.</span><br><span style=\"color: #000000\"> </span></li></ul></li><li><span style=\"color: #000000\"><strong>Select Your Printing Options</strong></span><ul><li><span style=\"color: #000000\">Choose your filament type and color.</span></li><li><span style=\"color: #000000\">Select your print bed type (e.g., textured or smooth).</span></li><li><span style=\"color: #000000\">Confirm your printer settings, ideally for a Bambu Lab printer.</span><br><span style=\"color: #000000\"> </span></li></ul></li><li><span style=\"color: #000000\"><strong>Start Printing</strong></span><ul><li><span style=\"color: #000000\">Begin the print job. No supports are necessary.</span></li></ul></li></ol>",
+  "summaryTranslated": "",
+  "likeCount": 30,
+  "collectionCount": 79,
+  "shareCount": 0,
+  "printCount": 93,
+  "commentCount": 7,
+  "downloadCount": 109,
+  "rawModelFileDownloadCount": 3,
+  "readCount": 0,
+  "tags": [
+    "button",
+    "fidget",
+    "Fidget",
+    "print in place",
+    "fun",
+    "spring",
+    "mechanism",
+    "press",
+    "squish",
+    "cool",
+    "best",
+    "the best",
+    "adhd",
+    "stress",
+    "calming",
+    "focus",
+    "satisfying",
+    "awesome",
+    "ultimate",
+    "fidget toy"
+  ],
+  "tagsTranslated": [
+    "button",
+    "fidget",
+    "Fidget",
+    "print in place",
+    "fun",
+    "spring",
+    "mechanism",
+    "press",
+    "squish",
+    "cool",
+    "best",
+    "the best",
+    "adhd",
+    "stress",
+    "calming",
+    "focus",
+    "satisfying",
+    "awesome",
+    "ultimate",
+    "fidget toy"
+  ],
+  "designCreator": {
+    "uid": 3283044568,
+    "name": "AbyssalCactus",
+    "avatar": "https://public-cdn.bblmw.com/avatar/3283044568/2025-03-12_020ac09e955fd.png",
+    "fanCount": 1360,
+    "followCount": 88,
+    "isFollowed": false,
+    "isBlacklist": false,
+    "certificated": false,
+    "handle": "AbyssalCactus",
+    "level": 28,
+    "gradeType": 4,
+    "canBeSubscribed": true,
+    "availableCreatorMembershipLevelCnt": 1,
+    "gotoPersonalHomepage": true,
+    "socialPreferenceMainSwitch": 1,
+    "blockUserChat": 1,
+    "blockUserCommentOrRatingOnModelOrProfile": 0,
+    "blockUserCommentOnPost": 0,
+    "blockUserMentionMe": 0
+  },
+  "designCreatorCustomization": {
+    "designHeader": "",
+    "designHeaderTranslated": "",
+    "designFooter": "",
+    "designFooterTranslated": ""
+  },
+  "categories": [
+    {
+      "id": 805,
+      "name": "Other Toys & Games",
+      "slug": "",
+      "picUrl": "",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    },
+    {
+      "id": 800,
+      "name": "Toys & Games",
+      "slug": "",
+      "picUrl": "https://public-cdn.bambulab.com/category/toygames.svg",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    }
+  ],
+  "modelId": "US2d3461dc3ba429",
+  "hasLike": false,
+  "hasDislike": false,
+  "hasCollect": false,
+  "instances": [
+    {
+      "id": 2252955,
+      "profileId": 507107092,
+      "profile2dId": "",
+      "status": 1,
+      "title": "0.2mm layer, 2 walls, 15% infill",
+      "titleTranslated": "",
+      "summary": "",
+      "summaryTranslated": "",
+      "createTime": "2025-12-06T19:59:37Z",
+      "updateTime": "2025-12-08T11:10:50Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "2025-12-06_eb0b01856a0078.png",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US2d3461dc3ba429/507107092/instance/2025-12-06_eb0b01856a0078.png",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "N1",
+            "devProductName": "A1 mini",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "C12",
+              "devProductName": "P1S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N2S",
+              "devProductName": "A1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US2d3461dc3ba429/507107092/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 2614,
+              "weight": 11,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#00AE42",
+                  "usedM": "3.61",
+                  "usedG": "11"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 2614,
+      "weight": 11,
+      "instanceCreator": {
+        "uid": 3283044568,
+        "name": "AbyssalCactus",
+        "avatar": "https://public-cdn.bblmw.com/avatar/3283044568/2025-03-12_020ac09e955fd.png",
+        "fanCount": 1360,
+        "followCount": 88,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "AbyssalCactus",
+        "level": 28,
+        "gradeType": 4,
+        "canBeSubscribed": true,
+        "availableCreatorMembershipLevelCnt": 1,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/US2d3461dc3ba429/507107092/instance/2025-12-06_eb0b01856a0078.png",
+      "materialCnt": 1,
+      "isDefault": false,
+      "materialColorCnt": 1,
+      "needAms": false,
+      "instanceFilaments": [
+        {
+          "type": "PLA",
+          "color": "#00AE42",
+          "usedM": "3.61",
+          "usedG": "11"
+        }
+      ],
+      "ratingScoreTotal": 20,
+      "ratingCount": 4,
+      "score": 0.7483909594372101,
+      "publishTime": "2025-12-06T19:59:31Z",
+      "downloadCount": 103,
+      "printCount": 89,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "2025-12-06_eb0b01856a0078.png",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US2d3461dc3ba429/507107092/instance/2025-12-06_eb0b01856a0078.png",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    },
+    {
+      "id": 2258520,
+      "profileId": 508748216,
+      "profile2dId": "",
+      "status": 1,
+      "title": "Tested profile - no overhangs - 0,16 layer",
+      "titleTranslated": "",
+      "summary": "<p>Tested profile - No fail overhangs</p>",
+      "summaryTranslated": "",
+      "createTime": "2025-12-07T21:17:23Z",
+      "updateTime": "2025-12-08T04:33:47Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "722DE4E8-A43E-47A1-B86F-79327DF4BE93.JPG",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US2d3461dc3ba429/508748216/instance/2025-12-07_f7bca70f1fbe9.jpg",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "N2S",
+            "devProductName": "A1",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N1",
+              "devProductName": "A1 mini",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C12",
+              "devProductName": "P1S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US2d3461dc3ba429/508748216/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 3198,
+              "weight": 11,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#6F5034",
+                  "usedM": "3.61",
+                  "usedG": "11"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 3198,
+      "weight": 11,
+      "instanceCreator": {
+        "uid": 226381214,
+        "name": "ok2vvv",
+        "avatar": "https://public-cdn.bblmw.com/avatar/61063a60-a6df-11ee-9b3f-9384b0b11c3e.jpg",
+        "fanCount": 148,
+        "followCount": 7,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "ok2vvv",
+        "level": 28,
+        "gradeType": 4,
+        "canBeSubscribed": false,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/US2d3461dc3ba429/508748216/instance/2025-12-07_f7bca70f1fbe9.jpg",
+      "materialCnt": 1,
+      "isDefault": false,
+      "materialColorCnt": 1,
+      "needAms": false,
+      "instanceFilaments": [
+        {
+          "type": "PLA",
+          "color": "#6F5034",
+          "usedM": "3.61",
+          "usedG": "11"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-07T21:17:24Z",
+      "downloadCount": 4,
+      "printCount": 4,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "722DE4E8-A43E-47A1-B86F-79327DF4BE93.JPG",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US2d3461dc3ba429/508748216/instance/2025-12-07_f7bca70f1fbe9.jpg",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    }
+  ],
+  "license": "Standard Digital File License",
+  "allowReCreation": false,
+  "nsfw": false,
+  "originals": [],
+  "createTime": "2025-12-06T19:59:31Z",
+  "updateTime": "2025-12-08T11:10:50Z",
+  "modelSource": 1,
+  "designExtension": {
+    "design_setting": {
+      "allowOthersProfile": false,
+      "submitAsPrivate": false,
+      "designUpdateMsg": {
+        "noticeInstanceAuthor": false,
+        "noticeDownloadUser": false,
+        "content": "",
+        "images": null
+      },
+      "makerLab": "",
+      "makerLabVersion": ""
+    },
+    "design_pictures": [
+      {
+        "name": "cover",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US2d3461dc3ba429/design/2025-12-06_eb0b01856a0078.png",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "4.png",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US2d3461dc3ba429/design/2025-12-06_8ff612193025e8.png",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "3.png",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US2d3461dc3ba429/design/2025-12-06_9b36f2d0ca72a8.png",
+        "isRealLifePhoto": 1
+      }
+    ],
+    "design_bom": [],
+    "design_guide": [],
+    "design_other": [],
+    "model_files": [
+      {
+        "thumbnailName": "Upright Spring Button Fidget.jpeg",
+        "thumbnailSize": 0,
+        "thumbnailUrl": "",
+        "modelName": "Upright Spring Button Fidget.3mf",
+        "modelSize": 301524,
+        "modelUrl": "",
+        "modelType": "3mf",
+        "modelUpdateTime": "2025-12-06T19:22:30.950Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "d41e764e-85ef-4500-934c-a290948acc76",
+        "children": null
+      },
+      {
+        "thumbnailName": "Upright Spring Button Fidget.jpeg",
+        "thumbnailSize": 15016,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US2d3461dc3ba429/msfile/2025-12-06_10667e755a0ec.stl.jpeg?at=1765192699&exp=1765196299&key=8bdc56bb713eaec15c0c37516959b9b7&uid=0",
+        "modelName": "Upright Spring Button Fidget.stl",
+        "modelSize": 973284,
+        "modelUrl": "",
+        "modelType": "stl",
+        "modelUpdateTime": "2025-12-06T19:22:34.916Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "763d7a58-76e5-42aa-acca-e74e6ebce062",
+        "children": null
+      }
+    ],
+    "instances_order": [],
+    "boms_needed": false,
+    "boms": [],
+    "boms_of_filaments": [],
+    "boms_of_materials": [],
+    "boms_v2": null,
+    "boms_of_filaments_v2": null,
+    "boms_of_materials_v2": null,
+    "boms_of_other_parts": "",
+    "boms_of_other_part_list": [],
+    "boms_links": [],
+    "preset": {
+      "type": "",
+      "filamentConfig": [],
+      "printerConfig": [],
+      "processConfig": [],
+      "printerSettings": [],
+      "file": {
+        "name": "",
+        "size": 0,
+        "url": ""
+      }
+    },
+    "bomsRegion": {
+      "name": "",
+      "icon": "",
+      "link": "",
+      "countries": null
+    }
+  },
+  "status": 1,
+  "defaultInstanceId": 2252955,
+  "isStaffPicked": false,
+  "pickReason": "",
+  "isPrintable": true,
+  "isOfficial": false,
+  "isPointRedeemable": false,
+  "pointRedeemDetail": {
+    "price": 0,
+    "sku": "",
+    "status": 0
+  },
+  "isAlreadyRedeemed": false,
+  "isExclusive": true,
+  "designCustomizeCount": 0,
+  "customizedByMakerLab": false,
+  "contest": {
+    "contestId": 0,
+    "rank": 0,
+    "status": 0,
+    "contestName": "",
+    "contestStatus": 0,
+    "comment": ""
+  },
+  "categoryByMakerLab": "",
+  "boostInfo": {
+    "total": 2,
+    "boostDesignCnt": 0,
+    "boostDesignUserCnt": 0,
+    "canBoost": false,
+    "availableTotal": 0
+  },
+  "preset": {
+    "type": "",
+    "filamentConfig": [],
+    "printerConfig": [],
+    "processConfig": [],
+    "printerSettings": [],
+    "file": {
+      "name": "",
+      "size": 0,
+      "url": ""
+    }
+  },
+  "coverLandscape": "",
+  "coverPortrait": "https://makerworld.bblmw.com/makerworld/model/US2d3461dc3ba429/design/2025-12-06_1858b3ad5d1dd8.png",
+  "steps": [],
+  "cyberBrick": {
+    "cyberBrickNeeded": false,
+    "mainControlConfig": {
+      "name": "",
+      "size": 0,
+      "url": "",
+      "uniKey": "",
+      "configName": "",
+      "note": "",
+      "encodeKey": "",
+      "encodeHash": "",
+      "fileCover": "",
+      "fileCoverTitle": "",
+      "checkSumFile": "",
+      "checkSum0": ""
+    },
+    "controlConfig": null,
+    "motionConfig": null,
+    "microPython": null,
+    "microPythonType": "",
+    "isOfficialController": false,
+    "controllerCover": {
+      "isRealLifePhoto": 0
+    },
+    "switchCovers": null,
+    "cyberBrickFramework": "",
+    "firmwareVersion": "",
+    "creationProtection": "",
+    "originMicroPython": null
+  },
+  "cyberBrickNeeded": false,
+  "isFeaturedBoms": false,
+  "isFeaturedCyberBrick": false,
+  "paidSetting": {
+    "isPaid": false,
+    "crowdfunding": 0
+  },
+  "hasBacked": false,
+  "isAIGC": false,
+  "crowdfundingInfo": {
+    "projectId": 0,
+    "rewardItemId": 0,
+    "title": "",
+    "subtitle": "",
+    "image": "",
+    "slug": ""
+  },
+  "abTestVariations": {
+    "bomPositionAndPrice": 0
+  },
+  "relateDesignDetail": null,
+  "relateDesignInfo": null,
+  "licenseDescriptionInfo": {
+    "title": "This user content is licensed under a Standard Digital File License.",
+    "content": "You shall not share, sub-license, sell, rent, host, transfer, or distribute in any way the digital or 3D printed versions of this object, nor any other derivative work of this object in its digital or physical format (including - but not limited to - remixes of this object, and hosting on other digital platforms). The objects may not be used without permission in any way whatsoever in which you charge money, or collect fees."
+  },
+  "tagsOriginal": [
+    "button",
+    "fidget",
+    "Fidget",
+    "print in place",
+    "fun",
+    "spring",
+    "mechanism",
+    "press",
+    "squish",
+    "cool",
+    "best",
+    "the best",
+    "adhd",
+    "stress",
+    "calming",
+    "focus",
+    "satisfying",
+    "awesome",
+    "ultimate",
+    "fidget toy"
+  ]
+}

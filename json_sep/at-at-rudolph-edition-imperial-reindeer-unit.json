@@ -1,0 +1,811 @@
+{
+  "id": 2088452,
+  "designType": 0,
+  "title": "AT-AT Rudolph Edition – Imperial Reindeer Unit",
+  "slug": "at-at-rudolph-edition-imperial-reindeer-unit",
+  "titleTranslated": "",
+  "coverUrl": "https://makerworld.bblmw.com/makerworld/model/USafc035aaa2daf0/design/2025-12-07_4ac11edfe92178.png",
+  "summary": "<p><strong>AT-AT Rudolph Edition – Imperial Reindeer Unit</strong></p><p>&nbsp;</p><p>Introducing the <strong>only Christmas reindeer capable of flattening a chimney </strong><i><strong>before</strong></i><strong> delivering the gifts.</strong></p><p>Behold the <strong>AT-AT Rudolph Edition</strong>, the first Imperial quad-walker officially approved by Santa Claus himself (well… after a couple of appeals to the Galactic High Court, but it’s fine now).</p><p>Equipped with <strong>four anti-slip hydraulic legs from Hoth</strong>, dressed in a <strong>festive Dark-Side-certified harness</strong>, and featuring a <strong>nose brighter than Darth Vader’s ego</strong>, this majestic beast is ready to deliver presents — or <i>accidentally</i> crush them (we don’t judge your printing mood).</p><p>On its back you’ll find an <strong>Imperial-style gift sack</strong>: cargo crates neatly wrapped by a Stormtrooper (so, statistically speaking… <i>not</i> neatly wrapped at all).<br>Add a bit of <strong>synthetic anti-freeze fur</strong>, a couple of <strong>jingle bells you hear just before doom approaches</strong>, and you’ve got the reindeer nobody asked for… but everyone will love.</p><p>A glorious mash-up of <strong>Christmas, Star Wars, and mild creative insanity</strong></p>",
+  "summaryTranslated": "",
+  "likeCount": 73,
+  "collectionCount": 145,
+  "shareCount": 0,
+  "printCount": 1,
+  "commentCount": 4,
+  "downloadCount": 81,
+  "rawModelFileDownloadCount": 10,
+  "readCount": 0,
+  "tags": [
+    "at-at",
+    "star",
+    "wars",
+    "noel",
+    "christmas",
+    "rudolph",
+    "reindeer"
+  ],
+  "tagsTranslated": [
+    "at-at",
+    "star",
+    "wars",
+    "noel",
+    "christmas",
+    "rudolph",
+    "reindeer"
+  ],
+  "designCreator": {
+    "uid": 775275142,
+    "name": "mairyjulien",
+    "avatar": "https://public-cdn.bblmw.com/avatar/775275142/2024-09-07_a45952247711.jpg",
+    "fanCount": 496,
+    "followCount": 28,
+    "isFollowed": false,
+    "isBlacklist": false,
+    "certificated": false,
+    "handle": "mairyjulien",
+    "level": 30,
+    "gradeType": 4,
+    "canBeSubscribed": false,
+    "availableCreatorMembershipLevelCnt": 0,
+    "gotoPersonalHomepage": true,
+    "socialPreferenceMainSwitch": 1,
+    "blockUserChat": 1,
+    "blockUserCommentOrRatingOnModelOrProfile": 0,
+    "blockUserCommentOnPost": 0,
+    "blockUserMentionMe": 0
+  },
+  "designCreatorCustomization": {
+    "designHeader": "",
+    "designHeaderTranslated": "",
+    "designFooter": "",
+    "designFooterTranslated": ""
+  },
+  "categories": [
+    {
+      "id": 401,
+      "name": "Decor",
+      "slug": "",
+      "picUrl": "",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    },
+    {
+      "id": 400,
+      "name": "Household",
+      "slug": "",
+      "picUrl": "https://public-cdn.bambulab.com/category/household.svg",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    }
+  ],
+  "modelId": "USafc035aaa2daf0",
+  "hasLike": false,
+  "hasDislike": false,
+  "hasCollect": false,
+  "instances": [
+    {
+      "id": 2257363,
+      "profileId": 509266239,
+      "profile2dId": "",
+      "status": 1,
+      "title": "0.2mm layer, 2 walls, 7% infill, 150mm height",
+      "titleTranslated": "",
+      "summary": "",
+      "summaryTranslated": "",
+      "createTime": "2025-12-07T17:47:02Z",
+      "updateTime": "2025-12-08T10:37:09Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "ba3fc97f-14df-4676-9edc-7431cf5d80e5.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/USafc035aaa2daf0/509266239/instance/2025-12-07_d8201123f8121.jpg",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "N1",
+            "devProductName": "A1 mini",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C12",
+              "devProductName": "P1S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N2S",
+              "devProductName": "A1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USafc035aaa2daf0/509266239/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 232800,
+              "weight": 749,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#C0C0C0",
+                  "usedM": "135.04",
+                  "usedG": "403"
+                },
+                {
+                  "id": "2",
+                  "type": "PLA",
+                  "color": "#804040",
+                  "usedM": "26.48",
+                  "usedG": "79"
+                },
+                {
+                  "id": "3",
+                  "type": "PLA",
+                  "color": "#FF0000",
+                  "usedM": "68.13",
+                  "usedG": "204"
+                },
+                {
+                  "id": "4",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "21.09",
+                  "usedG": "63"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 232800,
+      "weight": 749,
+      "instanceCreator": {
+        "uid": 775275142,
+        "name": "mairyjulien",
+        "avatar": "https://public-cdn.bblmw.com/avatar/775275142/2024-09-07_a45952247711.jpg",
+        "fanCount": 496,
+        "followCount": 28,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "mairyjulien",
+        "level": 30,
+        "gradeType": 4,
+        "canBeSubscribed": false,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/USafc035aaa2daf0/509266239/instance/2025-12-07_d8201123f8121.jpg",
+      "materialCnt": 4,
+      "isDefault": false,
+      "materialColorCnt": 4,
+      "needAms": true,
+      "instanceFilaments": [
+        {
+          "type": "PLA",
+          "color": "#C0C0C0",
+          "usedM": "135.04",
+          "usedG": "403"
+        },
+        {
+          "type": "PLA",
+          "color": "#804040",
+          "usedM": "26.48",
+          "usedG": "79"
+        },
+        {
+          "type": "PLA",
+          "color": "#FF0000",
+          "usedM": "68.13",
+          "usedG": "204"
+        },
+        {
+          "type": "PLA",
+          "color": "#FFFFFF",
+          "usedM": "21.09",
+          "usedG": "63"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-08T07:00:20Z",
+      "downloadCount": 71,
+      "printCount": 1,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "ba3fc97f-14df-4676-9edc-7431cf5d80e5.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/USafc035aaa2daf0/509266239/instance/2025-12-07_d8201123f8121.jpg",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    },
+    {
+      "id": 2260019,
+      "profileId": 509270783,
+      "profile2dId": "",
+      "status": 1,
+      "title": "0.2mm layer, 2 walls, 7% infill, 100mm height",
+      "titleTranslated": "",
+      "summary": "",
+      "summaryTranslated": "",
+      "createTime": "2025-12-08T07:00:16Z",
+      "updateTime": "2025-12-08T10:23:22Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "da6a8fbf-d114-4973-a9cc-955e6fbe5544.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/USafc035aaa2daf0/509270783/instance/2025-12-08_676d6e1d5a3a1.jpg",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "N1",
+            "devProductName": "A1 mini",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C12",
+              "devProductName": "P1S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N2S",
+              "devProductName": "A1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USafc035aaa2daf0/509270783/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 151785,
+              "weight": 481,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#C0C0C0",
+                  "usedM": "84.73",
+                  "usedG": "253"
+                },
+                {
+                  "id": "2",
+                  "type": "PLA",
+                  "color": "#804040",
+                  "usedM": "17.84",
+                  "usedG": "54"
+                },
+                {
+                  "id": "3",
+                  "type": "PLA",
+                  "color": "#FF0000",
+                  "usedM": "43.94",
+                  "usedG": "132"
+                },
+                {
+                  "id": "4",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "13.82",
+                  "usedG": "42"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 151785,
+      "weight": 481,
+      "instanceCreator": {
+        "uid": 775275142,
+        "name": "mairyjulien",
+        "avatar": "https://public-cdn.bblmw.com/avatar/775275142/2024-09-07_a45952247711.jpg",
+        "fanCount": 496,
+        "followCount": 28,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "mairyjulien",
+        "level": 30,
+        "gradeType": 4,
+        "canBeSubscribed": false,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/USafc035aaa2daf0/509270783/instance/2025-12-08_676d6e1d5a3a1.jpg",
+      "materialCnt": 4,
+      "isDefault": false,
+      "materialColorCnt": 4,
+      "needAms": true,
+      "instanceFilaments": [
+        {
+          "type": "PLA",
+          "color": "#C0C0C0",
+          "usedM": "84.73",
+          "usedG": "253"
+        },
+        {
+          "type": "PLA",
+          "color": "#804040",
+          "usedM": "17.84",
+          "usedG": "54"
+        },
+        {
+          "type": "PLA",
+          "color": "#FF0000",
+          "usedM": "43.94",
+          "usedG": "132"
+        },
+        {
+          "type": "PLA",
+          "color": "#FFFFFF",
+          "usedM": "13.82",
+          "usedG": "42"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-08T07:06:14Z",
+      "downloadCount": 2,
+      "printCount": 0,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "da6a8fbf-d114-4973-a9cc-955e6fbe5544.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/USafc035aaa2daf0/509270783/instance/2025-12-08_676d6e1d5a3a1.jpg",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    }
+  ],
+  "license": "Standard Digital File License",
+  "allowReCreation": false,
+  "nsfw": false,
+  "originals": [],
+  "createTime": "2025-12-07T17:46:55Z",
+  "updateTime": "2025-12-08T11:05:50Z",
+  "modelSource": 1,
+  "designExtension": {
+    "design_setting": {
+      "allowOthersProfile": false,
+      "submitAsPrivate": false,
+      "designUpdateMsg": {
+        "noticeInstanceAuthor": false,
+        "noticeDownloadUser": false,
+        "content": "",
+        "images": null
+      },
+      "makerLab": "",
+      "makerLabVersion": ""
+    },
+    "design_pictures": [
+      {
+        "name": "cover",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USafc035aaa2daf0/design/2025-12-07_4ac11edfe92178.png",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "ba3fc97f-14df-4676-9edc-7431cf5d80e5.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USafc035aaa2daf0/design/2025-12-07_4ad4d2b6f11398.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "b95ccb7b-6c3c-400b-8929-de9c81a15494.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USafc035aaa2daf0/design/2025-12-07_ce9e6dbe4ff54.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "5440dcdb-be2d-4700-a349-7bf3b3fc3494.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USafc035aaa2daf0/design/2025-12-07_abf4c45f7c728.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "b921ae08-ecf0-405d-a2fc-a86ad9817bcb.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USafc035aaa2daf0/design/2025-12-07_be96dfb7f8899.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "da6a8fbf-d114-4973-a9cc-955e6fbe5544.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USafc035aaa2daf0/design/2025-12-07_5407aa82cb77e8.jpg",
+        "isRealLifePhoto": 1
+      }
+    ],
+    "design_bom": [],
+    "design_guide": [],
+    "design_other": [],
+    "model_files": [
+      {
+        "thumbnailName": "AT-AT Rudolph Edition.jpeg",
+        "thumbnailSize": 13785,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USafc035aaa2daf0/msfile/2025-12-07_3fc41cd07b8b88.stl.jpeg?at=1765192630&exp=1765196230&key=741c64c69205990c5eb83add9329ec92&uid=0",
+        "modelName": "AT-AT Rudolph Edition.stl",
+        "modelSize": 74809184,
+        "modelUrl": "",
+        "modelType": "stl",
+        "modelUpdateTime": "2025-12-07T13:04:39.274Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "bcf73c27-d4bd-49f5-921f-7a180ae0b813",
+        "children": null
+      }
+    ],
+    "instances_order": [],
+    "boms_needed": false,
+    "boms": [],
+    "boms_of_filaments": [],
+    "boms_of_materials": [],
+    "boms_v2": null,
+    "boms_of_filaments_v2": null,
+    "boms_of_materials_v2": null,
+    "boms_of_other_parts": "",
+    "boms_of_other_part_list": [],
+    "boms_links": [],
+    "preset": {
+      "type": "",
+      "filamentConfig": [],
+      "printerConfig": [],
+      "processConfig": [],
+      "printerSettings": [],
+      "file": {
+        "name": "",
+        "size": 0,
+        "url": ""
+      }
+    },
+    "bomsRegion": {
+      "name": "",
+      "icon": "",
+      "link": "",
+      "countries": null
+    }
+  },
+  "status": 1,
+  "defaultInstanceId": 2257363,
+  "isStaffPicked": false,
+  "pickReason": "",
+  "isPrintable": true,
+  "isOfficial": false,
+  "isPointRedeemable": false,
+  "pointRedeemDetail": {
+    "price": 0,
+    "sku": "",
+    "status": 0
+  },
+  "isAlreadyRedeemed": false,
+  "isExclusive": false,
+  "designCustomizeCount": 0,
+  "customizedByMakerLab": false,
+  "contest": {
+    "contestId": 0,
+    "rank": 0,
+    "status": 0,
+    "contestName": "",
+    "contestStatus": 0,
+    "comment": ""
+  },
+  "categoryByMakerLab": "",
+  "boostInfo": {
+    "total": 3,
+    "boostDesignCnt": 0,
+    "boostDesignUserCnt": 0,
+    "canBoost": false,
+    "availableTotal": 0
+  },
+  "preset": {
+    "type": "",
+    "filamentConfig": [],
+    "printerConfig": [],
+    "processConfig": [],
+    "printerSettings": [],
+    "file": {
+      "name": "",
+      "size": 0,
+      "url": ""
+    }
+  },
+  "coverLandscape": "",
+  "coverPortrait": "https://makerworld.bblmw.com/makerworld/model/USafc035aaa2daf0/design/2025-12-07_5b6d4d658ddcf.png",
+  "steps": [],
+  "cyberBrick": {
+    "cyberBrickNeeded": false,
+    "mainControlConfig": {
+      "name": "",
+      "size": 0,
+      "url": "",
+      "uniKey": "",
+      "configName": "",
+      "note": "",
+      "encodeKey": "",
+      "encodeHash": "",
+      "fileCover": "",
+      "fileCoverTitle": "",
+      "checkSumFile": "",
+      "checkSum0": ""
+    },
+    "controlConfig": null,
+    "motionConfig": null,
+    "microPython": null,
+    "microPythonType": "",
+    "isOfficialController": false,
+    "controllerCover": {
+      "isRealLifePhoto": 0
+    },
+    "switchCovers": null,
+    "cyberBrickFramework": "",
+    "firmwareVersion": "",
+    "creationProtection": "",
+    "originMicroPython": null
+  },
+  "cyberBrickNeeded": false,
+  "isFeaturedBoms": false,
+  "isFeaturedCyberBrick": false,
+  "paidSetting": {
+    "isPaid": false,
+    "crowdfunding": 0
+  },
+  "hasBacked": false,
+  "isAIGC": false,
+  "crowdfundingInfo": {
+    "projectId": 0,
+    "rewardItemId": 0,
+    "title": "",
+    "subtitle": "",
+    "image": "",
+    "slug": ""
+  },
+  "abTestVariations": {
+    "bomPositionAndPrice": 0
+  },
+  "relateDesignDetail": null,
+  "relateDesignInfo": null,
+  "licenseDescriptionInfo": {
+    "title": "This user content is licensed under a Standard Digital File License.",
+    "content": "You shall not share, sub-license, sell, rent, host, transfer, or distribute in any way the digital or 3D printed versions of this object, nor any other derivative work of this object in its digital or physical format (including - but not limited to - remixes of this object, and hosting on other digital platforms). The objects may not be used without permission in any way whatsoever in which you charge money, or collect fees."
+  },
+  "tagsOriginal": [
+    "at-at",
+    "star",
+    "wars",
+    "noel",
+    "christmas",
+    "rudolph",
+    "reindeer"
+  ]
+}

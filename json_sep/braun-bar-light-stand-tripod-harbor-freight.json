@@ -1,0 +1,1263 @@
+{
+  "id": 2084249,
+  "designType": 0,
+  "title": "BRAUN BAR LIGHT STAND / TRIPOD (HARBOR FREIGHT)",
+  "slug": "braun-bar-light-stand-tripod-harbor-freight",
+  "titleTranslated": "",
+  "coverUrl": "https://makerworld.bblmw.com/makerworld/model/US96c02c2c2dece4/design/2025-12-06_1493f6d9b3be58.gif",
+  "summary": "<p>Stand / Tripod for “Braun 500 Lumen Magnetic Slim Bar Work Light” from Harbor Freight</p><p>&nbsp;</p><p>A mini folding tripod / stand for your Braun light when not using the magnet on the bottom. Stand locks into the grooves found on the battery cap. Bottom of the mount is open so that you can use the magnet when the stand isn&#39;t deployed.</p><p>&nbsp;</p><ul><li>HARDWARE<ul><li>3  x  M3x16 Screws</li><li>3  x  M3 Nuts</li></ul></li><li>HARDWARE (OPTIONAL)<ul><li>1  x  R21 O-Ring or Rubber-band </li></ul></li></ul><p>&nbsp;</p><ul><li>VERSIONS:<ul><li><strong>BASE TPU</strong><ul><li>Flexible Base Version</li><li>Impact resistant &amp; most robust version.</li><li>Easily installed &amp; removed.</li></ul></li><li><strong>BASE RIGID</strong><ul><li>Rigid Base Version</li><li>Sacrifices some of the durability of the BASE TPU if you don&#39;t have access to TPU.</li><li>Recommend printing in PETG or ASA. PLA has a tendency to “creep” or loosen over time.</li><li>OPTIONAL O-Ring or rubber-band retainer.<ul><li>Helps retention &amp; minimizes breakage at the layer lines due to print orientation.</li><li>A few different hardware O-ring sizes will work but the one used is an R21.<ul><li>ID 1-1/16&#34;</li><li>OD 1-5/16&#34;</li><li>Section 1/8&#34;</li></ul></li></ul></li></ul></li></ul></li></ul><figure class=\"image image_resized\" style=\"width: 44.99%\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002084249/design/2025-12-06_ebcac9d66cb478.png\"></figure><p>&nbsp;</p><ul><li><strong>THIN LEG OPTION ADDED</strong><ul><li>Thinner leg at the cost of some durability / stability.</li><li>Print horizontal</li><li>5 Perimeters &amp; 100% Infill</li></ul></li></ul><figure class=\"image image_resized\" style=\"width: 44.92%\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002084249/design/2025-12-07_24315b40fe5eb.jpg\"></figure><p>&nbsp;</p>",
+  "summaryTranslated": "",
+  "likeCount": 8,
+  "collectionCount": 11,
+  "shareCount": 0,
+  "printCount": 4,
+  "commentCount": 0,
+  "downloadCount": 13,
+  "rawModelFileDownloadCount": 5,
+  "readCount": 0,
+  "tags": [
+    "flashlight",
+    "harbor freight",
+    "tripod",
+    "braun"
+  ],
+  "tagsTranslated": [
+    "flashlight",
+    "harbor freight",
+    "tripod",
+    "braun"
+  ],
+  "designCreator": {
+    "uid": 1757876384,
+    "name": "TheCafeRacer",
+    "avatar": "https://public-cdn.bblmw.com/avatar/1757876384/2025-05-26_e331515f83fb7.jpeg",
+    "fanCount": 1,
+    "followCount": 0,
+    "isFollowed": false,
+    "isBlacklist": false,
+    "certificated": false,
+    "handle": "TheCafeRacer",
+    "level": 8,
+    "gradeType": 1,
+    "canBeSubscribed": false,
+    "availableCreatorMembershipLevelCnt": 0,
+    "gotoPersonalHomepage": true,
+    "socialPreferenceMainSwitch": 1,
+    "blockUserChat": 1,
+    "blockUserCommentOrRatingOnModelOrProfile": 0,
+    "blockUserCommentOnPost": 0,
+    "blockUserMentionMe": 0
+  },
+  "designCreatorCustomization": {
+    "designHeader": "",
+    "designHeaderTranslated": "",
+    "designFooter": "",
+    "designFooterTranslated": ""
+  },
+  "categories": [
+    {
+      "id": 703,
+      "name": "Hand Tools",
+      "slug": "",
+      "picUrl": "",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    },
+    {
+      "id": 700,
+      "name": "Tools",
+      "slug": "",
+      "picUrl": "https://public-cdn.bambulab.com/category/tools.svg",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    }
+  ],
+  "modelId": "US96c02c2c2dece4",
+  "hasLike": false,
+  "hasDislike": false,
+  "hasCollect": false,
+  "instances": [
+    {
+      "id": 2252523,
+      "profileId": 507552417,
+      "profile2dId": "",
+      "status": 1,
+      "title": "FLEXIBLE TPU 0.2mm layer, 5 walls, 35% infill",
+      "titleTranslated": "",
+      "summary": "<p>2 Print Plates</p><ul><li>TPU Frame (5 Perimeters, 100% Infill)</li><li>3 x PETG Legs (5 Perimeters, 35% Infill)</li></ul>",
+      "summaryTranslated": "",
+      "createTime": "2025-12-06T18:22:42Z",
+      "updateTime": "2025-12-07T16:15:27Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "TPU_OPEN.png",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US96c02c2c2dece4/507552417/instance/2025-12-06_245d1a300c28a.png",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "BL-P001",
+            "devProductName": "X1 Carbon",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N2S",
+              "devProductName": "A1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C12",
+              "devProductName": "P1S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N1",
+              "devProductName": "A1 mini",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US96c02c2c2dece4/507552417/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 4061,
+              "weight": 13,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "TPU",
+                  "color": "#FFFF0A",
+                  "usedM": "4.10",
+                  "usedG": "13"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 2,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_2.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US96c02c2c2dece4/507552417/instance/plate_2.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 2541,
+              "weight": 17,
+              "filaments": [
+                {
+                  "id": "2",
+                  "type": "PETG",
+                  "color": "#7F7E83",
+                  "usedM": "5.63",
+                  "usedG": "17"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 6602,
+      "weight": 30,
+      "instanceCreator": {
+        "uid": 1757876384,
+        "name": "TheCafeRacer",
+        "avatar": "https://public-cdn.bblmw.com/avatar/1757876384/2025-05-26_e331515f83fb7.jpeg",
+        "fanCount": 1,
+        "followCount": 0,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "TheCafeRacer",
+        "level": 8,
+        "gradeType": 1,
+        "canBeSubscribed": false,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/US96c02c2c2dece4/507552417/instance/2025-12-06_245d1a300c28a.png",
+      "materialCnt": 2,
+      "isDefault": false,
+      "materialColorCnt": 2,
+      "needAms": false,
+      "instanceFilaments": [
+        {
+          "type": "TPU",
+          "color": "#FFFF0A",
+          "usedM": "4.10",
+          "usedG": "13"
+        },
+        {
+          "type": "PETG",
+          "color": "#7F7E83",
+          "usedM": "5.63",
+          "usedG": "17"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-07T03:23:20Z",
+      "downloadCount": 2,
+      "printCount": 0,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "TPU_OPEN.png",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US96c02c2c2dece4/507552417/instance/2025-12-06_245d1a300c28a.png",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    },
+    {
+      "id": 2252665,
+      "profileId": 507019500,
+      "profile2dId": "",
+      "status": 1,
+      "title": "RIGID PETG 0.2mm layer, 5 walls, 35% infill",
+      "titleTranslated": "",
+      "summary": "<p>RIGID Version of the Base</p>",
+      "summaryTranslated": "",
+      "createTime": "2025-12-06T18:53:37Z",
+      "updateTime": "2025-12-08T04:42:41Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "RIGID_OPEN.png",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US96c02c2c2dece4/507019500/instance/2025-12-06_1c13473b6e1778.png",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "BL-P001",
+            "devProductName": "X1 Carbon",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C12",
+              "devProductName": "P1S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N1",
+              "devProductName": "A1 mini",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N2S",
+              "devProductName": "A1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US96c02c2c2dece4/507019500/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 5023,
+              "weight": 29,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PETG",
+                  "color": "#999999",
+                  "usedM": "9.47",
+                  "usedG": "29"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 5023,
+      "weight": 29,
+      "instanceCreator": {
+        "uid": 1757876384,
+        "name": "TheCafeRacer",
+        "avatar": "https://public-cdn.bblmw.com/avatar/1757876384/2025-05-26_e331515f83fb7.jpeg",
+        "fanCount": 1,
+        "followCount": 0,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "TheCafeRacer",
+        "level": 8,
+        "gradeType": 1,
+        "canBeSubscribed": false,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/US96c02c2c2dece4/507019500/instance/2025-12-06_1c13473b6e1778.png",
+      "materialCnt": 1,
+      "isDefault": false,
+      "materialColorCnt": 1,
+      "needAms": false,
+      "instanceFilaments": [
+        {
+          "type": "PETG",
+          "color": "#999999",
+          "usedM": "9.47",
+          "usedG": "29"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-06T18:53:38Z",
+      "downloadCount": 6,
+      "printCount": 4,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "RIGID_OPEN.png",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US96c02c2c2dece4/507019500/instance/2025-12-06_1c13473b6e1778.png",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    }
+  ],
+  "license": "BY-NC-SA",
+  "allowReCreation": true,
+  "nsfw": false,
+  "originals": [],
+  "createTime": "2025-12-06T18:22:39Z",
+  "updateTime": "2025-12-08T04:42:41Z",
+  "modelSource": 1,
+  "designExtension": {
+    "design_setting": {
+      "allowOthersProfile": false,
+      "submitAsPrivate": false,
+      "designUpdateMsg": {
+        "noticeInstanceAuthor": false,
+        "noticeDownloadUser": false,
+        "content": "",
+        "images": null
+      },
+      "makerLab": "",
+      "makerLabVersion": ""
+    },
+    "design_pictures": [
+      {
+        "name": "cover",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US96c02c2c2dece4/design/2025-12-06_1493f6d9b3be58.gif",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "AnimatedBraunPORTRAIT.gif",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US96c02c2c2dece4/design/2025-12-06_2edf9e01c814e.gif",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "COMPARISON.png",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US96c02c2c2dece4/design/2025-12-06_fc00568a0a525.png",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "TPU_CLOSED.png",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US96c02c2c2dece4/design/2025-12-06_762fbf8050144.png",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "TPU_BOTTOM.png",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US96c02c2c2dece4/design/2025-12-06_3e8ce2580946b.png",
+        "isRealLifePhoto": 1
+      }
+    ],
+    "design_bom": [],
+    "design_guide": [],
+    "design_other": [],
+    "model_files": [
+      {
+        "thumbnailName": "BASE TPU.jpeg",
+        "thumbnailSize": 33746,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US96c02c2c2dece4/msfile/2025-12-06_a3a5833de272c8.stl.jpeg?at=1765192921&exp=1765196521&key=3cdfcbd7a4f7ccc565efded24284110f&uid=0",
+        "modelName": "BASE TPU.stl",
+        "modelSize": 546884,
+        "modelUrl": "",
+        "modelType": "stl",
+        "modelUpdateTime": "2025-12-07T03:19:37.881Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "TPU version of the base.",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "c9620cb1-9016-43b3-83a6-f6340ac24553",
+        "children": null
+      },
+      {
+        "thumbnailName": "LEG.jpeg",
+        "thumbnailSize": 23694,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US96c02c2c2dece4/msfile/2025-12-06_f487251e4a1fc8.stl.jpeg?at=1765192921&exp=1765196521&key=3cdfcbd7a4f7ccc565efded24284110f&uid=0",
+        "modelName": "LEG.stl",
+        "modelSize": 21084,
+        "modelUrl": "",
+        "modelType": "stl",
+        "modelUpdateTime": "2025-12-06T05:37:30.364Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "Print 3x in PETG or ASA.",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "f05d1f09-b079-4519-9589-195268cd3b40",
+        "children": null
+      },
+      {
+        "thumbnailName": "FRAME.jpeg",
+        "thumbnailSize": 37153,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US96c02c2c2dece4/msfile/2025-12-06_6184c65bda7bc.stl.jpeg?at=1765192921&exp=1765196521&key=3cdfcbd7a4f7ccc565efded24284110f&uid=0",
+        "modelName": "BASE RIGID.stl",
+        "modelSize": 558884,
+        "modelUrl": "",
+        "modelType": "stl",
+        "modelUpdateTime": "2025-12-06T05:37:28.207Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "Rigid version of the base if TPU unavailable. Print in PETG or ASA.",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "26183220-148c-4db2-8f10-a906926f4dca",
+        "children": null
+      },
+      {
+        "thumbnailName": "LEG THIN.jpeg",
+        "thumbnailSize": 22126,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US96c02c2c2dece4/msfile/2025-12-06_0922371f632ee8.stl.jpeg?at=1765192921&exp=1765196521&key=3cdfcbd7a4f7ccc565efded24284110f&uid=0",
+        "modelName": "LEG THIN.stl",
+        "modelSize": 25284,
+        "modelUrl": "",
+        "modelType": "stl",
+        "modelUpdateTime": "2025-12-07T01:15:33.227Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "Print 3x in PETG or ASA. Thinner / more low profile legs.",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "8e1e62e8-8c27-4a91-a485-fc8e61e0206b",
+        "children": null
+      }
+    ],
+    "instances_order": [],
+    "boms_needed": true,
+    "boms": [],
+    "boms_of_filaments": [],
+    "boms_of_materials": [],
+    "boms_v2": [
+      {
+        "sku": "b-aa060",
+        "spuName": "M3 Button Head Cap Machine Screws (BHCS)",
+        "handle": "m3-button-head-cap-machine-screws-bhcs",
+        "quantity": 3,
+        "productProperyList": [
+          {
+            "key": "Size",
+            "keyId": "10701399949448",
+            "values": [
+              {
+                "value": "M3x5 BHCS Machine Screw (20PCS) - AA171",
+                "valueId": "564681913112752140",
+                "colorImage": ""
+              },
+              {
+                "value": "M3x6 BHCS Machine Screw (20PCS) - AA057",
+                "valueId": "564681913112752141",
+                "colorImage": ""
+              },
+              {
+                "value": "M3x8 BHCS Machine Screw (20PCS) - AA058",
+                "valueId": "564681913112752142",
+                "colorImage": ""
+              },
+              {
+                "value": "M3x10 BHCS Machine Screw (20PCS) - AA172",
+                "valueId": "564681913112752143",
+                "colorImage": ""
+              },
+              {
+                "value": "M3x12 BHCS Machine Screw (20PCS) - AA059",
+                "valueId": "564681913112752144",
+                "colorImage": ""
+              },
+              {
+                "value": "M3x14 BHCS Machine Screw (10PCS) - AA173",
+                "valueId": "564681913112752145",
+                "colorImage": ""
+              },
+              {
+                "value": "M3x16 BHCS Machine Screw (10PCS) - AA060",
+                "valueId": "564681913112752146",
+                "colorImage": ""
+              },
+              {
+                "value": "M3x18 BHCS Machine Screw (10PCS) - AA174",
+                "valueId": "564681913112752147",
+                "colorImage": ""
+              },
+              {
+                "value": "M3x20 BHCS Machine Screw (10PCS) - AA061",
+                "valueId": "564681913112752148",
+                "colorImage": ""
+              },
+              {
+                "value": "M3x25 BHCS Machine Screw (5PCS) - AA062",
+                "valueId": "564681913112752149",
+                "colorImage": ""
+              },
+              {
+                "value": "M3x30 BHCS Machine Screw (5PCS) - AA063",
+                "valueId": "564681913112752150",
+                "colorImage": ""
+              }
+            ]
+          }
+        ],
+        "productSkuList": [
+          {
+            "sku": "b-aa171",
+            "skuId": "42338644721800",
+            "skuName": "M3x5 BHCS Machine Screw (20PCS) - AA171",
+            "price": 1.06,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/b5dc48028b624bb0aab7dc64a16f4d4c/Group_1123860883.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10701399949448",
+                "value": "M3x5 BHCS Machine Screw (20PCS) - AA171",
+                "valueId": "564681913112752140"
+              }
+            ],
+            "priceStr": "$1.06 USD",
+            "promotionInfo": null
+          },
+          {
+            "sku": "b-aa057",
+            "skuId": "42338644754568",
+            "skuName": "M3x6 BHCS Machine Screw (20PCS) - AA057",
+            "price": 1.06,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/c7e4ac87fb7a4e89ad23c842caabc560/Group_1123860884_99a8fdbc-44a8-4cfe-b0bd-a92f4c8ce35e.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10701399949448",
+                "value": "M3x6 BHCS Machine Screw (20PCS) - AA057",
+                "valueId": "564681913112752141"
+              }
+            ],
+            "priceStr": "$1.06 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 0.8,
+              "lowestPriceStr": "$0.80",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 25,
+                  "valueStr": "25",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 15,
+                  "valueStr": "15"
+                }
+              }
+            }
+          },
+          {
+            "sku": "b-aa058",
+            "skuId": "42338644787336",
+            "skuName": "M3x8 BHCS Machine Screw (20PCS) - AA058",
+            "price": 1.06,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/844f05ecf8a84a4182468ecb2a0a34b8/Group_1123860885.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10701399949448",
+                "value": "M3x8 BHCS Machine Screw (20PCS) - AA058",
+                "valueId": "564681913112752142"
+              }
+            ],
+            "priceStr": "$1.06 USD",
+            "promotionInfo": null
+          },
+          {
+            "sku": "b-aa172",
+            "skuId": "42338644820104",
+            "skuName": "M3x10 BHCS Machine Screw (20PCS) - AA172",
+            "price": 1.08,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/ceb03b988b274f958c9748dbcc6a6288/Group_1123860886_dc9c2182-90dd-470e-bd0c-5e5024fb56df.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10701399949448",
+                "value": "M3x10 BHCS Machine Screw (20PCS) - AA172",
+                "valueId": "564681913112752143"
+              }
+            ],
+            "priceStr": "$1.08 USD",
+            "promotionInfo": null
+          },
+          {
+            "sku": "b-aa059",
+            "skuId": "42338644852872",
+            "skuName": "M3x12 BHCS Machine Screw (20PCS) - AA059",
+            "price": 1.09,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/c58239b7cfc94875a9e3a4e462f8a1ff/Group_1123860887.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10701399949448",
+                "value": "M3x12 BHCS Machine Screw (20PCS) - AA059",
+                "valueId": "564681913112752144"
+              }
+            ],
+            "priceStr": "$1.09 USD",
+            "promotionInfo": null
+          },
+          {
+            "sku": "b-aa173",
+            "skuId": "42338644885640",
+            "skuName": "M3x14 BHCS Machine Screw (10PCS) - AA173",
+            "price": 1.04,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/56d0fbf852344186a40f8065659104a4/Group_1123860888_5a52acb7-0d6e-468b-b90d-29a40bf554d0.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10701399949448",
+                "value": "M3x14 BHCS Machine Screw (10PCS) - AA173",
+                "valueId": "564681913112752145"
+              }
+            ],
+            "priceStr": "$1.04 USD",
+            "promotionInfo": null
+          },
+          {
+            "sku": "b-aa060",
+            "skuId": "42338644918408",
+            "skuName": "M3x16 BHCS Machine Screw (10PCS) - AA060",
+            "price": 1.05,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/b5a50f3bf5064e5baa98582e17fd279a/Group_1123860889_2a6570eb-0a32-4872-8091-797eba9be333.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10701399949448",
+                "value": "M3x16 BHCS Machine Screw (10PCS) - AA060",
+                "valueId": "564681913112752146"
+              }
+            ],
+            "priceStr": "$1.05 USD",
+            "promotionInfo": null
+          },
+          {
+            "sku": "b-aa174",
+            "skuId": "42338644951176",
+            "skuName": "M3x18 BHCS Machine Screw (10PCS) - AA174",
+            "price": 1.06,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/d6b40103a3d94f62876e56a4d9573b5a/Group_1123860892_d13b98db-a7bb-489e-ac64-aaffb9551b50.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10701399949448",
+                "value": "M3x18 BHCS Machine Screw (10PCS) - AA174",
+                "valueId": "564681913112752147"
+              }
+            ],
+            "priceStr": "$1.06 USD",
+            "promotionInfo": null
+          },
+          {
+            "sku": "b-aa061",
+            "skuId": "42338644983944",
+            "skuName": "M3x20 BHCS Machine Screw (10PCS) - AA061",
+            "price": 1.06,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/f31680fa860b4c5993bd0cdd50307c7e/Group_1123860890.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10701399949448",
+                "value": "M3x20 BHCS Machine Screw (10PCS) - AA061",
+                "valueId": "564681913112752148"
+              }
+            ],
+            "priceStr": "$1.06 USD",
+            "promotionInfo": null
+          },
+          {
+            "sku": "b-aa062",
+            "skuId": "42338645016712",
+            "skuName": "M3x25 BHCS Machine Screw (5PCS) - AA062",
+            "price": 1.01,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/f97fecd41f8a4b0e98b01a3e89bf31dc/Group_1123860893_69569f05-7f1e-406a-b680-fb5e9d8f01fe.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10701399949448",
+                "value": "M3x25 BHCS Machine Screw (5PCS) - AA062",
+                "valueId": "564681913112752149"
+              }
+            ],
+            "priceStr": "$1.01 USD",
+            "promotionInfo": null
+          },
+          {
+            "sku": "b-aa063",
+            "skuId": "42338645049480",
+            "skuName": "M3x30 BHCS Machine Screw (5PCS) - AA063",
+            "price": 1.03,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/d97882d9c3d34fc8862f83b5a9ace290/Group_1123860891.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10701399949448",
+                "value": "M3x30 BHCS Machine Screw (5PCS) - AA063",
+                "valueId": "564681913112752150"
+              }
+            ],
+            "priceStr": "$1.03 USD",
+            "promotionInfo": null
+          }
+        ]
+      },
+      {
+        "sku": "b-ab005",
+        "spuName": "Carbon Steel Hex Nut",
+        "handle": "hex-nut",
+        "quantity": 3,
+        "productProperyList": [
+          {
+            "key": "Size",
+            "keyId": "10741676343432",
+            "values": [
+              {
+                "value": "M2 Carbon Steel Hex Nut (20PCS) - AB003",
+                "valueId": "564681868003012612",
+                "colorImage": ""
+              },
+              {
+                "value": "M2.5 Carbon Steel Hex Nut (20PCS) - AB004",
+                "valueId": "564681868003012613",
+                "colorImage": ""
+              },
+              {
+                "value": "M3 Carbon Steel Hex Nut (20PCS) - AB005",
+                "valueId": "564681868003012614",
+                "colorImage": ""
+              },
+              {
+                "value": "M4 Carbon Steel Hex Nut (10PCS) - AB028",
+                "valueId": "571552032283873281",
+                "colorImage": ""
+              }
+            ]
+          }
+        ],
+        "productSkuList": [
+          {
+            "sku": "b-ab003",
+            "skuId": "42410683957384",
+            "skuName": "M2 Carbon Steel Hex Nut (20PCS) - AB003",
+            "price": 1.08,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/0d9415e869954a8d9230f3c8162ef9dc/Group_1123860952_46a7b4ae-6e4c-4a12-ac56-ae5a666d973d.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10741676343432",
+                "value": "M2 Carbon Steel Hex Nut (20PCS) - AB003",
+                "valueId": "564681868003012612"
+              }
+            ],
+            "priceStr": "$1.08 USD",
+            "promotionInfo": null
+          },
+          {
+            "sku": "b-ab004",
+            "skuId": "42410683990152",
+            "skuName": "M2.5 Carbon Steel Hex Nut (20PCS) - AB004",
+            "price": 1.08,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/1bf0f71e381843489d91237afce3aebb/Group_1123860951.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10741676343432",
+                "value": "M2.5 Carbon Steel Hex Nut (20PCS) - AB004",
+                "valueId": "564681868003012613"
+              }
+            ],
+            "priceStr": "$1.08 USD",
+            "promotionInfo": null
+          },
+          {
+            "sku": "b-ab005",
+            "skuId": "42410684022920",
+            "skuName": "M3 Carbon Steel Hex Nut (20PCS) - AB005",
+            "price": 1.1,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/751f7bdf97c24659a18439c1eb44c352/AB005.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10741676343432",
+                "value": "M3 Carbon Steel Hex Nut (20PCS) - AB005",
+                "valueId": "564681868003012614"
+              }
+            ],
+            "priceStr": "$1.10 USD",
+            "promotionInfo": {
+              "price": 0,
+              "priceStr": "",
+              "priceType": 0,
+              "priceFullDiscountOffRule": null,
+              "priceDiscount": 0,
+              "lowestPrice": 0.83,
+              "lowestPriceStr": "$0.83",
+              "lowestPriceType": 2,
+              "lowestPriceFullDiscountOffRule": {
+                "discountInfo": {
+                  "type": 2,
+                  "value": 25,
+                  "valueStr": "25",
+                  "decreaseMethod": 1
+                },
+                "thresholdInfo": {
+                  "type": 2,
+                  "value": 15,
+                  "valueStr": "15"
+                }
+              }
+            }
+          },
+          {
+            "sku": "b-ab028",
+            "skuId": "571552032283873282",
+            "skuName": "M4 Carbon Steel Hex Nut (10PCS) - AB028",
+            "price": 1.36,
+            "currency": "USD",
+            "image": "https://store.bblcdn.com/s7/default/288e8c7723484c1d8722697d1bbbac89/AB028.png",
+            "productProperties": [
+              {
+                "key": "Size",
+                "keyId": "10741676343432",
+                "value": "M4 Carbon Steel Hex Nut (10PCS) - AB028",
+                "valueId": "571552032283873281"
+              }
+            ],
+            "priceStr": "$1.36 USD",
+            "promotionInfo": null
+          }
+        ]
+      }
+    ],
+    "boms_of_filaments_v2": [],
+    "boms_of_materials_v2": [],
+    "boms_of_other_parts": "",
+    "boms_of_other_part_list": [],
+    "boms_links": [],
+    "preset": {
+      "type": "",
+      "filamentConfig": [],
+      "printerConfig": [],
+      "processConfig": [],
+      "printerSettings": [],
+      "file": {
+        "name": "",
+        "size": 0,
+        "url": ""
+      }
+    },
+    "bomsRegion": {
+      "name": "USA",
+      "icon": "https://makerworld.bblmw.com/makerworld/product/public/us.png",
+      "link": "https://us.store.bambulab.com/?skr=yes",
+      "countries": [
+        "United States"
+      ]
+    }
+  },
+  "status": 1,
+  "defaultInstanceId": 2252523,
+  "isStaffPicked": false,
+  "pickReason": "",
+  "isPrintable": true,
+  "isOfficial": false,
+  "isPointRedeemable": false,
+  "pointRedeemDetail": {
+    "price": 0,
+    "sku": "",
+    "status": 0
+  },
+  "isAlreadyRedeemed": false,
+  "isExclusive": false,
+  "designCustomizeCount": 0,
+  "customizedByMakerLab": false,
+  "contest": {
+    "contestId": 0,
+    "rank": 0,
+    "status": 0,
+    "contestName": "",
+    "contestStatus": 0,
+    "comment": ""
+  },
+  "categoryByMakerLab": "",
+  "boostInfo": {
+    "total": 0,
+    "boostDesignCnt": 0,
+    "boostDesignUserCnt": 0,
+    "canBoost": false,
+    "availableTotal": 0
+  },
+  "preset": {
+    "type": "",
+    "filamentConfig": [],
+    "printerConfig": [],
+    "processConfig": [],
+    "printerSettings": [],
+    "file": {
+      "name": "",
+      "size": 0,
+      "url": ""
+    }
+  },
+  "coverLandscape": "",
+  "coverPortrait": "https://makerworld.bblmw.com/makerworld/model/US96c02c2c2dece4/design/2025-12-06_3aa875b97b8e.gif",
+  "steps": [],
+  "cyberBrick": {
+    "cyberBrickNeeded": false,
+    "mainControlConfig": {
+      "name": "",
+      "size": 0,
+      "url": "",
+      "uniKey": "",
+      "configName": "",
+      "note": "",
+      "encodeKey": "",
+      "encodeHash": "",
+      "fileCover": "",
+      "fileCoverTitle": "",
+      "checkSumFile": "",
+      "checkSum0": ""
+    },
+    "controlConfig": null,
+    "motionConfig": null,
+    "microPython": null,
+    "microPythonType": "",
+    "isOfficialController": false,
+    "controllerCover": {
+      "isRealLifePhoto": 0
+    },
+    "switchCovers": null,
+    "cyberBrickFramework": "",
+    "firmwareVersion": "",
+    "creationProtection": "",
+    "originMicroPython": null
+  },
+  "cyberBrickNeeded": false,
+  "isFeaturedBoms": false,
+  "isFeaturedCyberBrick": false,
+  "paidSetting": {
+    "isPaid": false,
+    "crowdfunding": 0
+  },
+  "hasBacked": false,
+  "isAIGC": false,
+  "crowdfundingInfo": {
+    "projectId": 0,
+    "rewardItemId": 0,
+    "title": "",
+    "subtitle": "",
+    "image": "",
+    "slug": ""
+  },
+  "abTestVariations": {
+    "bomPositionAndPrice": 0
+  },
+  "relateDesignDetail": null,
+  "relateDesignInfo": null,
+  "licenseDescriptionInfo": {
+    "title": "",
+    "content": ""
+  },
+  "tagsOriginal": [
+    "flashlight",
+    "harbor freight",
+    "tripod",
+    "braun"
+  ]
+}

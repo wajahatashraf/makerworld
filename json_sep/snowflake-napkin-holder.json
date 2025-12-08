@@ -1,0 +1,514 @@
+{
+  "id": 2079456,
+  "designType": 0,
+  "title": "Snowflake Napkin Holder",
+  "slug": "snowflake-napkin-holder",
+  "titleTranslated": "Snowflake Napkin Holder",
+  "coverUrl": "https://makerworld.bblmw.com/makerworld/model/US6e7cbc05331560/design/2025-12-05_43034508e0f31.jpg",
+  "summary": "<p>Aggiungi un tocco di magia natalizia alla tua tavola con questo elegante <strong>portatovaglioli a tema neve</strong>, progettato per essere stampato in 3D. Il design presenta un <strong>fiocco di neve stilizzato</strong> applicato frontalmente, che dona un aspetto festivo e armonioso, perfetto per decorare la casa durante le feste o per impreziosire colazioni e pranzi invernali.</p><p>Il portatovaglioli è pensato per essere <strong>robusto, pratico e facile da stampare</strong>, senza necessità di supporti particolari. È compatibile con la maggior parte dei formati di tovaglioli standard ed è ideale sia come decorazione personale sia come regalo artigianale.</p>",
+  "summaryTranslated": "<p>Add a touch of Christmas magic to your table with this elegant <strong>snow-themed napkin holder</strong>, designed to be 3D printed. The design features a <strong>stylized snowflake</strong> applied to the front, which gives a festive and harmonious look, perfect for decorating the home during the holidays or for embellishing winter breakfasts and lunches.</p><p>The napkin holder is designed to be <strong>sturdy, practical, and easy to print</strong>, with no special supports needed. It is compatible with most standard napkin sizes and is ideal both as a personal decoration and as a handmade gift.</p>",
+  "likeCount": 7,
+  "collectionCount": 17,
+  "shareCount": 0,
+  "printCount": 2,
+  "commentCount": 0,
+  "downloadCount": 7,
+  "rawModelFileDownloadCount": 0,
+  "readCount": 0,
+  "tags": [
+    "Christmas napkin holder",
+    "napkin holder",
+    "decorazioni natalizie",
+    "3D printed Christmas decorations",
+    "snowflake",
+    "Tableware",
+    "Christmas table accessories",
+    "Christmas design",
+    "home decor",
+    "home decor 3d print",
+    "home decor accessory",
+    "christmas table",
+    "christmas table centerpiece",
+    "christmas table deco",
+    "christmas table decor",
+    "christmas table decoration",
+    "Christmas",
+    "3D Christmas"
+  ],
+  "tagsTranslated": [
+    "Christmas napkin holder",
+    "napkin holder",
+    "decorazioni natalizie",
+    "3D printed Christmas decorations",
+    "snowflake",
+    "Tableware",
+    "Christmas table accessories",
+    "Christmas design",
+    "home decor",
+    "home decor 3d print",
+    "home decor accessory",
+    "christmas table",
+    "christmas table centerpiece",
+    "christmas table deco",
+    "christmas table decor",
+    "christmas table decoration",
+    "Christmas",
+    "3D Christmas"
+  ],
+  "designCreator": {
+    "uid": 2166180227,
+    "name": "Toniazzi_3D_Lab",
+    "avatar": "https://public-cdn.bblmw.com/avatar/2166180227/2025-02-14_3fec0511b426d.png",
+    "fanCount": 6,
+    "followCount": 8,
+    "isFollowed": false,
+    "isBlacklist": false,
+    "certificated": false,
+    "handle": "Toniazzi_3D_Lab",
+    "level": 16,
+    "gradeType": 2,
+    "canBeSubscribed": false,
+    "availableCreatorMembershipLevelCnt": 0,
+    "gotoPersonalHomepage": true,
+    "socialPreferenceMainSwitch": 1,
+    "blockUserChat": 1,
+    "blockUserCommentOrRatingOnModelOrProfile": 0,
+    "blockUserCommentOnPost": 0,
+    "blockUserMentionMe": 0
+  },
+  "designCreatorCustomization": {
+    "designHeader": "",
+    "designHeaderTranslated": "",
+    "designFooter": "",
+    "designFooterTranslated": ""
+  },
+  "categories": [
+    {
+      "id": 401,
+      "name": "Decor",
+      "slug": "",
+      "picUrl": "",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    },
+    {
+      "id": 400,
+      "name": "Household",
+      "slug": "",
+      "picUrl": "https://public-cdn.bambulab.com/category/household.svg",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    }
+  ],
+  "modelId": "US6e7cbc05331560",
+  "hasLike": false,
+  "hasDislike": false,
+  "hasCollect": false,
+  "instances": [
+    {
+      "id": 2246760,
+      "profileId": 505099849,
+      "profile2dId": "",
+      "status": 1,
+      "title": "0.2mm layer, 6 walls, 25% infill",
+      "titleTranslated": "",
+      "summary": "",
+      "summaryTranslated": "",
+      "createTime": "2025-12-05T13:15:36Z",
+      "updateTime": "2025-12-08T04:31:09Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "2025-12-05_43034508e0f31.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US6e7cbc05331560/505099849/instance/2025-12-05_43034508e0f31.jpg",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "N2S",
+            "devProductName": "A1",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C12",
+              "devProductName": "P1S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US6e7cbc05331560/505099849/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 5334,
+              "weight": 35,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#F7ADA6",
+                  "usedM": "11.17",
+                  "usedG": "35"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 5334,
+      "weight": 35,
+      "instanceCreator": {
+        "uid": 2166180227,
+        "name": "Toniazzi_3D_Lab",
+        "avatar": "https://public-cdn.bblmw.com/avatar/2166180227/2025-02-14_3fec0511b426d.png",
+        "fanCount": 6,
+        "followCount": 8,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "Toniazzi_3D_Lab",
+        "level": 16,
+        "gradeType": 2,
+        "canBeSubscribed": false,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/US6e7cbc05331560/505099849/instance/2025-12-05_43034508e0f31.jpg",
+      "materialCnt": 1,
+      "isDefault": false,
+      "materialColorCnt": 1,
+      "needAms": false,
+      "instanceFilaments": [
+        {
+          "type": "PLA",
+          "color": "#F7ADA6",
+          "usedM": "11.17",
+          "usedG": "35"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-05T13:15:36Z",
+      "downloadCount": 7,
+      "printCount": 2,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "2025-12-05_43034508e0f31.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US6e7cbc05331560/505099849/instance/2025-12-05_43034508e0f31.jpg",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    }
+  ],
+  "license": "Standard Digital File License",
+  "allowReCreation": false,
+  "nsfw": false,
+  "originals": [],
+  "createTime": "2025-12-05T13:15:35Z",
+  "updateTime": "2025-12-08T09:36:27Z",
+  "modelSource": 1,
+  "designExtension": {
+    "design_setting": {
+      "allowOthersProfile": false,
+      "submitAsPrivate": false,
+      "designUpdateMsg": {
+        "noticeInstanceAuthor": false,
+        "noticeDownloadUser": false,
+        "content": "",
+        "images": null
+      },
+      "makerLab": "",
+      "makerLabVersion": ""
+    },
+    "design_pictures": [
+      {
+        "name": "cover",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US6e7cbc05331560/design/2025-12-05_43034508e0f31.jpg",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "Immagine WhatsApp 2025-11-29 ore 12.25.11_a7f326de.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US6e7cbc05331560/design/2025-12-05_a2a1c89bca909.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "Immagine WhatsApp 2025-11-29 ore 12.26.05_e511b086.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US6e7cbc05331560/design/2025-12-05_b1c477a1b71b58.jpg",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "Immagine 2025-12-05 141019.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US6e7cbc05331560/design/2025-12-05_28f44d71dde9e.jpg",
+        "isRealLifePhoto": 0
+      }
+    ],
+    "design_bom": [],
+    "design_guide": [],
+    "design_other": [],
+    "model_files": [],
+    "instances_order": [],
+    "boms_needed": false,
+    "boms": [],
+    "boms_of_filaments": [],
+    "boms_of_materials": [],
+    "boms_v2": null,
+    "boms_of_filaments_v2": null,
+    "boms_of_materials_v2": null,
+    "boms_of_other_parts": "",
+    "boms_of_other_part_list": [],
+    "boms_links": [],
+    "preset": {
+      "type": "",
+      "filamentConfig": [],
+      "printerConfig": [],
+      "processConfig": [],
+      "printerSettings": [],
+      "file": {
+        "name": "",
+        "size": 0,
+        "url": ""
+      }
+    },
+    "bomsRegion": {
+      "name": "",
+      "icon": "",
+      "link": "",
+      "countries": null
+    }
+  },
+  "status": 1,
+  "defaultInstanceId": 2246760,
+  "isStaffPicked": false,
+  "pickReason": "",
+  "isPrintable": true,
+  "isOfficial": false,
+  "isPointRedeemable": false,
+  "pointRedeemDetail": {
+    "price": 0,
+    "sku": "",
+    "status": 0
+  },
+  "isAlreadyRedeemed": false,
+  "isExclusive": true,
+  "designCustomizeCount": 0,
+  "customizedByMakerLab": false,
+  "contest": {
+    "contestId": 120,
+    "rank": 0,
+    "status": 1,
+    "contestName": "Printmas 2025",
+    "contestStatus": 2,
+    "comment": ""
+  },
+  "categoryByMakerLab": "",
+  "boostInfo": {
+    "total": 0,
+    "boostDesignCnt": 0,
+    "boostDesignUserCnt": 0,
+    "canBoost": false,
+    "availableTotal": 0
+  },
+  "preset": {
+    "type": "",
+    "filamentConfig": [],
+    "printerConfig": [],
+    "processConfig": [],
+    "printerSettings": [],
+    "file": {
+      "name": "",
+      "size": 0,
+      "url": ""
+    }
+  },
+  "coverLandscape": "",
+  "coverPortrait": "https://makerworld.bblmw.com/makerworld/model/US6e7cbc05331560/design/2025-12-05_ac47b2535fe66.jpg",
+  "steps": [],
+  "cyberBrick": {
+    "cyberBrickNeeded": false,
+    "mainControlConfig": {
+      "name": "",
+      "size": 0,
+      "url": "",
+      "uniKey": "",
+      "configName": "",
+      "note": "",
+      "encodeKey": "",
+      "encodeHash": "",
+      "fileCover": "",
+      "fileCoverTitle": "",
+      "checkSumFile": "",
+      "checkSum0": ""
+    },
+    "controlConfig": null,
+    "motionConfig": null,
+    "microPython": null,
+    "microPythonType": "",
+    "isOfficialController": false,
+    "controllerCover": {
+      "isRealLifePhoto": 0
+    },
+    "switchCovers": null,
+    "cyberBrickFramework": "",
+    "firmwareVersion": "",
+    "creationProtection": "",
+    "originMicroPython": null
+  },
+  "cyberBrickNeeded": false,
+  "isFeaturedBoms": false,
+  "isFeaturedCyberBrick": false,
+  "paidSetting": {
+    "isPaid": false,
+    "crowdfunding": 0
+  },
+  "hasBacked": false,
+  "isAIGC": false,
+  "crowdfundingInfo": {
+    "projectId": 0,
+    "rewardItemId": 0,
+    "title": "",
+    "subtitle": "",
+    "image": "",
+    "slug": ""
+  },
+  "abTestVariations": {
+    "bomPositionAndPrice": 0
+  },
+  "relateDesignDetail": null,
+  "relateDesignInfo": null,
+  "licenseDescriptionInfo": {
+    "title": "This user content is licensed under a Standard Digital File License.",
+    "content": "You shall not share, sub-license, sell, rent, host, transfer, or distribute in any way the digital or 3D printed versions of this object, nor any other derivative work of this object in its digital or physical format (including - but not limited to - remixes of this object, and hosting on other digital platforms). The objects may not be used without permission in any way whatsoever in which you charge money, or collect fees."
+  },
+  "tagsOriginal": [
+    "portatovaglioli natale",
+    "portatovaglioli",
+    "decorazioni natalizie",
+    "decorazioni natalizie stampate in 3d",
+    "fiocco di neve",
+    "accessori tavola",
+    "accessori tavola natalizia",
+    "design natalizio",
+    "home decor",
+    "home decor 3d print",
+    "home decor accessory",
+    "christmas table",
+    "christmas table centerpiece",
+    "christmas table deco",
+    "christmas table decor",
+    "christmas table decoration",
+    "natale",
+    "natale 3d"
+  ]
+}

@@ -1,0 +1,579 @@
+{
+  "id": 2066140,
+  "designType": 0,
+  "title": "Flexi Snoopy - Christmas ",
+  "slug": "flexi-snoopy-christmas",
+  "titleTranslated": "",
+  "coverUrl": "https://makerworld.bblmw.com/makerworld/model/DSM00000002066140/design/2025-12-01_55f9f286908f2.jpg",
+  "summary": "<p style=\"text-align: center\">I made my own version of this adorable Character!</p><p style=\"text-align: center\"> </p><p style=\"text-align: center\"> </p><p style=\"text-align: center\">✨ To get the best results, make sure your print bed is clean and your filament is in good condition, that makes a big difference for a successful print!</p><p style=\"text-align: center\"> </p><p style=\"text-align: center\">If you have any suggestions or ideas, feel free to share them!<br><br> </p><figure class=\"image image_resized\" style=\"width: 49.99%\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002066140/design/2025-12-01_2cfb4bb3623da.jpg\"></figure>",
+  "summaryTranslated": "",
+  "likeCount": 35,
+  "collectionCount": 79,
+  "shareCount": 0,
+  "printCount": 25,
+  "commentCount": 1,
+  "downloadCount": 39,
+  "rawModelFileDownloadCount": 4,
+  "readCount": 0,
+  "tags": [
+    "peanuts",
+    "Snoopy",
+    "dog",
+    "Flexi",
+    "Toy",
+    "fidget",
+    "Fidget",
+    "miniature",
+    "character"
+  ],
+  "tagsTranslated": [
+    "peanuts",
+    "Snoopy",
+    "dog",
+    "Flexi",
+    "Toy",
+    "fidget",
+    "Fidget",
+    "miniature",
+    "character"
+  ],
+  "designCreator": {
+    "uid": 2028982353,
+    "name": "Voxel Studio",
+    "avatar": "https://public-cdn.bblmw.com/avatar/2028982353/2025-06-13_b39fa4ec1977c.png",
+    "fanCount": 624,
+    "followCount": 12,
+    "isFollowed": false,
+    "isBlacklist": false,
+    "certificated": false,
+    "handle": "voxelremesh",
+    "level": 14,
+    "gradeType": 2,
+    "canBeSubscribed": false,
+    "availableCreatorMembershipLevelCnt": 0,
+    "gotoPersonalHomepage": true,
+    "socialPreferenceMainSwitch": 1,
+    "blockUserChat": 1,
+    "blockUserCommentOrRatingOnModelOrProfile": 0,
+    "blockUserCommentOnPost": 0,
+    "blockUserMentionMe": 0
+  },
+  "designCreatorCustomization": {
+    "designHeader": "<p style=\"text-align:center;\">&nbsp;</p><h2 style=\"text-align:center;\"><strong>Hey friends!</strong></h2><p>&nbsp;</p><p style=\"text-align:center;\">Love cute flexis? I'm releasing a full collection — follow now and stay tuned!<br><br>&nbsp;</p><boostme><boosttitle>Boost Me</boosttitle><boostcontent>✨ Want to see more models like this? Your support helps me create more models and keep sharing cool designs for free 💪✨</boostcontent></boostme><p>&nbsp;</p><p style=\"text-align:center;\">&nbsp;</p><p style=\"text-align:center;\">&nbsp;</p><p style=\"text-align:center;\">&nbsp;</p><p style=\"text-align:center;\">&nbsp;</p>",
+    "designHeaderTranslated": "",
+    "designFooter": "",
+    "designFooterTranslated": ""
+  },
+  "categories": [
+    {
+      "id": 801,
+      "name": "Characters",
+      "slug": "",
+      "picUrl": "",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    },
+    {
+      "id": 800,
+      "name": "Toys & Games",
+      "slug": "",
+      "picUrl": "https://public-cdn.bambulab.com/category/toygames.svg",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    }
+  ],
+  "modelId": "USa11892a9c277c0",
+  "hasLike": false,
+  "hasDislike": false,
+  "hasCollect": false,
+  "instances": [
+    {
+      "id": 2231326,
+      "profileId": 499958396,
+      "profile2dId": "",
+      "status": 1,
+      "title": "Multicolor 0.2mm layer, 3 walls, 15% infill",
+      "titleTranslated": "",
+      "summary": "<p>0.20 Layer Height<br>Lightning infill<br>No support</p>",
+      "summaryTranslated": "",
+      "createTime": "2025-12-02T00:04:27Z",
+      "updateTime": "2025-12-08T05:59:22Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "IMG_20251130_142519.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/USa11892a9c277c0/499958396/instance/2025-12-01_fb2dcc1f98dea.jpg",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "N1",
+            "devProductName": "A1 mini",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N2S",
+              "devProductName": "A1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C12",
+              "devProductName": "P1S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USa11892a9c277c0/499958396/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 37193,
+              "weight": 179,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "36.80",
+                  "usedG": "112"
+                },
+                {
+                  "id": "3",
+                  "type": "PLA",
+                  "color": "#FF0000",
+                  "usedM": "12.63",
+                  "usedG": "39"
+                },
+                {
+                  "id": "4",
+                  "type": "PLA",
+                  "color": "#000000",
+                  "usedM": "9.18",
+                  "usedG": "28"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 2,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_2.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USa11892a9c277c0/499958396/instance/plate_2.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 2918,
+              "weight": 13,
+              "filaments": [
+                {
+                  "id": "3",
+                  "type": "PLA",
+                  "color": "#FF0000",
+                  "usedM": "4.19",
+                  "usedG": "13"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 40111,
+      "weight": 192,
+      "instanceCreator": {
+        "uid": 2028982353,
+        "name": "Voxel Studio",
+        "avatar": "https://public-cdn.bblmw.com/avatar/2028982353/2025-06-13_b39fa4ec1977c.png",
+        "fanCount": 624,
+        "followCount": 12,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "voxelremesh",
+        "level": 14,
+        "gradeType": 2,
+        "canBeSubscribed": false,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/USa11892a9c277c0/499958396/instance/2025-12-01_fb2dcc1f98dea.jpg",
+      "materialCnt": 3,
+      "isDefault": false,
+      "materialColorCnt": 3,
+      "needAms": true,
+      "instanceFilaments": [
+        {
+          "type": "PLA",
+          "color": "#FFFFFF",
+          "usedM": "36.80",
+          "usedG": "112"
+        },
+        {
+          "type": "PLA",
+          "color": "#FF0000",
+          "usedM": "16.82",
+          "usedG": "52"
+        },
+        {
+          "type": "PLA",
+          "color": "#000000",
+          "usedM": "9.18",
+          "usedG": "28"
+        }
+      ],
+      "ratingScoreTotal": 5,
+      "ratingCount": 1,
+      "score": 0.42647560559535996,
+      "publishTime": "2025-12-02T00:04:27Z",
+      "downloadCount": 36,
+      "printCount": 25,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "IMG_20251130_142519.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/USa11892a9c277c0/499958396/instance/2025-12-01_fb2dcc1f98dea.jpg",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    }
+  ],
+  "license": "Standard Digital File License",
+  "allowReCreation": false,
+  "nsfw": false,
+  "originals": [],
+  "createTime": "2025-12-01T23:38:54Z",
+  "updateTime": "2025-12-08T05:59:22Z",
+  "modelSource": 1,
+  "designExtension": {
+    "design_setting": {
+      "allowOthersProfile": false,
+      "submitAsPrivate": false,
+      "designUpdateMsg": {
+        "noticeInstanceAuthor": false,
+        "noticeDownloadUser": false,
+        "content": "",
+        "images": null
+      },
+      "makerLab": "",
+      "makerLabVersion": ""
+    },
+    "design_pictures": [
+      {
+        "name": "cover",
+        "url": "https://makerworld.bblmw.com/makerworld/model/DSM00000002066140/design/2025-12-01_55f9f286908f2.jpg",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "IMG_20251130_142518.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/DSM00000002066140/design/2025-12-01_7c29be6bae687.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "IMG_20251130_142654.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/DSM00000002066140/design/2025-12-01_ecd104273b076.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "IMG_20251130_142526.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/DSM00000002066140/design/2025-12-01_be818ba21768e.jpg",
+        "isRealLifePhoto": 1
+      }
+    ],
+    "design_bom": [],
+    "design_guide": [],
+    "design_other": [],
+    "model_files": [
+      {
+        "thumbnailName": "snoopy_navidad.jpeg",
+        "thumbnailSize": 0,
+        "thumbnailUrl": "",
+        "modelName": "snoopy.3mf",
+        "modelSize": 10238478,
+        "modelUrl": "",
+        "modelType": "3mf",
+        "modelUpdateTime": "2025-12-01T23:15:58.295Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "9668a352-f233-49ce-bd1c-50b6abe4fd3f",
+        "children": null
+      }
+    ],
+    "instances_order": [],
+    "boms_needed": false,
+    "boms": [],
+    "boms_of_filaments": [],
+    "boms_of_materials": [],
+    "boms_v2": null,
+    "boms_of_filaments_v2": null,
+    "boms_of_materials_v2": null,
+    "boms_of_other_parts": "",
+    "boms_of_other_part_list": [],
+    "boms_links": [],
+    "preset": {
+      "type": "",
+      "filamentConfig": [],
+      "printerConfig": [],
+      "processConfig": [],
+      "printerSettings": [],
+      "file": {
+        "name": "",
+        "size": 0,
+        "url": ""
+      }
+    },
+    "bomsRegion": {
+      "name": "",
+      "icon": "",
+      "link": "",
+      "countries": null
+    }
+  },
+  "status": 1,
+  "defaultInstanceId": 2231326,
+  "isStaffPicked": false,
+  "pickReason": "",
+  "isPrintable": true,
+  "isOfficial": false,
+  "isPointRedeemable": false,
+  "pointRedeemDetail": {
+    "price": 0,
+    "sku": "",
+    "status": 0
+  },
+  "isAlreadyRedeemed": false,
+  "isExclusive": true,
+  "designCustomizeCount": 0,
+  "customizedByMakerLab": false,
+  "contest": {
+    "contestId": 120,
+    "rank": 0,
+    "status": 1,
+    "contestName": "Printmas 2025",
+    "contestStatus": 2,
+    "comment": ""
+  },
+  "categoryByMakerLab": "",
+  "boostInfo": {
+    "total": 3,
+    "boostDesignCnt": 0,
+    "boostDesignUserCnt": 0,
+    "canBoost": false,
+    "availableTotal": 0
+  },
+  "preset": {
+    "type": "",
+    "filamentConfig": [],
+    "printerConfig": [],
+    "processConfig": [],
+    "printerSettings": [],
+    "file": {
+      "name": "",
+      "size": 0,
+      "url": ""
+    }
+  },
+  "coverLandscape": "",
+  "coverPortrait": "https://makerworld.bblmw.com/makerworld/model/DSM00000002066140/design/2025-12-01_1c075c2f2a18a.jpg",
+  "steps": [],
+  "cyberBrick": {
+    "cyberBrickNeeded": false,
+    "mainControlConfig": {
+      "name": "",
+      "size": 0,
+      "url": "",
+      "uniKey": "",
+      "configName": "",
+      "note": "",
+      "encodeKey": "",
+      "encodeHash": "",
+      "fileCover": "",
+      "fileCoverTitle": "",
+      "checkSumFile": "",
+      "checkSum0": ""
+    },
+    "controlConfig": null,
+    "motionConfig": null,
+    "microPython": null,
+    "microPythonType": "",
+    "isOfficialController": false,
+    "controllerCover": {
+      "isRealLifePhoto": 0
+    },
+    "switchCovers": null,
+    "cyberBrickFramework": "",
+    "firmwareVersion": "",
+    "creationProtection": "",
+    "originMicroPython": null
+  },
+  "cyberBrickNeeded": false,
+  "isFeaturedBoms": false,
+  "isFeaturedCyberBrick": false,
+  "paidSetting": {
+    "isPaid": false,
+    "crowdfunding": 0
+  },
+  "hasBacked": false,
+  "isAIGC": false,
+  "crowdfundingInfo": {
+    "projectId": 0,
+    "rewardItemId": 0,
+    "title": "",
+    "subtitle": "",
+    "image": "",
+    "slug": ""
+  },
+  "abTestVariations": {
+    "bomPositionAndPrice": 0
+  },
+  "relateDesignDetail": null,
+  "relateDesignInfo": null,
+  "licenseDescriptionInfo": {
+    "title": "This user content is licensed under a Standard Digital File License.",
+    "content": "You shall not share, sub-license, sell, rent, host, transfer, or distribute in any way the digital or 3D printed versions of this object, nor any other derivative work of this object in its digital or physical format (including - but not limited to - remixes of this object, and hosting on other digital platforms). The objects may not be used without permission in any way whatsoever in which you charge money, or collect fees."
+  },
+  "tagsOriginal": [
+    "peanuts",
+    "Snoopy",
+    "dog",
+    "Flexi",
+    "Toy",
+    "fidget",
+    "Fidget",
+    "miniature",
+    "character"
+  ]
+}

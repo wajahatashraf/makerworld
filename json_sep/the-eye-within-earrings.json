@@ -1,0 +1,503 @@
+{
+  "id": 2079525,
+  "designType": 0,
+  "title": "The Eye Within Earrings",
+  "slug": "the-eye-within-earrings",
+  "titleTranslated": "",
+  "coverUrl": "https://makerworld.bblmw.com/makerworld/model/USed8e42deafcaf6/design/2025-12-05_2c7986b1a4d558.png",
+  "summary": "<p>The Eye Within gazes beyond sight a symbol of intuition, mystery, and inner clarity. Its flowing lines echo the rhythm of thought and emotion, while the central oval invites reflection. Whether seen as a talisman, a portal, or a whisper of identity, this design speaks in silence, drawing the viewer into a space where perception becomes poetry.</p><p>&nbsp;</p><p>If you like my earrings you can visit<strong> </strong><a target=\"_blank\" rel=\"noopener noreferrer ugc\" href=\"https://makerworld.com/en/collections/5006434\"><strong>my earrings collection</strong></a><br> </p>",
+  "summaryTranslated": "",
+  "likeCount": 4,
+  "collectionCount": 11,
+  "shareCount": 0,
+  "printCount": 2,
+  "commentCount": 0,
+  "downloadCount": 5,
+  "rawModelFileDownloadCount": 0,
+  "readCount": 0,
+  "tags": [
+    "earring",
+    "earrings",
+    "fashion",
+    "jewelry",
+    "beauty",
+    "modern",
+    "elegant",
+    "cute",
+    "gift",
+    "accessories",
+    "festive"
+  ],
+  "tagsTranslated": [
+    "earring",
+    "earrings",
+    "fashion",
+    "jewelry",
+    "beauty",
+    "modern",
+    "elegant",
+    "cute",
+    "gift",
+    "accessories",
+    "festive"
+  ],
+  "designCreator": {
+    "uid": 1377511429,
+    "name": "webbuster",
+    "avatar": "https://public-cdn.bblmw.com/avatar/1377511429/2024-03-22_eafa4b946624f8.jpg",
+    "fanCount": 2588,
+    "followCount": 45,
+    "isFollowed": false,
+    "isBlacklist": false,
+    "certificated": false,
+    "handle": "alex.rogojan",
+    "level": 30,
+    "gradeType": 4,
+    "canBeSubscribed": true,
+    "availableCreatorMembershipLevelCnt": 1,
+    "gotoPersonalHomepage": true,
+    "socialPreferenceMainSwitch": 1,
+    "blockUserChat": 1,
+    "blockUserCommentOrRatingOnModelOrProfile": 0,
+    "blockUserCommentOnPost": 0,
+    "blockUserMentionMe": 0
+  },
+  "designCreatorCustomization": {
+    "designHeader": "",
+    "designHeaderTranslated": "",
+    "designFooter": "<p>&nbsp;</p><p>&nbsp;</p><p><strong>Monetize Your Passion: Profit with Commercial Licensing!</strong></p><commercialme><commercialtitle>Membership</commercialtitle><commercialcontent>Don't miss this opportunity to grow your business and leverage unique designs with commercial licensing! Subscribe now and start selling! 🚀 Thank you, and wishing you great success!</commercialcontent></commercialme><boostme><boosttitle>Boost Me</boosttitle><boostcontent>Enjoyed the model? A small boost goes a long way — thank you for the support!</boostcontent></boostme>",
+    "designFooterTranslated": ""
+  },
+  "categories": [
+    {
+      "id": 206,
+      "name": "Earrings",
+      "slug": "",
+      "picUrl": "",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    },
+    {
+      "id": 200,
+      "name": "Fashion",
+      "slug": "",
+      "picUrl": "https://public-cdn.bambulab.com/category/fashion.svg",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    }
+  ],
+  "modelId": "USed8e42deafcaf6",
+  "hasLike": false,
+  "hasDislike": false,
+  "hasCollect": false,
+  "instances": [
+    {
+      "id": 2246840,
+      "profileId": 505125243,
+      "profile2dId": "",
+      "status": 1,
+      "title": "0.2mm layer, 2 walls, 25% infill",
+      "titleTranslated": "",
+      "summary": "",
+      "summaryTranslated": "",
+      "createTime": "2025-12-05T13:36:58Z",
+      "updateTime": "2025-12-07T05:53:28Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "20251205_151904.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/USed8e42deafcaf6/505125243/instance/2025-12-05_b69a1cf9fa284.jpg",
+              "isRealLifePhoto": 1
+            },
+            {
+              "name": "2025-12-05_2c7986b1a4d558.png",
+              "url": "https://makerworld.bblmw.com/makerworld/model/USed8e42deafcaf6/505125243/instance/2025-12-05_2c7986b1a4d558.png",
+              "isRealLifePhoto": -1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "N1",
+            "devProductName": "A1 mini",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C12",
+              "devProductName": "P1S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N2S",
+              "devProductName": "A1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USed8e42deafcaf6/505125243/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 1236,
+              "weight": 3,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#000000",
+                  "usedM": "0.64",
+                  "usedG": "3"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 1236,
+      "weight": 3,
+      "instanceCreator": {
+        "uid": 1377511429,
+        "name": "webbuster",
+        "avatar": "https://public-cdn.bblmw.com/avatar/1377511429/2024-03-22_eafa4b946624f8.jpg",
+        "fanCount": 2588,
+        "followCount": 45,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "alex.rogojan",
+        "level": 30,
+        "gradeType": 4,
+        "canBeSubscribed": true,
+        "availableCreatorMembershipLevelCnt": 1,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/USed8e42deafcaf6/505125243/instance/2025-12-05_b69a1cf9fa284.jpg",
+      "materialCnt": 1,
+      "isDefault": false,
+      "materialColorCnt": 1,
+      "needAms": false,
+      "instanceFilaments": [
+        {
+          "type": "PLA",
+          "color": "#000000",
+          "usedM": "0.64",
+          "usedG": "3"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-05T13:36:51Z",
+      "downloadCount": 5,
+      "printCount": 2,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "20251205_151904.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/USed8e42deafcaf6/505125243/instance/2025-12-05_b69a1cf9fa284.jpg",
+          "isRealLifePhoto": 1
+        },
+        {
+          "name": "2025-12-05_2c7986b1a4d558.png",
+          "url": "https://makerworld.bblmw.com/makerworld/model/USed8e42deafcaf6/505125243/instance/2025-12-05_2c7986b1a4d558.png",
+          "isRealLifePhoto": -1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    }
+  ],
+  "license": "BY-NC-SA",
+  "allowReCreation": true,
+  "nsfw": false,
+  "originals": [],
+  "createTime": "2025-12-05T13:36:51Z",
+  "updateTime": "2025-12-07T18:08:12Z",
+  "modelSource": 1,
+  "designExtension": {
+    "design_setting": {
+      "allowOthersProfile": false,
+      "submitAsPrivate": false,
+      "designUpdateMsg": {
+        "noticeInstanceAuthor": false,
+        "noticeDownloadUser": false,
+        "content": "",
+        "images": null
+      },
+      "makerLab": "",
+      "makerLabVersion": ""
+    },
+    "design_pictures": [
+      {
+        "name": "cover",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USed8e42deafcaf6/design/2025-12-05_2c7986b1a4d558.png",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "20251205_151929.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USed8e42deafcaf6/design/2025-12-05_55db5dc44aefd.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "20251205_151904.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USed8e42deafcaf6/design/2025-12-05_c6fc42e0d1c7e8.jpg",
+        "isRealLifePhoto": 1
+      }
+    ],
+    "design_bom": [],
+    "design_guide": [],
+    "design_other": [],
+    "model_files": [],
+    "instances_order": [],
+    "boms_needed": false,
+    "boms": [],
+    "boms_of_filaments": [],
+    "boms_of_materials": [],
+    "boms_v2": null,
+    "boms_of_filaments_v2": null,
+    "boms_of_materials_v2": null,
+    "boms_of_other_parts": "",
+    "boms_of_other_part_list": [],
+    "boms_links": [],
+    "preset": {
+      "type": "",
+      "filamentConfig": [],
+      "printerConfig": [],
+      "processConfig": [],
+      "printerSettings": [],
+      "file": {
+        "name": "",
+        "size": 0,
+        "url": ""
+      }
+    },
+    "bomsRegion": {
+      "name": "",
+      "icon": "",
+      "link": "",
+      "countries": null
+    }
+  },
+  "status": 1,
+  "defaultInstanceId": 2246840,
+  "isStaffPicked": false,
+  "pickReason": "",
+  "isPrintable": true,
+  "isOfficial": false,
+  "isPointRedeemable": false,
+  "pointRedeemDetail": {
+    "price": 0,
+    "sku": "",
+    "status": 0
+  },
+  "isAlreadyRedeemed": false,
+  "isExclusive": false,
+  "designCustomizeCount": 0,
+  "customizedByMakerLab": false,
+  "contest": {
+    "contestId": 0,
+    "rank": 0,
+    "status": 0,
+    "contestName": "",
+    "contestStatus": 0,
+    "comment": ""
+  },
+  "categoryByMakerLab": "",
+  "boostInfo": {
+    "total": 0,
+    "boostDesignCnt": 0,
+    "boostDesignUserCnt": 0,
+    "canBoost": false,
+    "availableTotal": 0
+  },
+  "preset": {
+    "type": "",
+    "filamentConfig": [],
+    "printerConfig": [],
+    "processConfig": [],
+    "printerSettings": [],
+    "file": {
+      "name": "",
+      "size": 0,
+      "url": ""
+    }
+  },
+  "coverLandscape": "",
+  "coverPortrait": "https://makerworld.bblmw.com/makerworld/model/USed8e42deafcaf6/design/2025-12-05_d5af1eba0cc278.png",
+  "steps": [],
+  "cyberBrick": {
+    "cyberBrickNeeded": false,
+    "mainControlConfig": {
+      "name": "",
+      "size": 0,
+      "url": "",
+      "uniKey": "",
+      "configName": "",
+      "note": "",
+      "encodeKey": "",
+      "encodeHash": "",
+      "fileCover": "",
+      "fileCoverTitle": "",
+      "checkSumFile": "",
+      "checkSum0": ""
+    },
+    "controlConfig": null,
+    "motionConfig": null,
+    "microPython": null,
+    "microPythonType": "",
+    "isOfficialController": false,
+    "controllerCover": {
+      "isRealLifePhoto": 0
+    },
+    "switchCovers": null,
+    "cyberBrickFramework": "",
+    "firmwareVersion": "",
+    "creationProtection": "",
+    "originMicroPython": null
+  },
+  "cyberBrickNeeded": false,
+  "isFeaturedBoms": false,
+  "isFeaturedCyberBrick": false,
+  "paidSetting": {
+    "isPaid": false,
+    "crowdfunding": 0
+  },
+  "hasBacked": false,
+  "isAIGC": false,
+  "crowdfundingInfo": {
+    "projectId": 0,
+    "rewardItemId": 0,
+    "title": "",
+    "subtitle": "",
+    "image": "",
+    "slug": ""
+  },
+  "abTestVariations": {
+    "bomPositionAndPrice": 0
+  },
+  "relateDesignDetail": null,
+  "relateDesignInfo": null,
+  "licenseDescriptionInfo": {
+    "title": "",
+    "content": ""
+  },
+  "tagsOriginal": [
+    "earring",
+    "earrings",
+    "fashion",
+    "jewelry",
+    "beauty",
+    "modern",
+    "elegant",
+    "cute",
+    "gift",
+    "accessories",
+    "festive"
+  ]
+}

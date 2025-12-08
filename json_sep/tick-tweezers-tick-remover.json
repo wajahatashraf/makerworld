@@ -1,0 +1,531 @@
+{
+  "id": 2065503,
+  "designType": 0,
+  "title": "Tick Tweezers / Tick Remover",
+  "slug": "tick-tweezers-tick-remover",
+  "titleTranslated": "Tick Tweezers / Tick Remover",
+  "coverUrl": "https://makerworld.bblmw.com/makerworld/model/USa0ab54bf1907a6/design/2025-12-01_d869ef06d4d0a8.jpg",
+  "summary": "<p>Un tire tique à emporter partout avec vous, pour vous ou vos animaux de compagnie.</p><p>Je vais souvent dans la foret (randonnée et trail principalement), et j&#39;ai donc quelques fois dans l&#39;année des tiques car la région en comporte beaucoup.</p><p>&nbsp;</p><p>Ici imprimé en PLA, je vous conseil d&#39;en mettre au moins deux sur le plateau pour un meilleur refroidissement, ainsi que de vérifier que le tire tiques est bien rempli à 100%. vous pouvez aussi choisir d&#39;autres matières plus robustes suivant votre utilisation.</p><p>&nbsp;</p><p>Ne conviendra pas pour les tiques juvéniles (même les micro pinces du commerce ne suffisent pas).</p><p>A n&#39;utiliser que si vous connaissez les risques et la façon d&#39;utiliser cet outil, il faut être soigneux pour manipuler une tique.</p>",
+  "summaryTranslated": "<p>A tick remover to take everywhere with you, for yourself or your pets.</p><p>I often go into the forest (hiking and trail running mainly), and so I get ticks a few times a year because the region has a lot of them.</p><p>&nbsp;</p><p>Printed here in PLA, I advise you to place at least two on the build plate for better cooling, and to check that the tick remover is 100% filled. You can also choose other more robust materials depending on your use.</p><p>&nbsp;</p><p>Will not be suitable for juvenile ticks (even commercial micro tweezers are not sufficient).</p><p>Only use if you know the risks and how to use this tool; care must be taken when handling a tick.</p>",
+  "likeCount": 19,
+  "collectionCount": 17,
+  "shareCount": 0,
+  "printCount": 7,
+  "commentCount": 0,
+  "downloadCount": 34,
+  "rawModelFileDownloadCount": 22,
+  "readCount": 0,
+  "tags": [
+    "ticks",
+    "tique",
+    "animaux",
+    "dog",
+    "Cat",
+    "dog",
+    "chat",
+    "running",
+    "trail",
+    "randonnee",
+    "hike"
+  ],
+  "tagsTranslated": [
+    "ticks",
+    "tique",
+    "animaux",
+    "dog",
+    "Cat",
+    "dog",
+    "chat",
+    "running",
+    "trail",
+    "randonnee",
+    "hike"
+  ],
+  "designCreator": {
+    "uid": 843680181,
+    "name": "Mitsu3D",
+    "avatar": "https://public-cdn.bblmw.com/avatar/843680181/2024-12-16_1702c63d61992.jpg",
+    "fanCount": 209,
+    "followCount": 8,
+    "isFollowed": false,
+    "isBlacklist": false,
+    "certificated": false,
+    "handle": "Mitsu3D",
+    "level": 21,
+    "gradeType": 3,
+    "canBeSubscribed": false,
+    "availableCreatorMembershipLevelCnt": 0,
+    "gotoPersonalHomepage": true,
+    "socialPreferenceMainSwitch": 1,
+    "blockUserChat": 1,
+    "blockUserCommentOrRatingOnModelOrProfile": 0,
+    "blockUserCommentOnPost": 0,
+    "blockUserMentionMe": 0
+  },
+  "designCreatorCustomization": {
+    "designHeader": "<boostme><boosttitle>Boost Me</boosttitle><boostcontent>Si vous voulez m'aidez un peu, un simple petit boost fait toujours plaisir ;-)</boostcontent></boostme>",
+    "designHeaderTranslated": "<boostme><boosttitle>Boost Me</boosttitle><boostcontent>If you want to help me a little, a simple boost is always appreciated ;-)</boostcontent></boostme>",
+    "designFooter": "",
+    "designFooterTranslated": ""
+  },
+  "categories": [
+    {
+      "id": 405,
+      "name": "Pets",
+      "slug": "",
+      "picUrl": "",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    },
+    {
+      "id": 400,
+      "name": "Household",
+      "slug": "",
+      "picUrl": "https://public-cdn.bambulab.com/category/household.svg",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    }
+  ],
+  "modelId": "USa0ab54bf1907a6",
+  "hasLike": false,
+  "hasDislike": false,
+  "hasCollect": false,
+  "instances": [
+    {
+      "id": 2230473,
+      "profileId": 499697449,
+      "profile2dId": "",
+      "status": 1,
+      "title": "0.2mm layer, 2 walls, 15% infill",
+      "titleTranslated": "",
+      "summary": "",
+      "summaryTranslated": "",
+      "createTime": "2025-12-01T20:14:15Z",
+      "updateTime": "2025-12-07T14:28:57Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "2025-12-01_d869ef06d4d0a8.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/USa0ab54bf1907a6/499697449/instance/2025-12-01_d869ef06d4d0a8.jpg",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "O1D",
+            "devProductName": "H2D",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N2S",
+              "devProductName": "A1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C12",
+              "devProductName": "P1S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N1",
+              "devProductName": "A1 mini",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USa0ab54bf1907a6/499697449/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 1251,
+              "weight": 2,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "0.66",
+                  "usedG": "2"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 1251,
+      "weight": 2,
+      "instanceCreator": {
+        "uid": 843680181,
+        "name": "Mitsu3D",
+        "avatar": "https://public-cdn.bblmw.com/avatar/843680181/2024-12-16_1702c63d61992.jpg",
+        "fanCount": 209,
+        "followCount": 8,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "Mitsu3D",
+        "level": 21,
+        "gradeType": 3,
+        "canBeSubscribed": false,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/USa0ab54bf1907a6/499697449/instance/2025-12-01_d869ef06d4d0a8.jpg",
+      "materialCnt": 1,
+      "isDefault": false,
+      "materialColorCnt": 1,
+      "needAms": false,
+      "instanceFilaments": [
+        {
+          "type": "PLA",
+          "color": "#FFFFFF",
+          "usedM": "0.66",
+          "usedG": "2"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-01T20:14:13Z",
+      "downloadCount": 12,
+      "printCount": 7,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "2025-12-01_d869ef06d4d0a8.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/USa0ab54bf1907a6/499697449/instance/2025-12-01_d869ef06d4d0a8.jpg",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    }
+  ],
+  "license": "Standard Digital File License",
+  "allowReCreation": false,
+  "nsfw": false,
+  "originals": [],
+  "createTime": "2025-12-01T20:14:13Z",
+  "updateTime": "2025-12-07T21:56:24Z",
+  "modelSource": 1,
+  "designExtension": {
+    "design_setting": {
+      "allowOthersProfile": false,
+      "submitAsPrivate": false,
+      "designUpdateMsg": {
+        "noticeInstanceAuthor": false,
+        "noticeDownloadUser": false,
+        "content": "",
+        "images": null
+      },
+      "makerLab": "",
+      "makerLabVersion": ""
+    },
+    "design_pictures": [
+      {
+        "name": "cover",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USa0ab54bf1907a6/design/2025-12-01_d869ef06d4d0a8.jpg",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "20251201_210331.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USa0ab54bf1907a6/design/2025-12-01_d7c4d963fdeb5.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "20251201_210335.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USa0ab54bf1907a6/design/2025-12-01_9c5d875f8e957.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "20251201_210342.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USa0ab54bf1907a6/design/2025-12-01_fb3bb8781077b.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "20251201_210346.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/USa0ab54bf1907a6/design/2025-12-01_2c8d0fb3cec5c.jpg",
+        "isRealLifePhoto": 1
+      }
+    ],
+    "design_bom": [],
+    "design_guide": [],
+    "design_other": [],
+    "model_files": [
+      {
+        "thumbnailName": "Tire tiques.jpeg",
+        "thumbnailSize": 0,
+        "thumbnailUrl": "",
+        "modelName": "Tire tiques.3mf",
+        "modelSize": 219010,
+        "modelUrl": "",
+        "modelType": "3mf",
+        "modelUpdateTime": "2025-12-01T20:07:49.386Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "f3165960-9646-4f01-b96e-28e0616d7a83",
+        "children": null
+      }
+    ],
+    "instances_order": [],
+    "boms_needed": false,
+    "boms": [],
+    "boms_of_filaments": [],
+    "boms_of_materials": [],
+    "boms_v2": null,
+    "boms_of_filaments_v2": null,
+    "boms_of_materials_v2": null,
+    "boms_of_other_parts": "",
+    "boms_of_other_part_list": [],
+    "boms_links": [],
+    "preset": {
+      "type": "",
+      "filamentConfig": [],
+      "printerConfig": [],
+      "processConfig": [],
+      "printerSettings": [],
+      "file": {
+        "name": "",
+        "size": 0,
+        "url": ""
+      }
+    },
+    "bomsRegion": {
+      "name": "",
+      "icon": "",
+      "link": "",
+      "countries": null
+    }
+  },
+  "status": 1,
+  "defaultInstanceId": 2230473,
+  "isStaffPicked": false,
+  "pickReason": "",
+  "isPrintable": true,
+  "isOfficial": false,
+  "isPointRedeemable": false,
+  "pointRedeemDetail": {
+    "price": 0,
+    "sku": "",
+    "status": 0
+  },
+  "isAlreadyRedeemed": false,
+  "isExclusive": false,
+  "designCustomizeCount": 0,
+  "customizedByMakerLab": false,
+  "contest": {
+    "contestId": 0,
+    "rank": 0,
+    "status": 0,
+    "contestName": "",
+    "contestStatus": 0,
+    "comment": ""
+  },
+  "categoryByMakerLab": "",
+  "boostInfo": {
+    "total": 0,
+    "boostDesignCnt": 0,
+    "boostDesignUserCnt": 0,
+    "canBoost": false,
+    "availableTotal": 0
+  },
+  "preset": {
+    "type": "",
+    "filamentConfig": [],
+    "printerConfig": [],
+    "processConfig": [],
+    "printerSettings": [],
+    "file": {
+      "name": "",
+      "size": 0,
+      "url": ""
+    }
+  },
+  "coverLandscape": "",
+  "coverPortrait": "https://makerworld.bblmw.com/makerworld/model/USa0ab54bf1907a6/design/2025-12-01_e45e0d7ca7bb98.jpg",
+  "steps": [],
+  "cyberBrick": {
+    "cyberBrickNeeded": false,
+    "mainControlConfig": {
+      "name": "",
+      "size": 0,
+      "url": "",
+      "uniKey": "",
+      "configName": "",
+      "note": "",
+      "encodeKey": "",
+      "encodeHash": "",
+      "fileCover": "",
+      "fileCoverTitle": "",
+      "checkSumFile": "",
+      "checkSum0": ""
+    },
+    "controlConfig": null,
+    "motionConfig": null,
+    "microPython": null,
+    "microPythonType": "",
+    "isOfficialController": false,
+    "controllerCover": {
+      "isRealLifePhoto": 0
+    },
+    "switchCovers": null,
+    "cyberBrickFramework": "",
+    "firmwareVersion": "",
+    "creationProtection": "",
+    "originMicroPython": null
+  },
+  "cyberBrickNeeded": false,
+  "isFeaturedBoms": false,
+  "isFeaturedCyberBrick": false,
+  "paidSetting": {
+    "isPaid": false,
+    "crowdfunding": 0
+  },
+  "hasBacked": false,
+  "isAIGC": false,
+  "crowdfundingInfo": {
+    "projectId": 0,
+    "rewardItemId": 0,
+    "title": "",
+    "subtitle": "",
+    "image": "",
+    "slug": ""
+  },
+  "abTestVariations": {
+    "bomPositionAndPrice": 0
+  },
+  "relateDesignDetail": null,
+  "relateDesignInfo": null,
+  "licenseDescriptionInfo": {
+    "title": "This user content is licensed under a Standard Digital File License.",
+    "content": "You shall not share, sub-license, sell, rent, host, transfer, or distribute in any way the digital or 3D printed versions of this object, nor any other derivative work of this object in its digital or physical format (including - but not limited to - remixes of this object, and hosting on other digital platforms). The objects may not be used without permission in any way whatsoever in which you charge money, or collect fees."
+  },
+  "tagsOriginal": [
+    "tiques",
+    "tique",
+    "animaux",
+    "dog",
+    "Cat",
+    "chien",
+    "chat",
+    "running",
+    "trail",
+    "randonnee",
+    "hike"
+  ]
+}

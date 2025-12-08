@@ -1,0 +1,591 @@
+{
+  "id": 2075168,
+  "designType": 0,
+  "title": "Yingfeng - Romantic Balloon Dimoo - New Face (Face only - fully compatible with Yingfeng's parts)",
+  "slug": "yingfeng-romantic-balloon-dimoo-new-face-face-only",
+  "titleTranslated": "Yingfeng - Romantic Balloon Dimoo - New Face (Face only - fully compatible with Yingfeng's parts)",
+  "coverUrl": "https://makerworld.bblmw.com/makerworld/model/US6b2f4a35833e1e/design/2025-12-04_1ac6a33cea1dd.jpg",
+  "summary": "<h2><span style=\"color: #E14747\">此模型。适配影枫的dimoo浪漫气球。仅仅只有脸，为可替换脸蛋。更加的多样性。配色那些也在这里。如需了解详情：</span><a target=\"_blank\" rel=\"noopener noreferrer ugc\" href=\"https://makerworld.com.cn/zh/models/1855118-dimoolang-man-qi-qiu-quan-fen-jian-ban-ben-wu-xu-a#profileId-2053134\">请点击这里！</a></h2><h2>安装完成后的对比图！（左边的为此链接的脸，和原版对比）</h2><figure class=\"image\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002075168/design/2025-12-04_73cdaf9088d14.jpg\"></figure>",
+  "summaryTranslated": "<h2><span style=\"color: #E14747\">This model is adapted for Yingfeng's Dimoo Romantic Balloon. It only has faces, which are replaceable faces. More variety. Color schemes are also here. For more details: </span><a target=\"_blank\" rel=\"noopener noreferrer ugc\" href=\"https://makerworld.com.cn/zh/models/1855118-dimoolang-man-qi-qiu-quan-fen-jian-ban-ben-wu-xu-a#profileId-2053134\">Click here!</a></h2><h2>Comparison after installation! (The face on the left is from this link, compared to the original)</h2><figure class=\"image\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002075168/design/2025-12-04_73cdaf9088d14.jpg\"></figure>",
+  "likeCount": 11,
+  "collectionCount": 18,
+  "shareCount": 0,
+  "printCount": 1,
+  "commentCount": 0,
+  "downloadCount": 3,
+  "rawModelFileDownloadCount": 1,
+  "readCount": 0,
+  "tags": [
+    "dimoo",
+    "Balloon",
+    "Romance",
+    "'Adorable'",
+    "Cute"
+  ],
+  "tagsTranslated": [
+    "dimoo",
+    "Balloon",
+    "Romance",
+    "'Adorable'",
+    "Cute"
+  ],
+  "designCreator": {
+    "uid": 3879080316,
+    "name": "lengfeng",
+    "avatar": "https://public-cdn.bblmw.com/avatar/3879080316/2025-08-06_d4c1b68e520488.jpg",
+    "fanCount": 3159,
+    "followCount": 2,
+    "isFollowed": false,
+    "isBlacklist": false,
+    "certificated": false,
+    "handle": "lengfeng",
+    "level": 22,
+    "gradeType": 3,
+    "canBeSubscribed": false,
+    "availableCreatorMembershipLevelCnt": 0,
+    "gotoPersonalHomepage": true,
+    "socialPreferenceMainSwitch": 1,
+    "blockUserChat": 1,
+    "blockUserCommentOrRatingOnModelOrProfile": 0,
+    "blockUserCommentOnPost": 0,
+    "blockUserMentionMe": 0
+  },
+  "designCreatorCustomization": {
+    "designHeader": "",
+    "designHeaderTranslated": "",
+    "designFooter": "",
+    "designFooterTranslated": ""
+  },
+  "categories": [
+    {
+      "id": 806,
+      "name": "Construction Sets",
+      "slug": "",
+      "picUrl": "",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    },
+    {
+      "id": 800,
+      "name": "Toys & Games",
+      "slug": "",
+      "picUrl": "https://public-cdn.bambulab.com/category/toygames.svg",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    }
+  ],
+  "modelId": "US6b2f4a35833e1e",
+  "hasLike": false,
+  "hasDislike": false,
+  "hasCollect": false,
+  "instances": [
+    {
+      "id": 2241715,
+      "profileId": 503401347,
+      "profile2dId": "",
+      "status": 1,
+      "title": "Yingfeng-Romantic Balloon Dimoo-New Face",
+      "titleTranslated": "Yingfeng-Romantic Balloon Dimoo-New Face",
+      "summary": "<p>0.2mm 层高, 3 层墙, 10% 填充</p>",
+      "summaryTranslated": "<p>0.2mm layer, 3 walls, 10% infill</p>",
+      "createTime": "2025-12-04T09:37:51Z",
+      "updateTime": "2025-12-04T09:37:51Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "2025-12-04_1ac6a33cea1dd.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US6b2f4a35833e1e/503401347/instance/2025-12-04_1ac6a33cea1dd.jpg",
+              "isRealLifePhoto": -1
+            },
+            {
+              "name": "微信图片_20251204170650_482_266.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US6b2f4a35833e1e/503401347/instance/2025-12-04_abd6caaf5dabb8.jpg",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "N1",
+            "devProductName": "A1 mini",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "C12",
+              "devProductName": "P1S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N2S",
+              "devProductName": "A1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US6b2f4a35833e1e/503401347/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 1698,
+              "weight": 3,
+              "filaments": [
+                {
+                  "id": "7",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "0.83",
+                  "usedG": "3"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 2,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_2.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US6b2f4a35833e1e/503401347/instance/plate_2.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 10445,
+              "weight": 31,
+              "filaments": [
+                {
+                  "id": "12",
+                  "type": "PLA",
+                  "color": "#F7E6DE",
+                  "usedM": "10.05",
+                  "usedG": "31"
+                }
+              ],
+              "warning": null
+            },
+            {
+              "index": 3,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_3.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US6b2f4a35833e1e/503401347/instance/plate_3.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 951,
+              "weight": 2,
+              "filaments": [
+                {
+                  "id": "13",
+                  "type": "PLA",
+                  "color": "#9D432C",
+                  "usedM": "0.42",
+                  "usedG": "2"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 13094,
+      "weight": 36,
+      "instanceCreator": {
+        "uid": 3879080316,
+        "name": "lengfeng",
+        "avatar": "https://public-cdn.bblmw.com/avatar/3879080316/2025-08-06_d4c1b68e520488.jpg",
+        "fanCount": 3159,
+        "followCount": 2,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "lengfeng",
+        "level": 22,
+        "gradeType": 3,
+        "canBeSubscribed": false,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/US6b2f4a35833e1e/503401347/instance/2025-12-04_1ac6a33cea1dd.jpg",
+      "materialCnt": 3,
+      "isDefault": false,
+      "materialColorCnt": 3,
+      "needAms": false,
+      "instanceFilaments": [
+        {
+          "type": "PLA",
+          "color": "#FFFFFF",
+          "usedM": "0.83",
+          "usedG": "3"
+        },
+        {
+          "type": "PLA",
+          "color": "#F7E6DE",
+          "usedM": "10.05",
+          "usedG": "31"
+        },
+        {
+          "type": "PLA",
+          "color": "#9D432C",
+          "usedM": "0.42",
+          "usedG": "2"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-04T09:37:48Z",
+      "downloadCount": 2,
+      "printCount": 1,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "2025-12-04_1ac6a33cea1dd.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US6b2f4a35833e1e/503401347/instance/2025-12-04_1ac6a33cea1dd.jpg",
+          "isRealLifePhoto": -1
+        },
+        {
+          "name": "微信图片_20251204170650_482_266.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US6b2f4a35833e1e/503401347/instance/2025-12-04_abd6caaf5dabb8.jpg",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    }
+  ],
+  "license": "Standard Digital File License",
+  "allowReCreation": false,
+  "nsfw": false,
+  "originals": [],
+  "createTime": "2025-12-04T09:37:47Z",
+  "updateTime": "2025-12-04T09:45:16Z",
+  "modelSource": 1,
+  "designExtension": {
+    "design_setting": {
+      "allowOthersProfile": false,
+      "submitAsPrivate": false,
+      "designUpdateMsg": {
+        "noticeInstanceAuthor": false,
+        "noticeDownloadUser": false,
+        "content": "",
+        "images": null
+      },
+      "makerLab": "",
+      "makerLabVersion": ""
+    },
+    "design_pictures": [
+      {
+        "name": "cover",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US6b2f4a35833e1e/design/2025-12-04_1ac6a33cea1dd.jpg",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "微信图片_20251204170650_482_266.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US6b2f4a35833e1e/design/2025-12-04_55b6f0f949699.jpg",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "微信图片_20251204155056_478_266.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US6b2f4a35833e1e/design/2025-12-04_5985bb07c48278.jpg",
+        "isRealLifePhoto": 0
+      }
+    ],
+    "design_bom": [],
+    "design_guide": [],
+    "design_other": [],
+    "model_files": [
+      {
+        "thumbnailName": "影枫-浪漫气球dimoo-新脸.jpeg",
+        "thumbnailSize": 0,
+        "thumbnailUrl": "",
+        "modelName": "影枫-浪漫气球dimoo-新脸.3mf",
+        "modelSize": 7712613,
+        "modelUrl": "",
+        "modelType": "3mf",
+        "modelUpdateTime": "2025-12-04T09:05:57.588Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "94f8949a-9c53-43a9-8c23-0cc89f0e0890",
+        "children": null
+      }
+    ],
+    "instances_order": [],
+    "boms_needed": false,
+    "boms": [],
+    "boms_of_filaments": [],
+    "boms_of_materials": [],
+    "boms_v2": null,
+    "boms_of_filaments_v2": null,
+    "boms_of_materials_v2": null,
+    "boms_of_other_parts": "",
+    "boms_of_other_part_list": [],
+    "boms_links": [],
+    "preset": {
+      "type": "",
+      "filamentConfig": [],
+      "printerConfig": [],
+      "processConfig": [],
+      "printerSettings": [],
+      "file": {
+        "name": "",
+        "size": 0,
+        "url": ""
+      }
+    },
+    "bomsRegion": {
+      "name": "",
+      "icon": "",
+      "link": "",
+      "countries": null
+    }
+  },
+  "status": 1,
+  "defaultInstanceId": 2241715,
+  "isStaffPicked": false,
+  "pickReason": "",
+  "isPrintable": true,
+  "isOfficial": false,
+  "isPointRedeemable": false,
+  "pointRedeemDetail": {
+    "price": 0,
+    "sku": "",
+    "status": 0
+  },
+  "isAlreadyRedeemed": false,
+  "isExclusive": true,
+  "designCustomizeCount": 0,
+  "customizedByMakerLab": false,
+  "contest": {
+    "contestId": 0,
+    "rank": 0,
+    "status": 0,
+    "contestName": "",
+    "contestStatus": 0,
+    "comment": ""
+  },
+  "categoryByMakerLab": "",
+  "boostInfo": {
+    "total": 0,
+    "boostDesignCnt": 0,
+    "boostDesignUserCnt": 0,
+    "canBoost": false,
+    "availableTotal": 0
+  },
+  "preset": {
+    "type": "",
+    "filamentConfig": [],
+    "printerConfig": [],
+    "processConfig": [],
+    "printerSettings": [],
+    "file": {
+      "name": "",
+      "size": 0,
+      "url": ""
+    }
+  },
+  "coverLandscape": "",
+  "coverPortrait": "https://makerworld.bblmw.com/makerworld/model/US6b2f4a35833e1e/design/2025-12-04_33d4f38a99517.jpg",
+  "steps": [],
+  "cyberBrick": {
+    "cyberBrickNeeded": false,
+    "mainControlConfig": {
+      "name": "",
+      "size": 0,
+      "url": "",
+      "uniKey": "",
+      "configName": "",
+      "note": "",
+      "encodeKey": "",
+      "encodeHash": "",
+      "fileCover": "",
+      "fileCoverTitle": "",
+      "checkSumFile": "",
+      "checkSum0": ""
+    },
+    "controlConfig": null,
+    "motionConfig": null,
+    "microPython": null,
+    "microPythonType": "",
+    "isOfficialController": false,
+    "controllerCover": {
+      "isRealLifePhoto": 0
+    },
+    "switchCovers": null,
+    "cyberBrickFramework": "",
+    "firmwareVersion": "",
+    "creationProtection": "",
+    "originMicroPython": null
+  },
+  "cyberBrickNeeded": false,
+  "isFeaturedBoms": false,
+  "isFeaturedCyberBrick": false,
+  "paidSetting": {
+    "isPaid": false,
+    "crowdfunding": 0
+  },
+  "hasBacked": false,
+  "isAIGC": false,
+  "crowdfundingInfo": {
+    "projectId": 0,
+    "rewardItemId": 0,
+    "title": "",
+    "subtitle": "",
+    "image": "",
+    "slug": ""
+  },
+  "abTestVariations": {
+    "bomPositionAndPrice": 0
+  },
+  "relateDesignDetail": null,
+  "relateDesignInfo": null,
+  "licenseDescriptionInfo": {
+    "title": "This user content is licensed under a Standard Digital File License.",
+    "content": "You shall not share, sub-license, sell, rent, host, transfer, or distribute in any way the digital or 3D printed versions of this object, nor any other derivative work of this object in its digital or physical format (including - but not limited to - remixes of this object, and hosting on other digital platforms). The objects may not be used without permission in any way whatsoever in which you charge money, or collect fees."
+  },
+  "tagsOriginal": [
+    "dimoo",
+    "气球",
+    "浪漫",
+    "'可爱'",
+    "可爱"
+  ]
+}

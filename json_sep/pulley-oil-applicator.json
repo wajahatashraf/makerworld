@@ -1,0 +1,543 @@
+{
+  "id": 2072075,
+  "designType": 0,
+  "title": "Pulley Oil Applicator",
+  "slug": "pulley-oil-applicator",
+  "titleTranslated": "",
+  "coverUrl": "https://makerworld.bblmw.com/makerworld/model/US484eb1e5c2a9fe/design/2025-12-03_cfe35493984718.png",
+  "summary": "<p>My old method for oiling the pulley wheels was to snip the end of a purge line so that it&#39;s nice and flat, tuck it between the pulley and housing and drop a spot of oil as shown in the picture and let it run down the purge line and into the pulley. But i was getting a lot of oil on my hands which isn&#39;t great when your handling the machine, carbon rods, belts ect.</p><p>&nbsp;</p><p>So I quickly CAD modeled and printed this little applicator tool which includes a small recess for dropping the oil.<br>No mess, no oil on the belts, no oil on the pulley face and no oil on your hands 👍</p>",
+  "summaryTranslated": "",
+  "likeCount": 21,
+  "collectionCount": 63,
+  "shareCount": 0,
+  "printCount": 20,
+  "commentCount": 3,
+  "downloadCount": 23,
+  "rawModelFileDownloadCount": 1,
+  "readCount": 0,
+  "tags": [
+    "pulley",
+    "pulley adjuster",
+    "oil",
+    "lubrication",
+    "maintainance",
+    "P1S",
+    "p2s",
+    "P1P",
+    "belt",
+    "belt tensioner"
+  ],
+  "tagsTranslated": [
+    "pulley",
+    "pulley adjuster",
+    "oil",
+    "lubrication",
+    "maintainance",
+    "P1S",
+    "p2s",
+    "P1P",
+    "belt",
+    "belt tensioner"
+  ],
+  "designCreator": {
+    "uid": 1020475284,
+    "name": "GPlenty88",
+    "avatar": "https://public-cdn.bblmw.com/avatar/4fddb470-b28c-11ef-95c7-e58240544807.jpg",
+    "fanCount": 13,
+    "followCount": 3,
+    "isFollowed": false,
+    "isBlacklist": false,
+    "certificated": false,
+    "handle": "GPlenty88",
+    "level": 26,
+    "gradeType": 4,
+    "canBeSubscribed": false,
+    "availableCreatorMembershipLevelCnt": 0,
+    "gotoPersonalHomepage": true,
+    "socialPreferenceMainSwitch": 1,
+    "blockUserChat": 1,
+    "blockUserCommentOrRatingOnModelOrProfile": 0,
+    "blockUserCommentOnPost": 0,
+    "blockUserMentionMe": 0
+  },
+  "designCreatorCustomization": {
+    "designHeader": "",
+    "designHeaderTranslated": "",
+    "designFooter": "",
+    "designFooterTranslated": ""
+  },
+  "categories": [
+    {
+      "id": 901,
+      "name": "3D Printer Accessories",
+      "slug": "",
+      "picUrl": "",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    },
+    {
+      "id": 900,
+      "name": "3D Printer",
+      "slug": "",
+      "picUrl": "https://public-cdn.bambulab.com/category/3Dprinters.svg",
+      "desc": "",
+      "descPic": "",
+      "bannerName": ""
+    }
+  ],
+  "modelId": "US484eb1e5c2a9fe",
+  "hasLike": false,
+  "hasDislike": false,
+  "hasCollect": false,
+  "instances": [
+    {
+      "id": 2238130,
+      "profileId": 502135488,
+      "profile2dId": "",
+      "status": 1,
+      "title": "0.16mm layer, 2 walls, 10% infill",
+      "titleTranslated": "",
+      "summary": "",
+      "summaryTranslated": "",
+      "createTime": "2025-12-03T13:36:19Z",
+      "updateTime": "2025-12-08T02:34:35Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "2025-12-03_c455fc50a02b78.png",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US484eb1e5c2a9fe/502135488/instance/2025-12-03_c455fc50a02b78.png",
+              "isRealLifePhoto": 1
+            },
+            {
+              "name": "Screenshot 2025-12-03 125856.png",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US484eb1e5c2a9fe/502135488/instance/2025-12-03_fd0b8a0fdbcb58.png",
+              "isRealLifePhoto": 1
+            },
+            {
+              "name": "Screenshot 2025-12-03 113149.png",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US484eb1e5c2a9fe/502135488/instance/2025-12-03_8c86c9eaae3958.png",
+              "isRealLifePhoto": -1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "C11",
+            "devProductName": "P1P",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N1",
+              "devProductName": "A1 mini",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N2S",
+              "devProductName": "A1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C12",
+              "devProductName": "P1S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US484eb1e5c2a9fe/502135488/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 1125,
+              "weight": 3,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#00EC00",
+                  "usedM": "0.81",
+                  "usedG": "3"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 1125,
+      "weight": 3,
+      "instanceCreator": {
+        "uid": 1020475284,
+        "name": "GPlenty88",
+        "avatar": "https://public-cdn.bblmw.com/avatar/4fddb470-b28c-11ef-95c7-e58240544807.jpg",
+        "fanCount": 13,
+        "followCount": 3,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "GPlenty88",
+        "level": 26,
+        "gradeType": 4,
+        "canBeSubscribed": false,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/US484eb1e5c2a9fe/502135488/instance/2025-12-03_c455fc50a02b78.png",
+      "materialCnt": 1,
+      "isDefault": false,
+      "materialColorCnt": 1,
+      "needAms": false,
+      "instanceFilaments": [
+        {
+          "type": "PLA",
+          "color": "#00EC00",
+          "usedM": "0.81",
+          "usedG": "3"
+        }
+      ],
+      "ratingScoreTotal": 5,
+      "ratingCount": 1,
+      "score": 0.42647560559535996,
+      "publishTime": "2025-12-03T13:36:19Z",
+      "downloadCount": 22,
+      "printCount": 20,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "2025-12-03_c455fc50a02b78.png",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US484eb1e5c2a9fe/502135488/instance/2025-12-03_c455fc50a02b78.png",
+          "isRealLifePhoto": 1
+        },
+        {
+          "name": "Screenshot 2025-12-03 125856.png",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US484eb1e5c2a9fe/502135488/instance/2025-12-03_fd0b8a0fdbcb58.png",
+          "isRealLifePhoto": 1
+        },
+        {
+          "name": "Screenshot 2025-12-03 113149.png",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US484eb1e5c2a9fe/502135488/instance/2025-12-03_8c86c9eaae3958.png",
+          "isRealLifePhoto": -1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    }
+  ],
+  "license": "Standard Digital File License",
+  "allowReCreation": false,
+  "nsfw": false,
+  "originals": [],
+  "createTime": "2025-12-03T13:36:18Z",
+  "updateTime": "2025-12-08T03:44:39Z",
+  "modelSource": 1,
+  "designExtension": {
+    "design_setting": {
+      "allowOthersProfile": false,
+      "submitAsPrivate": false,
+      "designUpdateMsg": {
+        "noticeInstanceAuthor": false,
+        "noticeDownloadUser": false,
+        "content": "",
+        "images": null
+      },
+      "makerLab": "",
+      "makerLabVersion": ""
+    },
+    "design_pictures": [
+      {
+        "name": "cover",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US484eb1e5c2a9fe/design/2025-12-03_cfe35493984718.png",
+        "isRealLifePhoto": 0
+      },
+      {
+        "name": "Screenshot 2025-12-03 125856.png",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US484eb1e5c2a9fe/design/2025-12-03_b843854dee783.png",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "Screenshot 2025-12-03 125943.png",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US484eb1e5c2a9fe/design/2025-12-03_7a85f6bcdc4328.png",
+        "isRealLifePhoto": 1
+      },
+      {
+        "name": "Screenshot 2025-12-03 113149.png",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US484eb1e5c2a9fe/design/2025-12-03_4eb8d228ce3928.png",
+        "isRealLifePhoto": 0
+      }
+    ],
+    "design_bom": [],
+    "design_guide": [],
+    "design_other": [],
+    "model_files": [
+      {
+        "thumbnailName": "Pulley Oil Applicator.jpeg",
+        "thumbnailSize": 0,
+        "thumbnailUrl": "",
+        "modelName": "Pulley Oil Applicator.3mf",
+        "modelSize": 756338,
+        "modelUrl": "",
+        "modelType": "3mf",
+        "modelUpdateTime": "2025-12-03T13:05:36.412Z",
+        "modelFileName": "",
+        "scadStatus": 0,
+        "scadConfig": "",
+        "fusionF3D": {
+          "status": "",
+          "parameters": "",
+          "parametersUrl": "",
+          "f3DUrn": "",
+          "fusionId": ""
+        },
+        "note": "",
+        "isDir": false,
+        "dirName": "",
+        "isAutoGenerated": false,
+        "protected": false,
+        "unikey": "a94864fc-a26d-43f6-a3e1-12e43d4e9c92",
+        "children": null
+      }
+    ],
+    "instances_order": [],
+    "boms_needed": false,
+    "boms": [],
+    "boms_of_filaments": [],
+    "boms_of_materials": [],
+    "boms_v2": null,
+    "boms_of_filaments_v2": null,
+    "boms_of_materials_v2": null,
+    "boms_of_other_parts": "",
+    "boms_of_other_part_list": [],
+    "boms_links": [],
+    "preset": {
+      "type": "",
+      "filamentConfig": [],
+      "printerConfig": [],
+      "processConfig": [],
+      "printerSettings": [],
+      "file": {
+        "name": "",
+        "size": 0,
+        "url": ""
+      }
+    },
+    "bomsRegion": {
+      "name": "",
+      "icon": "",
+      "link": "",
+      "countries": null
+    }
+  },
+  "status": 1,
+  "defaultInstanceId": 2238130,
+  "isStaffPicked": false,
+  "pickReason": "",
+  "isPrintable": true,
+  "isOfficial": false,
+  "isPointRedeemable": false,
+  "pointRedeemDetail": {
+    "price": 0,
+    "sku": "",
+    "status": 0
+  },
+  "isAlreadyRedeemed": false,
+  "isExclusive": false,
+  "designCustomizeCount": 0,
+  "customizedByMakerLab": false,
+  "contest": {
+    "contestId": 0,
+    "rank": 0,
+    "status": 0,
+    "contestName": "",
+    "contestStatus": 0,
+    "comment": ""
+  },
+  "categoryByMakerLab": "",
+  "boostInfo": {
+    "total": 0,
+    "boostDesignCnt": 0,
+    "boostDesignUserCnt": 0,
+    "canBoost": false,
+    "availableTotal": 0
+  },
+  "preset": {
+    "type": "",
+    "filamentConfig": [],
+    "printerConfig": [],
+    "processConfig": [],
+    "printerSettings": [],
+    "file": {
+      "name": "",
+      "size": 0,
+      "url": ""
+    }
+  },
+  "coverLandscape": "",
+  "coverPortrait": "https://makerworld.bblmw.com/makerworld/model/US484eb1e5c2a9fe/design/2025-12-03_03d5205b4099d8.png",
+  "steps": [],
+  "cyberBrick": {
+    "cyberBrickNeeded": false,
+    "mainControlConfig": {
+      "name": "",
+      "size": 0,
+      "url": "",
+      "uniKey": "",
+      "configName": "",
+      "note": "",
+      "encodeKey": "",
+      "encodeHash": "",
+      "fileCover": "",
+      "fileCoverTitle": "",
+      "checkSumFile": "",
+      "checkSum0": ""
+    },
+    "controlConfig": null,
+    "motionConfig": null,
+    "microPython": null,
+    "microPythonType": "",
+    "isOfficialController": false,
+    "controllerCover": {
+      "isRealLifePhoto": 0
+    },
+    "switchCovers": null,
+    "cyberBrickFramework": "",
+    "firmwareVersion": "",
+    "creationProtection": "",
+    "originMicroPython": null
+  },
+  "cyberBrickNeeded": false,
+  "isFeaturedBoms": false,
+  "isFeaturedCyberBrick": false,
+  "paidSetting": {
+    "isPaid": false,
+    "crowdfunding": 0
+  },
+  "hasBacked": false,
+  "isAIGC": false,
+  "crowdfundingInfo": {
+    "projectId": 0,
+    "rewardItemId": 0,
+    "title": "",
+    "subtitle": "",
+    "image": "",
+    "slug": ""
+  },
+  "abTestVariations": {
+    "bomPositionAndPrice": 0
+  },
+  "relateDesignDetail": null,
+  "relateDesignInfo": null,
+  "licenseDescriptionInfo": {
+    "title": "This user content is licensed under a Standard Digital File License.",
+    "content": "You shall not share, sub-license, sell, rent, host, transfer, or distribute in any way the digital or 3D printed versions of this object, nor any other derivative work of this object in its digital or physical format (including - but not limited to - remixes of this object, and hosting on other digital platforms). The objects may not be used without permission in any way whatsoever in which you charge money, or collect fees."
+  },
+  "tagsOriginal": [
+    "pulley",
+    "pulley adjuster",
+    "oil",
+    "lubrication",
+    "maintainance",
+    "P1S",
+    "p2s",
+    "P1P",
+    "belt",
+    "belt tensioner"
+  ]
+}

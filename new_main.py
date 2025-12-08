@@ -559,7 +559,10 @@ def fetch_model_detail(model, ssg_hash):
 # ----------------------------------------
 #  GET TOTAL MODELS COUNT
 # ----------------------------------------
-def get_total_models_playwright():
+def get_total_models_category(category):
+    """Fetch total number of models for a specific category using Playwright"""
+    url = f"https://makerworld.com/api/v1/search-service/select/design2?categories={category}&limit=0&offset=0"
+
     try:
         with sync_playwright() as p:
             browser = p.chromium.launch(**make_playwright_options())
@@ -567,36 +570,34 @@ def get_total_models_playwright():
                 user_agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
             )
 
-            # Block images
             page.route("**/*", lambda route: route.abort()
-            if route.request.resource_type == "image"
-            else route.continue_())
+                       if route.request.resource_type == "image"
+                       else route.continue_())
 
-            # Try to get total from API
-            page.goto(
-                "https://makerworld.com/api/v1/search-service/select/design2?categories=&designCreateSince=7&orderBy=hotScore&limit=1&offset=0",
-                timeout=10000)
-
+            page.goto(url, timeout=10000)
             content = page.inner_text("body")
-            if content:
-                data = json.loads(content)
-                total = data.get("total", 0)
-                browser.close()
+            browser.close()
+
+            data = json.loads(content)
+
+            if "total" in data:
+                total = data["total"]
+                log(f"📊 Category {category} total: {total}")
                 return total
 
-            browser.close()
+            log(f"⚠️ No 'total' field found for category {category}")
             return 0
+
     except Exception as e:
-        log(f"❌ Error getting total models: {e}")
+        log(f"❌ Failed to get total models for category {category}: {e}")
         return 0
+
 
 
 # ----------------------------------------
 #  SCRAPE 1 BATCH (20 MODELS) WITH THREADING
 # ----------------------------------------
-def scrape_batch_playwright(offset, ssg_hash, max_threads=20):
-    api_url = f"https://makerworld.com/api/v1/search-service/select/design2?categories=&designCreateSince=7&orderBy=hotScore&limit=20&offset={offset}"
-
+def scrape_batch_playwright_offset(api_url, ssg_hash, offset, max_threads=20):
     try:
         with sync_playwright() as p:
             browser = p.chromium.launch(**make_playwright_options())
@@ -604,7 +605,6 @@ def scrape_batch_playwright(offset, ssg_hash, max_threads=20):
                 user_agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
             )
 
-            # Block images
             page.route("**/*", lambda route: route.abort()
             if route.request.resource_type == "image"
             else route.continue_())
@@ -617,28 +617,29 @@ def scrape_batch_playwright(offset, ssg_hash, max_threads=20):
                 return False
 
             data = json.loads(content)
-            if not data or "hits" not in data or len(data["hits"]) == 0:
+            if "hits" not in data or len(data["hits"]) == 0:
                 return False
 
             models = data["hits"]
             log(f"📦 Got {len(models)} models in batch (offset: {offset})")
 
-            # Fetch details concurrently
+            # Parallel detail fetch
             with ThreadPoolExecutor(max_workers=max_threads) as executor:
-                futures = [executor.submit(fetch_model_detail, model, ssg_hash)
-                           for model in models]
+                futures = [
+                    executor.submit(fetch_model_detail, model, ssg_hash)
+                    for model in models
+                ]
 
-                # Wait for all futures to complete
                 for future in as_completed(futures):
                     try:
                         future.result(timeout=30)
                     except Exception as e:
-                        log(f"❌ Error in concurrent fetch: {e}")
+                        log(f"❌ Error fetching details: {e}")
 
             return True
 
     except Exception as e:
-        log(f"❌ Failed to scrape batch (offset: {offset}): {e}")
+        log(f"❌ Batch failed (offset {offset}): {e}")
         return False
 
 
@@ -676,61 +677,75 @@ def scrape_stream():
 #        🔥  SCRAPER RUNNER (YOUR CODE WRAPPED)  🔥
 # ======================================================
 
+CATEGORIES = [900, 100, 500, 200, 300, 400, 600, 1000, 700, 800, 2000]
+
+
 def scraper_thread():
     global scraping_running, total_models, models_processed
     scraping_running = True
     models_processed = 0
 
-    log("Getting dynamic hash...")
+    log("🔥 Starting multi-category scraper...")
 
-    # Get total models count first
-    total_models = get_total_models_playwright()
-    if total_models == 0:
-        log("❌ Could not determine total models. Exiting.")
-        scraping_running = False
-        return
-
-    log(f"📊 Total models to fetch: {total_models}")
-
-    # Get ssg hash
-    ssg_hash = get_ssg_hash_playwright()
-    if not ssg_hash:
-        log("❌ Could not find _ssgManifest hash. Exiting.")
-        scraping_running = False
-        return
-
-    log(f"✅ Hash found: {ssg_hash}")
-
-    offset = 0
-    batch_size = 20
-
-    while scraping_running and offset < total_models:
-        # Calculate progress
-        progress = min(100, (offset / total_models) * 100)
-        log(f"📈 Progress: {progress:.1f}% ({offset}/{total_models} models)")
-
-        ok = scrape_batch_playwright(offset, ssg_hash, max_threads=10)
-
-        if not ok:
-            log("🎉 No more data available.")
+    for category in CATEGORIES:
+        if not scraping_running:
             break
 
-        offset += batch_size
-        models_processed = offset
+        log("========================================")
+        log(f"🟦 CATEGORY: {category}")
+        log("========================================")
 
-        # Update progress
-        progress = min(100, (offset / total_models) * 100)
-        log(f"✅ Batch completed. Progress: {progress:.1f}%")
+        # Sleep 5 seconds before each new category
+        time.sleep(5)
 
-        # Small delay to avoid rate limiting
-        time.sleep(1)
+        # Fetch new SSG hash FIRST
+        log("Getting dynamic hash for new category...")
+        ssg_hash = get_ssg_hash_playwright()
+        if not ssg_hash:
+            log("❌ Could not find _ssgManifest hash. Skipping category.")
+            continue
 
-    # Final progress
-    final_progress = min(100, (models_processed / total_models) * 100)
-    log(f"🏁 Scraping completed! Final progress: {final_progress:.1f}%")
-    log(f"📊 Total models processed: {models_processed}/{total_models}")
+        log(f"✅ Hash found: {ssg_hash}")
 
+        # Now fetch total models for this category
+        total_models = get_total_models_category(category)
+        if total_models == 0:
+            log(f"❌ No models found for category {category}. Skipping.")
+            continue
+
+        log(f"📊 Total models in category {category}: {total_models}")
+
+        offset = 0
+        batch_size = 20
+
+        while scraping_running and offset < total_models:
+            api_url = (
+                "https://makerworld.com/api/v1/search-service/select/design2"
+                f"?categories={category}&limit=20&offset={offset}"
+            )
+
+            log(f"📦 Fetching category {category}, offset {offset}")
+
+            ok = scrape_batch_playwright_offset(api_url, ssg_hash, offset)
+
+            if not ok:
+                log(f"❌ Failed batch at offset {offset}. Breaking.")
+                break
+
+            offset += batch_size
+            models_processed += 20
+
+            progress = min(100, (offset / total_models) * 100)
+            log(f"✅ Batch OK. Category progress: {progress:.1f}%")
+
+            time.sleep(1)
+
+        log(f"🏁 Finished category {category}")
+        log("----------------------------------------")
+
+    log("🎉 ALL CATEGORIES COMPLETED!")
     scraping_running = False
+
 
 
 # ======================================================

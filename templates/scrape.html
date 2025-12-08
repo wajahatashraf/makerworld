@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scraper Dashboard | MakerWorld</title>
+
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --primary-gradient: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            --secondary-gradient: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            --dark-bg: #0f172a;
+            --darker-bg: #0a0f1f;
+            --card-bg: rgba(30, 41, 59, 0.7);
+            --glass-border: rgba(255, 255, 255, 0.1);
+            --text-primary: #f8fafc;
+            --text-secondary: #cbd5e1;
+            --success-color: #10b981;
+            --danger-color: #ef4444;
+            --warning-color: #f59e0b;
+            --info-color: #3b82f6;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: var(--dark-bg);
+            color: var(--text-primary);
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        .background-pattern {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image:
+                radial-gradient(circle at 25% 25%, rgba(102, 126, 234, 0.1) 0%, transparent 55%),
+                radial-gradient(circle at 75% 75%, rgba(118, 75, 162, 0.1) 0%, transparent 55%);
+            z-index: -1;
+        }
+
+        .navbar-glass {
+            background: rgba(15, 23, 42, 0.8);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid var(--glass-border);
+        }
+
+        .glass-card {
+            background: var(--card-bg);
+            backdrop-filter: blur(20px);
+            border: 1px solid var(--glass-border);
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .glass-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+        }
+
+        .gradient-text {
+            background: var(--primary-gradient);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            font-weight: 700;
+        }
+
+        .gradient-bg {
+            background: var(--primary-gradient);
+        }
+
+        .btn-modern {
+            border: none;
+            border-radius: 12px;
+            padding: 14px 28px;
+            font-weight: 600;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+        }
+
+        .btn-modern:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        .btn-modern:active {
+            transform: translateY(-1px);
+        }
+
+        .btn-primary-modern {
+            background: var(--primary-gradient);
+            color: white;
+        }
+
+        .btn-danger-modern {
+            background: var(--secondary-gradient);
+            color: white;
+        }
+
+        .status-indicator {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 8px 16px;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 0.9rem;
+        }
+
+        .status-running {
+            background: rgba(16, 185, 129, 0.2);
+            color: var(--success-color);
+            border: 1px solid rgba(16, 185, 129, 0.3);
+        }
+
+        .status-stopped {
+            background: rgba(239, 68, 68, 0.2);
+            color: var(--danger-color);
+            border: 1px solid rgba(239, 68, 68, 0.3);
+        }
+
+        .pulse {
+            display: inline-block;
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            animation: pulse 2s infinite;
+        }
+
+        .pulse-running {
+            background: var(--success-color);
+        }
+
+        .pulse-stopped {
+            background: var(--danger-color);
+        }
+
+        @keyframes pulse {
+            0% {
+                transform: scale(0.95);
+                box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.7);
+            }
+            70% {
+                transform: scale(1);
+                box-shadow: 0 0 0 10px rgba(16, 185, 129, 0);
+            }
+            100% {
+                transform: scale(0.95);
+                box-shadow: 0 0 0 0 rgba(16, 185, 129, 0);
+            }
+        }
+
+        .log-container {
+            background: rgba(15, 23, 42, 0.8);
+            border-radius: 15px;
+            border: 1px solid var(--glass-border);
+            height: 400px;
+            overflow-y: auto;
+            font-family: 'JetBrains Mono', 'Courier New', monospace;
+            font-size: 0.85rem;
+            line-height: 1.5;
+        }
+
+        .log-entry {
+            padding: 10px 15px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+            transition: background 0.2s ease;
+        }
+
+        .log-entry:hover {
+            background: rgba(255, 255, 255, 0.03);
+        }
+
+        .log-timestamp {
+            color: #94a3b8;
+            font-size: 0.8rem;
+            margin-right: 10px;
+        }
+
+        .log-success {
+            color: var(--success-color);
+        }
+
+        .log-error {
+            color: var(--danger-color);
+        }
+
+        .log-info {
+            color: var(--info-color);
+        }
+
+        .log-warning {
+            color: var(--warning-color);
+        }
+
+        .progress-modern {
+            height: 12px;
+            border-radius: 10px;
+            background-color: rgba(255, 255, 255, 0.1);
+            overflow: hidden;
+        }
+
+        .progress-bar-modern {
+            background: var(--primary-gradient);
+            border-radius: 10px;
+            transition: width 0.5s ease;
+        }
+
+        .stats-card {
+            text-align: center;
+            padding: 25px;
+            border-radius: 15px;
+            background: rgba(255, 255, 255, 0.05);
+        }
+
+        .stats-value {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 5px;
+        }
+
+        .stats-label {
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .icon-large {
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+            opacity: 0.8;
+        }
+
+        /* Custom scrollbar */
+        .log-container::-webkit-scrollbar {
+            width: 8px;
+        }
+
+        .log-container::-webkit-scrollbar-track {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 10px;
+        }
+
+        .log-container::-webkit-scrollbar-thumb {
+            background: rgba(255, 255, 255, 0.2);
+            border-radius: 10px;
+        }
+
+        .log-container::-webkit-scrollbar-thumb:hover {
+            background: rgba(255, 255, 255, 0.3);
+        }
+    </style>
+</head>
+<body>
+    <!-- Background Pattern -->
+    <div class="background-pattern"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-glass py-3">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="/">
+                <div class="gradient-bg rounded-circle d-flex align-items-center justify-content-center me-3" style="width: 40px; height: 40px;">
+                    <i class="fas fa-robot text-white"></i>
+                </div>
+                <span class="fw-bold fs-4 gradient-text">MakerWorld Scraper</span>
+            </a>
+            <div class="d-flex align-items-center">
+                <a href="/analysis" class="btn btn-sm btn-outline-light me-3">
+                    <i class="fas fa-chart-bar me-2"></i>Analysis
+                </a>
+                <a href="/" class="btn btn-sm btn-outline-light">
+                    <i class="fas fa-home me-2"></i>Home
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container py-5">
+        <div class="row justify-content-center">
+            <div class="col-lg-10">
+                <!-- Header -->
+                <div class="text-center mb-5">
+                    <h1 class="display-5 fw-bold mb-3">Scraper Dashboard</h1>
+                    <p class="text-secondary fs-5">Monitor and control the MakerWorld data collection process</p>
+                </div>
+
+                <!-- Stats Row -->
+                <div class="row mb-5">
+                    <div class="col-md-3">
+                        <div class="glass-card stats-card">
+                            <div class="icon-large">
+                                <i class="fas fa-database gradient-text"></i>
+                            </div>
+                            <div class="stats-value" id="totalModels">0</div>
+                            <div class="stats-label">Total Models</div>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="glass-card stats-card">
+                            <div class="icon-large">
+                                <i class="fas fa-check-circle gradient-text"></i>
+                            </div>
+                            <div class="stats-value" id="modelsProcessed">0</div>
+                            <div class="stats-label">Processed</div>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="glass-card stats-card">
+                            <div class="icon-large">
+                                <i class="fas fa-file gradient-text"></i>
+                            </div>
+                            <div class="stats-value" id="filesSaved">0</div>
+                            <div class="stats-label">Files Saved</div>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="glass-card stats-card">
+                            <div class="icon-large">
+                                <i class="fas fa-tachometer-alt gradient-text"></i>
+                            </div>
+                            <div class="stats-value" id="completion">0%</div>
+                            <div class="stats-label">Completion</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Control Panel -->
+                <div class="glass-card p-4 mb-5">
+                    <div class="row align-items-center">
+                        <div class="col-md-8">
+                            <h4 class="fw-bold mb-2">Scraper Control</h4>
+                            <p class="text-secondary mb-0">Start or stop the data collection process. The scraper will fetch models in batches of 20.</p>
+                        </div>
+                        <div class="col-md-4 text-end">
+                            <div class="d-flex justify-content-end align-items-center gap-3">
+                                <div class="status-indicator {% if running %}status-running{% else %}status-stopped{% endif %}">
+                                    <span class="pulse {% if running %}pulse-running{% else %}pulse-stopped{% endif %}"></span>
+                                    {% if running %}Running{% else %}Stopped{% endif %}
+                                </div>
+
+                                <form method="POST" class="d-inline">
+                                    <button type="submit" class="btn btn-modern btn-primary-modern" {% if running %}disabled{% endif %}>
+                                        <i class="fas fa-play"></i>
+                                        {% if running %}Running...{% else %}Start Scraping{% endif %}
+                                    </button>
+                                </form>
+
+                                <button id="stopBtn" class="btn btn-modern btn-danger-modern" {% if not running %}disabled{% endif %}>
+                                    <i class="fas fa-stop"></i> Stop
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Progress Bar -->
+                    <div class="mt-4">
+                        <div class="d-flex justify-content-between mb-2">
+                            <span class="text-secondary">Progress</span>
+                            <span id="progressText" class="fw-bold">0%</span>
+                        </div>
+                        <div class="progress-modern">
+                            <div id="progressBar" class="progress-bar-modern" style="width: 0%"></div>
+                        </div>
+                        <div class="d-flex justify-content-between mt-2">
+                            <small class="text-secondary">Processed: <span id="processedCount">0</span> of <span id="totalCount">0</span> models</small>
+                            <small class="text-secondary" id="remainingInfo">0 remaining</small>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Log Viewer -->
+                <div class="glass-card p-4">
+                    <div class="d-flex justify-content-between align-items-center mb-4">
+                        <h4 class="fw-bold mb-0">Live Logs</h4>
+                        <div class="btn-group" role="group">
+                            <button type="button" class="btn btn-sm btn-outline-light" id="clearLogs">
+                                <i class="fas fa-trash me-2"></i>Clear
+                            </button>
+                            <button type="button" class="btn btn-sm btn-outline-light" id="toggleAutoScroll">
+                                <i class="fas fa-chevron-down me-2"></i>Auto-scroll
+                            </button>
+                            <button type="button" class="btn btn-sm btn-outline-light" id="exportLogs">
+                                <i class="fas fa-download me-2"></i>Export
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="log-container" id="logContainer">
+                        <!-- Logs will be populated here via JavaScript -->
+                        <div class="log-entry text-center text-secondary py-5" id="noLogsMessage">
+                            <i class="fas fa-stream fa-3x mb-3"></i>
+                            <p>Logs will appear here when scraper is running</p>
+                        </div>
+                    </div>
+
+                    <div class="mt-3 d-flex justify-content-between">
+                        <small class="text-secondary">
+                            <i class="fas fa-info-circle me-1"></i>
+                            Logs update in real-time. Green = success, Red = error, Blue = info, Yellow = warning
+                        </small>
+                        <small class="text-secondary" id="logCount">0 entries</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="text-center py-4 text-secondary">
+        <div class="container">
+            <p class="mb-2">MakerWorld Scraper Dashboard • Built with Flask & Bootstrap</p>
+            <small>Data is collected for analysis purposes only</small>
+        </div>
+    </footer>
+
+    <script>
+        // DOM Elements
+        const logContainer = document.getElementById('logContainer');
+        const noLogsMessage = document.getElementById('noLogsMessage');
+        const progressBar = document.getElementById('progressBar');
+        const progressText = document.getElementById('progressText');
+        const totalModels = document.getElementById('totalModels');
+        const modelsProcessed = document.getElementById('modelsProcessed');
+        const filesSaved = document.getElementById('filesSaved');
+        const completion = document.getElementById('completion');
+        const processedCount = document.getElementById('processedCount');
+        const totalCount = document.getElementById('totalCount');
+        const remainingInfo = document.getElementById('remainingInfo');
+        const logCount = document.getElementById('logCount');
+
+        // State
+        let autoScroll = true;
+        let logEntries = 0;
+        let currentStats = {
+            total_models: 0,
+            models_processed: 0,
+            existing_files: 0,
+            progress: 0,
+            running: false
+        };
+
+        // Initialize
+        document.addEventListener('DOMContentLoaded', function() {
+            // Load initial stats
+            updateStats();
+
+            // Update stats every 5 seconds
+            setInterval(updateStats, 5000);
+
+            // Event Listeners for buttons
+            document.getElementById('stopBtn').addEventListener('click', function() {
+                if (confirm('Are you sure you want to stop the scraper?')) {
+                    fetch('/stop', { method: 'POST' })
+                        .then(response => response.json())
+                        .then(data => {
+                            if (data.status === 'success') {
+                                addLogEntry('Scraper stop command sent', 'warning');
+                                this.disabled = true;
+                                updateStats();
+                            }
+                        })
+                        .catch(error => {
+                            addLogEntry('Failed to send stop command: ' + error, 'error');
+                        });
+                }
+            });
+
+            document.getElementById('clearLogs').addEventListener('click', function() {
+                logContainer.innerHTML = '';
+                noLogsMessage.style.display = 'block';
+                logEntries = 0;
+                updateLogCount();
+                addLogEntry('Logs cleared', 'info');
+            });
+
+            document.getElementById('toggleAutoScroll').addEventListener('click', function() {
+                autoScroll = !autoScroll;
+                this.innerHTML = autoScroll
+                    ? '<i class="fas fa-chevron-down me-2"></i>Auto-scroll'
+                    : '<i class="fas fa-times me-2"></i>Auto-scroll';
+                this.classList.toggle('btn-light', autoScroll);
+                this.classList.toggle('btn-outline-light', !autoScroll);
+                addLogEntry(`Auto-scroll ${autoScroll ? 'enabled' : 'disabled'}`, 'info');
+            });
+
+            document.getElementById('exportLogs').addEventListener('click', function() {
+                const logs = logContainer.innerText;
+                const blob = new Blob([logs], { type: 'text/plain' });
+                const url = URL.createObjectURL(blob);
+                const a = document.createElement('a');
+                a.href = url;
+                a.download = `scraper-logs-${new Date().toISOString().slice(0,10)}.txt`;
+                document.body.appendChild(a);
+                a.click();
+                document.body.removeChild(a);
+                URL.revokeObjectURL(url);
+                addLogEntry('Logs exported', 'success');
+            });
+
+            // Connect to SSE for live logs
+            connectToLogStream();
+        });
+
+        // Update stats from server
+        function updateStats() {
+            fetch('/scrape-stats')
+                .then(response => response.json())
+                .then(data => {
+                    currentStats = data;
+
+                    // Update UI
+                    totalModels.textContent = data.total_models.toLocaleString();
+                    modelsProcessed.textContent = data.models_processed.toLocaleString();
+                    filesSaved.textContent = data.existing_files.toLocaleString();
+                    completion.textContent = `${data.progress.toFixed(1)}%`;
+
+                    // Update progress bar
+                    progressBar.style.width = `${data.progress}%`;
+                    progressText.textContent = `${data.progress.toFixed(1)}%`;
+
+                    // Update counts
+                    processedCount.textContent = data.models_processed.toLocaleString();
+                    totalCount.textContent = data.total_models.toLocaleString();
+
+                    // Calculate remaining
+                    const remaining = data.total_models - data.models_processed;
+                    remainingInfo.textContent = `${remaining.toLocaleString()} remaining`;
+
+                    // Update stop button state
+                    document.getElementById('stopBtn').disabled = !data.running;
+
+                    // Update status indicator
+                    const statusIndicator = document.querySelector('.status-indicator');
+                    const pulse = document.querySelector('.pulse');
+                    if (data.running) {
+                        statusIndicator.className = 'status-indicator status-running';
+                        pulse.className = 'pulse pulse-running';
+                        statusIndicator.innerHTML = '<span class="pulse pulse-running"></span>Running';
+                    } else {
+                        statusIndicator.className = 'status-indicator status-stopped';
+                        pulse.className = 'pulse pulse-stopped';
+                        statusIndicator.innerHTML = '<span class="pulse pulse-stopped"></span>Stopped';
+                    }
+                })
+                .catch(error => {
+                    console.error('Failed to fetch stats:', error);
+                });
+        }
+
+        // Connect to Server-Sent Events for live logs
+        function connectToLogStream() {
+            const eventSource = new EventSource('/scrape-stream');
+
+            eventSource.onmessage = function(event) {
+                const message = event.data;
+                processLogMessage(message);
+            };
+
+            eventSource.onerror = function() {
+                console.error('EventSource failed.');
+                addLogEntry('Connection to log stream lost. Attempting to reconnect...', 'error');
+                setTimeout(connectToLogStream, 3000);
+            };
+        }
+
+        // Process incoming log messages
+        function processLogMessage(message) {
+            // Hide "no logs" message
+            noLogsMessage.style.display = 'none';
+
+            // Parse the log message
+            const timestampMatch = message.match(/\[(\d{2}:\d{2}:\d{2})\]/);
+            const timestamp = timestampMatch ? timestampMatch[1] : new Date().toLocaleTimeString([], {hour: '2-digit', minute:'2-digit', second:'2-digit'});
+            const logText = timestampMatch ? message.replace(timestampMatch[0], '').trim() : message;
+
+            // Determine log type based on content
+            let logType = 'info';
+            if (logText.includes('❌') || logText.includes('Failed') || logText.includes('Error')) logType = 'error';
+            else if (logText.includes('✅') || logText.includes('Saved') || logText.includes('Done')) logType = 'success';
+            else if (logText.includes('⚠') || logText.includes('Warning') || logText.includes('Stop')) logType = 'warning';
+
+            // Add log entry
+            addLogEntry(logText, logType, timestamp);
+
+            // Update stats if log contains progress info
+            if (logText.includes('Progress:') || logText.includes('Batch completed') || logText.includes('Scraping completed')) {
+                updateStats();
+            }
+        }
+
+        // Add a log entry to the UI
+        function addLogEntry(text, type = 'info', timestamp = null) {
+            if (!timestamp) {
+                timestamp = new Date().toLocaleTimeString([], {hour: '2-digit', minute:'2-digit', second:'2-digit'});
+            }
+
+            const logEntry = document.createElement('div');
+            logEntry.className = 'log-entry';
+
+            const timestampSpan = document.createElement('span');
+            timestampSpan.className = 'log-timestamp';
+            timestampSpan.textContent = `[${timestamp}]`;
+
+            const textSpan = document.createElement('span');
+            textSpan.className = `log-${type}`;
+            textSpan.textContent = text;
+
+            logEntry.appendChild(timestampSpan);
+            logEntry.appendChild(textSpan);
+
+            logContainer.appendChild(logEntry);
+            logEntries++;
+            updateLogCount();
+
+            // Auto-scroll if enabled
+            if (autoScroll) {
+                logContainer.scrollTop = logContainer.scrollHeight;
+            }
+        }
+
+        // Update log count
+        function updateLogCount() {
+            logCount.textContent = `${logEntries} entries`;
+        }
+
+        // Initial log entry
+        addLogEntry('Scraper dashboard initialized. ' + ({% if running %}'Scraper is currently running.'{% else %}'Scraper is stopped.'{% endif %}), 'info');
+    </script>
+</body>
+</html>

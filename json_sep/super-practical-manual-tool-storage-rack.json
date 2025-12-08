@@ -4,15 +4,15 @@
   "title": "Super practical manual tool storage rack",
   "slug": "super-practical-manual-tool-storage-rack",
   "titleTranslated": "Super practical manual tool storage rack",
-  "coverUrl": "https://makerworld.bblmw.com/makerworld/model/DSM00000002083698/design/2025-12-06_01e5b9309e0a78.png",
-  "summary": "<p>为了涂色和处理模型买了一大堆笔和工具，没地方放</p><p>做了这个收纳架，感觉还挺实用的，可以放马克笔、勾线笔、游标卡尺、美甲搓条，刻刀·······有需要的朋友可以打一个</p><p>用胶水粘接会更牢固</p>",
-  "summaryTranslated": "<p>I bought a bunch of pens and tools for coloring and processing models, but had nowhere to put them</p><p>I made this storage rack and it feels quite practical. It can hold markers, outlining pens, calipers, nail files, carving knives... Friends in need can print one</p><p>Gluing it will make it more secure</p>",
-  "likeCount": 34,
-  "collectionCount": 100,
+  "coverUrl": "https://makerworld.bblmw.com/makerworld/model/US53a12e5c54026e/design/2025-12-06_01e5b9309e0a78.png",
+  "summary": "<p>为了涂色和处理模型买了一大堆笔和工具，没地方放</p><p>做了这个收纳架，感觉还挺实用的，可以放马克笔、勾线笔、游标卡尺、美甲搓条，刻刀·······有需要的朋友可以打一个</p><p>用胶水粘接会更牢固</p><boostme><boosttitle>Boost Me</boosttitle><boostcontent>thanks！  rich guy！</boostcontent></boostme>",
+  "summaryTranslated": "<p>I bought a lot of pens and tools for coloring and model processing, but had nowhere to put them</p><p>I made this storage rack, and I find it quite practical, it can hold marker pens, fine-liner pens, calipers, nail files, carving tools etc Friends who need one can print it</p><p>Adhering with glue will make it stronger</p><boostme><boosttitle>Boost Me</boosttitle><boostcontent>thanks！ rich guy！</boostcontent></boostme>",
+  "likeCount": 41,
+  "collectionCount": 114,
   "shareCount": 0,
-  "printCount": 11,
+  "printCount": 15,
   "commentCount": 0,
-  "downloadCount": 29,
+  "downloadCount": 39,
   "rawModelFileDownloadCount": 0,
   "readCount": 0,
   "tags": [],
@@ -99,33 +99,8 @@
           },
           "otherCompatibility": [
             {
-              "devModelName": "C12",
-              "devProductName": "P1S",
-              "nozzleDiameter": 0.4
-            },
-            {
-              "devModelName": "C11",
-              "devProductName": "P1P",
-              "nozzleDiameter": 0.4
-            },
-            {
-              "devModelName": "O1S",
-              "devProductName": "H2S",
-              "nozzleDiameter": 0.4
-            },
-            {
-              "devModelName": "N2S",
-              "devProductName": "A1",
-              "nozzleDiameter": 0.4
-            },
-            {
-              "devModelName": "O1D",
-              "devProductName": "H2D",
-              "nozzleDiameter": 0.4
-            },
-            {
-              "devModelName": "N7",
-              "devProductName": "P2S",
+              "devModelName": "C13",
+              "devProductName": "X1E",
               "nozzleDiameter": 0.4
             },
             {
@@ -134,13 +109,13 @@
               "nozzleDiameter": 0.4
             },
             {
-              "devModelName": "C13",
-              "devProductName": "X1E",
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
               "nozzleDiameter": 0.4
             },
             {
-              "devModelName": "BL-P001",
-              "devProductName": "X1 Carbon",
+              "devModelName": "O1S",
+              "devProductName": "H2S",
               "nozzleDiameter": 0.4
             },
             {
@@ -149,8 +124,33 @@
               "nozzleDiameter": 0.4
             },
             {
-              "devModelName": "O1C2",
-              "devProductName": "H2C",
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C12",
+              "devProductName": "P1S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N2S",
+              "devProductName": "A1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
               "nozzleDiameter": 0.4
             }
           ],
@@ -175,7 +175,7 @@
               "objects": null,
               "skipped_objects": null,
               "label_object_enabled": false,
-              "prediction": 6518,
+              "prediction": 6520,
               "weight": 47,
               "filaments": [
                 {
@@ -208,7 +208,7 @@
               "objects": null,
               "skipped_objects": null,
               "label_object_enabled": false,
-              "prediction": 9325,
+              "prediction": 9324,
               "weight": 72,
               "filaments": [
                 {
@@ -234,7 +234,7 @@
           "makerLabVersion": ""
         }
       },
-      "prediction": 15843,
+      "prediction": 15844,
       "weight": 119,
       "instanceCreator": {
         "uid": 1566428645,
@@ -274,8 +274,8 @@
       "ratingCount": 0,
       "score": 0,
       "publishTime": "2025-12-06T15:49:38Z",
-      "downloadCount": 29,
-      "printCount": 11,
+      "downloadCount": 39,
+      "printCount": 15,
       "isOfficial": false,
       "appCanPrint": true,
       "hasZipStl": true,
@@ -316,8 +316,8 @@
   "allowReCreation": false,
   "nsfw": false,
   "originals": [],
-  "createTime": "2025-12-06T15:49:38Z",
-  "updateTime": "2025-12-06T15:50:51Z",
+  "createTime": "2025-12-06T15:53:28Z",
+  "updateTime": "2025-12-08T18:00:58Z",
   "modelSource": 1,
   "designExtension": {
     "design_setting": {
@@ -335,17 +335,17 @@
     "design_pictures": [
       {
         "name": "cover",
-        "url": "https://makerworld.bblmw.com/makerworld/model/DSM00000002083698/design/2025-12-06_01e5b9309e0a78.png",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US53a12e5c54026e/design/2025-12-06_01e5b9309e0a78.png",
         "isRealLifePhoto": 0
       },
       {
         "name": "1765035206752_edit_43548278024083.png",
-        "url": "https://makerworld.bblmw.com/makerworld/model/DSM00000002083698/design/2025-12-06_d5e44657aa7e3.png",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US53a12e5c54026e/design/2025-12-06_d5e44657aa7e3.png",
         "isRealLifePhoto": 1
       },
       {
         "name": "1765034488898_edit_43586918918868.png",
-        "url": "https://makerworld.bblmw.com/makerworld/model/DSM00000002083698/design/2025-12-06_5e1f6c2348c1d8.png",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US53a12e5c54026e/design/2025-12-06_5e1f6c2348c1d8.png",
         "isRealLifePhoto": 1
       }
     ],
@@ -428,7 +428,7 @@
     }
   },
   "coverLandscape": "",
-  "coverPortrait": "https://makerworld.bblmw.com/makerworld/model/DSM00000002083698/design/2025-12-06_ffd4bf5987fcb.png",
+  "coverPortrait": "https://makerworld.bblmw.com/makerworld/model/US53a12e5c54026e/design/2025-12-06_ffd4bf5987fcb.png",
   "steps": [],
   "cyberBrick": {
     "cyberBrickNeeded": false,

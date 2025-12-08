@@ -7,13 +7,13 @@
   "coverUrl": "https://makerworld.bblmw.com/makerworld/model/DSM00000002087118/design/2025-12-07_e1bb573534a4b8.jpeg",
   "summary": "<p><strong>Case for YoRadio based on ESP32 with ILI9488 TFT LCD 480×320 display</strong></p><p>&nbsp;</p><p><strong>Front panel:</strong></p><p>&nbsp;</p><ul><li>Knob diameter: <strong>50 mm</strong></li><li>Plexiglass: <strong>3 mm</strong>, size <strong>130 × 75 mm</strong></li><li>Front panel includes a mounting spot for the <strong>Infrared Receiver Module 1838 (38 kHz, Iduino ST1089)</strong></li></ul><p>&nbsp;</p><p>&nbsp;</p><p><strong>Internal mounting area:</strong></p><p>&nbsp;</p><ul><li>Main board: <strong>ESP32-S3 GPIO Expansion Board</strong></li><li>Mounting holes: <strong>Ø 3 mm</strong></li><li>Hole spacing: <strong>76.2 × 76.2 mm</strong> (3000 × 3000 mil)</li></ul><p>&nbsp;</p><p>&nbsp;</p><p><strong>Rear panel:</strong></p><p>&nbsp;</p><ul><li>Openings prepared for <strong>RCA connectors</strong></li><li>Opening for a <strong>2-pin figure-eight (C7/C8) power socket</strong></li></ul><p>&nbsp;</p><p>&nbsp;</p><p><strong>Assembly notes:</strong></p><p>The case is designed for very easy assembly.</p><p>The back panel is printed together with the side walls.</p><p>The top and bottom covers are attached with <strong>M3 screws</strong>.</p><p>Both the display and the encoder should be screwed directly to the front panel.</p><p>The plexiglass is best mounted using <strong>0.2 mm double-sided tape</strong>.</p>",
   "summaryTranslated": "",
-  "likeCount": 3,
-  "collectionCount": 9,
+  "likeCount": 5,
+  "collectionCount": 10,
   "shareCount": 0,
   "printCount": 2,
   "commentCount": 0,
-  "downloadCount": 18,
-  "rawModelFileDownloadCount": 9,
+  "downloadCount": 20,
+  "rawModelFileDownloadCount": 10,
   "readCount": 0,
   "tags": [],
   "tagsTranslated": [],
@@ -79,7 +79,7 @@
       "summary": "",
       "summaryTranslated": "",
       "createTime": "2025-12-07T12:28:15Z",
-      "updateTime": "2025-12-08T09:49:01Z",
+      "updateTime": "2025-12-08T11:50:05Z",
       "extention": {
         "modelInfo": {
           "auxiliaryPictures": [
@@ -302,7 +302,7 @@
       "ratingCount": 0,
       "score": 0,
       "publishTime": "2025-12-07T12:28:15Z",
-      "downloadCount": 10,
+      "downloadCount": 11,
       "printCount": 2,
       "isOfficial": false,
       "appCanPrint": true,
@@ -345,7 +345,7 @@
   "nsfw": false,
   "originals": [],
   "createTime": "2025-12-07T12:14:54Z",
-  "updateTime": "2025-12-08T09:49:01Z",
+  "updateTime": "2025-12-08T16:49:46Z",
   "modelSource": 1,
   "designExtension": {
     "design_setting": {
@@ -620,7 +620,7 @@
   },
   "categoryByMakerLab": "",
   "boostInfo": {
-    "total": 0,
+    "total": 1,
     "boostDesignCnt": 0,
     "boostDesignUserCnt": 0,
     "canBoost": false,

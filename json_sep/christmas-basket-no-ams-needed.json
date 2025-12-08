@@ -5,14 +5,14 @@
   "slug": "christmas-basket-no-ams-needed",
   "titleTranslated": "",
   "coverUrl": "https://makerworld.bblmw.com/makerworld/model/US99db50b1846c48/design/2025-12-08_e2ecc47dc7d678.png",
-  "summary": "<p>Hello guys i found a Christmas Basket in the store and it gave me the idea to make a 3d printable one. I printed it small to make sure it works but you can scale as big as you want to. If you print the many pieces version at 100% then you can use cut pieces of filament as connectors instead of printing the ones i set.  <br>*For the one piece non ams version you need to manually swap the layers when it stops, by pressing unload, swap filament and press resume printing. </p>",
+  "summary": "<boostme><boosttitle>Boost Me</boosttitle><boostcontent>MERRY CHRISTMAS!</boostcontent></boostme><p>Hello guys i found a Christmas Basket in the store and it gave me the idea to make a 3d printable one. I printed it small to make sure it works but you can scale as big as you want to. If you print the many pieces version at 100% then you can use cut pieces of filament as connectors instead of printing the ones i set.  <br>*For the one piece non ams version you need to manually swap the layers when it stops, by pressing unload, swap filament and press resume printing. </p>",
   "summaryTranslated": "",
-  "likeCount": 24,
-  "collectionCount": 30,
+  "likeCount": 44,
+  "collectionCount": 53,
   "shareCount": 0,
-  "printCount": 3,
+  "printCount": 6,
   "commentCount": 0,
-  "downloadCount": 8,
+  "downloadCount": 17,
   "rawModelFileDownloadCount": 0,
   "readCount": 0,
   "tags": [
@@ -43,7 +43,7 @@
     "uid": 1281500397,
     "name": "marioskoki",
     "avatar": "https://public-cdn.bblmw.com/avatar/5ff169b0-3131-11ef-b374-e5a47f07e2d3.jpg",
-    "fanCount": 206,
+    "fanCount": 207,
     "followCount": 13,
     "isFollowed": false,
     "isBlacklist": false,
@@ -101,7 +101,7 @@
       "summary": "<p>if you are printing at 100% then just cut small pieces of filament from your roll and put them in the holes. If you are going bigger then use the connectors</p>",
       "summaryTranslated": "",
       "createTime": "2025-12-07T14:13:59Z",
-      "updateTime": "2025-12-08T07:30:11Z",
+      "updateTime": "2025-12-08T17:08:41Z",
       "extention": {
         "modelInfo": {
           "auxiliaryPictures": [
@@ -121,28 +121,13 @@
           },
           "otherCompatibility": [
             {
+              "devModelName": "C12",
+              "devProductName": "P1S",
+              "nozzleDiameter": 0.4
+            },
+            {
               "devModelName": "C11",
               "devProductName": "P1P",
-              "nozzleDiameter": 0.4
-            },
-            {
-              "devModelName": "C13",
-              "devProductName": "X1E",
-              "nozzleDiameter": 0.4
-            },
-            {
-              "devModelName": "O1C2",
-              "devProductName": "H2C",
-              "nozzleDiameter": 0.4
-            },
-            {
-              "devModelName": "O1D",
-              "devProductName": "H2D",
-              "nozzleDiameter": 0.4
-            },
-            {
-              "devModelName": "BL-P001",
-              "devProductName": "X1 Carbon",
               "nozzleDiameter": 0.4
             },
             {
@@ -151,23 +136,38 @@
               "nozzleDiameter": 0.4
             },
             {
-              "devModelName": "O1E",
-              "devProductName": "H2D Pro",
-              "nozzleDiameter": 0.4
-            },
-            {
-              "devModelName": "C12",
-              "devProductName": "P1S",
-              "nozzleDiameter": 0.4
-            },
-            {
               "devModelName": "N2S",
               "devProductName": "A1",
               "nozzleDiameter": 0.4
             },
             {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            },
+            {
               "devModelName": "BL-P002",
               "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
               "nozzleDiameter": 0.4
             }
           ],
@@ -225,7 +225,7 @@
               "objects": null,
               "skipped_objects": null,
               "label_object_enabled": false,
-              "prediction": 7143,
+              "prediction": 7142,
               "weight": 48,
               "filaments": [
                 {
@@ -350,13 +350,13 @@
           "makerLabVersion": ""
         }
       },
-      "prediction": 14505,
+      "prediction": 14504,
       "weight": 80,
       "instanceCreator": {
         "uid": 1281500397,
         "name": "marioskoki",
         "avatar": "https://public-cdn.bblmw.com/avatar/5ff169b0-3131-11ef-b374-e5a47f07e2d3.jpg",
-        "fanCount": 206,
+        "fanCount": 207,
         "followCount": 13,
         "isFollowed": false,
         "isBlacklist": false,
@@ -408,8 +408,8 @@
       "ratingCount": 0,
       "score": 0,
       "publishTime": "2025-12-07T14:13:59Z",
-      "downloadCount": 3,
-      "printCount": 1,
+      "downloadCount": 8,
+      "printCount": 2,
       "isOfficial": false,
       "appCanPrint": true,
       "hasZipStl": true,
@@ -455,7 +455,7 @@
       "summary": "<p>Even though this is one piece it doesn&#39;t need AMS. I added pauses at layers 143, 211 and 281. For each pause you will need to click unload on your printer, remove the filament, load the new colour and click resume. Start with red, at 143 ( first pause) change to black, then at 211 it will pause again you need to swap back to red and then at 281 it will pause for the last time for you to change to white. *For the golden belt part you need to go to the first print profile that has all the pieces. I kept it separate because with it the print needs many changes and causes a massive waste. </p>",
       "summaryTranslated": "",
       "createTime": "2025-12-07T14:22:28Z",
-      "updateTime": "2025-12-08T09:25:44Z",
+      "updateTime": "2025-12-08T13:24:36Z",
       "extention": {
         "modelInfo": {
           "auxiliaryPictures": [
@@ -475,13 +475,8 @@
           },
           "otherCompatibility": [
             {
-              "devModelName": "C11",
-              "devProductName": "P1P",
-              "nozzleDiameter": 0.4
-            },
-            {
-              "devModelName": "C13",
-              "devProductName": "X1E",
+              "devModelName": "O1S",
+              "devProductName": "H2S",
               "nozzleDiameter": 0.4
             },
             {
@@ -490,8 +485,8 @@
               "nozzleDiameter": 0.4
             },
             {
-              "devModelName": "O1D",
-              "devProductName": "H2D",
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
               "nozzleDiameter": 0.4
             },
             {
@@ -500,18 +495,13 @@
               "nozzleDiameter": 0.4
             },
             {
-              "devModelName": "O1S",
-              "devProductName": "H2S",
+              "devModelName": "N2S",
+              "devProductName": "A1",
               "nozzleDiameter": 0.4
             },
             {
-              "devModelName": "BL-P002",
-              "devProductName": "X1",
-              "nozzleDiameter": 0.4
-            },
-            {
-              "devModelName": "O1E",
-              "devProductName": "H2D Pro",
+              "devModelName": "C13",
+              "devProductName": "X1E",
               "nozzleDiameter": 0.4
             },
             {
@@ -520,13 +510,23 @@
               "nozzleDiameter": 0.4
             },
             {
-              "devModelName": "N2S",
-              "devProductName": "A1",
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
               "nozzleDiameter": 0.4
             },
             {
               "devModelName": "N1",
               "devProductName": "A1 mini",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
               "nozzleDiameter": 0.4
             }
           ],
@@ -551,7 +551,7 @@
               "objects": null,
               "skipped_objects": null,
               "label_object_enabled": false,
-              "prediction": 11576,
+              "prediction": 11568,
               "weight": 78,
               "filaments": [
                 {
@@ -591,13 +591,13 @@
           "makerLabVersion": ""
         }
       },
-      "prediction": 11576,
+      "prediction": 11568,
       "weight": 78,
       "instanceCreator": {
         "uid": 1281500397,
         "name": "marioskoki",
         "avatar": "https://public-cdn.bblmw.com/avatar/5ff169b0-3131-11ef-b374-e5a47f07e2d3.jpg",
-        "fanCount": 206,
+        "fanCount": 207,
         "followCount": 13,
         "isFollowed": false,
         "isBlacklist": false,
@@ -643,8 +643,8 @@
       "ratingCount": 0,
       "score": 0,
       "publishTime": "2025-12-07T15:30:58Z",
-      "downloadCount": 1,
-      "printCount": 0,
+      "downloadCount": 2,
+      "printCount": 1,
       "isOfficial": false,
       "appCanPrint": true,
       "hasZipStl": true,
@@ -690,7 +690,7 @@
       "summary": "<p>this is if you have an AMS. The top white part is a little bit cleaner because of the white fluffs and makes an extra 2 changes only so if you have an ams I suggest this. For the golden belt part you need to go to the first print profile that has all the pieces. I kept it separate because with it the print needs many changes and causes a massive waste. </p>",
       "summaryTranslated": "",
       "createTime": "2025-12-07T14:25:41Z",
-      "updateTime": "2025-12-08T10:51:40Z",
+      "updateTime": "2025-12-08T17:12:22Z",
       "extention": {
         "modelInfo": {
           "auxiliaryPictures": [
@@ -710,13 +710,8 @@
           },
           "otherCompatibility": [
             {
-              "devModelName": "C11",
-              "devProductName": "P1P",
-              "nozzleDiameter": 0.4
-            },
-            {
-              "devModelName": "C13",
-              "devProductName": "X1E",
+              "devModelName": "O1S",
+              "devProductName": "H2S",
               "nozzleDiameter": 0.4
             },
             {
@@ -725,8 +720,8 @@
               "nozzleDiameter": 0.4
             },
             {
-              "devModelName": "O1D",
-              "devProductName": "H2D",
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
               "nozzleDiameter": 0.4
             },
             {
@@ -735,18 +730,13 @@
               "nozzleDiameter": 0.4
             },
             {
-              "devModelName": "O1S",
-              "devProductName": "H2S",
+              "devModelName": "N2S",
+              "devProductName": "A1",
               "nozzleDiameter": 0.4
             },
             {
-              "devModelName": "BL-P002",
-              "devProductName": "X1",
-              "nozzleDiameter": 0.4
-            },
-            {
-              "devModelName": "O1E",
-              "devProductName": "H2D Pro",
+              "devModelName": "C13",
+              "devProductName": "X1E",
               "nozzleDiameter": 0.4
             },
             {
@@ -755,13 +745,23 @@
               "nozzleDiameter": 0.4
             },
             {
-              "devModelName": "N2S",
-              "devProductName": "A1",
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
               "nozzleDiameter": 0.4
             },
             {
               "devModelName": "N1",
               "devProductName": "A1 mini",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
               "nozzleDiameter": 0.4
             }
           ],
@@ -786,7 +786,7 @@
               "objects": null,
               "skipped_objects": null,
               "label_object_enabled": false,
-              "prediction": 12568,
+              "prediction": 12572,
               "weight": 85,
               "filaments": [
                 {
@@ -826,13 +826,13 @@
           "makerLabVersion": ""
         }
       },
-      "prediction": 12568,
+      "prediction": 12572,
       "weight": 85,
       "instanceCreator": {
         "uid": 1281500397,
         "name": "marioskoki",
         "avatar": "https://public-cdn.bblmw.com/avatar/5ff169b0-3131-11ef-b374-e5a47f07e2d3.jpg",
-        "fanCount": 206,
+        "fanCount": 207,
         "followCount": 13,
         "isFollowed": false,
         "isBlacklist": false,
@@ -878,8 +878,8 @@
       "ratingCount": 0,
       "score": 0,
       "publishTime": "2025-12-07T15:30:55Z",
-      "downloadCount": 4,
-      "printCount": 2,
+      "downloadCount": 7,
+      "printCount": 3,
       "isOfficial": false,
       "appCanPrint": true,
       "hasZipStl": true,
@@ -921,7 +921,7 @@
   "nsfw": false,
   "originals": [],
   "createTime": "2025-12-07T14:13:58Z",
-  "updateTime": "2025-12-08T11:30:51Z",
+  "updateTime": "2025-12-08T18:04:44Z",
   "modelSource": 1,
   "designExtension": {
     "design_setting": {

@@ -7,13 +7,13 @@
   "coverUrl": "https://makerworld.bblmw.com/makerworld/model/USad52113fa88dc0/design/2025-12-02_c186756145fc48.png",
   "summary": "<p>I came up with this calibration tool design after many failed attempts at getting my top surface looking right. The Flow Daddy measures input vs output of filament and gives you a flow ratio read out. Only takes about 2 minutes to preform calibration test. Letters start at the 8mm height. Still very readable with out different colored letters. Short instructional video posted on YT. Drop a sub on YT if you found this tool to help. Thanks!</p><p>&nbsp;</p><p>So far I know that each bump on an A1 is 10mm, so you will need to hit the extrude button 10x to get the A1 to extrude 100mm (test requires 100mm)</p><p>&nbsp;</p><p>A user on H2S reported that it does not go down 10mm per bump, (I&#39;m guessing 5mm per bump since he said it went half way down). If anyone knows this answer please post in comments.</p><p>&nbsp;</p><p>QIDI Max3 has option for 100MM extrusion</p><p>&nbsp;</p><p>I will continue to post updates here as we find more information.</p>",
   "summaryTranslated": "",
-  "likeCount": 104,
-  "collectionCount": 262,
+  "likeCount": 107,
+  "collectionCount": 267,
   "shareCount": 0,
-  "printCount": 83,
+  "printCount": 84,
   "commentCount": 31,
-  "downloadCount": 251,
-  "rawModelFileDownloadCount": 127,
+  "downloadCount": 257,
+  "rawModelFileDownloadCount": 130,
   "readCount": 0,
   "tags": [
     "calibration",
@@ -85,7 +85,7 @@
       "summary": "<p>There are 6 plates provided:</p><ol><li>Single Color</li><li>Single Color without How-To Text</li><li>Dual Color (AMS)</li><li>Dual Color (Manual Filament Change)</li><li>Dual Color without How-To Text (AMS)</li><li>Dual Color without How-To Text (Manual Filament Change)</li></ol><p>Print with your favorite settings. By default:</p><ul><li>0.2mm layer</li><li>2 walls</li><li>15% infill</li><li>Arachne mode</li></ul>",
       "summaryTranslated": "",
       "createTime": "2025-12-04T05:28:36Z",
-      "updateTime": "2025-12-08T11:14:53Z",
+      "updateTime": "2025-12-08T16:02:42Z",
       "extention": {
         "modelInfo": {
           "auxiliaryPictures": [
@@ -451,8 +451,8 @@
       "ratingCount": 3,
       "score": 0.690480574479838,
       "publishTime": "2025-12-06T08:12:17Z",
-      "downloadCount": 132,
-      "printCount": 67,
+      "downloadCount": 135,
+      "printCount": 68,
       "isOfficial": false,
       "appCanPrint": true,
       "hasZipStl": true,
@@ -499,7 +499,7 @@
   "nsfw": false,
   "originals": [],
   "createTime": "2025-12-03T00:40:13Z",
-  "updateTime": "2025-12-08T11:14:53Z",
+  "updateTime": "2025-12-08T17:51:39Z",
   "modelSource": 1,
   "designExtension": {
     "design_setting": {
@@ -565,7 +565,7 @@
       {
         "thumbnailName": "#0 Flow Daddy.jpeg",
         "thumbnailSize": 70119,
-        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USad52113fa88dc0/msfile/2025-12-02_ca5b14c8790368.stl.jpeg?at=1765192851&exp=1765196451&key=2db1fee47cca42fab2d2b2507cfb4d9d&uid=0",
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USad52113fa88dc0/msfile/2025-12-02_ca5b14c8790368.stl.jpeg?at=1765217540&exp=1765221140&key=942181ee4a6ecfd08fa80a927f67cda1&uid=0",
         "modelName": "#0 Flow Daddy.stl",
         "modelSize": 1387184,
         "modelUrl": "",
@@ -646,7 +646,7 @@
   },
   "categoryByMakerLab": "",
   "boostInfo": {
-    "total": 9,
+    "total": 12,
     "boostDesignCnt": 0,
     "boostDesignUserCnt": 0,
     "canBoost": false,

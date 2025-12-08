@@ -7,13 +7,13 @@
   "coverUrl": "https://makerworld.bblmw.com/makerworld/model/US54cb5b9d003f58/design/2025-12-07_2ba53053cd6de.jpg",
   "summary": "<h2><strong>STOP SEARCHING, START CUSTOMIZING.</strong> </h2><p>This is not just a static model. This is a powerful <strong>parametric engine</strong> that lets you design professional-grade velocity stacks in seconds using the MakerWorld &#34;Customize&#34; button.</p><h3>✨ Key Features</h3><ul><li><strong>Fully Parametric:</strong> Adjust Throat Diameter, Bell Width, Height, and Wall Thickness.</li><li><strong>Advanced Aerodynamics:</strong><ul><li><strong>Smooth:</strong> Classic polished finish.</li><li><strong>Golf Ball (Dimpled):</strong> Energizes the boundary layer to reduce drag.</li><li><strong>Vortex (Rifled):</strong> Induces swirl for better air/fuel mixture.</li></ul></li><li><strong>Universal Mounting:</strong><ul><li><strong>N-Bolt Flanges:</strong> Generate 2, 3, 4, 5, or 6-bolt patterns instantly.</li><li><strong>Shapes:</strong> Square, Oval/Diamond, or Circular flanges.</li></ul></li><li><strong>Protection:</strong> Optional built-in <strong>Honeycomb Mesh</strong> (printable solid geometry) to keep rocks out of your turbo/engine.</li><li><strong>Racing Geometry:</strong> Adjustable Elliptical Flare profiles for aggressive flow dynamics.</li></ul><h3>🛠️ How to Use (No Software Needed!)</h3><ol><li>Click the green <strong>&#34;Customize&#34;</strong> button on this page.</li><li>Adjust the <strong>Throat Diameter</strong> to match your throttle body.</li><li>Choose your <strong>Flange Type</strong> and bolt spacing.</li><li>Select your <strong>Surface Finish</strong> (Smooth, Golf Ball, or Vortex).</li><li>Click <strong>&#34;Generate&#34;</strong> and then <strong>&#34;Download&#34;</strong>.</li></ol><h3>🖨️ Print Settings</h3><ul><li><strong>Material:</strong><ul><li><strong>For Testing/Show:</strong> PLA is fine.</li><li><strong>For Engines:</strong> You MUST use <strong>,PETG </strong>or other filaments that withstand high tempratures and chemical corrosion.</li></ul></li><li><strong>Walls:</strong> 10</li><li><strong>Infill:</strong> 100% (Solid) recommended to prevent crushing when tightening bolts.</li><li><strong>Support:</strong> <strong>Supports maybe needed</strong>.</li></ul><boostme><boosttitle>Boost Me</boosttitle><boostcontent>💜 Support the Project</boostcontent></boostme>",
   "summaryTranslated": "",
-  "likeCount": 156,
-  "collectionCount": 348,
+  "likeCount": 164,
+  "collectionCount": 375,
   "shareCount": 0,
   "printCount": 6,
   "commentCount": 2,
-  "downloadCount": 73,
-  "rawModelFileDownloadCount": 16,
+  "downloadCount": 81,
+  "rawModelFileDownloadCount": 17,
   "readCount": 0,
   "tags": [
     "velocity",
@@ -125,7 +125,7 @@
       "summary": "",
       "summaryTranslated": "",
       "createTime": "2025-12-05T14:45:18Z",
-      "updateTime": "2025-12-08T10:00:59Z",
+      "updateTime": "2025-12-08T16:48:56Z",
       "extention": {
         "modelInfo": {
           "auxiliaryPictures": [
@@ -145,38 +145,13 @@
           },
           "otherCompatibility": [
             {
-              "devModelName": "C11",
-              "devProductName": "P1P",
-              "nozzleDiameter": 0.4
-            },
-            {
               "devModelName": "C13",
               "devProductName": "X1E",
               "nozzleDiameter": 0.4
             },
             {
-              "devModelName": "BL-P001",
-              "devProductName": "X1 Carbon",
-              "nozzleDiameter": 0.4
-            },
-            {
-              "devModelName": "O1D",
-              "devProductName": "H2D",
-              "nozzleDiameter": 0.4
-            },
-            {
-              "devModelName": "O1C2",
-              "devProductName": "H2C",
-              "nozzleDiameter": 0.4
-            },
-            {
-              "devModelName": "O1S",
-              "devProductName": "H2S",
-              "nozzleDiameter": 0.4
-            },
-            {
-              "devModelName": "O1E",
-              "devProductName": "H2D Pro",
+              "devModelName": "C11",
+              "devProductName": "P1P",
               "nozzleDiameter": 0.4
             },
             {
@@ -185,18 +160,43 @@
               "nozzleDiameter": 0.4
             },
             {
-              "devModelName": "N1",
-              "devProductName": "A1 mini",
-              "nozzleDiameter": 0.4
-            },
-            {
               "devModelName": "N2S",
               "devProductName": "A1",
               "nozzleDiameter": 0.4
             },
             {
+              "devModelName": "N1",
+              "devProductName": "A1 mini",
+              "nozzleDiameter": 0.4
+            },
+            {
               "devModelName": "BL-P002",
               "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
               "nozzleDiameter": 0.4
             }
           ],
@@ -287,7 +287,7 @@
       "ratingCount": 0,
       "score": 0,
       "publishTime": "2025-12-05T14:45:15Z",
-      "downloadCount": 59,
+      "downloadCount": 66,
       "printCount": 2,
       "isOfficial": false,
       "appCanPrint": true,
@@ -330,7 +330,7 @@
   "nsfw": false,
   "originals": [],
   "createTime": "2025-12-05T14:45:15Z",
-  "updateTime": "2025-12-08T10:57:05Z",
+  "updateTime": "2025-12-08T17:54:24Z",
   "modelSource": 1,
   "designExtension": {
     "design_setting": {
@@ -398,13 +398,13 @@
     "model_files": [
       {
         "thumbnailName": "The Ultimate Parametric Velocity Stack Generator.jpeg",
-        "thumbnailSize": 11102,
-        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US54cb5b9d003f58/msfile/2025-12-06_1176f3f281ddb8.scad.jpeg?at=1765193912&exp=1765197512&key=0db6bc4d52180c1573ba03d811959e43&uid=0",
+        "thumbnailSize": 11748,
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US54cb5b9d003f58/msfile/2025-12-08_5cee81d4acae7.scad.jpeg?at=1765216990&exp=1765220590&key=e64cba0afab175095d08fb038bdca26b&uid=0",
         "modelName": "The Ultimate Parametric Velocity Stack Generator.scad",
-        "modelSize": 9879,
+        "modelSize": 10872,
         "modelUrl": "",
         "modelType": "scad",
-        "modelUpdateTime": "2025-12-06T15:28:46.818Z",
+        "modelUpdateTime": "2025-12-08T15:26:29.099Z",
         "modelFileName": "",
         "scadStatus": 2,
         "scadConfig": "",
@@ -420,13 +420,13 @@
         "dirName": "",
         "isAutoGenerated": false,
         "protected": false,
-        "unikey": "792954f1-9cb0-481f-b8a6-2444c6d1f1c1",
+        "unikey": "f74c89c3-cc05-4bb3-bf16-0f9e76b4af63",
         "children": null
       },
       {
         "thumbnailName": "dimpled.jpeg",
         "thumbnailSize": 12709,
-        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US54cb5b9d003f58/msfile/2025-12-05_43f17a4e70ee28.stl.jpeg?at=1765193912&exp=1765197512&key=0db6bc4d52180c1573ba03d811959e43&uid=0",
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US54cb5b9d003f58/msfile/2025-12-05_43f17a4e70ee28.stl.jpeg?at=1765216990&exp=1765220590&key=e64cba0afab175095d08fb038bdca26b&uid=0",
         "modelName": "dimpled.stl",
         "modelSize": 5627884,
         "modelUrl": "",
@@ -453,7 +453,7 @@
       {
         "thumbnailName": "standard.jpeg",
         "thumbnailSize": 9167,
-        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US54cb5b9d003f58/msfile/2025-12-05_a481e5fce249a8.stl.jpeg?at=1765193912&exp=1765197512&key=0db6bc4d52180c1573ba03d811959e43&uid=0",
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US54cb5b9d003f58/msfile/2025-12-05_a481e5fce249a8.stl.jpeg?at=1765216990&exp=1765220590&key=e64cba0afab175095d08fb038bdca26b&uid=0",
         "modelName": "standard.stl",
         "modelSize": 4210484,
         "modelUrl": "",
@@ -480,7 +480,7 @@
       {
         "thumbnailName": "vortex.jpeg",
         "thumbnailSize": 10461,
-        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US54cb5b9d003f58/msfile/2025-12-05_a6e4d663df5fe8.stl.jpeg?at=1765193912&exp=1765197512&key=0db6bc4d52180c1573ba03d811959e43&uid=0",
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US54cb5b9d003f58/msfile/2025-12-05_a6e4d663df5fe8.stl.jpeg?at=1765216990&exp=1765220590&key=e64cba0afab175095d08fb038bdca26b&uid=0",
         "modelName": "vortex.stl",
         "modelSize": 1348084,
         "modelUrl": "",
@@ -549,7 +549,7 @@
   },
   "isAlreadyRedeemed": false,
   "isExclusive": true,
-  "designCustomizeCount": 371,
+  "designCustomizeCount": 408,
   "customizedByMakerLab": true,
   "contest": {
     "contestId": 0,
@@ -561,7 +561,7 @@
   },
   "categoryByMakerLab": "",
   "boostInfo": {
-    "total": 3,
+    "total": 4,
     "boostDesignCnt": 0,
     "boostDesignUserCnt": 0,
     "canBoost": false,

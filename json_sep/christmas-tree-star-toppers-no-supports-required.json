@@ -7,13 +7,13 @@
   "coverUrl": "https://makerworld.bblmw.com/makerworld/model/US90dbf727c992bc/design/2025-12-03_8bc7e3d143f628.jpg",
   "summary": "<p>Many tree topper stars I found required supports to print, I wanted to create a quick and easy star for my tree!<br><br>These print flat and require no supports. </p><p>&nbsp;</p><p>There are three different designs, just pick the plate you want to print. <br><br>All that is required is clipping the base onto the star, which should only require a small amount of force and should stay in place reliably.</p><p>&nbsp;</p><p>These stars were designed to suit my smaller than usual Christmas tree, so feel free to scale these up!</p><p>&nbsp;</p><p>Thank you for checking out my model, I hope you enjoy. </p>",
   "summaryTranslated": "",
-  "likeCount": 112,
-  "collectionCount": 233,
+  "likeCount": 114,
+  "collectionCount": 237,
   "shareCount": 0,
-  "printCount": 69,
+  "printCount": 75,
   "commentCount": 3,
-  "downloadCount": 122,
-  "rawModelFileDownloadCount": 13,
+  "downloadCount": 127,
+  "rawModelFileDownloadCount": 14,
   "readCount": 0,
   "tags": [
     "christmas",
@@ -123,7 +123,7 @@
       "summary": "",
       "summaryTranslated": "",
       "createTime": "2025-12-03T05:11:35Z",
-      "updateTime": "2025-12-08T11:14:52Z",
+      "updateTime": "2025-12-08T17:05:46Z",
       "extention": {
         "modelInfo": {
           "auxiliaryPictures": [
@@ -153,13 +153,18 @@
           },
           "otherCompatibility": [
             {
-              "devModelName": "O1S",
-              "devProductName": "H2S",
+              "devModelName": "C11",
+              "devProductName": "P1P",
               "nozzleDiameter": 0.4
             },
             {
-              "devModelName": "O1C2",
-              "devProductName": "H2C",
+              "devModelName": "C12",
+              "devProductName": "P1S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
               "nozzleDiameter": 0.4
             },
             {
@@ -173,21 +178,6 @@
               "nozzleDiameter": 0.4
             },
             {
-              "devModelName": "N2S",
-              "devProductName": "A1",
-              "nozzleDiameter": 0.4
-            },
-            {
-              "devModelName": "C13",
-              "devProductName": "X1E",
-              "nozzleDiameter": 0.4
-            },
-            {
-              "devModelName": "C12",
-              "devProductName": "P1S",
-              "nozzleDiameter": 0.4
-            },
-            {
               "devModelName": "BL-P002",
               "devProductName": "X1",
               "nozzleDiameter": 0.4
@@ -198,13 +188,23 @@
               "nozzleDiameter": 0.4
             },
             {
-              "devModelName": "N1",
-              "devProductName": "A1 mini",
+              "devModelName": "O1S",
+              "devProductName": "H2S",
               "nozzleDiameter": 0.4
             },
             {
-              "devModelName": "C11",
-              "devProductName": "P1P",
+              "devModelName": "N2S",
+              "devProductName": "A1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N1",
+              "devProductName": "A1 mini",
               "nozzleDiameter": 0.4
             }
           ],
@@ -229,7 +229,7 @@
               "objects": null,
               "skipped_objects": null,
               "label_object_enabled": false,
-              "prediction": 2794,
+              "prediction": 2793,
               "weight": 15,
               "filaments": [
                 {
@@ -262,7 +262,7 @@
               "objects": null,
               "skipped_objects": null,
               "label_object_enabled": false,
-              "prediction": 2886,
+              "prediction": 2887,
               "weight": 13,
               "filaments": [
                 {
@@ -295,7 +295,7 @@
               "objects": null,
               "skipped_objects": null,
               "label_object_enabled": false,
-              "prediction": 2457,
+              "prediction": 2456,
               "weight": 17,
               "filaments": [
                 {
@@ -321,7 +321,7 @@
           "makerLabVersion": ""
         }
       },
-      "prediction": 8137,
+      "prediction": 8136,
       "weight": 45,
       "instanceCreator": {
         "uid": 2071787982,
@@ -373,8 +373,8 @@
       "ratingCount": 2,
       "score": 0.5979430758191819,
       "publishTime": "2025-12-03T05:11:24Z",
-      "downloadCount": 109,
-      "printCount": 69,
+      "downloadCount": 113,
+      "printCount": 75,
       "isOfficial": false,
       "appCanPrint": true,
       "hasZipStl": true,
@@ -426,7 +426,7 @@
   "nsfw": false,
   "originals": [],
   "createTime": "2025-12-03T05:11:24Z",
-  "updateTime": "2025-12-08T11:14:52Z",
+  "updateTime": "2025-12-08T17:05:46Z",
   "modelSource": 1,
   "designExtension": {
     "design_setting": {
@@ -656,7 +656,7 @@
     }
   },
   "coverLandscape": "",
-  "coverPortrait": "https://makerworld.bblmw.com/makerworld/model/US90dbf727c992bc/design/2025-12-03_81ebf24272b468.jpg",
+  "coverPortrait": "",
   "steps": [],
   "cyberBrick": {
     "cyberBrickNeeded": false,

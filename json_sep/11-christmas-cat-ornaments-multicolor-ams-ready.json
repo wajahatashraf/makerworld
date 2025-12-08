@@ -7,12 +7,12 @@
   "coverUrl": "https://makerworld.bblmw.com/makerworld/model/USd6bc49c4120dc9/design/2025-12-02_8a5fe9265e043.jpg",
   "summary": "<boostme><boosttitle>Boost Me</boosttitle><boostcontent>If you enjoy my designs and want to support me, a Boost is always appreciated!</boostcontent></boostme><p>This pack contains <strong>11 different Christmas cat ornament designs</strong>, all in a clean, minimal flat-color style perfect for AMS multicolor printing.</p><p>Each ornament is prepared for Bambu printers using <strong>AMS</strong>, and you can freely change all colors directly in <strong>Bambu Studio</strong>.</p><p>The download includes:</p><ul><li><strong>One full 3MF file with 11 plates</strong>, each plate already arranged with <strong>x7 clones</strong></li><li><strong>11 individual 3MF files</strong>, each containing a single ornament with <strong>x7 clones</strong> ready to slice</li></ul><h3><strong>Print Settings (exactly as provided)</strong></h3><ul><li><strong>Wall generator:</strong> Arachne</li><li><strong>Only one wall on top surface:</strong> Off</li><li><strong>Wall loops:</strong> 1</li><li><strong>Top shell layers:</strong> 1</li><li><strong>Bottom shell layers:</strong> 6</li></ul><p>These settings give a clean, crisp minimal look perfect for flat ornaments.</p><h3><strong>Multicolor / AMS</strong></h3><p>All models are designed for <strong>AMS multicolor</strong>.<br>You can change the colors easily in <strong>Bambu Studio</strong> — background, outlines, cats, trees, snowflakes, hats, etc.</p><p>&nbsp;</p><commercialme><commercialtitle>Membership</commercialtitle><commercialcontent>If you’d like to sell physical prints of these designs in your shop or marketplace, you can join with a commercial license. 🚀</commercialcontent></commercialme>",
   "summaryTranslated": "",
-  "likeCount": 258,
-  "collectionCount": 597,
+  "likeCount": 259,
+  "collectionCount": 604,
   "shareCount": 0,
   "printCount": 74,
-  "commentCount": 5,
-  "downloadCount": 196,
+  "commentCount": 6,
+  "downloadCount": 198,
   "rawModelFileDownloadCount": 27,
   "readCount": 0,
   "tags": [
@@ -105,7 +105,7 @@
     "uid": 1260770842,
     "name": "Ikigaiform",
     "avatar": "https://public-cdn.bblmw.com/avatar/1260770842/2025-10-08_000b0d7ce8adc.jpg",
-    "fanCount": 2493,
+    "fanCount": 2498,
     "followCount": 9,
     "isFollowed": false,
     "isBlacklist": false,
@@ -154,6 +154,221 @@
   "hasCollect": false,
   "instances": [
     {
+      "id": 2232539,
+      "profileId": 500382770,
+      "profile2dId": "",
+      "status": 1,
+      "title": "05_cat_santa_mask",
+      "titleTranslated": "",
+      "summary": "",
+      "summaryTranslated": "",
+      "createTime": "2025-12-02T08:58:15Z",
+      "updateTime": "2025-12-08T01:47:42Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "Pattern Flower vase2.459.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/USd6bc49c4120dc9/500382770/instance/2025-12-02_bcab1834bc3938.jpg",
+              "isRealLifePhoto": -1
+            },
+            {
+              "name": "20251202_100804.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/USd6bc49c4120dc9/500382770/instance/2025-12-02_0e6273ff660758.jpg",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "N2S",
+            "devProductName": "A1",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USd6bc49c4120dc9/500382770/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 4636,
+              "weight": 45,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#000000",
+                  "usedM": "0.78",
+                  "usedG": "3"
+                },
+                {
+                  "id": "4",
+                  "type": "PLA",
+                  "color": "#BB3D43",
+                  "usedM": "0.27",
+                  "usedG": "1"
+                },
+                {
+                  "id": "6",
+                  "type": "PLA",
+                  "color": "#E8DBB7",
+                  "usedM": "12.91",
+                  "usedG": "41"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 4636,
+      "weight": 45,
+      "instanceCreator": {
+        "uid": 1260770842,
+        "name": "Ikigaiform",
+        "avatar": "https://public-cdn.bblmw.com/avatar/1260770842/2025-10-08_000b0d7ce8adc.jpg",
+        "fanCount": 2498,
+        "followCount": 9,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "Ikigaiform",
+        "level": 22,
+        "gradeType": 3,
+        "canBeSubscribed": true,
+        "availableCreatorMembershipLevelCnt": 2,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/USd6bc49c4120dc9/500382770/instance/2025-12-02_bcab1834bc3938.jpg",
+      "materialCnt": 3,
+      "isDefault": false,
+      "materialColorCnt": 3,
+      "needAms": true,
+      "instanceFilaments": [
+        {
+          "type": "PLA",
+          "color": "#000000",
+          "usedM": "0.78",
+          "usedG": "3"
+        },
+        {
+          "type": "PLA",
+          "color": "#BB3D43",
+          "usedM": "0.27",
+          "usedG": "1"
+        },
+        {
+          "type": "PLA",
+          "color": "#E8DBB7",
+          "usedM": "12.91",
+          "usedG": "41"
+        }
+      ],
+      "ratingScoreTotal": 5,
+      "ratingCount": 1,
+      "score": 0.42647560559535996,
+      "publishTime": "2025-12-02T08:58:15Z",
+      "downloadCount": 29,
+      "printCount": 20,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "Pattern Flower vase2.459.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/USd6bc49c4120dc9/500382770/instance/2025-12-02_bcab1834bc3938.jpg",
+          "isRealLifePhoto": -1
+        },
+        {
+          "name": "20251202_100804.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/USd6bc49c4120dc9/500382770/instance/2025-12-02_0e6273ff660758.jpg",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    },
+    {
       "id": 2232524,
       "profileId": 500377040,
       "profile2dId": "",
@@ -163,7 +378,7 @@
       "summary": "",
       "summaryTranslated": "",
       "createTime": "2025-12-02T08:51:33Z",
-      "updateTime": "2025-12-08T04:41:40Z",
+      "updateTime": "2025-12-08T14:48:59Z",
       "extention": {
         "modelInfo": {
           "auxiliaryPictures": [
@@ -287,7 +502,7 @@
         "uid": 1260770842,
         "name": "Ikigaiform",
         "avatar": "https://public-cdn.bblmw.com/avatar/1260770842/2025-10-08_000b0d7ce8adc.jpg",
-        "fanCount": 2493,
+        "fanCount": 2498,
         "followCount": 9,
         "isFollowed": false,
         "isBlacklist": false,
@@ -339,7 +554,7 @@
       "ratingCount": 0,
       "score": 0,
       "publishTime": "2025-12-02T08:51:06Z",
-      "downloadCount": 43,
+      "downloadCount": 44,
       "printCount": 7,
       "isOfficial": false,
       "appCanPrint": true,
@@ -515,7 +730,7 @@
         "uid": 1260770842,
         "name": "Ikigaiform",
         "avatar": "https://public-cdn.bblmw.com/avatar/1260770842/2025-10-08_000b0d7ce8adc.jpg",
-        "fanCount": 2493,
+        "fanCount": 2498,
         "followCount": 9,
         "isFollowed": false,
         "isBlacklist": false,
@@ -743,7 +958,7 @@
         "uid": 1260770842,
         "name": "Ikigaiform",
         "avatar": "https://public-cdn.bblmw.com/avatar/1260770842/2025-10-08_000b0d7ce8adc.jpg",
-        "fanCount": 2493,
+        "fanCount": 2498,
         "followCount": 9,
         "isFollowed": false,
         "isBlacklist": false,
@@ -971,7 +1186,7 @@
         "uid": 1260770842,
         "name": "Ikigaiform",
         "avatar": "https://public-cdn.bblmw.com/avatar/1260770842/2025-10-08_000b0d7ce8adc.jpg",
-        "fanCount": 2493,
+        "fanCount": 2498,
         "followCount": 9,
         "isFollowed": false,
         "isBlacklist": false,
@@ -1037,221 +1252,6 @@
         {
           "name": "20251202_100816.jpg",
           "url": "https://makerworld.bblmw.com/makerworld/model/USd6bc49c4120dc9/500382178/instance/2025-12-02_a54f34d7b5c7b.jpg",
-          "isRealLifePhoto": 1
-        }
-      ],
-      "lacInfo": {
-        "machineName": "",
-        "processTypes": [],
-        "materialIds": [],
-        "plates": null,
-        "customMaterials": []
-      },
-      "lacCustomInfo": {
-        "otherTools": "",
-        "compatibleDevicesSelected": null
-      },
-      "model2DInfo": {
-        "processGroup": [],
-        "deviceType": {
-          "id": "",
-          "image": "",
-          "display": ""
-        },
-        "compatibleDevices": [],
-        "laserModules": null,
-        "cuttingModules": null,
-        "materials": [],
-        "customMaterials": []
-      }
-    },
-    {
-      "id": 2232539,
-      "profileId": 500382770,
-      "profile2dId": "",
-      "status": 1,
-      "title": "05_cat_santa_mask",
-      "titleTranslated": "",
-      "summary": "",
-      "summaryTranslated": "",
-      "createTime": "2025-12-02T08:58:15Z",
-      "updateTime": "2025-12-08T01:47:42Z",
-      "extention": {
-        "modelInfo": {
-          "auxiliaryPictures": [
-            {
-              "name": "Pattern Flower vase2.459.jpg",
-              "url": "https://makerworld.bblmw.com/makerworld/model/USd6bc49c4120dc9/500382770/instance/2025-12-02_bcab1834bc3938.jpg",
-              "isRealLifePhoto": -1
-            },
-            {
-              "name": "20251202_100804.jpg",
-              "url": "https://makerworld.bblmw.com/makerworld/model/USd6bc49c4120dc9/500382770/instance/2025-12-02_0e6273ff660758.jpg",
-              "isRealLifePhoto": 1
-            }
-          ],
-          "auxiliaryBom": null,
-          "auxiliaryGuide": null,
-          "auxiliaryOther": null,
-          "compatibility": {
-            "devModelName": "N2S",
-            "devProductName": "A1",
-            "nozzleDiameter": 0.4
-          },
-          "otherCompatibility": [
-            {
-              "devModelName": "O1S",
-              "devProductName": "H2S",
-              "nozzleDiameter": 0.4
-            },
-            {
-              "devModelName": "O1C2",
-              "devProductName": "H2C",
-              "nozzleDiameter": 0.4
-            },
-            {
-              "devModelName": "O1E",
-              "devProductName": "H2D Pro",
-              "nozzleDiameter": 0.4
-            },
-            {
-              "devModelName": "O1D",
-              "devProductName": "H2D",
-              "nozzleDiameter": 0.4
-            },
-            {
-              "devModelName": "N7",
-              "devProductName": "P2S",
-              "nozzleDiameter": 0.4
-            }
-          ],
-          "plates": [
-            {
-              "index": 1,
-              "name": "",
-              "thumbnail": {
-                "name": "plate_1.png",
-                "url": "https://makerworld.bblmw.com/makerworld/model/USd6bc49c4120dc9/500382770/instance/plate_1.png"
-              },
-              "top_picture": {
-                "name": "",
-                "dir": "",
-                "url": ""
-              },
-              "pick_picture": {
-                "name": "",
-                "dir": "",
-                "url": ""
-              },
-              "objects": null,
-              "skipped_objects": null,
-              "label_object_enabled": false,
-              "prediction": 4636,
-              "weight": 45,
-              "filaments": [
-                {
-                  "id": "1",
-                  "type": "PLA",
-                  "color": "#000000",
-                  "usedM": "0.78",
-                  "usedG": "3"
-                },
-                {
-                  "id": "4",
-                  "type": "PLA",
-                  "color": "#BB3D43",
-                  "usedM": "0.27",
-                  "usedG": "1"
-                },
-                {
-                  "id": "6",
-                  "type": "PLA",
-                  "color": "#E8DBB7",
-                  "usedM": "12.91",
-                  "usedG": "41"
-                }
-              ],
-              "warning": null
-            }
-          ]
-        },
-        "instanceSetting": {
-          "submitAsPrivate": false,
-          "isPrinterPresetChanged": false,
-          "isPrinterTested": true,
-          "isDonateToAuthor": false,
-          "instanceCustomizedByMakerLab": false,
-          "authorsChoice": false,
-          "makerLab": "",
-          "makerLabVersion": ""
-        }
-      },
-      "prediction": 4636,
-      "weight": 45,
-      "instanceCreator": {
-        "uid": 1260770842,
-        "name": "Ikigaiform",
-        "avatar": "https://public-cdn.bblmw.com/avatar/1260770842/2025-10-08_000b0d7ce8adc.jpg",
-        "fanCount": 2493,
-        "followCount": 9,
-        "isFollowed": false,
-        "isBlacklist": false,
-        "certificated": false,
-        "handle": "Ikigaiform",
-        "level": 22,
-        "gradeType": 3,
-        "canBeSubscribed": true,
-        "availableCreatorMembershipLevelCnt": 2,
-        "gotoPersonalHomepage": true,
-        "socialPreferenceMainSwitch": 1,
-        "blockUserChat": 1,
-        "blockUserCommentOrRatingOnModelOrProfile": 0,
-        "blockUserCommentOnPost": 0,
-        "blockUserMentionMe": 0
-      },
-      "cover": "https://makerworld.bblmw.com/makerworld/model/USd6bc49c4120dc9/500382770/instance/2025-12-02_bcab1834bc3938.jpg",
-      "materialCnt": 3,
-      "isDefault": false,
-      "materialColorCnt": 3,
-      "needAms": true,
-      "instanceFilaments": [
-        {
-          "type": "PLA",
-          "color": "#000000",
-          "usedM": "0.78",
-          "usedG": "3"
-        },
-        {
-          "type": "PLA",
-          "color": "#BB3D43",
-          "usedM": "0.27",
-          "usedG": "1"
-        },
-        {
-          "type": "PLA",
-          "color": "#E8DBB7",
-          "usedM": "12.91",
-          "usedG": "41"
-        }
-      ],
-      "ratingScoreTotal": 0,
-      "ratingCount": 0,
-      "score": 0,
-      "publishTime": "2025-12-02T08:58:15Z",
-      "downloadCount": 29,
-      "printCount": 20,
-      "isOfficial": false,
-      "appCanPrint": true,
-      "hasZipStl": true,
-      "pictures": [
-        {
-          "name": "Pattern Flower vase2.459.jpg",
-          "url": "https://makerworld.bblmw.com/makerworld/model/USd6bc49c4120dc9/500382770/instance/2025-12-02_bcab1834bc3938.jpg",
-          "isRealLifePhoto": -1
-        },
-        {
-          "name": "20251202_100804.jpg",
-          "url": "https://makerworld.bblmw.com/makerworld/model/USd6bc49c4120dc9/500382770/instance/2025-12-02_0e6273ff660758.jpg",
           "isRealLifePhoto": 1
         }
       ],
@@ -1400,7 +1400,7 @@
         "uid": 1260770842,
         "name": "Ikigaiform",
         "avatar": "https://public-cdn.bblmw.com/avatar/1260770842/2025-10-08_000b0d7ce8adc.jpg",
-        "fanCount": 2493,
+        "fanCount": 2498,
         "followCount": 9,
         "isFollowed": false,
         "isBlacklist": false,
@@ -1609,7 +1609,7 @@
         "uid": 1260770842,
         "name": "Ikigaiform",
         "avatar": "https://public-cdn.bblmw.com/avatar/1260770842/2025-10-08_000b0d7ce8adc.jpg",
-        "fanCount": 2493,
+        "fanCount": 2498,
         "followCount": 9,
         "isFollowed": false,
         "isBlacklist": false,
@@ -1831,7 +1831,7 @@
         "uid": 1260770842,
         "name": "Ikigaiform",
         "avatar": "https://public-cdn.bblmw.com/avatar/1260770842/2025-10-08_000b0d7ce8adc.jpg",
-        "fanCount": 2493,
+        "fanCount": 2498,
         "followCount": 9,
         "isFollowed": false,
         "isBlacklist": false,
@@ -2066,7 +2066,7 @@
         "uid": 1260770842,
         "name": "Ikigaiform",
         "avatar": "https://public-cdn.bblmw.com/avatar/1260770842/2025-10-08_000b0d7ce8adc.jpg",
-        "fanCount": 2493,
+        "fanCount": 2498,
         "followCount": 9,
         "isFollowed": false,
         "isBlacklist": false,
@@ -2300,7 +2300,7 @@
         "uid": 1260770842,
         "name": "Ikigaiform",
         "avatar": "https://public-cdn.bblmw.com/avatar/1260770842/2025-10-08_000b0d7ce8adc.jpg",
-        "fanCount": 2493,
+        "fanCount": 2498,
         "followCount": 9,
         "isFollowed": false,
         "isBlacklist": false,
@@ -2535,7 +2535,7 @@
         "uid": 1260770842,
         "name": "Ikigaiform",
         "avatar": "https://public-cdn.bblmw.com/avatar/1260770842/2025-10-08_000b0d7ce8adc.jpg",
-        "fanCount": 2493,
+        "fanCount": 2498,
         "followCount": 9,
         "isFollowed": false,
         "isBlacklist": false,
@@ -2645,7 +2645,7 @@
       "summary": "",
       "summaryTranslated": "",
       "createTime": "2025-12-02T09:09:14Z",
-      "updateTime": "2025-12-08T07:16:30Z",
+      "updateTime": "2025-12-08T16:20:08Z",
       "extention": {
         "modelInfo": {
           "auxiliaryPictures": [
@@ -3295,7 +3295,7 @@
         "uid": 1260770842,
         "name": "Ikigaiform",
         "avatar": "https://public-cdn.bblmw.com/avatar/1260770842/2025-10-08_000b0d7ce8adc.jpg",
-        "fanCount": 2493,
+        "fanCount": 2498,
         "followCount": 9,
         "isFollowed": false,
         "isBlacklist": false,
@@ -3359,7 +3359,7 @@
       "ratingCount": 0,
       "score": 0,
       "publishTime": "2025-12-02T09:09:14Z",
-      "downloadCount": 39,
+      "downloadCount": 40,
       "printCount": 15,
       "isOfficial": false,
       "appCanPrint": true,
@@ -3407,7 +3407,7 @@
   "nsfw": false,
   "originals": [],
   "createTime": "2025-12-02T08:51:06Z",
-  "updateTime": "2025-12-08T11:32:57Z",
+  "updateTime": "2025-12-08T17:50:22Z",
   "modelSource": 1,
   "designExtension": {
     "design_setting": {

@@ -7,8 +7,8 @@
   "coverUrl": "https://makerworld.bblmw.com/makerworld/model/USad2074fb23a792/design/2025-12-02_0a2504d04b7a.png",
   "summary": "<h2><span style=\"color: #E14747\">!!This is the contest entry because my original upload was not verified on time. </span><a target=\"_blank\" rel=\"noopener noreferrer ugc\" href=\"https://makerworld.com/en/models/2070666-cyberdrive#profileId-2236446\"><span style=\"color: #E14747\">The Cyberbrick Verified version will be uploaded</span></a><span style=\"color: #E14747\"> and This entry will be removed after the contest!!</span></h2><h2>CyberDrive </h2><p>I am thrilled to share this design. It took more time than I anticipated, but I managed to finish it just in time for the contest. This specific control set concept has been on my mind ever since I first got my hands on the Cyberbricks kit.</p><p><strong>Please check the included PDF for a step-by-step assembly guide.</strong></p><h3>Hardware Requirements</h3><p>To assemble the CyberDrive, you will need:</p><ul><li><strong>22x</strong> Cyberbricks kit screws</li><li><strong>1x</strong> 608 Bearing (Snap-fit)</li><li>Allen key</li></ul><h3>Critical Printing Instructions</h3><p>The model is designed to print generally without supports. However, there are two specific parts that require careful orientation to ensure mechanical function and durability.</p><p><strong>1. Gearshift Stick</strong></p><ul><li><strong>Orientation:</strong> You <strong>must</strong> print this sideways with supports.</li><li><strong>Reason:</strong> Do not print it vertically. Vertical printing makes the part brittle due to layer line orientation, and it will almost certainly break inside the mechanism during insertion.</li></ul><p><strong>2. Pedal</strong></p><ul><li><strong>Orientation:</strong> You <strong>must</strong> print the pedal on its side.</li><li><strong>Reason:</strong> If printed upright, the layer lines will prevent the joystick underneath from gliding smoothly. The layer lines must match the direction of motion.</li><li><i>Note:</i> The pedal may have minor issues printing the first layer, but this does not cause any functional or cosmetic problems. I plan to address this in a future update.</li></ul><h3>Assembly Notes</h3><ul><li><strong>Screw Holes:</strong> I extensively optimized the screw holes for a tight fit. Please let me know if you encounter any tolerance issues so I can further improve the design.</li><li><strong>Power Button:</strong> You will need to apply some pressure to push the power button into alignment with the screw hole. This tension is intentional and creates a very secure connection once tightened.</li><li><strong>Battery Compartment:</strong> When closing the cap, pay attention to the cable routing. You need to ensure the cables are tucked out of the way of the gas pedal mechanism.</li></ul><h3>Configuration</h3><p>The included configuration file simply declares the inputs and outputs. It is intended as a baseline; you should configure the logic according to your specific project needs.</p><p>I hope you enjoy the build. I cannot wait to see people using CyberDrive to control all kinds of RC toys!</p>",
   "summaryTranslated": "",
-  "likeCount": 20,
-  "collectionCount": 48,
+  "likeCount": 21,
+  "collectionCount": 49,
   "shareCount": 0,
   "printCount": 0,
   "commentCount": 0,
@@ -520,7 +520,7 @@
   "nsfw": false,
   "originals": [],
   "createTime": "2025-12-02T15:46:48Z",
-  "updateTime": "2025-12-08T04:09:36Z",
+  "updateTime": "2025-12-08T16:52:53Z",
   "modelSource": 1,
   "designExtension": {
     "design_setting": {
@@ -606,7 +606,7 @@
       {
         "thumbnailName": "Case.jpeg",
         "thumbnailSize": 63627,
-        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USad2074fb23a792/msfile/2025-12-02_1b5d15894560a8.stl.jpeg?at=1765192999&exp=1765196599&key=ab508fe60471ad31943f1cb4a4cc01d6&uid=0",
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USad2074fb23a792/msfile/2025-12-02_1b5d15894560a8.stl.jpeg?at=1765217977&exp=1765221577&key=1cb5fccd3eaa33dde6ef0085f21f7cc6&uid=0",
         "modelName": "Case.stl",
         "modelSize": 797484,
         "modelUrl": "",
@@ -633,7 +633,7 @@
       {
         "thumbnailName": "gear_shift_body.jpeg",
         "thumbnailSize": 51755,
-        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USad2074fb23a792/msfile/2025-12-02_9eac22a55552b8.stl.jpeg?at=1765192999&exp=1765196599&key=ab508fe60471ad31943f1cb4a4cc01d6&uid=0",
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USad2074fb23a792/msfile/2025-12-02_9eac22a55552b8.stl.jpeg?at=1765217977&exp=1765221577&key=1cb5fccd3eaa33dde6ef0085f21f7cc6&uid=0",
         "modelName": "gear_shift_body.stl",
         "modelSize": 153684,
         "modelUrl": "",
@@ -660,7 +660,7 @@
       {
         "thumbnailName": "gear_shift_stick.jpeg",
         "thumbnailSize": 48183,
-        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USad2074fb23a792/msfile/2025-12-02_2079b5768fe2b.stl.jpeg?at=1765192999&exp=1765196599&key=ab508fe60471ad31943f1cb4a4cc01d6&uid=0",
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USad2074fb23a792/msfile/2025-12-02_2079b5768fe2b.stl.jpeg?at=1765217977&exp=1765221577&key=1cb5fccd3eaa33dde6ef0085f21f7cc6&uid=0",
         "modelName": "gear_shift_stick.stl",
         "modelSize": 257784,
         "modelUrl": "",
@@ -687,7 +687,7 @@
       {
         "thumbnailName": "linear_gear.jpeg",
         "thumbnailSize": 53854,
-        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USad2074fb23a792/msfile/2025-12-02_034aa6004d106.stl.jpeg?at=1765192999&exp=1765196599&key=ab508fe60471ad31943f1cb4a4cc01d6&uid=0",
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USad2074fb23a792/msfile/2025-12-02_034aa6004d106.stl.jpeg?at=1765217977&exp=1765221577&key=1cb5fccd3eaa33dde6ef0085f21f7cc6&uid=0",
         "modelName": "linear_gear.stl",
         "modelSize": 36884,
         "modelUrl": "",
@@ -714,7 +714,7 @@
       {
         "thumbnailName": "panel_left.jpeg",
         "thumbnailSize": 53602,
-        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USad2074fb23a792/msfile/2025-12-02_c184798e855cf.stl.jpeg?at=1765192999&exp=1765196599&key=ab508fe60471ad31943f1cb4a4cc01d6&uid=0",
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USad2074fb23a792/msfile/2025-12-02_c184798e855cf.stl.jpeg?at=1765217977&exp=1765221577&key=1cb5fccd3eaa33dde6ef0085f21f7cc6&uid=0",
         "modelName": "panel_left.stl",
         "modelSize": 134684,
         "modelUrl": "",
@@ -741,7 +741,7 @@
       {
         "thumbnailName": "panel_right.jpeg",
         "thumbnailSize": 54870,
-        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USad2074fb23a792/msfile/2025-12-02_55dfcc136366a8.stl.jpeg?at=1765192999&exp=1765196599&key=ab508fe60471ad31943f1cb4a4cc01d6&uid=0",
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USad2074fb23a792/msfile/2025-12-02_55dfcc136366a8.stl.jpeg?at=1765217977&exp=1765221577&key=1cb5fccd3eaa33dde6ef0085f21f7cc6&uid=0",
         "modelName": "panel_right.stl",
         "modelSize": 416384,
         "modelUrl": "",
@@ -768,7 +768,7 @@
       {
         "thumbnailName": "pedal.jpeg",
         "thumbnailSize": 52002,
-        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USad2074fb23a792/msfile/2025-12-02_2536463a4d1b58.stl.jpeg?at=1765192999&exp=1765196599&key=ab508fe60471ad31943f1cb4a4cc01d6&uid=0",
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USad2074fb23a792/msfile/2025-12-02_2536463a4d1b58.stl.jpeg?at=1765217977&exp=1765221577&key=1cb5fccd3eaa33dde6ef0085f21f7cc6&uid=0",
         "modelName": "pedal.stl",
         "modelSize": 157484,
         "modelUrl": "",
@@ -795,7 +795,7 @@
       {
         "thumbnailName": "pinion_gear.jpeg",
         "thumbnailSize": 53856,
-        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USad2074fb23a792/msfile/2025-12-02_d47ab1b832f198.stl.jpeg?at=1765192999&exp=1765196599&key=ab508fe60471ad31943f1cb4a4cc01d6&uid=0",
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USad2074fb23a792/msfile/2025-12-02_d47ab1b832f198.stl.jpeg?at=1765217977&exp=1765221577&key=1cb5fccd3eaa33dde6ef0085f21f7cc6&uid=0",
         "modelName": "pinion_gear.stl",
         "modelSize": 98984,
         "modelUrl": "",
@@ -822,7 +822,7 @@
       {
         "thumbnailName": "wheel.jpeg",
         "thumbnailSize": 54605,
-        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USad2074fb23a792/msfile/2025-12-02_424f923d364db.stl.jpeg?at=1765192999&exp=1765196599&key=ab508fe60471ad31943f1cb4a4cc01d6&uid=0",
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USad2074fb23a792/msfile/2025-12-02_424f923d364db.stl.jpeg?at=1765217977&exp=1765221577&key=1cb5fccd3eaa33dde6ef0085f21f7cc6&uid=0",
         "modelName": "wheel.stl",
         "modelSize": 501984,
         "modelUrl": "",

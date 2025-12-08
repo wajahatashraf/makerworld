@@ -7,13 +7,13 @@
   "coverUrl": "https://makerworld.bblmw.com/makerworld/model/US65c2706f53d37e/design/2025-12-03_d6e291c2441bf.png",
   "summary": "<boostme><boosttitle>Boost Me</boosttitle><boostcontent>If you enjoy this model, please give it a boost — it really helps me keep creating awesome parametric tools for makers like you!</boostcontent></boostme><p style=\"text-align: center\"><br>⚠️ ⚠️ ⚠️</p><p style=\"text-align: center\"><span style=\"color: #E14747\"><strong> THE LABELED VERSION CURRENTLY CAN&#39;T CHANGE TEXT DUE TO MAKER WORLD LIMITATIONS</strong></span></p><p style=\"text-align: center\"><span style=\"color: #E14747\"><strong>⚠️ ⚠️ ⚠️</strong></span></p><p>&nbsp;</p><h2><strong>Meet Your New Favorite Customizable Cable Clip!</strong></h2><p>&nbsp;</p><p>Say goodbye to tangled messes and mystery knots hiding in your drawers.</p><p>This fully <strong>customizable cable clip</strong> lets you organize your cables exactly the way <i>you</i> want.<br> </p><p>The <strong>Ready to Print</strong> profiles include a few of the most common dimensions, ranging from <strong>30–45 mm in length</strong>, <strong>15–20 mm in height</strong>, and a <strong>3 mm clip thickness</strong>. If you need any other size or want a perfect fit for your setup, just use the <strong>Customize</strong> option directly in the model.</p><p>&nbsp;</p><figure class=\"image image_resized\" style=\"width: 86.83%\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002065142/design/2025-12-04_b8f3d9b4b687.jpeg\"></figure><p>&nbsp;</p><p>Average filament use is about 4g, but of course it depends on size of the clip :)</p><p>&nbsp;</p><p>Designed with makers in mind, you can tweak almost every parameter:</p><ul><li><strong>Length</strong> – short and snappy or long and spacious</li><li><strong>Height &amp; width</strong> – fit everything from slim earbuds to chunky power cords</li><li><strong>Clip thickness</strong> – choose the strength and flex you prefer</li><li><strong>Custom tolerance</strong> – if your printer doesn’t like the default <i>0.2 mm</i>, just bump it up and print worry-free</li></ul><figure class=\"image image_resized\" style=\"width: 85.38%\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002065142/design/2025-12-04_0d9c00d677a44.png\"></figure><p>&nbsp;</p><p>&nbsp;</p><p>Perfect for dialing in your own workflow, experimenting with fits, or showing off your printer’s precision.</p><p>And yes - it’s <strong>printed-in-place</strong>, so no fiddly assembly needed. Just print, click, and enjoy a tidy workspace.</p><p>&nbsp;</p><p>Whether you’re a seasoned maker or just love the satisfaction of a perfectly tuned print, this cable clip is a fun little project that keeps things neat and keeps your creativity flowing.</p><p>&nbsp;</p><p>Because let’s be honest: <strong>organized cables = happier life!</strong></p><p>&nbsp;</p><p>If you have any suggestions, please don&#39;t hesitate to write a comment, and share your thoughts about my design. Also please share a photo of your prints if you are happy :) </p><p>&nbsp;</p><h4 style=\"text-align: center\">Check also my similar project for <a target=\"_blank\" rel=\"noopener noreferrer ugc\" href=\"https://makerworld.com/en/models/477318-under-desk-cable-clip-cable-management#profileId-399896\">under desk cable management</a>, where clips can be screwed to the desk.</h4><figure class=\"image image_resized\" style=\"width: 85.77%\"><a href=\"https://makerworld.com/en/models/477318-under-desk-cable-clip-cable-management#profileId-399896\" target=\"_blank\" rel=\"noopener noreferrer ugc\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002065142/design/2025-12-04_cfe821e34f548.jpeg\"></a></figure><h2 style=\"text-align: center\"><strong>HAPPY PRINTING!</strong></h2>",
   "summaryTranslated": "",
-  "likeCount": 59,
-  "collectionCount": 168,
+  "likeCount": 63,
+  "collectionCount": 176,
   "shareCount": 0,
-  "printCount": 176,
-  "commentCount": 18,
-  "downloadCount": 264,
-  "rawModelFileDownloadCount": 84,
+  "printCount": 180,
+  "commentCount": 19,
+  "downloadCount": 278,
+  "rawModelFileDownloadCount": 90,
   "readCount": 0,
   "tags": [
     "cable clip",
@@ -92,6 +92,225 @@
   "hasCollect": false,
   "instances": [
     {
+      "id": 2230073,
+      "profileId": 502027185,
+      "profile2dId": "",
+      "status": 1,
+      "title": "L: 30 H: 15 W: 10 mm",
+      "titleTranslated": "",
+      "summary": "",
+      "summaryTranslated": "",
+      "createTime": "2025-12-01T18:44:49Z",
+      "updateTime": "2025-12-08T17:35:39Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "IMG_0435.PNG",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US65c2706f53d37e/502027185/instance/2025-12-03_61c41a5855ab7.png",
+              "isRealLifePhoto": 1
+            },
+            {
+              "name": "IMG_3297.jpeg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US65c2706f53d37e/502027185/instance/2025-12-02_2d43fcd31f36d8.jpeg",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "BL-P001",
+            "devProductName": "X1 Carbon",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C12",
+              "devProductName": "P1S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N1",
+              "devProductName": "A1 mini",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N2S",
+              "devProductName": "A1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "Clip 30x15x10",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US65c2706f53d37e/502027185/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 898,
+              "weight": 4,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#000000",
+                  "usedM": "1.12",
+                  "usedG": "4"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 898,
+      "weight": 4,
+      "instanceCreator": {
+        "uid": 1090286156,
+        "name": "plugowski",
+        "avatar": "https://public-cdn.bblmw.com/avatar/5ffe01e0-eb2a-11ee-9a24-c9b041c67739.jpg",
+        "fanCount": 435,
+        "followCount": 2,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "plugowski",
+        "level": 21,
+        "gradeType": 3,
+        "canBeSubscribed": true,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/US65c2706f53d37e/502027185/instance/2025-12-03_61c41a5855ab7.png",
+      "materialCnt": 1,
+      "isDefault": false,
+      "materialColorCnt": 1,
+      "needAms": false,
+      "instanceFilaments": [
+        {
+          "type": "PLA",
+          "color": "#000000",
+          "usedM": "1.12",
+          "usedG": "4"
+        }
+      ],
+      "ratingScoreTotal": 3,
+      "ratingCount": 1,
+      "score": 0,
+      "publishTime": "2025-12-03T11:56:01Z",
+      "downloadCount": 72,
+      "printCount": 56,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "IMG_0435.PNG",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US65c2706f53d37e/502027185/instance/2025-12-03_61c41a5855ab7.png",
+          "isRealLifePhoto": 1
+        },
+        {
+          "name": "IMG_3297.jpeg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US65c2706f53d37e/502027185/instance/2025-12-02_2d43fcd31f36d8.jpeg",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    },
+    {
       "id": 2230075,
       "profileId": 502027557,
       "profile2dId": "",
@@ -101,7 +320,7 @@
       "summary": "",
       "summaryTranslated": "",
       "createTime": "2025-12-01T18:45:13Z",
-      "updateTime": "2025-12-08T11:05:37Z",
+      "updateTime": "2025-12-08T17:29:52Z",
       "extention": {
         "modelInfo": {
           "auxiliaryPictures": [
@@ -268,8 +487,8 @@
       "ratingCount": 7,
       "score": 0.8388457482504075,
       "publishTime": "2025-12-03T11:56:19Z",
-      "downloadCount": 74,
-      "printCount": 61,
+      "downloadCount": 80,
+      "printCount": 65,
       "isOfficial": false,
       "appCanPrint": true,
       "hasZipStl": true,
@@ -702,9 +921,9 @@
           "usedG": "4"
         }
       ],
-      "ratingScoreTotal": 0,
-      "ratingCount": 0,
-      "score": 0,
+      "ratingScoreTotal": 5,
+      "ratingCount": 1,
+      "score": 0.42647560559535996,
       "publishTime": "2025-12-03T11:54:38Z",
       "downloadCount": 5,
       "printCount": 4,
@@ -758,7 +977,7 @@
       "summary": "",
       "summaryTranslated": "",
       "createTime": "2025-12-01T18:46:49Z",
-      "updateTime": "2025-12-08T04:16:14Z",
+      "updateTime": "2025-12-08T13:06:59Z",
       "extention": {
         "modelInfo": {
           "auxiliaryPictures": [
@@ -925,7 +1144,7 @@
       "ratingCount": 1,
       "score": 0.42647560559535996,
       "publishTime": "2025-12-03T11:54:56Z",
-      "downloadCount": 2,
+      "downloadCount": 3,
       "printCount": 3,
       "isOfficial": false,
       "appCanPrint": true,
@@ -1623,225 +1842,6 @@
         "materials": [],
         "customMaterials": []
       }
-    },
-    {
-      "id": 2230073,
-      "profileId": 502027185,
-      "profile2dId": "",
-      "status": 1,
-      "title": "L: 30 H: 15 W: 10 mm",
-      "titleTranslated": "",
-      "summary": "",
-      "summaryTranslated": "",
-      "createTime": "2025-12-01T18:44:49Z",
-      "updateTime": "2025-12-08T04:16:12Z",
-      "extention": {
-        "modelInfo": {
-          "auxiliaryPictures": [
-            {
-              "name": "IMG_0435.PNG",
-              "url": "https://makerworld.bblmw.com/makerworld/model/US65c2706f53d37e/502027185/instance/2025-12-03_61c41a5855ab7.png",
-              "isRealLifePhoto": 1
-            },
-            {
-              "name": "IMG_3297.jpeg",
-              "url": "https://makerworld.bblmw.com/makerworld/model/US65c2706f53d37e/502027185/instance/2025-12-02_2d43fcd31f36d8.jpeg",
-              "isRealLifePhoto": 1
-            }
-          ],
-          "auxiliaryBom": null,
-          "auxiliaryGuide": null,
-          "auxiliaryOther": null,
-          "compatibility": {
-            "devModelName": "BL-P001",
-            "devProductName": "X1 Carbon",
-            "nozzleDiameter": 0.4
-          },
-          "otherCompatibility": [
-            {
-              "devModelName": "C11",
-              "devProductName": "P1P",
-              "nozzleDiameter": 0.4
-            },
-            {
-              "devModelName": "C13",
-              "devProductName": "X1E",
-              "nozzleDiameter": 0.4
-            },
-            {
-              "devModelName": "O1C2",
-              "devProductName": "H2C",
-              "nozzleDiameter": 0.4
-            },
-            {
-              "devModelName": "O1D",
-              "devProductName": "H2D",
-              "nozzleDiameter": 0.4
-            },
-            {
-              "devModelName": "O1S",
-              "devProductName": "H2S",
-              "nozzleDiameter": 0.4
-            },
-            {
-              "devModelName": "O1E",
-              "devProductName": "H2D Pro",
-              "nozzleDiameter": 0.4
-            },
-            {
-              "devModelName": "N7",
-              "devProductName": "P2S",
-              "nozzleDiameter": 0.4
-            },
-            {
-              "devModelName": "C12",
-              "devProductName": "P1S",
-              "nozzleDiameter": 0.4
-            },
-            {
-              "devModelName": "N1",
-              "devProductName": "A1 mini",
-              "nozzleDiameter": 0.4
-            },
-            {
-              "devModelName": "N2S",
-              "devProductName": "A1",
-              "nozzleDiameter": 0.4
-            },
-            {
-              "devModelName": "BL-P002",
-              "devProductName": "X1",
-              "nozzleDiameter": 0.4
-            }
-          ],
-          "plates": [
-            {
-              "index": 1,
-              "name": "Clip 30x15x10",
-              "thumbnail": {
-                "name": "plate_1.png",
-                "url": "https://makerworld.bblmw.com/makerworld/model/US65c2706f53d37e/502027185/instance/plate_1.png"
-              },
-              "top_picture": {
-                "name": "",
-                "dir": "",
-                "url": ""
-              },
-              "pick_picture": {
-                "name": "",
-                "dir": "",
-                "url": ""
-              },
-              "objects": null,
-              "skipped_objects": null,
-              "label_object_enabled": false,
-              "prediction": 898,
-              "weight": 4,
-              "filaments": [
-                {
-                  "id": "1",
-                  "type": "PLA",
-                  "color": "#000000",
-                  "usedM": "1.12",
-                  "usedG": "4"
-                }
-              ],
-              "warning": null
-            }
-          ]
-        },
-        "instanceSetting": {
-          "submitAsPrivate": false,
-          "isPrinterPresetChanged": false,
-          "isPrinterTested": true,
-          "isDonateToAuthor": false,
-          "instanceCustomizedByMakerLab": false,
-          "authorsChoice": false,
-          "makerLab": "",
-          "makerLabVersion": ""
-        }
-      },
-      "prediction": 898,
-      "weight": 4,
-      "instanceCreator": {
-        "uid": 1090286156,
-        "name": "plugowski",
-        "avatar": "https://public-cdn.bblmw.com/avatar/5ffe01e0-eb2a-11ee-9a24-c9b041c67739.jpg",
-        "fanCount": 435,
-        "followCount": 2,
-        "isFollowed": false,
-        "isBlacklist": false,
-        "certificated": false,
-        "handle": "plugowski",
-        "level": 21,
-        "gradeType": 3,
-        "canBeSubscribed": true,
-        "availableCreatorMembershipLevelCnt": 0,
-        "gotoPersonalHomepage": true,
-        "socialPreferenceMainSwitch": 1,
-        "blockUserChat": 1,
-        "blockUserCommentOrRatingOnModelOrProfile": 0,
-        "blockUserCommentOnPost": 0,
-        "blockUserMentionMe": 0
-      },
-      "cover": "https://makerworld.bblmw.com/makerworld/model/US65c2706f53d37e/502027185/instance/2025-12-03_61c41a5855ab7.png",
-      "materialCnt": 1,
-      "isDefault": false,
-      "materialColorCnt": 1,
-      "needAms": false,
-      "instanceFilaments": [
-        {
-          "type": "PLA",
-          "color": "#000000",
-          "usedM": "1.12",
-          "usedG": "4"
-        }
-      ],
-      "ratingScoreTotal": 3,
-      "ratingCount": 1,
-      "score": 0,
-      "publishTime": "2025-12-03T11:56:01Z",
-      "downloadCount": 71,
-      "printCount": 56,
-      "isOfficial": false,
-      "appCanPrint": true,
-      "hasZipStl": true,
-      "pictures": [
-        {
-          "name": "IMG_0435.PNG",
-          "url": "https://makerworld.bblmw.com/makerworld/model/US65c2706f53d37e/502027185/instance/2025-12-03_61c41a5855ab7.png",
-          "isRealLifePhoto": 1
-        },
-        {
-          "name": "IMG_3297.jpeg",
-          "url": "https://makerworld.bblmw.com/makerworld/model/US65c2706f53d37e/502027185/instance/2025-12-02_2d43fcd31f36d8.jpeg",
-          "isRealLifePhoto": 1
-        }
-      ],
-      "lacInfo": {
-        "machineName": "",
-        "processTypes": [],
-        "materialIds": [],
-        "plates": null,
-        "customMaterials": []
-      },
-      "lacCustomInfo": {
-        "otherTools": "",
-        "compatibleDevicesSelected": null
-      },
-      "model2DInfo": {
-        "processGroup": [],
-        "deviceType": {
-          "id": "",
-          "image": "",
-          "display": ""
-        },
-        "compatibleDevices": [],
-        "laserModules": null,
-        "cuttingModules": null,
-        "materials": [],
-        "customMaterials": []
-      }
     }
   ],
   "license": "Standard Digital File License",
@@ -1849,7 +1849,7 @@
   "nsfw": false,
   "originals": [],
   "createTime": "2025-12-01T18:42:29Z",
-  "updateTime": "2025-12-08T11:05:37Z",
+  "updateTime": "2025-12-08T18:05:00Z",
   "modelSource": 1,
   "designExtension": {
     "design_setting": {
@@ -1923,7 +1923,7 @@
       {
         "thumbnailName": "30x15x10.jpeg",
         "thumbnailSize": 14507,
-        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US65c2706f53d37e/msfile/2025-12-02_9074d256e2bff8.stl.jpeg?at=1765194060&exp=1765197660&key=357edd0875be12e2b7aa6ede1cafd135&uid=0",
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US65c2706f53d37e/msfile/2025-12-02_9074d256e2bff8.stl.jpeg?at=1765217355&exp=1765220955&key=c21c270101e36d42067b215edea8f57b&uid=0",
         "modelName": "30x15x10.stl",
         "modelSize": 245784,
         "modelUrl": "",
@@ -1950,7 +1950,7 @@
       {
         "thumbnailName": "30x20x10.jpeg",
         "thumbnailSize": 14584,
-        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US65c2706f53d37e/msfile/2025-12-02_d2017921ae2f68.stl.jpeg?at=1765194060&exp=1765197660&key=357edd0875be12e2b7aa6ede1cafd135&uid=0",
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US65c2706f53d37e/msfile/2025-12-02_d2017921ae2f68.stl.jpeg?at=1765217355&exp=1765220955&key=c21c270101e36d42067b215edea8f57b&uid=0",
         "modelName": "30x20x10.stl",
         "modelSize": 249284,
         "modelUrl": "",
@@ -1977,7 +1977,7 @@
       {
         "thumbnailName": "35x15x10.jpeg",
         "thumbnailSize": 14696,
-        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US65c2706f53d37e/msfile/2025-12-02_0dcf27651a2a48.stl.jpeg?at=1765194060&exp=1765197660&key=357edd0875be12e2b7aa6ede1cafd135&uid=0",
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US65c2706f53d37e/msfile/2025-12-02_0dcf27651a2a48.stl.jpeg?at=1765217355&exp=1765220955&key=c21c270101e36d42067b215edea8f57b&uid=0",
         "modelName": "35x15x10.stl",
         "modelSize": 223484,
         "modelUrl": "",
@@ -2004,7 +2004,7 @@
       {
         "thumbnailName": "35x20x10.jpeg",
         "thumbnailSize": 14845,
-        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US65c2706f53d37e/msfile/2025-12-02_0c4c4a1aa9a25.stl.jpeg?at=1765194060&exp=1765197660&key=357edd0875be12e2b7aa6ede1cafd135&uid=0",
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US65c2706f53d37e/msfile/2025-12-02_0c4c4a1aa9a25.stl.jpeg?at=1765217355&exp=1765220955&key=c21c270101e36d42067b215edea8f57b&uid=0",
         "modelName": "35x20x10.stl",
         "modelSize": 227984,
         "modelUrl": "",
@@ -2031,7 +2031,7 @@
       {
         "thumbnailName": "40x15x10.jpeg",
         "thumbnailSize": 14638,
-        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US65c2706f53d37e/msfile/2025-12-02_6aece0351541f.stl.jpeg?at=1765194060&exp=1765197660&key=357edd0875be12e2b7aa6ede1cafd135&uid=0",
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US65c2706f53d37e/msfile/2025-12-02_6aece0351541f.stl.jpeg?at=1765217355&exp=1765220955&key=c21c270101e36d42067b215edea8f57b&uid=0",
         "modelName": "40x15x10.stl",
         "modelSize": 208184,
         "modelUrl": "",
@@ -2058,7 +2058,7 @@
       {
         "thumbnailName": "40x20x10.jpeg",
         "thumbnailSize": 14729,
-        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US65c2706f53d37e/msfile/2025-12-02_8b0d2fba67d19.stl.jpeg?at=1765194060&exp=1765197660&key=357edd0875be12e2b7aa6ede1cafd135&uid=0",
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US65c2706f53d37e/msfile/2025-12-02_8b0d2fba67d19.stl.jpeg?at=1765217355&exp=1765220955&key=c21c270101e36d42067b215edea8f57b&uid=0",
         "modelName": "40x20x10.stl",
         "modelSize": 215084,
         "modelUrl": "",
@@ -2085,7 +2085,7 @@
       {
         "thumbnailName": "45x15x10.jpeg",
         "thumbnailSize": 14473,
-        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US65c2706f53d37e/msfile/2025-12-02_bb5e093da9b8b.stl.jpeg?at=1765194060&exp=1765197660&key=357edd0875be12e2b7aa6ede1cafd135&uid=0",
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US65c2706f53d37e/msfile/2025-12-02_bb5e093da9b8b.stl.jpeg?at=1765217355&exp=1765220955&key=c21c270101e36d42067b215edea8f57b&uid=0",
         "modelName": "45x15x10.stl",
         "modelSize": 197484,
         "modelUrl": "",
@@ -2112,7 +2112,7 @@
       {
         "thumbnailName": "45x20x10.jpeg",
         "thumbnailSize": 14858,
-        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US65c2706f53d37e/msfile/2025-12-02_17b7aa9c643568.stl.jpeg?at=1765194060&exp=1765197660&key=357edd0875be12e2b7aa6ede1cafd135&uid=0",
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US65c2706f53d37e/msfile/2025-12-02_17b7aa9c643568.stl.jpeg?at=1765217355&exp=1765220955&key=c21c270101e36d42067b215edea8f57b&uid=0",
         "modelName": "45x20x10.stl",
         "modelSize": 203384,
         "modelUrl": "",
@@ -2139,7 +2139,7 @@
       {
         "thumbnailName": "Cable Only Clip.jpeg",
         "thumbnailSize": 15048,
-        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US65c2706f53d37e/msfile/2025-12-02_be9c11d06f24a.f3d.jpeg?at=1765194060&exp=1765197660&key=357edd0875be12e2b7aa6ede1cafd135&uid=0",
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US65c2706f53d37e/msfile/2025-12-02_be9c11d06f24a.f3d.jpeg?at=1765217355&exp=1765220955&key=c21c270101e36d42067b215edea8f57b&uid=0",
         "modelName": "Simple Cable Clip.f3d",
         "modelSize": 485121,
         "modelUrl": "",
@@ -2166,7 +2166,7 @@
       {
         "thumbnailName": "Labeled Cable Clip.jpeg",
         "thumbnailSize": 15045,
-        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US65c2706f53d37e/msfile/2025-12-02_220f983e6d7198.f3d.jpeg?at=1765194060&exp=1765197660&key=357edd0875be12e2b7aa6ede1cafd135&uid=0",
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US65c2706f53d37e/msfile/2025-12-02_220f983e6d7198.f3d.jpeg?at=1765217355&exp=1765220955&key=c21c270101e36d42067b215edea8f57b&uid=0",
         "modelName": "Labeled Cable Clip.f3d",
         "modelSize": 666056,
         "modelUrl": "",
@@ -2192,14 +2192,14 @@
       }
     ],
     "instances_order": [
+      2230073,
       2230075,
       2230065,
       2230080,
       2230083,
       2230097,
       2230095,
-      2230086,
-      2230073
+      2230086
     ],
     "boms_needed": false,
     "boms": [],
@@ -2244,7 +2244,7 @@
   },
   "isAlreadyRedeemed": false,
   "isExclusive": true,
-  "designCustomizeCount": 344,
+  "designCustomizeCount": 359,
   "customizedByMakerLab": true,
   "contest": {
     "contestId": 0,

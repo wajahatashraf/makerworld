@@ -7,13 +7,13 @@
   "coverUrl": "https://makerworld.bblmw.com/makerworld/model/US956a0d833479c4/design/2025-12-05_b75a76699cd56.jpg",
   "summary": "<p><strong>Rotating Toothpaste Squeezer – Simple, Effective, and Easy to Assemble</strong></p><p>This 3D-printed rotating toothpaste squeezer helps you get every last bit out of your tube with almost no effort. It’s designed to be easy to assemble: just snap the parts together, insert the end of the tube into the side slot, and you’re ready to go.<br>Turn the knob and the roller smoothly pushes the toothpaste forward, making sure nothing goes to waste.</p><p>The compact and durable design provides a comfortable grip, and the rotating mechanism gives you full control. It works not only with toothpaste, but also with creams, gels, and other small tubes.</p><p>If you like this model, feel free to download it and leave a like — it really helps a lot.<br>Thank you for your support!</p><boostme><boosttitle>Boost Me</boosttitle><boostcontent>Huge thanks for every BOOST!</boostcontent></boostme>",
   "summaryTranslated": "",
-  "likeCount": 48,
-  "collectionCount": 147,
+  "likeCount": 59,
+  "collectionCount": 169,
   "shareCount": 0,
-  "printCount": 57,
+  "printCount": 69,
   "commentCount": 1,
-  "downloadCount": 104,
-  "rawModelFileDownloadCount": 9,
+  "downloadCount": 123,
+  "rawModelFileDownloadCount": 13,
   "readCount": 0,
   "tags": [
     "toothpaste",
@@ -33,7 +33,7 @@
     "uid": 1098667994,
     "name": "GZal105",
     "avatar": "https://public-cdn.bblmw.com/avatar/1098667994/2025-11-01_627cdf53d08f3.jpg",
-    "fanCount": 6,
+    "fanCount": 7,
     "followCount": 1,
     "isFollowed": false,
     "isBlacklist": false,
@@ -91,7 +91,7 @@
       "summary": "",
       "summaryTranslated": "",
       "createTime": "2025-12-05T18:46:07Z",
-      "updateTime": "2025-12-08T11:14:16Z",
+      "updateTime": "2025-12-08T18:01:31Z",
       "extention": {
         "modelInfo": {
           "auxiliaryPictures": [
@@ -219,7 +219,7 @@
         "uid": 1098667994,
         "name": "GZal105",
         "avatar": "https://public-cdn.bblmw.com/avatar/1098667994/2025-11-01_627cdf53d08f3.jpg",
-        "fanCount": 6,
+        "fanCount": 7,
         "followCount": 1,
         "isFollowed": false,
         "isBlacklist": false,
@@ -253,8 +253,8 @@
       "ratingCount": 0,
       "score": 0,
       "publishTime": "2025-12-05T18:46:06Z",
-      "downloadCount": 97,
-      "printCount": 57,
+      "downloadCount": 114,
+      "printCount": 69,
       "isOfficial": false,
       "appCanPrint": true,
       "hasZipStl": true,
@@ -289,6 +289,215 @@
         "materials": [],
         "customMaterials": []
       }
+    },
+    {
+      "id": 2262508,
+      "profileId": 509992831,
+      "profile2dId": "",
+      "status": 1,
+      "title": "PETG more resistant profile 3 walls",
+      "titleTranslated": "PETG more resistant profile 3 walls",
+      "summary": "<p>PETG profil retravaillé et plus resistant 3 murs</p>",
+      "summaryTranslated": "<p>PETG reworked and more resistant profile 3 walls</p>",
+      "createTime": "2025-12-08T18:00:51Z",
+      "updateTime": "2025-12-08T18:01:20Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "1a046bd0-51ae-4663-a86a-6f008a418f0f.png",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US956a0d833479c4/509992831/instance/2025-12-08_887772df7caa28.png",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "C12",
+            "devProductName": "P1S",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N2S",
+              "devProductName": "A1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N1",
+              "devProductName": "A1 mini",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US956a0d833479c4/509992831/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 5989,
+              "weight": 30,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PETG",
+                  "color": "#C12E1F",
+                  "usedM": "9.46",
+                  "usedG": "30"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 5989,
+      "weight": 30,
+      "instanceCreator": {
+        "uid": 304936233,
+        "name": "QC05",
+        "avatar": "https://public-cdn.bblmw.com/avatar/304936233/2025-11-27_9ebc7c858725e8.webp",
+        "fanCount": 2,
+        "followCount": 5,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "user_304936233",
+        "level": 25,
+        "gradeType": 4,
+        "canBeSubscribed": false,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/US956a0d833479c4/509992831/instance/2025-12-08_887772df7caa28.png",
+      "materialCnt": 1,
+      "isDefault": false,
+      "materialColorCnt": 1,
+      "needAms": false,
+      "instanceFilaments": [
+        {
+          "type": "PETG",
+          "color": "#C12E1F",
+          "usedM": "9.46",
+          "usedG": "30"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-08T18:00:51Z",
+      "downloadCount": 0,
+      "printCount": 0,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "1a046bd0-51ae-4663-a86a-6f008a418f0f.png",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US956a0d833479c4/509992831/instance/2025-12-08_887772df7caa28.png",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
     }
   ],
   "license": "MakerWorld Exclusive License",
@@ -296,7 +505,7 @@
   "nsfw": false,
   "originals": [],
   "createTime": "2025-12-05T18:46:06Z",
-  "updateTime": "2025-12-08T11:37:36Z",
+  "updateTime": "2025-12-08T18:02:29Z",
   "modelSource": 1,
   "designExtension": {
     "design_setting": {

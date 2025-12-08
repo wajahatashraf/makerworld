@@ -7,12 +7,12 @@
   "coverUrl": "https://makerworld.bblmw.com/makerworld/model/USdb7b936c18300b/design/2025-12-06_eb121fc7f5b8a.jpg",
   "summary": "<p>Otimização máxima do espaço! 🎮🎧 Este design inovador junta dois suportes num só, criando a solução perfeita para manter o teu headset e o comando organizados. O resultado é uma peça compacta, eficiente e com muito estilo, ideal para minimizar o espaço na tua secretária. </p>",
   "summaryTranslated": "<p>Maximum space optimization! 🎮🎧 This innovative design combines two stands into one, creating the perfect solution to keep your headset and controller organized. The result is a compact, efficient, and very stylish piece, ideal for minimizing desk space.</p>",
-  "likeCount": 54,
-  "collectionCount": 156,
+  "likeCount": 76,
+  "collectionCount": 208,
   "shareCount": 0,
-  "printCount": 16,
+  "printCount": 22,
   "commentCount": 1,
-  "downloadCount": 35,
+  "downloadCount": 47,
   "rawModelFileDownloadCount": 0,
   "readCount": 0,
   "tags": [
@@ -41,7 +41,7 @@
     "uid": 2997461843,
     "name": "Pedro Delgado",
     "avatar": "https://public-cdn.bblmw.com/avatar/e8a99e60-4b81-11f0-b11a-b1cc069ad21e.jpg",
-    "fanCount": 3,
+    "fanCount": 4,
     "followCount": 3,
     "isFollowed": false,
     "isBlacklist": false,
@@ -99,7 +99,7 @@
       "summary": "",
       "summaryTranslated": "",
       "createTime": "2025-12-06T12:21:14Z",
-      "updateTime": "2025-12-08T11:27:22Z",
+      "updateTime": "2025-12-08T17:43:07Z",
       "extention": {
         "modelInfo": {
           "auxiliaryPictures": [
@@ -272,7 +272,7 @@
         "uid": 2997461843,
         "name": "Pedro Delgado",
         "avatar": "https://public-cdn.bblmw.com/avatar/e8a99e60-4b81-11f0-b11a-b1cc069ad21e.jpg",
-        "fanCount": 3,
+        "fanCount": 4,
         "followCount": 3,
         "isFollowed": false,
         "isBlacklist": false,
@@ -306,8 +306,8 @@
       "ratingCount": 1,
       "score": 0.42647560559535996,
       "publishTime": "2025-12-06T12:21:13Z",
-      "downloadCount": 35,
-      "printCount": 16,
+      "downloadCount": 46,
+      "printCount": 22,
       "isOfficial": false,
       "appCanPrint": true,
       "hasZipStl": true,
@@ -392,6 +392,225 @@
         "materials": [],
         "customMaterials": []
       }
+    },
+    {
+      "id": 2260855,
+      "profileId": 509516986,
+      "profile2dId": "",
+      "status": 1,
+      "title": "Reduced height, suitable for the a1 mini ",
+      "titleTranslated": "",
+      "summary": "<p>The headphones could touch the ground due to the reduced height (see photo)</p>",
+      "summaryTranslated": "",
+      "createTime": "2025-12-08T11:58:07Z",
+      "updateTime": "2025-12-08T17:19:30Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "tempImagex45QSy.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/USdb7b936c18300b/509516986/instance/2025-12-08_bf7210d4805b2.jpg",
+              "isRealLifePhoto": 1
+            },
+            {
+              "name": "tempImageAsGU77.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/USdb7b936c18300b/509516986/instance/2025-12-08_728c3cc3db494.jpg",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "N1",
+            "devProductName": "A1 mini",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C12",
+              "devProductName": "P1S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N2S",
+              "devProductName": "A1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USdb7b936c18300b/509516986/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 10930,
+              "weight": 96,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#161616",
+                  "usedM": "31.75",
+                  "usedG": "96"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 10930,
+      "weight": 96,
+      "instanceCreator": {
+        "uid": 3849248075,
+        "name": "manfredierre",
+        "avatar": "https://public-cdn.bblmw.com/avatar/35acd570-8eb8-11ee-a6b5-e3be7776e306.jpg",
+        "fanCount": 47,
+        "followCount": 158,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "manfredierre",
+        "level": 20,
+        "gradeType": 3,
+        "canBeSubscribed": false,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/USdb7b936c18300b/509516986/instance/2025-12-08_bf7210d4805b2.jpg",
+      "materialCnt": 1,
+      "isDefault": false,
+      "materialColorCnt": 1,
+      "needAms": false,
+      "instanceFilaments": [
+        {
+          "type": "PLA",
+          "color": "#161616",
+          "usedM": "31.75",
+          "usedG": "96"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-08T11:58:07Z",
+      "downloadCount": 1,
+      "printCount": 0,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "tempImagex45QSy.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/USdb7b936c18300b/509516986/instance/2025-12-08_bf7210d4805b2.jpg",
+          "isRealLifePhoto": 1
+        },
+        {
+          "name": "tempImageAsGU77.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/USdb7b936c18300b/509516986/instance/2025-12-08_728c3cc3db494.jpg",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
     }
   ],
   "license": "Standard Digital File License",
@@ -399,7 +618,7 @@
   "nsfw": false,
   "originals": [],
   "createTime": "2025-12-06T12:21:12Z",
-  "updateTime": "2025-12-08T11:33:46Z",
+  "updateTime": "2025-12-08T18:01:26Z",
   "modelSource": 1,
   "designExtension": {
     "design_setting": {
@@ -531,7 +750,7 @@
   },
   "categoryByMakerLab": "",
   "boostInfo": {
-    "total": 1,
+    "total": 2,
     "boostDesignCnt": 0,
     "boostDesignUserCnt": 0,
     "canBoost": false,

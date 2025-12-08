@@ -7,12 +7,12 @@
   "coverUrl": "https://makerworld.bblmw.com/makerworld/model/DSM00000002087378/design/2025-12-07_ad239687fbc858.jpg",
   "summary": "<p>J’avais besoin d’une télécommande pour gérer des périphériques ESPHome qui n’ont pas d’interrupteur. J’en ai donc fabriqué une avec un ESP32-S2 et dix switchs de clavier qui me restaient. J’ai opté pour un bouton ON et un bouton OFF. Le sketch est simplement basé sur ESPHome, où j’ai ajouté un binary_sensor pour chaque switch (GPIO1 à GPIO10). J’ai joint le fichier Fusion360 pour modification si nécessaire (taille des switchs, dimensions de l’ESP32, fixation des touches en fonction des switchs, etc.).</p>",
   "summaryTranslated": "<p>I needed a remote control to manage ESPHome devices that don't have a switch. So I made one with an ESP32-S2 and ten keyboard switches I had left over. I opted for an ON button and an OFF button. The sketch is simply based on ESPHome, where I added a binary_sensor for each switch (GPIO1 to GPIO10). I've attached the Fusion360 file for modification if needed (switch size, ESP32 dimensions, key mounting depending on switches, etc.)</p>",
-  "likeCount": 33,
-  "collectionCount": 102,
+  "likeCount": 38,
+  "collectionCount": 119,
   "shareCount": 0,
   "printCount": 0,
   "commentCount": 0,
-  "downloadCount": 6,
+  "downloadCount": 7,
   "rawModelFileDownloadCount": 0,
   "readCount": 0,
   "tags": [
@@ -91,7 +91,7 @@
       "summary": "<p>Hauteur de couche 0.20</p><p>sans support</p>",
       "summaryTranslated": "<p>Layer height 0.20</p><p>no support</p>",
       "createTime": "2025-12-07T14:15:36Z",
-      "updateTime": "2025-12-08T08:13:25Z",
+      "updateTime": "2025-12-08T16:19:25Z",
       "extention": {
         "modelInfo": {
           "auxiliaryPictures": [
@@ -333,7 +333,7 @@
       "ratingCount": 0,
       "score": 0,
       "publishTime": "2025-12-07T14:15:36Z",
-      "downloadCount": 6,
+      "downloadCount": 7,
       "printCount": 0,
       "isOfficial": false,
       "appCanPrint": true,
@@ -665,7 +665,7 @@
   "nsfw": false,
   "originals": [],
   "createTime": "2025-12-07T13:22:19Z",
-  "updateTime": "2025-12-08T11:38:09Z",
+  "updateTime": "2025-12-08T18:02:50Z",
   "modelSource": 1,
   "designExtension": {
     "design_setting": {

@@ -7,8 +7,8 @@
   "coverUrl": "https://makerworld.bblmw.com/makerworld/model/US6262e666797925/design/2025-12-02_8322dae4b9aeb8.jpg",
   "summary": "<h2 style=\"text-align: center\">CYBERGAUNTLET: THE ULTIMATE WEARABLE REMOTE 🤖🫴</h2><figure class=\"image image_resized\" style=\"width: 54.93%\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002069089/design/2025-12-02_fcfc65aeb99fe8.jpg\"></figure><h3 style=\"text-align: center\"><strong>Control your CyberBrick world with the power of your own hand!</strong></h3><p>This project is an entry for the CyberBrick remote master challenge. It is a fully articulated, wearable exoskeleton controller designed to translate your finger movements into digital commands. Whether you are controlling a robotic arm, a vehicle, or a game interface, the CyberGauntlet offers unmatched immersion.</p><blockquote><p><span style=\"color: #E14747\">Due to the competition deadline and the duration of the official CyberBrick review process, I have uploaded the JSON configuration file as a <strong>.txt</strong> file in the documentation folder to ensure it is immediately available. <strong>Please rename the file extension from .txt to .json to use it.</strong></span></p><p>&nbsp;</p><p><span style=\"color: #E14747\"><i>Note: I have also submitted this project as an official CyberBrick model (currently pending verification). Once that version is approved, this temporary listing will be removed.</i></span></p><p>&nbsp;</p><p><span style=\"color: #E14747\">Thank you for your understanding!</span></p></blockquote><h3>DESIGN PHILOSOPHY &amp; HARDWARE</h3><h4>This model was designed with efficiency and accessibility in mind:</h4><ul><li><strong>Single Kit Build</strong>: The entire project is designed to be built using ONLY the components found in the standard &#34;<a target=\"_blank\" rel=\"noopener noreferrer ugc\" href=\"https://ca.store.bambulab.com/products/cyberbrick-hardware-kit?id=593289489201844231\">CyberBrick Hardware Kit 1 (Controller/Remote)</a>&#34;. No extra screws or obscure parts hunting required.</li><li><strong>5 Degrees of Freedom</strong>: The gauntlet tracks 5 individual movements (1 per finger) for better control.</li><li><strong>Universal Fit:</strong> I designed it for my hand, but I have included <strong>3 different sizes</strong> (Small, Medium (default), Large) to fit most users. Check the &#34;Other Sizes&#34; print profile.</li></ul><h3>CONTROLLER MAPPING</h3><p>The 5 Degrees of Freedom are mapped to the CyberBrick channels as follows:</p><figure class=\"image image_resized\" style=\"width: 59.58%\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002069089/design/2025-12-02_d65a88f1e2e278.png\"></figure><figure class=\"table\" style=\"width: 39.63%\"><table class=\"ck-table-resized\"><colgroup><col style=\"width: 17.31%\"><col style=\"width: 82.69%\"></colgroup><tbody><tr><td>Thumb</td><td>Joystick 1 - Channel X</td></tr><tr><td>Index</td><td>Joystick 1 - Channel Y</td></tr><tr><td>Middle </td><td>Joystick 2 - Channel X</td></tr><tr><td>Ring </td><td>Joystick 2 - Channel Y</td></tr><tr><td>Pinky</td><td>Single-Axis </td></tr></tbody></table></figure><h3>ASSEMBLY INSTRUCTIONS</h3><ul><li>Hex Driver (1.5mm)</li><li>Flush Cutters (for cleaning printed parts)</li><li>Needle Nose Pliers</li><li>Tweezers</li></ul><figure class=\"image image_resized\" style=\"width: 100%\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002069089/design/2025-12-01_a37f255c25d3c8.jpg\"></figure><h4>Hardware (all included in the beginner hardware kit)</h4><ul><li><a target=\"_blank\" rel=\"noopener noreferrer ugc\" href=\"https://ca.store.bambulab.com/products/remote-control-transmitter-shield-1pcs\"><span style=\"color: rgb(0,174,66)\"><strong>Remote Control Transmitter Shield</strong></span></a></li><li><a target=\"_blank\" rel=\"noopener noreferrer ugc\" href=\"https://ca.store.bambulab.com/products/battery-case?id=598305763585515522\"><span style=\"color: rgb(0,174,66)\"><strong>3x1.5V AAA Battery Case with XH2.54 Connector</strong></span></a></li><li><a target=\"_blank\" rel=\"noopener noreferrer ugc\" href=\"https://ca.store.bambulab.com/products/m2-5-button-head-cap-machine-screws-bhcs-1?id=41767141834867&amp;skr=yes\"><span style=\"color: rgb(0,174,66)\"><strong>M2.5x6 BHCS Machine Screw</strong></span></a></li><li><a target=\"_blank\" rel=\"noopener noreferrer ugc\" href=\"https://ca.store.bambulab.com/products/dual-axis-joystick-module-with-3pin-sh1-0-connectors-1pcs\"><span style=\"color: rgb(0,174,66)\"><strong>Dual-Axis Joystick Module with 3Pin SH1.0 Connectors</strong></span></a><span style=\"color: rgb(0,174,66)\"><strong> (x2)</strong></span></li><li><a target=\"_blank\" rel=\"noopener noreferrer ugc\" href=\"https://ca.store.bambulab.com/products/single-axis-plastic-reduction-gear-kit?id=506968371846459409\"><span style=\"color: rgb(0,174,66)\"><strong>1:48 Single-axis Plastic Reduction Gear Kit (x2)</strong></span></a></li><li><a target=\"_blank\" rel=\"noopener noreferrer ugc\" href=\"https://ca.store.bambulab.com/products/compression-spring?id=42089342009459\"><span style=\"color: rgb(0,174,66)\"><strong>0.5x5x20 mm Helical Compression Spring (x5)</strong></span></a></li><li><a target=\"_blank\" rel=\"noopener noreferrer ugc\" href=\"https://ca.store.bambulab.com/products/black-nylon-cord?id=42072565940339\"><span style=\"color: rgb(0,174,66)\"><strong>0.6mm Black Nylon Cord 5m</strong></span></a> (around 210mm for each finger)</li></ul><figure class=\"image image_resized\" style=\"width: 100%\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002069089/design/2025-12-01_42ca427b0cf9e8.jpg\"></figure><figure class=\"image image_resized\" style=\"width: 100%\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002069089/design/2025-12-01_31840d20e7fb6.jpg\"></figure><figure class=\"image image_resized\" style=\"width: 100%\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002069089/design/2025-12-01_1105d996f2446.jpg\"></figure><blockquote><p>I used the <a target=\"_blank\" rel=\"noopener noreferrer ugc\" href=\"https://www.amazon.ca/OVERTURE-filament-imprimante-pr%C3%A9cision-dimensions/dp/B0841CKM6F/ref=sr_1_1_sspa?__mk_fr_CA=%C3%85M%C3%85%C5%BD%C3%95%C3%91&amp;crid=1LU2XLDS8LFJE&amp;dib=eyJ2IjoiMSJ9.63XyMjiX7_3wjopKEUWErYPnU-6-O0kJSuxoLp_oEH3IjlY-VXhUZsCeo2VyboKpvUce4-F_ppH3p5_urINTgKRs6PIHbsKLfkIv2AxVrQIZxJ29ETc0W2xVAUO0BCTMsHDbuAQ4p4U50OiyuLoynpNHOJdJRuiDZdyJL4SaV6zYwIQAIe3X7psHOZUZJ21X9S5J5tn6x8tsjh-lJCJWBm-YojONgTFicbT0epe2xKbf6m53WDQ3gcleXUFgUafdlkrCtneli2yPTkJTM1IbWjTqmcQZWn9XirAUO3VIYrw.LIyztNQ9jmfhgpbim5-3cHpeTZDy4ugdUPKpEEpjzkM&amp;dib_tag=se&amp;keywords=overture%2Btpu&amp;qid=1764692162&amp;sprefix=overture%2Btpu%2Caps%2C82&amp;sr=8-1-spons&amp;sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&amp;th=1https://www.amazon.ca/OVERTURE-filament-imprimante-pr%C3%A9cision-dimensions/dp/B0841CKM6F/ref=sr_1_1_sspa?__mk_fr_CA=%C3%85M%C3%85%C5%BD%C3%95%C3%91&amp;crid=1LU2XLDS8LFJE&amp;dib=eyJ2IjoiMSJ9.63XyMjiX7_3wjopKEUWErYPnU-6-O0kJSuxoLp_oEH3IjlY-VXhUZsCeo2VyboKpvUce4-F_ppH3p5_urINTgKRs6PIHbsKLfkIv2AxVrQIZxJ29ETc0W2xVAUO0BCTMsHDbuAQ4p4U50OiyuLoynpNHOJdJRuiDZdyJL4SaV6zYwIQAIe3X7psHOZUZJ21X9S5J5tn6x8tsjh-lJCJWBm-YojONgTFicbT0epe2xKbf6m53WDQ3gcleXUFgUafdlkrCtneli2yPTkJTM1IbWjTqmcQZWn9XirAUO3VIYrw.LIyztNQ9jmfhgpbim5-3cHpeTZDy4ugdUPKpEEpjzkM&amp;dib_tag=se&amp;keywords=overture%2Btpu&amp;qid=1764692162&amp;sprefix=overture%2Btpu%2Caps%2C82&amp;sr=8-1-spons&amp;sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&amp;th=1\">Overture TPU</a> in this project</p></blockquote><p><strong>STEP 0: SIZING &amp; FIT</strong></p><p>Before assembling, ensure you have printed the correct size for your hand. Try on the printed parts and move your fingers to check for comfort.</p><blockquote><p><i>Note: The main model is designed based on my hand size. I have created &#34;Small&#34; and &#34;Large&#34; versions available in the print profiles. <strong>I have not personally tested these versions yet</strong>, so your feedback is greatly appreciated and encouraged!</i></p></blockquote><p>&nbsp;</p><figure class=\"image image_resized\" style=\"width: 100%\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002069089/design/2025-12-02_4ace58268a84a.jpg\"></figure><p>&nbsp;</p><h4>STEP 1: Install the Finger Tip Anchors</h4><figure class=\"image image_resized\" style=\"width: 100%\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002069089/design/2025-12-02_3f0daa59ef2928.jpg\"></figure><figure class=\"image image_resized\" style=\"width: 100%\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002069089/design/2025-12-01_68899b720e7c6.gif\"></figure><figure class=\"image image_resized\" style=\"width: 100%\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002069089/design/2025-12-01_ec2cb237af1c6.jpg\"></figure><p>&nbsp;</p><h4>STEP 2: Assemble the Finger Wire Guides &amp; TPU Pads</h4><figure class=\"image image_resized\" style=\"width: 100%\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002069089/design/2025-12-02_4e900a9e5db88.jpg\"></figure><figure class=\"image image_resized\" style=\"width: 100%\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002069089/design/2025-12-01_10a5caa44320b.gif\"></figure><figure class=\"image\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002069089/design/2025-12-01_ab53ef532e743.jpg\"></figure><p>&nbsp;</p><h4>STEP 3: Assemble the Single-Channel Joystick (Pinky Module)</h4><figure class=\"image image_resized\" style=\"width: 100%\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002069089/design/2025-12-02_96bec55e9e892.jpg\"></figure><figure class=\"image image_resized\" style=\"width: 100%\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002069089/design/2025-12-02_9899e528e01a.gif\"></figure><figure class=\"image\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002069089/design/2025-12-02_622d7afde4f32.jpg\"></figure><p>&nbsp;</p><h4>STEP 4: Assemble the Dual-Channel Joystick Units (x2)</h4><figure class=\"image image_resized\" style=\"width: 100%\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002069089/design/2025-12-02_8ea012ce2bd44.jpg\"></figure><figure class=\"image image_resized\" style=\"width: 100%\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002069089/design/2025-12-02_11bcf1d79849d.gif\"></figure><figure class=\"image\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002069089/design/2025-12-02_2a1f492bd0ccd8.jpg\"></figure><p>&nbsp;</p><h4>STEP 5: Mount the Dual-Channel Joystick Units</h4><figure class=\"image image_resized\" style=\"width: 100%\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002069089/design/2025-12-02_ff02975778366.jpg\"></figure><figure class=\"image image_resized\" style=\"width: 100%\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002069089/design/2025-12-02_29c8748efd226.gif\"></figure><figure class=\"image image_resized\" style=\"width: 100%\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002069089/design/2025-12-02_38e295f017c198.jpg\"></figure><p>&nbsp;</p><h4>STEP 6: Mount the Wrist Electronics Holder</h4><figure class=\"image image_resized\" style=\"width: 100%\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002069089/design/2025-12-02_263fe894eaf7a.jpg\"></figure><figure class=\"image image_resized\" style=\"width: 100%\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002069089/design/2025-12-02_fd960282320e.gif\"></figure><figure class=\"image image_resized\" style=\"width: 100%\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002069089/design/2025-12-02_dc2a87de881838.jpg\"></figure><p>&nbsp;</p><h4>STEP 7: Secure the Threads</h4><figure class=\"image image_resized\" style=\"width: 100%\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002069089/design/2025-12-02_90716f60211418.jpg\"></figure><figure class=\"image image_resized\" style=\"width: 100%\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002069089/design/2025-12-02_1099f84aa7d338.gif\"></figure><figure class=\"image image_resized\" style=\"width: 100%\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002069089/design/2025-12-02_2d1218e483e83.jpg\"></figure><p>&nbsp;</p><h4>STEP 8: Connect the Wiring</h4><figure class=\"image image_resized\" style=\"width: 100%\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002069089/design/2025-12-02_3dccfb05ed63c8.jpg\"></figure><figure class=\"image image_resized\" style=\"width: 100%\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002069089/design/2025-12-02_531491b7056768.gif\"></figure><figure class=\"image image_resized\" style=\"width: 100%\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002069089/design/2025-12-02_105efc8ec92c48.png\"></figure><p>&nbsp;</p><h4>STEP 9: Assemble the Straps (optional)</h4><p>You can use Velcro, I used this one 👉 <a target=\"_blank\" rel=\"noopener noreferrer ugc\" href=\"https://www.amazon.ca/dp/B0DGQ261TX?ref=ppx_yo2ov_dt_b_fed_asin_title&amp;th=1\">https://www.amazon.ca/dp/B0DGQ261TX?ref=ppx_yo2ov_dt_b_fed_asin_title&amp;th=1</a>, otherwise If you want to print the straps, <strong>the assembly steps follow below:</strong></p><p>&nbsp;</p><figure class=\"image image_resized\" style=\"width: 100%\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002069089/design/2025-12-02_de5f6ebe743558.jpg\"></figure><figure class=\"image image_resized\" style=\"width: 100%\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002069089/design/2025-12-02_013aa1d17cf6c8.gif\"></figure><figure class=\"image\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002069089/design/2025-12-02_0dd2e273822118.jpg\"></figure><p>&nbsp;</p><h4>STEP 10: Calibration &amp; Tensioning</h4><p>Adjust the length of the threads to maximize the joystick&#39;s range of motion and <strong>maintain proper tension.</strong></p><figure class=\"image image_resized\" style=\"width: 100%\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002069089/design/2025-12-02_d61a2167e407a8.gif\"></figure><p>&nbsp;</p>",
   "summaryTranslated": "",
-  "likeCount": 30,
-  "collectionCount": 48,
+  "likeCount": 33,
+  "collectionCount": 50,
   "shareCount": 0,
   "printCount": 1,
   "commentCount": 8,
@@ -53,7 +53,7 @@
     "uid": 3422362870,
     "name": "BlainLeVilain",
     "avatar": "https://public-cdn.bblmw.com/avatar/3422362870/2024-08-07_d931988d7323b.png",
-    "fanCount": 462,
+    "fanCount": 466,
     "followCount": 15,
     "isFollowed": false,
     "isBlacklist": false,
@@ -333,7 +333,7 @@
         "uid": 3422362870,
         "name": "BlainLeVilain",
         "avatar": "https://public-cdn.bblmw.com/avatar/3422362870/2024-08-07_d931988d7323b.png",
-        "fanCount": 462,
+        "fanCount": 466,
         "followCount": 15,
         "isFollowed": false,
         "isBlacklist": false,
@@ -582,7 +582,7 @@
         "uid": 3422362870,
         "name": "BlainLeVilain",
         "avatar": "https://public-cdn.bblmw.com/avatar/3422362870/2024-08-07_d931988d7323b.png",
-        "fanCount": 462,
+        "fanCount": 466,
         "followCount": 15,
         "isFollowed": false,
         "isBlacklist": false,
@@ -659,7 +659,7 @@
   "nsfw": false,
   "originals": [],
   "createTime": "2025-12-02T17:56:03Z",
-  "updateTime": "2025-12-08T10:21:33Z",
+  "updateTime": "2025-12-08T17:04:42Z",
   "modelSource": 1,
   "designExtension": {
     "design_setting": {
@@ -765,7 +765,7 @@
           {
             "thumbnailName": "hand - flex_hand_large.jpeg",
             "thumbnailSize": 11012,
-            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US6262e666797925/msfile/2025-12-02_f2860328544e.stl.jpeg?at=1765192895&exp=1765196495&key=5f3b8c3fda9e925c55b95ff20130b5ca&uid=0",
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US6262e666797925/msfile/2025-12-02_f2860328544e.stl.jpeg?at=1765217637&exp=1765221237&key=797c358c8b7fde392e1cd5ff36067384&uid=0",
             "modelName": "hand - flex_hand_large.stl",
             "modelSize": 12088884,
             "modelUrl": "",
@@ -792,7 +792,7 @@
           {
             "thumbnailName": "hand - PAD_large.jpeg",
             "thumbnailSize": 4588,
-            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US6262e666797925/msfile/2025-12-02_c6237867da2e78.stl.jpeg?at=1765192895&exp=1765196495&key=5f3b8c3fda9e925c55b95ff20130b5ca&uid=0",
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US6262e666797925/msfile/2025-12-02_c6237867da2e78.stl.jpeg?at=1765217637&exp=1765221237&key=797c358c8b7fde392e1cd5ff36067384&uid=0",
             "modelName": "hand - PAD_large.stl",
             "modelSize": 1479284,
             "modelUrl": "",
@@ -847,7 +847,7 @@
           {
             "thumbnailName": "hand - flex_hand_small.jpeg",
             "thumbnailSize": 10502,
-            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US6262e666797925/msfile/2025-12-02_e8a576f9731a4.stl.jpeg?at=1765192895&exp=1765196495&key=5f3b8c3fda9e925c55b95ff20130b5ca&uid=0",
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US6262e666797925/msfile/2025-12-02_e8a576f9731a4.stl.jpeg?at=1765217637&exp=1765221237&key=797c358c8b7fde392e1cd5ff36067384&uid=0",
             "modelName": "hand - flex_hand_small.stl",
             "modelSize": 13061284,
             "modelUrl": "",
@@ -874,7 +874,7 @@
           {
             "thumbnailName": "hand - PAD_small.jpeg",
             "thumbnailSize": 4511,
-            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US6262e666797925/msfile/2025-12-02_801e6f1538d88.stl.jpeg?at=1765192895&exp=1765196495&key=5f3b8c3fda9e925c55b95ff20130b5ca&uid=0",
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US6262e666797925/msfile/2025-12-02_801e6f1538d88.stl.jpeg?at=1765217637&exp=1765221237&key=797c358c8b7fde392e1cd5ff36067384&uid=0",
             "modelName": "hand - PAD_small.stl",
             "modelSize": 1435784,
             "modelUrl": "",
@@ -903,7 +903,7 @@
       {
         "thumbnailName": "hand - base.jpeg",
         "thumbnailSize": 12516,
-        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US6262e666797925/msfile/2025-11-28_3a15a69b09714.stl.jpeg?at=1765192895&exp=1765196495&key=5f3b8c3fda9e925c55b95ff20130b5ca&uid=0",
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US6262e666797925/msfile/2025-11-28_3a15a69b09714.stl.jpeg?at=1765217637&exp=1765221237&key=797c358c8b7fde392e1cd5ff36067384&uid=0",
         "modelName": "hand - base.stl",
         "modelSize": 2646684,
         "modelUrl": "",
@@ -930,7 +930,7 @@
       {
         "thumbnailName": "hand - cyberbrick.jpeg",
         "thumbnailSize": 17601,
-        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US6262e666797925/msfile/2025-11-28_996803293329e8.stl.jpeg?at=1765192895&exp=1765196495&key=5f3b8c3fda9e925c55b95ff20130b5ca&uid=0",
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US6262e666797925/msfile/2025-11-28_996803293329e8.stl.jpeg?at=1765217637&exp=1765221237&key=797c358c8b7fde392e1cd5ff36067384&uid=0",
         "modelName": "hand - cyberbrick.stl",
         "modelSize": 347084,
         "modelUrl": "",
@@ -957,7 +957,7 @@
       {
         "thumbnailName": "hand - cyberbrick_support.jpeg",
         "thumbnailSize": 11549,
-        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US6262e666797925/msfile/2025-11-28_8b18e569b2db3.stl.jpeg?at=1765192895&exp=1765196495&key=5f3b8c3fda9e925c55b95ff20130b5ca&uid=0",
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US6262e666797925/msfile/2025-11-28_8b18e569b2db3.stl.jpeg?at=1765217637&exp=1765221237&key=797c358c8b7fde392e1cd5ff36067384&uid=0",
         "modelName": "hand - cyberbrick_support.stl",
         "modelSize": 268084,
         "modelUrl": "",
@@ -984,7 +984,7 @@
       {
         "thumbnailName": "hand - finger_thread_fix.jpeg",
         "thumbnailSize": 10903,
-        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US6262e666797925/msfile/2025-11-28_35cf6e99e16dd8.stl.jpeg?at=1765192895&exp=1765196495&key=5f3b8c3fda9e925c55b95ff20130b5ca&uid=0",
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US6262e666797925/msfile/2025-11-28_35cf6e99e16dd8.stl.jpeg?at=1765217637&exp=1765221237&key=797c358c8b7fde392e1cd5ff36067384&uid=0",
         "modelName": "hand - finger_thread_fix.stl",
         "modelSize": 821284,
         "modelUrl": "",
@@ -1011,7 +1011,7 @@
       {
         "thumbnailName": "hand - flex_hand.jpeg",
         "thumbnailSize": 20131,
-        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US6262e666797925/msfile/2025-11-28_29705984950908.stl.jpeg?at=1765192895&exp=1765196495&key=5f3b8c3fda9e925c55b95ff20130b5ca&uid=0",
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US6262e666797925/msfile/2025-11-28_29705984950908.stl.jpeg?at=1765217637&exp=1765221237&key=797c358c8b7fde392e1cd5ff36067384&uid=0",
         "modelName": "hand - flex_hand.stl",
         "modelSize": 12036784,
         "modelUrl": "",
@@ -1038,7 +1038,7 @@
       {
         "thumbnailName": "hand - joystick_stick.jpeg",
         "thumbnailSize": 11956,
-        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US6262e666797925/msfile/2025-11-28_9fbe7e2437bff8.stl.jpeg?at=1765192895&exp=1765196495&key=5f3b8c3fda9e925c55b95ff20130b5ca&uid=0",
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US6262e666797925/msfile/2025-11-28_9fbe7e2437bff8.stl.jpeg?at=1765217637&exp=1765221237&key=797c358c8b7fde392e1cd5ff36067384&uid=0",
         "modelName": "hand - joystick_stick.stl",
         "modelSize": 77084,
         "modelUrl": "",
@@ -1065,7 +1065,7 @@
       {
         "thumbnailName": "hand - lever_thread_fix_screw.jpeg",
         "thumbnailSize": 13420,
-        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US6262e666797925/msfile/2025-11-28_ee520741df1bb.stl.jpeg?at=1765192895&exp=1765196495&key=5f3b8c3fda9e925c55b95ff20130b5ca&uid=0",
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US6262e666797925/msfile/2025-11-28_ee520741df1bb.stl.jpeg?at=1765217637&exp=1765221237&key=797c358c8b7fde392e1cd5ff36067384&uid=0",
         "modelName": "hand - lever_thread_fix_screw.stl",
         "modelSize": 2493484,
         "modelUrl": "",
@@ -1092,7 +1092,7 @@
       {
         "thumbnailName": "hand - lever_y.jpeg",
         "thumbnailSize": 9811,
-        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US6262e666797925/msfile/2025-11-28_d544f366b19cc8.stl.jpeg?at=1765192895&exp=1765196495&key=5f3b8c3fda9e925c55b95ff20130b5ca&uid=0",
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US6262e666797925/msfile/2025-11-28_d544f366b19cc8.stl.jpeg?at=1765217637&exp=1765221237&key=797c358c8b7fde392e1cd5ff36067384&uid=0",
         "modelName": "hand - lever_y.stl",
         "modelSize": 1957684,
         "modelUrl": "",
@@ -1119,7 +1119,7 @@
       {
         "thumbnailName": "hand - PAD.jpeg",
         "thumbnailSize": 7705,
-        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US6262e666797925/msfile/2025-11-28_bb092892ae1448.stl.jpeg?at=1765192895&exp=1765196495&key=5f3b8c3fda9e925c55b95ff20130b5ca&uid=0",
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US6262e666797925/msfile/2025-11-28_bb092892ae1448.stl.jpeg?at=1765217637&exp=1765221237&key=797c358c8b7fde392e1cd5ff36067384&uid=0",
         "modelName": "hand - PAD.stl",
         "modelSize": 1448784,
         "modelUrl": "",
@@ -1146,7 +1146,7 @@
       {
         "thumbnailName": "hand - rot_x.jpeg",
         "thumbnailSize": 15017,
-        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US6262e666797925/msfile/2025-11-28_a7881c5247fd9.stl.jpeg?at=1765192895&exp=1765196495&key=5f3b8c3fda9e925c55b95ff20130b5ca&uid=0",
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US6262e666797925/msfile/2025-11-28_a7881c5247fd9.stl.jpeg?at=1765217637&exp=1765221237&key=797c358c8b7fde392e1cd5ff36067384&uid=0",
         "modelName": "hand - rot_x.stl",
         "modelSize": 3724184,
         "modelUrl": "",
@@ -1173,7 +1173,7 @@
       {
         "thumbnailName": "hand - rot_y.jpeg",
         "thumbnailSize": 13293,
-        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US6262e666797925/msfile/2025-11-28_fb8e1a98b9e84.stl.jpeg?at=1765192895&exp=1765196495&key=5f3b8c3fda9e925c55b95ff20130b5ca&uid=0",
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US6262e666797925/msfile/2025-11-28_fb8e1a98b9e84.stl.jpeg?at=1765217637&exp=1765221237&key=797c358c8b7fde392e1cd5ff36067384&uid=0",
         "modelName": "hand - rot_y.stl",
         "modelSize": 3095684,
         "modelUrl": "",
@@ -1200,7 +1200,7 @@
       {
         "thumbnailName": "hand - rot-lever_y.jpeg",
         "thumbnailSize": 10971,
-        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US6262e666797925/msfile/2025-11-28_e2dfa1d29ad91.stl.jpeg?at=1765192895&exp=1765196495&key=5f3b8c3fda9e925c55b95ff20130b5ca&uid=0",
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US6262e666797925/msfile/2025-11-28_e2dfa1d29ad91.stl.jpeg?at=1765217637&exp=1765221237&key=797c358c8b7fde392e1cd5ff36067384&uid=0",
         "modelName": "hand - rot-lever_y.stl",
         "modelSize": 5053284,
         "modelUrl": "",
@@ -1227,7 +1227,7 @@
       {
         "thumbnailName": "hand - screw_cap_thread_fix.jpeg",
         "thumbnailSize": 17500,
-        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US6262e666797925/msfile/2025-11-28_3d5b5ceb56803.stl.jpeg?at=1765192895&exp=1765196495&key=5f3b8c3fda9e925c55b95ff20130b5ca&uid=0",
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US6262e666797925/msfile/2025-11-28_3d5b5ceb56803.stl.jpeg?at=1765217637&exp=1765221237&key=797c358c8b7fde392e1cd5ff36067384&uid=0",
         "modelName": "hand - screw_cap_thread_fix.stl",
         "modelSize": 2360584,
         "modelUrl": "",
@@ -1254,7 +1254,7 @@
       {
         "thumbnailName": "hand - single_stick.jpeg",
         "thumbnailSize": 13473,
-        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US6262e666797925/msfile/2025-11-28_9a500de2e3d218.stl.jpeg?at=1765192895&exp=1765196495&key=5f3b8c3fda9e925c55b95ff20130b5ca&uid=0",
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US6262e666797925/msfile/2025-11-28_9a500de2e3d218.stl.jpeg?at=1765217637&exp=1765221237&key=797c358c8b7fde392e1cd5ff36067384&uid=0",
         "modelName": "hand - single_stick.stl",
         "modelSize": 3284984,
         "modelUrl": "",
@@ -1281,7 +1281,7 @@
       {
         "thumbnailName": "hand - single_stick_guide.jpeg",
         "thumbnailSize": 13623,
-        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US6262e666797925/msfile/2025-11-28_97d726096777a.stl.jpeg?at=1765192895&exp=1765196495&key=5f3b8c3fda9e925c55b95ff20130b5ca&uid=0",
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US6262e666797925/msfile/2025-11-28_97d726096777a.stl.jpeg?at=1765217637&exp=1765221237&key=797c358c8b7fde392e1cd5ff36067384&uid=0",
         "modelName": "hand - single_stick_guide.stl",
         "modelSize": 1497584,
         "modelUrl": "",
@@ -1308,7 +1308,7 @@
       {
         "thumbnailName": "hand - thread_guide.jpeg",
         "thumbnailSize": 10592,
-        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US6262e666797925/msfile/2025-11-28_908478f00e1ec8.stl.jpeg?at=1765192895&exp=1765196495&key=5f3b8c3fda9e925c55b95ff20130b5ca&uid=0",
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US6262e666797925/msfile/2025-11-28_908478f00e1ec8.stl.jpeg?at=1765217637&exp=1765221237&key=797c358c8b7fde392e1cd5ff36067384&uid=0",
         "modelName": "hand - thread_guide.stl",
         "modelSize": 5778684,
         "modelUrl": "",
@@ -1335,7 +1335,7 @@
       {
         "thumbnailName": "hand - thread_guide_large.jpeg",
         "thumbnailSize": 9432,
-        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US6262e666797925/msfile/2025-11-28_8ff237a53c4328.stl.jpeg?at=1765192895&exp=1765196495&key=5f3b8c3fda9e925c55b95ff20130b5ca&uid=0",
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US6262e666797925/msfile/2025-11-28_8ff237a53c4328.stl.jpeg?at=1765217637&exp=1765221237&key=797c358c8b7fde392e1cd5ff36067384&uid=0",
         "modelName": "hand - thread_guide_large.stl",
         "modelSize": 5792384,
         "modelUrl": "",
@@ -1362,7 +1362,7 @@
       {
         "thumbnailName": "hand - thread_guide_single_axis.jpeg",
         "thumbnailSize": 11594,
-        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US6262e666797925/msfile/2025-11-28_82064369d7db38.stl.jpeg?at=1765192895&exp=1765196495&key=5f3b8c3fda9e925c55b95ff20130b5ca&uid=0",
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US6262e666797925/msfile/2025-11-28_82064369d7db38.stl.jpeg?at=1765217637&exp=1765221237&key=797c358c8b7fde392e1cd5ff36067384&uid=0",
         "modelName": "hand - thread_guide_single_axis.stl",
         "modelSize": 7202984,
         "modelUrl": "",
@@ -1389,7 +1389,7 @@
       {
         "thumbnailName": "hand - top_axels.jpeg",
         "thumbnailSize": 11436,
-        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US6262e666797925/msfile/2025-11-28_a7010d392163d.stl.jpeg?at=1765192895&exp=1765196495&key=5f3b8c3fda9e925c55b95ff20130b5ca&uid=0",
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US6262e666797925/msfile/2025-11-28_a7010d392163d.stl.jpeg?at=1765217637&exp=1765221237&key=797c358c8b7fde392e1cd5ff36067384&uid=0",
         "modelName": "hand - top_axels.stl",
         "modelSize": 739484,
         "modelUrl": "",
@@ -1416,7 +1416,7 @@
       {
         "thumbnailName": "hand - top_main.jpeg",
         "thumbnailSize": 14476,
-        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US6262e666797925/msfile/2025-11-28_36470a55bdd888.stl.jpeg?at=1765192895&exp=1765196495&key=5f3b8c3fda9e925c55b95ff20130b5ca&uid=0",
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US6262e666797925/msfile/2025-11-28_36470a55bdd888.stl.jpeg?at=1765217637&exp=1765221237&key=797c358c8b7fde392e1cd5ff36067384&uid=0",
         "modelName": "hand - top_main.stl",
         "modelSize": 957884,
         "modelUrl": "",
@@ -1443,7 +1443,7 @@
       {
         "thumbnailName": "hand - wheel.jpeg",
         "thumbnailSize": 12406,
-        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US6262e666797925/msfile/2025-11-28_4722513e73d33.stl.jpeg?at=1765192895&exp=1765196495&key=5f3b8c3fda9e925c55b95ff20130b5ca&uid=0",
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US6262e666797925/msfile/2025-11-28_4722513e73d33.stl.jpeg?at=1765217637&exp=1765221237&key=797c358c8b7fde392e1cd5ff36067384&uid=0",
         "modelName": "hand - wheel.stl",
         "modelSize": 2087684,
         "modelUrl": "",
@@ -1470,7 +1470,7 @@
       {
         "thumbnailName": "hand_tpu_straps_1.jpeg",
         "thumbnailSize": 7046,
-        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US6262e666797925/msfile/2025-12-02_119aebd670ce98.stl.jpeg?at=1765192895&exp=1765196495&key=5f3b8c3fda9e925c55b95ff20130b5ca&uid=0",
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US6262e666797925/msfile/2025-12-02_119aebd670ce98.stl.jpeg?at=1765217637&exp=1765221237&key=797c358c8b7fde392e1cd5ff36067384&uid=0",
         "modelName": "hand_tpu_straps_1.stl",
         "modelSize": 12880284,
         "modelUrl": "",
@@ -1497,7 +1497,7 @@
       {
         "thumbnailName": "hand_tpu_straps_1_L.jpeg",
         "thumbnailSize": 6863,
-        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US6262e666797925/msfile/2025-12-02_1f8e3274f54178.stl.jpeg?at=1765192895&exp=1765196495&key=5f3b8c3fda9e925c55b95ff20130b5ca&uid=0",
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US6262e666797925/msfile/2025-12-02_1f8e3274f54178.stl.jpeg?at=1765217637&exp=1765221237&key=797c358c8b7fde392e1cd5ff36067384&uid=0",
         "modelName": "hand_tpu_straps_1_L.stl",
         "modelSize": 17155784,
         "modelUrl": "",
@@ -1524,7 +1524,7 @@
       {
         "thumbnailName": "hand_tpu_straps_2.jpeg",
         "thumbnailSize": 6890,
-        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US6262e666797925/msfile/2025-12-02_78ce7c0bb4f0f8.stl.jpeg?at=1765192895&exp=1765196495&key=5f3b8c3fda9e925c55b95ff20130b5ca&uid=0",
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US6262e666797925/msfile/2025-12-02_78ce7c0bb4f0f8.stl.jpeg?at=1765217637&exp=1765221237&key=797c358c8b7fde392e1cd5ff36067384&uid=0",
         "modelName": "hand_tpu_straps_2.stl",
         "modelSize": 7636084,
         "modelUrl": "",

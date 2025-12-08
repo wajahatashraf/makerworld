@@ -7,12 +7,12 @@
   "coverUrl": "https://makerworld.bblmw.com/makerworld/model/US53960193f7352e/design/2025-12-04_5179d07e9890c.jpg",
   "summary": "<p>Adapter for a cleaning rod with 12-28 UNF threads for cleaning a .308 chamber.</p><p>&nbsp;</p><p>The part is made to the exact dimensions of the cartridge case, with all diameters reduced by 1 mm (0.039&#34;). The reduced diameter allows a patch to be wrapped around the part. The slot in the body prevents the patch from slipping when cleaning with rotational movements.</p><p>&nbsp;</p><p>The chamber is usually about 1 mm longer than the case neck, so two additional models are provided for removing the carbon ring. One has the neck extended by 1 mm, and the other by 2 mm.</p><p>&nbsp;</p><p>The project (3MF file) contains all three sizes: with a standard neck, and with the neck extended by 1 mm and 2 mm.</p><p>&nbsp;</p><p>It is recommended to print with the thinnest layer your printer can manage (0.08 mm on my printer), as the lower part of the model contains the 12-28 UNF thread for attaching to the cleaning rod.</p><p>&nbsp;</p><p>The part has proven to be very durable.</p>",
   "summaryTranslated": "",
-  "likeCount": 10,
-  "collectionCount": 28,
+  "likeCount": 12,
+  "collectionCount": 29,
   "shareCount": 0,
-  "printCount": 3,
-  "commentCount": 0,
-  "downloadCount": 9,
+  "printCount": 4,
+  "commentCount": 1,
+  "downloadCount": 11,
   "rawModelFileDownloadCount": 1,
   "readCount": 0,
   "tags": [
@@ -89,7 +89,7 @@
       "summary": "",
       "summaryTranslated": "",
       "createTime": "2025-12-04T20:02:13Z",
-      "updateTime": "2025-12-08T05:57:54Z",
+      "updateTime": "2025-12-08T17:41:24Z",
       "extention": {
         "modelInfo": {
           "auxiliaryPictures": [
@@ -252,12 +252,12 @@
           "usedG": "10"
         }
       ],
-      "ratingScoreTotal": 0,
-      "ratingCount": 0,
-      "score": 0,
+      "ratingScoreTotal": 5,
+      "ratingCount": 1,
+      "score": 0.42647560559535996,
       "publishTime": "2025-12-04T20:02:11Z",
-      "downloadCount": 8,
-      "printCount": 3,
+      "downloadCount": 10,
+      "printCount": 4,
       "isOfficial": false,
       "appCanPrint": true,
       "hasZipStl": true,
@@ -304,7 +304,7 @@
   "nsfw": false,
   "originals": [],
   "createTime": "2025-12-04T20:02:11Z",
-  "updateTime": "2025-12-08T07:46:38Z",
+  "updateTime": "2025-12-08T17:41:24Z",
   "modelSource": 1,
   "designExtension": {
     "design_setting": {
@@ -365,7 +365,7 @@
       {
         "thumbnailName": "308win_chamber_cleaner_normal.jpeg",
         "thumbnailSize": 12665,
-        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US53960193f7352e/msfile/2025-12-04_843720ae8aa53.stl.jpeg?at=1765192978&exp=1765196578&key=d31dab4b2b44c8762d8aec6394fcd7e6&uid=0",
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US53960193f7352e/msfile/2025-12-04_843720ae8aa53.stl.jpeg?at=1765217831&exp=1765221431&key=90d7c8fc4dd3e3558bff2193677fc915&uid=0",
         "modelName": "308win_chamber_cleaner_normal.stl",
         "modelSize": 589984,
         "modelUrl": "",
@@ -419,7 +419,7 @@
       {
         "thumbnailName": "308win_chamber_cleaner_plus1mm_neck.jpeg",
         "thumbnailSize": 12640,
-        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US53960193f7352e/msfile/2025-12-04_545afc2bef42e8.stl.jpeg?at=1765192978&exp=1765196578&key=d31dab4b2b44c8762d8aec6394fcd7e6&uid=0",
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US53960193f7352e/msfile/2025-12-04_545afc2bef42e8.stl.jpeg?at=1765217831&exp=1765221431&key=90d7c8fc4dd3e3558bff2193677fc915&uid=0",
         "modelName": "308win_chamber_cleaner_plus1mm_neck.stl",
         "modelSize": 588684,
         "modelUrl": "",
@@ -473,7 +473,7 @@
       {
         "thumbnailName": "308win_chamber_cleaner_plus2mm_neck.jpeg",
         "thumbnailSize": 12671,
-        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US53960193f7352e/msfile/2025-12-04_4f7e9f263c9388.stl.jpeg?at=1765192978&exp=1765196578&key=d31dab4b2b44c8762d8aec6394fcd7e6&uid=0",
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US53960193f7352e/msfile/2025-12-04_4f7e9f263c9388.stl.jpeg?at=1765217831&exp=1765221431&key=90d7c8fc4dd3e3558bff2193677fc915&uid=0",
         "modelName": "308win_chamber_cleaner_plus2mm_neck.stl",
         "modelSize": 586884,
         "modelUrl": "",

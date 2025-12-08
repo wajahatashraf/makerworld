@@ -8,7 +8,7 @@
   "summary": "<boostme><boosttitle>Boost Me</boosttitle><boostcontent>If you liked it or want to support me, please consider boosting. Thanks</boostcontent></boostme><p><br>This is a free and open-source project that lets you monitor cryptocurrency prices in real time using a small hardware device.</p><p>Unlike many similar gadgets, it uses WebSockets to push live updates to the display—multiple times per second—so the information you see is always current.</p><p>I originally built these devices for personal use while experimenting with 3D design and ESP32 development, and decided to release them publicly so anyone can build their own.</p><p>Available versions: Bitcoin (BTC), Ethereum (ETH), and Ripple (XRP).<br><br>Original repository: <a target=\"_blank\" rel=\"noopener noreferrer ugc\" href=\"https://github.com/giovantenne/CG2\">https://github.com/giovantenne/CG2</a></p><p>&nbsp;</p><figure class=\"image\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002075509/design/2025-12-04_ba841d7b33fcf8.png\"></figure><h2><strong>Features</strong></h2><ul><li>WiFi powered. No PC needed</li><li>True real-time price</li><li>Display up to 9 digits</li><li>Adjustable display brightness</li><li>24h price change</li><li>Support for more than 600 pairs</li><li>Upgradable firmware</li></ul><h2><strong>User manual</strong></h2><p>This is a stand-alone device. This means that you don’t need a PC to get it running and that you can simply power it through the micro-usb port. Before doing so you will need to connect it to your WiFi network by following these simple steps:</p><ul><li>Power-up your device. When setting it up for the first time, and everytime it is not able to connect to an existing WiFi network, the device will start in “access-point/captive-portal&#34; mode and it will broadcast the WiFi SSID “ToTheMoon”.</li><li>Connect your phone/computer to the “ToTheMoon” WiFi network using the following password: 12345678</li><li>Your phone/computer should prompt you with a login/welcome page. If not you can simply browse to the following address: <a target=\"_blank\" rel=\"noopener noreferrer ugc\" href=\"http://172.217.28.1/\"><u>http://172.217.28.1</u></a>. You should then be able to see and access the device setup interface.</li><li>On the menu click “Configure new AP”. You should then be presented with a list of existing WiFi networks.</li><li>Click on your network SSID name, enter your passphrase and click “Apply”.</li></ul><p>After the first setup, may you want to change your currency pair, adjust the number of decimal digits or change the display brightness, you can simply browse to the address shown on the display during the booting process after the logo. Before doing so, please ensure to be connected to the same WiFi network.</p><p>You also can easily update the device firmware by downloading the latest version, if needed, from the following link: <a target=\"_blank\" rel=\"noopener noreferrer ugc\" href=\"https://github.com/giovantenne/CG2/releases\"><u>https://github.com/giovantenne/CG2/releases</u></a></p><p>You can check the firmware version you are currently running by simply looking at the display during the booting process, below the bitcoin logo.<br> </p><h2><strong>Unboxing and setup video</strong></h2><figure class=\"media\"><oembed url=\"https://www.youtube.com/watch?v=KbjArYrW6Es\"></oembed></figure><h2><strong>Requirements</strong></h2><ul><li>TTGO T-Display - <a target=\"_blank\" rel=\"noopener noreferrer ugc\" href=\"https://www.lilygo.cc/products/lilygo%C2%AE-ttgo-t-display-1-14-inch-lcd-esp32-control-board\"><u>here</u></a></li><li>3.7V 1100mAh LiPo Battery with Micro JST 1.25 connector (optional)</li></ul><h2><strong>Download and load the firmware</strong></h2><p>The easiest way to flash firmware. Build your own CGv2 using the following firmware flash tool:</p><ul><li>Download the latest firmware from the <a target=\"_blank\" rel=\"noopener noreferrer ugc\" href=\"https://github.com/giovantenne/CG2/releases\"><u>Releases</u></a> page</li><li>Download the <a target=\"_blank\" rel=\"noopener noreferrer ugc\" href=\"https://github.com/giovantenne/CG2/raw/refs/heads/master/bin/partitions.bin\"><u>partitions.bin</u></a> file</li><li>Download the <a target=\"_blank\" rel=\"noopener noreferrer ugc\" href=\"https://github.com/giovantenne/CG2/raw/refs/heads/master/bin/bootloader.bin\"><u>bootloader.bin</u></a> file</li><li>Open the <a target=\"_blank\" rel=\"noopener noreferrer ugc\" href=\"https://esp.huhn.me/\"><u>ESP Web Tool</u></a> to flash the firmware directly from your browser (recommended via Google Chrome incognito mode)</li><li>Connect your device, set the table as shown in the image below, and click <i>PROGRAM</i>:</li></ul><figure class=\"image\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002075509/design/2025-12-04_e70dffb126be08.png\"></figure><h2><strong>Build from source and load the firmware</strong></h2><ul><li>Install <a target=\"_blank\" rel=\"noopener noreferrer ugc\" href=\"https://platformio.org/install/cli\"><u>PlatformIO Core</u></a></li><li>Connect the board via USB</li><li>Clone the repository: $&gt; <i>git clone https://github.com/giovantenne/CG2</i></li><li>Run cd CG2 &amp;&amp; pio run -t upload</li></ul><h4>(Optional, but often required) Add UDEV rule on Linux</h4><p>If the board is not recognized correctly or you get permission errors, add <a target=\"_blank\" rel=\"noopener noreferrer ugc\" href=\"https://docs.platformio.org/en/stable/core/installation/udev-rules.html\">this UDEV rule</a></p><h2><strong>Donations/Project contributions</strong></h2><p>If you would like to contribute and help dev team with this project you can send a donation to the following LN address ⚡<u>cg@pos.btcpayserver.it</u>⚡ or on-chain <u>bc1qdxyt2df70xh6cnysenr32pt0z0pyuelschsctv</u> <br> </p><p>If you want to order a fully assembled multipurpose V2 or V3 devices you can contribute to my job at <a target=\"_blank\" rel=\"noopener noreferrer ugc\" href=\"https://www.cryptogadgets.net/\"><u>https://www.cryptogadgets.net</u></a></p><boostme><boosttitle>Boost Me</boosttitle><boostcontent>...and happy bull-run 😄</boostcontent></boostme><p>&nbsp;</p>",
   "summaryTranslated": "",
   "likeCount": 11,
-  "collectionCount": 18,
+  "collectionCount": 19,
   "shareCount": 0,
   "printCount": 0,
   "commentCount": 0,
@@ -679,7 +679,7 @@
   "nsfw": false,
   "originals": [],
   "createTime": "2025-12-04T11:13:29Z",
-  "updateTime": "2025-12-08T00:50:37Z",
+  "updateTime": "2025-12-08T15:40:23Z",
   "modelSource": 1,
   "designExtension": {
     "design_setting": {
@@ -738,7 +738,7 @@
       {
         "thumbnailName": "CG2_case.jpeg",
         "thumbnailSize": 27578,
-        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US71914a8a7e74e1/msfile/2025-12-04_fdda0108be6ee.stl.jpeg?at=1765189845&exp=1765193445&key=c2cdf528ba320832cf5a377cac59ce15&uid=0",
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US71914a8a7e74e1/msfile/2025-12-04_fdda0108be6ee.stl.jpeg?at=1765218213&exp=1765221813&key=923ac8046b35fbbac94d079677836732&uid=0",
         "modelName": "CG2_case.stl",
         "modelSize": 72584,
         "modelUrl": "",
@@ -765,7 +765,7 @@
       {
         "thumbnailName": "BTC.jpeg",
         "thumbnailSize": 21106,
-        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US71914a8a7e74e1/msfile/2025-12-04_eecf490938ff.stl.jpeg?at=1765189845&exp=1765193445&key=c2cdf528ba320832cf5a377cac59ce15&uid=0",
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US71914a8a7e74e1/msfile/2025-12-04_eecf490938ff.stl.jpeg?at=1765218213&exp=1765221813&key=923ac8046b35fbbac94d079677836732&uid=0",
         "modelName": "BTC.stl",
         "modelSize": 90884,
         "modelUrl": "",
@@ -792,7 +792,7 @@
       {
         "thumbnailName": "XRP.jpeg",
         "thumbnailSize": 28002,
-        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US71914a8a7e74e1/msfile/2025-12-04_7a84ef1a82a24.stl.jpeg?at=1765189845&exp=1765193445&key=c2cdf528ba320832cf5a377cac59ce15&uid=0",
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US71914a8a7e74e1/msfile/2025-12-04_7a84ef1a82a24.stl.jpeg?at=1765218213&exp=1765221813&key=923ac8046b35fbbac94d079677836732&uid=0",
         "modelName": "XRP.stl",
         "modelSize": 337484,
         "modelUrl": "",
@@ -819,7 +819,7 @@
       {
         "thumbnailName": "ETH.jpeg",
         "thumbnailSize": 28619,
-        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US71914a8a7e74e1/msfile/2025-12-04_755aec2da874a8.stl.jpeg?at=1765189845&exp=1765193445&key=c2cdf528ba320832cf5a377cac59ce15&uid=0",
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US71914a8a7e74e1/msfile/2025-12-04_755aec2da874a8.stl.jpeg?at=1765218213&exp=1765221813&key=923ac8046b35fbbac94d079677836732&uid=0",
         "modelName": "ETH.stl",
         "modelSize": 215684,
         "modelUrl": "",

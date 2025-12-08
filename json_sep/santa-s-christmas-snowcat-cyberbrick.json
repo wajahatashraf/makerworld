@@ -7,12 +7,12 @@
   "coverUrl": "https://makerworld.bblmw.com/makerworld/model/USd2eb56e75a27f/design/2025-12-01_660cdb6e98aa2.jpg",
   "summary": "<p><strong>Santa</strong> gave the reindeer a day off and rolled out a CyberBrick rig. </p><p>Meet <strong>Santa’s Snowcat</strong> — a holiday body kit for the tracked base: bright red livery with snowflake panels, bolt-on antlers, and working headlights/taillights. It drives like real tracked gear (left stick = left track, right = right) with the standard CyberBrick joystick.</p><p><br>The 3mf file includes all the necessary settings, including <strong>&#34;Fuzzy Skin.&#34;</strong> No need to change anything; just start printing!<br><br><strong>Santa Snowcat — Simplified vs Pro</strong><br> </p><p><strong>Pro version:</strong><br>The white cab details and red body panels are merged into single parts (cab + white trim; cargo bed walls). This lets me apply fuzzy skin exactly as intended and keep the cab rivets white out of the box. It takes longer to print—especially on single-nozzle printers—so choose the Pro version if you have a dual-extruder setup or don’t mind extra print time.<br><br><strong>Simplified version:</strong><br>All white elements are separate pieces (you may need a little glue). The cargo bed is split into several parts so the whole build needs only one filament swap, which is ideal for single-nozzle printers.</p><figure class=\"table\"><table><tbody><tr><td><figure class=\"image\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002065824/design/2025-11-28_974bfa6d3e6c7.jpg\"></figure></td><td><figure class=\"image\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002065824/design/2025-11-28_c283d1858d8628.jpg\"></figure></td></tr></tbody></table></figure><p>I printed in PLA: </p><p>Maroon Red and Matte Ivory White for the body, </p><p><strong>Iron Gray Metallic</strong> for base, </p><p>and Bronze for the antlers and body elements — looks wonderfully festive. </p><p>The set includes a detailed PDF guide; you’ll need the <strong>CyberBrick kit</strong> and a <strong>9g Continuous Rotation Servo (360°)</strong>.<br>Check <span style=\"background-color: rgb(36,36,36); color: rgb(214,214,214); font-size: 18px\"><strong>Bill of Materials</strong></span><br> </p><p><strong>Load the bed with tiny gifts and go spread some winter cheer!</strong></p><figure class=\"media\"><oembed url=\"https://youtu.be/U8lTe2Fij18\"></oembed></figure>",
   "summaryTranslated": "",
-  "likeCount": 99,
-  "collectionCount": 159,
+  "likeCount": 101,
+  "collectionCount": 164,
   "shareCount": 0,
-  "printCount": 9,
+  "printCount": 10,
   "commentCount": 2,
-  "downloadCount": 100,
+  "downloadCount": 102,
   "rawModelFileDownloadCount": 19,
   "readCount": 0,
   "tags": [
@@ -39,7 +39,7 @@
     "uid": 3926511493,
     "name": "21CNCStudio",
     "avatar": "https://public-cdn.bblmw.com/avatar/3926511493/2025-03-25_26540a7395cf1.png",
-    "fanCount": 626,
+    "fanCount": 628,
     "followCount": 6,
     "isFollowed": false,
     "isBlacklist": false,
@@ -97,7 +97,7 @@
       "summary": "<p>This print profile is perfect for dual-nozzle printers or those who are in no rush)</p>",
       "summaryTranslated": "",
       "createTime": "2025-12-01T21:39:34Z",
-      "updateTime": "2025-12-08T09:46:25Z",
+      "updateTime": "2025-12-08T18:01:02Z",
       "extention": {
         "modelInfo": {
           "auxiliaryPictures": [
@@ -117,8 +117,23 @@
           },
           "otherCompatibility": [
             {
-              "devModelName": "BL-P002",
-              "devProductName": "X1",
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
               "nozzleDiameter": 0.4
             },
             {
@@ -132,13 +147,8 @@
               "nozzleDiameter": 0.4
             },
             {
-              "devModelName": "C11",
-              "devProductName": "P1P",
-              "nozzleDiameter": 0.4
-            },
-            {
-              "devModelName": "C13",
-              "devProductName": "X1E",
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
               "nozzleDiameter": 0.4
             },
             {
@@ -147,13 +157,8 @@
               "nozzleDiameter": 0.4
             },
             {
-              "devModelName": "BL-P001",
-              "devProductName": "X1 Carbon",
-              "nozzleDiameter": 0.4
-            },
-            {
-              "devModelName": "O1E",
-              "devProductName": "H2D Pro",
+              "devModelName": "C12",
+              "devProductName": "P1S",
               "nozzleDiameter": 0.4
             },
             {
@@ -162,13 +167,8 @@
               "nozzleDiameter": 0.4
             },
             {
-              "devModelName": "C12",
-              "devProductName": "P1S",
-              "nozzleDiameter": 0.4
-            },
-            {
-              "devModelName": "O1D",
-              "devProductName": "H2D",
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
               "nozzleDiameter": 0.4
             }
           ],
@@ -332,7 +332,7 @@
               "objects": null,
               "skipped_objects": null,
               "label_object_enabled": false,
-              "prediction": 56683,
+              "prediction": 56696,
               "weight": 233,
               "filaments": [
                 {
@@ -372,7 +372,7 @@
               "objects": null,
               "skipped_objects": null,
               "label_object_enabled": false,
-              "prediction": 2685,
+              "prediction": 2681,
               "weight": 12,
               "filaments": [
                 {
@@ -412,7 +412,7 @@
               "objects": null,
               "skipped_objects": null,
               "label_object_enabled": false,
-              "prediction": 6404,
+              "prediction": 6403,
               "weight": 26,
               "filaments": [
                 {
@@ -445,13 +445,13 @@
           "makerLabVersion": ""
         }
       },
-      "prediction": 108787,
+      "prediction": 108795,
       "weight": 418,
       "instanceCreator": {
         "uid": 3926511493,
         "name": "21CNCStudio",
         "avatar": "https://public-cdn.bblmw.com/avatar/3926511493/2025-03-25_26540a7395cf1.png",
-        "fanCount": 626,
+        "fanCount": 628,
         "followCount": 6,
         "isFollowed": false,
         "isBlacklist": false,
@@ -503,7 +503,7 @@
       "ratingCount": 0,
       "score": 0,
       "publishTime": "2025-12-01T21:39:22Z",
-      "downloadCount": 61,
+      "downloadCount": 62,
       "printCount": 6,
       "isOfficial": false,
       "appCanPrint": true,
@@ -550,7 +550,7 @@
       "summary": "<p>This profile is optimized for single-nozzle printers and has minimal filament replacement during printing, but the model is a bit simplified.</p>",
       "summaryTranslated": "",
       "createTime": "2025-12-01T21:42:31Z",
-      "updateTime": "2025-12-08T00:28:40Z",
+      "updateTime": "2025-12-08T17:29:32Z",
       "extention": {
         "modelInfo": {
           "auxiliaryPictures": [
@@ -570,48 +570,8 @@
           },
           "otherCompatibility": [
             {
-              "devModelName": "BL-P002",
-              "devProductName": "X1",
-              "nozzleDiameter": 0.4
-            },
-            {
-              "devModelName": "O1C2",
-              "devProductName": "H2C",
-              "nozzleDiameter": 0.4
-            },
-            {
-              "devModelName": "O1S",
-              "devProductName": "H2S",
-              "nozzleDiameter": 0.4
-            },
-            {
               "devModelName": "C11",
               "devProductName": "P1P",
-              "nozzleDiameter": 0.4
-            },
-            {
-              "devModelName": "C13",
-              "devProductName": "X1E",
-              "nozzleDiameter": 0.4
-            },
-            {
-              "devModelName": "N7",
-              "devProductName": "P2S",
-              "nozzleDiameter": 0.4
-            },
-            {
-              "devModelName": "BL-P001",
-              "devProductName": "X1 Carbon",
-              "nozzleDiameter": 0.4
-            },
-            {
-              "devModelName": "O1E",
-              "devProductName": "H2D Pro",
-              "nozzleDiameter": 0.4
-            },
-            {
-              "devModelName": "N2S",
-              "devProductName": "A1",
               "nozzleDiameter": 0.4
             },
             {
@@ -620,8 +580,48 @@
               "nozzleDiameter": 0.4
             },
             {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
               "devModelName": "O1D",
               "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N2S",
+              "devProductName": "A1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
               "nozzleDiameter": 0.4
             }
           ],
@@ -646,7 +646,7 @@
               "objects": null,
               "skipped_objects": null,
               "label_object_enabled": false,
-              "prediction": 4623,
+              "prediction": 4609,
               "weight": 22,
               "filaments": [
                 {
@@ -686,7 +686,7 @@
               "objects": null,
               "skipped_objects": null,
               "label_object_enabled": false,
-              "prediction": 9935,
+              "prediction": 9931,
               "weight": 40,
               "filaments": [
                 {
@@ -752,7 +752,7 @@
               "objects": null,
               "skipped_objects": null,
               "label_object_enabled": false,
-              "prediction": 23656,
+              "prediction": 23666,
               "weight": 72,
               "filaments": [
                 {
@@ -785,7 +785,7 @@
               "objects": null,
               "skipped_objects": null,
               "label_object_enabled": false,
-              "prediction": 12475,
+              "prediction": 12474,
               "weight": 54,
               "filaments": [
                 {
@@ -818,7 +818,7 @@
               "objects": null,
               "skipped_objects": null,
               "label_object_enabled": false,
-              "prediction": 7589,
+              "prediction": 7588,
               "weight": 36,
               "filaments": [
                 {
@@ -891,7 +891,7 @@
               "objects": null,
               "skipped_objects": null,
               "label_object_enabled": false,
-              "prediction": 2684,
+              "prediction": 2681,
               "weight": 12,
               "filaments": [
                 {
@@ -931,7 +931,7 @@
               "objects": null,
               "skipped_objects": null,
               "label_object_enabled": false,
-              "prediction": 4599,
+              "prediction": 4598,
               "weight": 20,
               "filaments": [
                 {
@@ -964,13 +964,13 @@
           "makerLabVersion": ""
         }
       },
-      "prediction": 73561,
+      "prediction": 73547,
       "weight": 285,
       "instanceCreator": {
         "uid": 3926511493,
         "name": "21CNCStudio",
         "avatar": "https://public-cdn.bblmw.com/avatar/3926511493/2025-03-25_26540a7395cf1.png",
-        "fanCount": 626,
+        "fanCount": 628,
         "followCount": 6,
         "isFollowed": false,
         "isBlacklist": false,
@@ -1022,8 +1022,8 @@
       "ratingCount": 0,
       "score": 0,
       "publishTime": "2025-12-01T21:42:32Z",
-      "downloadCount": 20,
-      "printCount": 3,
+      "downloadCount": 21,
+      "printCount": 4,
       "isOfficial": false,
       "appCanPrint": true,
       "hasZipStl": true,
@@ -1065,7 +1065,7 @@
   "nsfw": false,
   "originals": [],
   "createTime": "2025-12-01T21:39:22Z",
-  "updateTime": "2025-12-08T09:59:07Z",
+  "updateTime": "2025-12-08T18:01:02Z",
   "modelSource": 1,
   "designExtension": {
     "design_setting": {
@@ -1094,11 +1094,6 @@
       {
         "name": "6.jpg",
         "url": "https://makerworld.bblmw.com/makerworld/model/USd2eb56e75a27f/design/2025-12-01_b2a329a40a233.jpg",
-        "isRealLifePhoto": 0
-      },
-      {
-        "name": "1.jpg",
-        "url": "https://makerworld.bblmw.com/makerworld/model/USd2eb56e75a27f/design/2025-12-02_bba243fdd34f08.jpg",
         "isRealLifePhoto": 0
       },
       {
@@ -8487,7 +8482,7 @@
   },
   "categoryByMakerLab": "",
   "boostInfo": {
-    "total": 6,
+    "total": 8,
     "boostDesignCnt": 0,
     "boostDesignUserCnt": 0,
     "canBoost": false,
@@ -8506,7 +8501,7 @@
     }
   },
   "coverLandscape": "",
-  "coverPortrait": "https://makerworld.bblmw.com/makerworld/model/USd2eb56e75a27f/design/2025-12-01_de0d1fffec5a5.jpg",
+  "coverPortrait": "https://makerworld.bblmw.com/makerworld/model/USd2eb56e75a27f/design/2025-12-08_c987f928b753a.jpg",
   "steps": [],
   "cyberBrick": {
     "cyberBrickNeeded": true,

@@ -11,7 +11,7 @@
   "collectionCount": 100,
   "shareCount": 0,
   "printCount": 1,
-  "commentCount": 23,
+  "commentCount": 24,
   "downloadCount": 23,
   "rawModelFileDownloadCount": 1,
   "readCount": 0,
@@ -301,6 +301,230 @@
         "materials": [],
         "customMaterials": []
       }
+    },
+    {
+      "id": 2262467,
+      "profileId": 509979402,
+      "profile2dId": "",
+      "status": 1,
+      "title": "Mac Studio/Max/M2 0.24mm layer, 3 walls, 15% infill",
+      "titleTranslated": "",
+      "summary": "",
+      "summaryTranslated": "",
+      "createTime": "2025-12-08T17:52:11Z",
+      "updateTime": "2025-12-08T17:52:29Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "tempImageCnCIQ7.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US76bc548f935ab4/509979402/instance/2025-12-08_99da66518dcfa8.jpg",
+              "isRealLifePhoto": 1
+            },
+            {
+              "name": "tempImagetDMJyQ.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US76bc548f935ab4/509979402/instance/2025-12-08_d836fe1473cf1.jpg",
+              "isRealLifePhoto": 1
+            },
+            {
+              "name": "tempImagebBqN03.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US76bc548f935ab4/509979402/instance/2025-12-08_89d0901a68adc.jpg",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "N7",
+            "devProductName": "P2S",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C12",
+              "devProductName": "P1S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N2S",
+              "devProductName": "A1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US76bc548f935ab4/509979402/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 13332,
+              "weight": 71,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PETG",
+                  "color": "#161616",
+                  "usedM": "23.04",
+                  "usedG": "71"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 13332,
+      "weight": 71,
+      "instanceCreator": {
+        "uid": 159485326,
+        "name": "EIE_3D",
+        "avatar": "https://public-cdn.bblmw.com/avatar/159485326/2025-01-17_3683b1c4e60b8.png",
+        "fanCount": 34,
+        "followCount": 6,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "zt.erblin94",
+        "level": 22,
+        "gradeType": 3,
+        "canBeSubscribed": false,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/US76bc548f935ab4/509979402/instance/2025-12-08_99da66518dcfa8.jpg",
+      "materialCnt": 1,
+      "isDefault": false,
+      "materialColorCnt": 1,
+      "needAms": false,
+      "instanceFilaments": [
+        {
+          "type": "PETG",
+          "color": "#161616",
+          "usedM": "23.04",
+          "usedG": "71"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-08T17:52:11Z",
+      "downloadCount": 0,
+      "printCount": 0,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "tempImageCnCIQ7.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US76bc548f935ab4/509979402/instance/2025-12-08_99da66518dcfa8.jpg",
+          "isRealLifePhoto": 1
+        },
+        {
+          "name": "tempImagetDMJyQ.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US76bc548f935ab4/509979402/instance/2025-12-08_d836fe1473cf1.jpg",
+          "isRealLifePhoto": 1
+        },
+        {
+          "name": "tempImagebBqN03.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US76bc548f935ab4/509979402/instance/2025-12-08_89d0901a68adc.jpg",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
     }
   ],
   "license": "MakerWorld Exclusive License",
@@ -308,7 +532,7 @@
   "nsfw": false,
   "originals": [],
   "createTime": "2025-12-02T09:25:29Z",
-  "updateTime": "2025-12-08T07:48:22Z",
+  "updateTime": "2025-12-08T17:52:51Z",
   "modelSource": 1,
   "designExtension": {
     "design_setting": {
@@ -367,7 +591,7 @@
       {
         "thumbnailName": "Stand V1_A.jpeg",
         "thumbnailSize": 43560,
-        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US76bc548f935ab4/msfile/2025-12-02_bac2232a6e5568.stl.jpeg?at=1765192862&exp=1765196462&key=5a480693c1f15bfdf9f961b0e8870545&uid=0",
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US76bc548f935ab4/msfile/2025-12-02_bac2232a6e5568.stl.jpeg?at=1765217606&exp=1765221206&key=0161ba9809e7ad33db89201bd6a55c17&uid=0",
         "modelName": "Stand Mac mini4.stl",
         "modelSize": 159184,
         "modelUrl": "",
@@ -448,7 +672,7 @@
   },
   "categoryByMakerLab": "",
   "boostInfo": {
-    "total": 1,
+    "total": 2,
     "boostDesignCnt": 0,
     "boostDesignUserCnt": 0,
     "canBoost": false,

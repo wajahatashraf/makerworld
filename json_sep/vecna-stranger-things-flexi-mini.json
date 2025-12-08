@@ -7,12 +7,12 @@
   "coverUrl": "https://makerworld.bblmw.com/makerworld/model/UScfce93127bf389/design/2025-12-06_b67e66c890caa8.jpeg",
   "summary": "<p>VECNA - STRANGER THINGS - FLEXI MINI </p><p>SUPPORT SOME </p><p>3 WALLS 15% INFILL ON BODY </p><p>2 WALLS 4% INFILL ON HEAD AND CONNECTER </p><p>USE 3MF FOR BEST RESULTS </p><p>ALL MINIS ARE FREE STANDING </p><p>DOWNLOAD THEM ALL </p><p>&nbsp;</p>",
   "summaryTranslated": "",
-  "likeCount": 3,
-  "collectionCount": 15,
+  "likeCount": 4,
+  "collectionCount": 16,
   "shareCount": 0,
-  "printCount": 3,
+  "printCount": 5,
   "commentCount": 0,
-  "downloadCount": 11,
+  "downloadCount": 12,
   "rawModelFileDownloadCount": 0,
   "readCount": 0,
   "tags": [
@@ -47,7 +47,7 @@
     "uid": 2581737649,
     "name": "INFINITY 3D PRINTS",
     "avatar": "https://public-cdn.bblmw.com/avatar/2581737649/2024-10-17_57d2d70679c96.png",
-    "fanCount": 6450,
+    "fanCount": 6456,
     "followCount": 34,
     "isFollowed": false,
     "isBlacklist": false,
@@ -97,7 +97,7 @@
   "instances": [
     {
       "id": 2252954,
-      "profileId": 507117717,
+      "profileId": 509754594,
       "profile2dId": "",
       "status": 1,
       "title": "0.16mm layer, 3 walls, 15% infill",
@@ -105,28 +105,28 @@
       "summary": "",
       "summaryTranslated": "",
       "createTime": "2025-12-06T19:59:36Z",
-      "updateTime": "2025-12-08T04:57:34Z",
+      "updateTime": "2025-12-08T15:17:54Z",
       "extention": {
         "modelInfo": {
           "auxiliaryPictures": [
             {
               "name": "Photoroom_20251206_120453.jpeg",
-              "url": "https://makerworld.bblmw.com/makerworld/model/UScfce93127bf389/507117717/instance/2025-12-06_cf60595115a478.jpeg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/UScfce93127bf389/509754594/instance/2025-12-06_cf60595115a478.jpeg",
               "isRealLifePhoto": -1
             },
             {
               "name": "Photoroom_20251206_120538.jpeg",
-              "url": "https://makerworld.bblmw.com/makerworld/model/UScfce93127bf389/507117717/instance/2025-12-06_17fb7c717e0c08.jpeg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/UScfce93127bf389/509754594/instance/2025-12-06_17fb7c717e0c08.jpeg",
               "isRealLifePhoto": -1
             },
             {
               "name": "IMG_6385.jpeg",
-              "url": "https://makerworld.bblmw.com/makerworld/model/UScfce93127bf389/507117717/instance/2025-12-06_8734fa23ad0f38.jpeg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/UScfce93127bf389/509754594/instance/2025-12-06_8734fa23ad0f38.jpeg",
               "isRealLifePhoto": 1
             },
             {
               "name": "IMG_6386.jpeg",
-              "url": "https://makerworld.bblmw.com/makerworld/model/UScfce93127bf389/507117717/instance/2025-12-06_212fce88418da8.jpeg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/UScfce93127bf389/509754594/instance/2025-12-06_212fce88418da8.jpeg",
               "isRealLifePhoto": 1
             }
           ],
@@ -140,28 +140,8 @@
           },
           "otherCompatibility": [
             {
-              "devModelName": "C12",
-              "devProductName": "P1S",
-              "nozzleDiameter": 0.4
-            },
-            {
-              "devModelName": "N1",
-              "devProductName": "A1 mini",
-              "nozzleDiameter": 0.4
-            },
-            {
               "devModelName": "C13",
               "devProductName": "X1E",
-              "nozzleDiameter": 0.4
-            },
-            {
-              "devModelName": "O1E",
-              "devProductName": "H2D Pro",
-              "nozzleDiameter": 0.4
-            },
-            {
-              "devModelName": "BL-P001",
-              "devProductName": "X1 Carbon",
               "nozzleDiameter": 0.4
             },
             {
@@ -170,18 +150,8 @@
               "nozzleDiameter": 0.4
             },
             {
-              "devModelName": "O1D",
-              "devProductName": "H2D",
-              "nozzleDiameter": 0.4
-            },
-            {
-              "devModelName": "O1S",
-              "devProductName": "H2S",
-              "nozzleDiameter": 0.4
-            },
-            {
-              "devModelName": "N2S",
-              "devProductName": "A1",
+              "devModelName": "N1",
+              "devProductName": "A1 mini",
               "nozzleDiameter": 0.4
             },
             {
@@ -190,8 +160,38 @@
               "nozzleDiameter": 0.4
             },
             {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
               "devModelName": "N7",
               "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N2S",
+              "devProductName": "A1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C12",
+              "devProductName": "P1S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
               "nozzleDiameter": 0.4
             }
           ],
@@ -201,7 +201,7 @@
               "name": "",
               "thumbnail": {
                 "name": "plate_1.png",
-                "url": "https://makerworld.bblmw.com/makerworld/model/UScfce93127bf389/507117717/instance/plate_1.png"
+                "url": "https://makerworld.bblmw.com/makerworld/model/UScfce93127bf389/509754594/instance/plate_1.png"
               },
               "top_picture": {
                 "name": "",
@@ -216,22 +216,22 @@
               "objects": null,
               "skipped_objects": null,
               "label_object_enabled": false,
-              "prediction": 9320,
-              "weight": 30,
+              "prediction": 9588,
+              "weight": 34,
               "filaments": [
                 {
                   "id": "1",
                   "type": "PLA",
                   "color": "#B70000",
-                  "usedM": "8.61",
-                  "usedG": "27"
+                  "usedM": "9.60",
+                  "usedG": "30"
                 },
                 {
                   "id": "2",
                   "type": "PLA",
                   "color": "#000000",
-                  "usedM": "0.94",
-                  "usedG": "3"
+                  "usedM": "1.14",
+                  "usedG": "4"
                 }
               ],
               "warning": null
@@ -249,13 +249,13 @@
           "makerLabVersion": ""
         }
       },
-      "prediction": 9320,
-      "weight": 30,
+      "prediction": 9588,
+      "weight": 34,
       "instanceCreator": {
         "uid": 2581737649,
         "name": "INFINITY 3D PRINTS",
         "avatar": "https://public-cdn.bblmw.com/avatar/2581737649/2024-10-17_57d2d70679c96.png",
-        "fanCount": 6450,
+        "fanCount": 6456,
         "followCount": 34,
         "isFollowed": false,
         "isBlacklist": false,
@@ -272,7 +272,7 @@
         "blockUserCommentOnPost": 0,
         "blockUserMentionMe": 0
       },
-      "cover": "https://makerworld.bblmw.com/makerworld/model/UScfce93127bf389/507117717/instance/2025-12-06_cf60595115a478.jpeg",
+      "cover": "https://makerworld.bblmw.com/makerworld/model/UScfce93127bf389/509754594/instance/2025-12-06_cf60595115a478.jpeg",
       "materialCnt": 2,
       "isDefault": false,
       "materialColorCnt": 2,
@@ -281,44 +281,44 @@
         {
           "type": "PLA",
           "color": "#B70000",
-          "usedM": "8.61",
-          "usedG": "27"
+          "usedM": "9.60",
+          "usedG": "30"
         },
         {
           "type": "PLA",
           "color": "#000000",
-          "usedM": "0.94",
-          "usedG": "3"
+          "usedM": "1.14",
+          "usedG": "4"
         }
       ],
       "ratingScoreTotal": 0,
       "ratingCount": 0,
       "score": 0,
-      "publishTime": "2025-12-06T20:08:26Z",
-      "downloadCount": 11,
-      "printCount": 3,
+      "publishTime": "2025-12-08T15:17:54Z",
+      "downloadCount": 12,
+      "printCount": 5,
       "isOfficial": false,
       "appCanPrint": true,
       "hasZipStl": true,
       "pictures": [
         {
           "name": "Photoroom_20251206_120453.jpeg",
-          "url": "https://makerworld.bblmw.com/makerworld/model/UScfce93127bf389/507117717/instance/2025-12-06_cf60595115a478.jpeg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/UScfce93127bf389/509754594/instance/2025-12-06_cf60595115a478.jpeg",
           "isRealLifePhoto": -1
         },
         {
           "name": "Photoroom_20251206_120538.jpeg",
-          "url": "https://makerworld.bblmw.com/makerworld/model/UScfce93127bf389/507117717/instance/2025-12-06_17fb7c717e0c08.jpeg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/UScfce93127bf389/509754594/instance/2025-12-06_17fb7c717e0c08.jpeg",
           "isRealLifePhoto": -1
         },
         {
           "name": "IMG_6385.jpeg",
-          "url": "https://makerworld.bblmw.com/makerworld/model/UScfce93127bf389/507117717/instance/2025-12-06_8734fa23ad0f38.jpeg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/UScfce93127bf389/509754594/instance/2025-12-06_8734fa23ad0f38.jpeg",
           "isRealLifePhoto": 1
         },
         {
           "name": "IMG_6386.jpeg",
-          "url": "https://makerworld.bblmw.com/makerworld/model/UScfce93127bf389/507117717/instance/2025-12-06_212fce88418da8.jpeg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/UScfce93127bf389/509754594/instance/2025-12-06_212fce88418da8.jpeg",
           "isRealLifePhoto": 1
         }
       ],
@@ -353,7 +353,7 @@
   "nsfw": false,
   "originals": [],
   "createTime": "2025-12-06T19:59:28Z",
-  "updateTime": "2025-12-08T11:02:14Z",
+  "updateTime": "2025-12-08T14:16:42Z",
   "modelSource": 1,
   "designExtension": {
     "design_setting": {

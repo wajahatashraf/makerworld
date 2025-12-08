@@ -7,10 +7,10 @@
   "coverUrl": "https://makerworld.bblmw.com/makerworld/model/US6627afb550cda0/design/2025-12-04_1d3caea56a3468.jpeg",
   "summary": "<p>This was inspired by Julia Ebert&#39;s fantastic <a target=\"_blank\" rel=\"noopener noreferrer ugc\" href=\"https://makerworld.com/en/models/1512716-mega-brick-skeleton-10-1-scale?from=search#profileId-1584212\">Mega Brick Skeleton</a> (if you have not printed this yet, do so now). I printed the Santa hat and candlestick for Christmas, but received complaints that the candlestick “wasn&#39;t accurate.” Well, this is accurate. The flame is the plume from the pirate hat, which has overtaken the old dragon-style flame as the torch flame in modern kits. I used Julia&#39;s connector pins, so if you printed a ton, use them. The flame is hollowed out to accept a 37mm tea light (like the <a target=\"_blank\" rel=\"noopener noreferrer ugc\" href=\"https://us.store.bambulab.com/products/led-flame-tea-light-candle-set-warm-yellow\">Bambu Maker Supply ones</a>). You definitely want to glue the connectors in.</p><p>&nbsp;</p><p>I created multiple flames for use with this torch: The traditional flame, which is a little chunky. A modded flame that is still a little chunky but respects the form of the traditional piece. The last version is off of the plume with the <a target=\"_blank\" rel=\"noopener noreferrer ugc\" href=\"https://makerworld.com/en/models/612067-pirate_skeleton\">Pirate Skeleton collection</a>. That piece had internal geometry that looked weird when printed in translucent. I removed that geometry and added my tea light mod.</p><p>&nbsp;</p><p>My settings are meant to make light strong parts. The flames are all hollow (0% infill) with 2 walls. There is support on the flames and some supports in the holes for the connectors. These pulled out easily. Cleaning the flames takes a little work; the Pirate collection flame is definitely the easiest to remove. I printed everything on my A1 Mini.</p><p>&nbsp;</p><p>I went overboard and created a wall mount.</p>",
   "summaryTranslated": "",
-  "likeCount": 13,
-  "collectionCount": 37,
+  "likeCount": 15,
+  "collectionCount": 38,
   "shareCount": 0,
-  "printCount": 0,
+  "printCount": 1,
   "commentCount": 1,
   "downloadCount": 0,
   "rawModelFileDownloadCount": 0,
@@ -97,7 +97,7 @@
       "summary": "",
       "summaryTranslated": "",
       "createTime": "2025-12-04T18:51:34Z",
-      "updateTime": "2025-12-04T18:51:40Z",
+      "updateTime": "2025-12-08T16:16:37Z",
       "extention": {
         "modelInfo": {
           "auxiliaryPictures": [
@@ -437,7 +437,7 @@
       "score": 0,
       "publishTime": "2025-12-04T18:51:31Z",
       "downloadCount": 0,
-      "printCount": 0,
+      "printCount": 1,
       "isOfficial": false,
       "appCanPrint": true,
       "hasZipStl": true,
@@ -479,7 +479,7 @@
   "nsfw": false,
   "originals": [],
   "createTime": "2025-12-04T18:51:30Z",
-  "updateTime": "2025-12-08T05:57:19Z",
+  "updateTime": "2025-12-08T17:21:43Z",
   "modelSource": 1,
   "designExtension": {
     "design_setting": {
@@ -523,7 +523,7 @@
       {
         "thumbnailName": "Torch-Redraw.jpeg",
         "thumbnailSize": 11942,
-        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US6627afb550cda0/msfile/2025-12-04_59283a9cf3c7a8.stl.jpeg?at=1765192897&exp=1765196497&key=260a0655dc33c1d530f35d53c8e113e6&uid=0",
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US6627afb550cda0/msfile/2025-12-04_59283a9cf3c7a8.stl.jpeg?at=1765217672&exp=1765221272&key=37273ca80506414c5fb86c38fa193a46&uid=0",
         "modelName": "Torch-Redraw.stl",
         "modelSize": 3816684,
         "modelUrl": "",
@@ -550,7 +550,7 @@
       {
         "thumbnailName": "Upper-cup.jpeg",
         "thumbnailSize": 12591,
-        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US6627afb550cda0/msfile/2025-12-04_9760eea3118a8.stl.jpeg?at=1765192897&exp=1765196497&key=260a0655dc33c1d530f35d53c8e113e6&uid=0",
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US6627afb550cda0/msfile/2025-12-04_9760eea3118a8.stl.jpeg?at=1765217672&exp=1765221272&key=37273ca80506414c5fb86c38fa193a46&uid=0",
         "modelName": "Upper-cup.stl",
         "modelSize": 139184,
         "modelUrl": "",
@@ -577,7 +577,7 @@
       {
         "thumbnailName": "Upper-arm.jpeg",
         "thumbnailSize": 11436,
-        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US6627afb550cda0/msfile/2025-12-04_e8b1c2343af6.stl.jpeg?at=1765192897&exp=1765196497&key=260a0655dc33c1d530f35d53c8e113e6&uid=0",
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US6627afb550cda0/msfile/2025-12-04_e8b1c2343af6.stl.jpeg?at=1765217672&exp=1765221272&key=37273ca80506414c5fb86c38fa193a46&uid=0",
         "modelName": "Upper-arm.stl",
         "modelSize": 84684,
         "modelUrl": "",
@@ -604,7 +604,7 @@
       {
         "thumbnailName": "Lower-arm.jpeg",
         "thumbnailSize": 10322,
-        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US6627afb550cda0/msfile/2025-12-04_7709c7ad6121b8.stl.jpeg?at=1765192897&exp=1765196497&key=260a0655dc33c1d530f35d53c8e113e6&uid=0",
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US6627afb550cda0/msfile/2025-12-04_7709c7ad6121b8.stl.jpeg?at=1765217672&exp=1765221272&key=37273ca80506414c5fb86c38fa193a46&uid=0",
         "modelName": "Lower-arm.stl",
         "modelSize": 104284,
         "modelUrl": "",
@@ -631,7 +631,7 @@
       {
         "thumbnailName": "Lower-cup.jpeg",
         "thumbnailSize": 10093,
-        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US6627afb550cda0/msfile/2025-12-04_e54ce3998f4848.stl.jpeg?at=1765192897&exp=1765196497&key=260a0655dc33c1d530f35d53c8e113e6&uid=0",
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US6627afb550cda0/msfile/2025-12-04_e54ce3998f4848.stl.jpeg?at=1765217672&exp=1765221272&key=37273ca80506414c5fb86c38fa193a46&uid=0",
         "modelName": "Lower-cup.stl",
         "modelSize": 107484,
         "modelUrl": "",
@@ -658,7 +658,7 @@
       {
         "thumbnailName": "connector-pin.jpeg",
         "thumbnailSize": 9732,
-        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US6627afb550cda0/msfile/2025-12-04_d6d82188e863c.stl.jpeg?at=1765192897&exp=1765196497&key=260a0655dc33c1d530f35d53c8e113e6&uid=0",
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US6627afb550cda0/msfile/2025-12-04_d6d82188e863c.stl.jpeg?at=1765217672&exp=1765221272&key=37273ca80506414c5fb86c38fa193a46&uid=0",
         "modelName": "connector-pin.stl",
         "modelSize": 3884,
         "modelUrl": "",
@@ -685,7 +685,7 @@
       {
         "thumbnailName": "FeatherStyle2.jpeg",
         "thumbnailSize": 11844,
-        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US6627afb550cda0/msfile/2025-12-04_1e75a9c37f9c48.stl.jpeg?at=1765192897&exp=1765196497&key=260a0655dc33c1d530f35d53c8e113e6&uid=0",
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US6627afb550cda0/msfile/2025-12-04_1e75a9c37f9c48.stl.jpeg?at=1765217672&exp=1765221272&key=37273ca80506414c5fb86c38fa193a46&uid=0",
         "modelName": "FeatherStyle2.stl",
         "modelSize": 857784,
         "modelUrl": "",
@@ -712,7 +712,7 @@
       {
         "thumbnailName": "Torch-Feather.jpeg",
         "thumbnailSize": 11102,
-        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US6627afb550cda0/msfile/2025-12-04_b4058a3ed7e098.stl.jpeg?at=1765192897&exp=1765196497&key=260a0655dc33c1d530f35d53c8e113e6&uid=0",
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US6627afb550cda0/msfile/2025-12-04_b4058a3ed7e098.stl.jpeg?at=1765217672&exp=1765221272&key=37273ca80506414c5fb86c38fa193a46&uid=0",
         "modelName": "Torch-Feather.stl",
         "modelSize": 3903884,
         "modelUrl": "",
@@ -739,7 +739,7 @@
       {
         "thumbnailName": "WallClip.jpeg",
         "thumbnailSize": 11104,
-        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US6627afb550cda0/msfile/2025-12-04_8192bbdbda418.stl.jpeg?at=1765192897&exp=1765196497&key=260a0655dc33c1d530f35d53c8e113e6&uid=0",
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US6627afb550cda0/msfile/2025-12-04_8192bbdbda418.stl.jpeg?at=1765217672&exp=1765221272&key=37273ca80506414c5fb86c38fa193a46&uid=0",
         "modelName": "WallClip.stl",
         "modelSize": 76784,
         "modelUrl": "",

@@ -7,12 +7,12 @@
   "coverUrl": "https://makerworld.bblmw.com/makerworld/model/US1619f1e748dd28/design/2025-12-07_ae55af3be104e8.jpg",
   "summary": "<p>Demogorgon Stranger Things Christmas Ornament. Hope you like!</p><boostme><boosttitle>Boost Me</boosttitle><boostcontent>Boost Me (for free)<br>Please consider giving this model a boost, it helps me continue to make free models<br>Every boost is appreciated - Thank you!!!</boostcontent></boostme><p>&nbsp;</p>",
   "summaryTranslated": "",
-  "likeCount": 54,
-  "collectionCount": 104,
+  "likeCount": 71,
+  "collectionCount": 135,
   "shareCount": 0,
-  "printCount": 27,
-  "commentCount": 4,
-  "downloadCount": 50,
+  "printCount": 37,
+  "commentCount": 8,
+  "downloadCount": 71,
   "rawModelFileDownloadCount": 0,
   "readCount": 0,
   "tags": [
@@ -65,7 +65,7 @@
     "uid": 1364438992,
     "name": "Fazt3d",
     "avatar": "https://public-cdn.bblmw.com/avatar/1364438992/2025-11-22_8edae5277e29c.png",
-    "fanCount": 16,
+    "fanCount": 18,
     "followCount": 0,
     "isFollowed": false,
     "isBlacklist": false,
@@ -123,7 +123,7 @@
       "summary": "<p>0.2mm layer, 2 walls, 15% infill</p>",
       "summaryTranslated": "",
       "createTime": "2025-12-07T14:58:45Z",
-      "updateTime": "2025-12-08T11:20:45Z",
+      "updateTime": "2025-12-08T17:59:40Z",
       "extention": {
         "modelInfo": {
           "auxiliaryPictures": [
@@ -221,7 +221,7 @@
         "uid": 1364438992,
         "name": "Fazt3d",
         "avatar": "https://public-cdn.bblmw.com/avatar/1364438992/2025-11-22_8edae5277e29c.png",
-        "fanCount": 16,
+        "fanCount": 18,
         "followCount": 0,
         "isFollowed": false,
         "isBlacklist": false,
@@ -255,8 +255,8 @@
       "ratingCount": 1,
       "score": 0.42647560559535996,
       "publishTime": "2025-12-07T17:37:59Z",
-      "downloadCount": 53,
-      "printCount": 27,
+      "downloadCount": 73,
+      "printCount": 35,
       "isOfficial": false,
       "appCanPrint": true,
       "hasZipStl": true,
@@ -296,6 +296,165 @@
         "materials": [],
         "customMaterials": []
       }
+    },
+    {
+      "id": 2261066,
+      "profileId": 509578442,
+      "profile2dId": "",
+      "status": 1,
+      "title": "0.2mm layer, 2 walls, 15% infill [A1-mini]",
+      "titleTranslated": "",
+      "summary": "<p>A1-mini profile</p>",
+      "summaryTranslated": "",
+      "createTime": "2025-12-08T12:56:15Z",
+      "updateTime": "2025-12-08T17:23:34Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "demopinocerca.png",
+              "url": "https://makerworld.bblmw.com/makerworld/model/US1619f1e748dd28/509578442/instance/2025-12-08_bd687b4c12c4b.png",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "N1",
+            "devProductName": "A1 mini",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "N2S",
+              "devProductName": "A1",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/US1619f1e748dd28/509578442/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 6633,
+              "weight": 21,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "6.91",
+                  "usedG": "21"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 6633,
+      "weight": 21,
+      "instanceCreator": {
+        "uid": 1364438992,
+        "name": "Fazt3d",
+        "avatar": "https://public-cdn.bblmw.com/avatar/1364438992/2025-11-22_8edae5277e29c.png",
+        "fanCount": 18,
+        "followCount": 0,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "Fazt3d",
+        "level": 17,
+        "gradeType": 2,
+        "canBeSubscribed": false,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/US1619f1e748dd28/509578442/instance/2025-12-08_bd687b4c12c4b.png",
+      "materialCnt": 1,
+      "isDefault": false,
+      "materialColorCnt": 1,
+      "needAms": false,
+      "instanceFilaments": [
+        {
+          "type": "PLA",
+          "color": "#FFFFFF",
+          "usedM": "6.91",
+          "usedG": "21"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-08T12:56:15Z",
+      "downloadCount": 2,
+      "printCount": 2,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "demopinocerca.png",
+          "url": "https://makerworld.bblmw.com/makerworld/model/US1619f1e748dd28/509578442/instance/2025-12-08_bd687b4c12c4b.png",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
     }
   ],
   "license": "Standard Digital File License",
@@ -303,7 +462,7 @@
   "nsfw": false,
   "originals": [],
   "createTime": "2025-12-07T14:58:44Z",
-  "updateTime": "2025-12-08T11:24:55Z",
+  "updateTime": "2025-12-08T17:59:53Z",
   "modelSource": 1,
   "designExtension": {
     "design_setting": {

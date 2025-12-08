@@ -5,14 +5,14 @@
   "slug": "oral-b-io-series-wall-mount-outlet",
   "titleTranslated": "Oral-B iO Series Wall Mount Outlet",
   "coverUrl": "https://makerworld.bblmw.com/makerworld/model/US160a02f3c57da2/design/2025-12-06_58606bcca53ff.png",
-  "summary": "<boostme><boosttitle>Boost Me</boosttitle><boostcontent>Some Love Support!</boostcontent></boostme><h2> </h2><h2> </h2><h2><strong>Wandhalterung für Oral-B iO Ladestation – Elegantes, platzsparendes Design</strong></h2><p>Diese hochwertige Wandhalterung wurde speziell entwickelt, um die <strong>Oral-B iO Ladestation</strong> sicher, stabil und optisch ansprechend aufzunehmen. Dank der präzisen Passform sitzt die Ladestation bündig und ohne sichtbaren Absatz in der Halterung – für ein besonders harmonisches, modernes Erscheinungsbild im Badezimmer.</p>",
-  "summaryTranslated": "<boostme><boosttitle>Boost Me</boosttitle><boostcontent>Some Love Support!</boostcontent></boostme><h2> </h2><h2> </h2><h2><strong>Wall Mount for Oral-B iO Charging Station – Elegant, Space-Saving Design</strong></h2><p>This high-quality wall mount has been specifically designed to securely, stably, and aesthetically pleasingly hold the <strong>Oral-B iO Charging Station</strong>. Thanks to the precise fit, the charging station sits flush and without a visible gap in the holder – for a particularly harmonious, modern appearance in the bathroom.</p>",
+  "summary": "<commercialme><commercialtitle>Membership</commercialtitle></commercialme><boostme><boosttitle>Boost Me</boosttitle><boostcontent>Some Love Support!</boostcontent></boostme><h2> </h2><h2> </h2><h2><strong>Wandhalterung für Oral-B iO Ladestation – Elegantes, platzsparendes Design</strong></h2><p>Diese hochwertige Wandhalterung wurde speziell entwickelt, um die <strong>Oral-B iO Ladestation</strong> sicher, stabil und optisch ansprechend aufzunehmen. Dank der präzisen Passform sitzt die Ladestation bündig und ohne sichtbaren Absatz in der Halterung – für ein besonders harmonisches, modernes Erscheinungsbild im Badezimmer.</p>",
+  "summaryTranslated": "<commercialme><commercialtitle>Membership</commercialtitle></commercialme><boostme><boosttitle>Boost Me</boosttitle><boostcontent>Some Love Support!</boostcontent></boostme><h2> </h2><h2> </h2><h2><strong>Wall Mount for Oral-B iO Charging Station – Elegant, Space-Saving Design</strong></h2><p>This high-quality wall mount was specifically designed to securely, stably, and aesthetically accommodate the <strong>Oral-B iO charging station</strong>. Thanks to its precise fit, the charging station sits flush and seamlessly within the mount, ensuring a particularly harmonious and modern appearance in your bathroom</p>",
   "likeCount": 12,
-  "collectionCount": 52,
+  "collectionCount": 55,
   "shareCount": 0,
-  "printCount": 22,
+  "printCount": 23,
   "commentCount": 1,
-  "downloadCount": 56,
+  "downloadCount": 61,
   "rawModelFileDownloadCount": 0,
   "readCount": 0,
   "tags": [
@@ -117,7 +117,7 @@
       "summary": "",
       "summaryTranslated": "",
       "createTime": "2025-12-06T13:04:29Z",
-      "updateTime": "2025-12-08T11:33:59Z",
+      "updateTime": "2025-12-08T15:13:20Z",
       "extention": {
         "modelInfo": {
           "auxiliaryPictures": [
@@ -137,6 +137,11 @@
           },
           "otherCompatibility": [
             {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
               "devModelName": "BL-P002",
               "devProductName": "X1",
               "nozzleDiameter": 0.4
@@ -152,13 +157,8 @@
               "nozzleDiameter": 0.4
             },
             {
-              "devModelName": "C11",
-              "devProductName": "P1P",
-              "nozzleDiameter": 0.4
-            },
-            {
-              "devModelName": "C13",
-              "devProductName": "X1E",
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
               "nozzleDiameter": 0.4
             },
             {
@@ -167,13 +167,13 @@
               "nozzleDiameter": 0.4
             },
             {
-              "devModelName": "BL-P001",
-              "devProductName": "X1 Carbon",
+              "devModelName": "C12",
+              "devProductName": "P1S",
               "nozzleDiameter": 0.4
             },
             {
-              "devModelName": "O1E",
-              "devProductName": "H2D Pro",
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
               "nozzleDiameter": 0.4
             },
             {
@@ -182,8 +182,8 @@
               "nozzleDiameter": 0.4
             },
             {
-              "devModelName": "C12",
-              "devProductName": "P1S",
+              "devModelName": "C11",
+              "devProductName": "P1P",
               "nozzleDiameter": 0.4
             },
             {
@@ -213,7 +213,7 @@
               "objects": null,
               "skipped_objects": null,
               "label_object_enabled": false,
-              "prediction": 12681,
+              "prediction": 12667,
               "weight": 81,
               "filaments": [
                 {
@@ -239,7 +239,7 @@
           "makerLabVersion": ""
         }
       },
-      "prediction": 12681,
+      "prediction": 12667,
       "weight": 81,
       "instanceCreator": {
         "uid": 445990583,
@@ -279,8 +279,8 @@
       "ratingCount": 0,
       "score": 0,
       "publishTime": "2025-12-06T13:04:29Z",
-      "downloadCount": 56,
-      "printCount": 22,
+      "downloadCount": 62,
+      "printCount": 23,
       "isOfficial": false,
       "appCanPrint": true,
       "hasZipStl": true,
@@ -322,7 +322,7 @@
   "nsfw": false,
   "originals": [],
   "createTime": "2025-12-06T13:04:29Z",
-  "updateTime": "2025-12-08T11:33:59Z",
+  "updateTime": "2025-12-08T18:02:52Z",
   "modelSource": 1,
   "designExtension": {
     "design_setting": {
@@ -414,7 +414,7 @@
   },
   "categoryByMakerLab": "",
   "boostInfo": {
-    "total": 1,
+    "total": 2,
     "boostDesignCnt": 0,
     "boostDesignUserCnt": 0,
     "canBoost": false,

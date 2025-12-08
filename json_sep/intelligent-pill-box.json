@@ -12,7 +12,7 @@
   "shareCount": 0,
   "printCount": 4,
   "commentCount": 1,
-  "downloadCount": 23,
+  "downloadCount": 24,
   "rawModelFileDownloadCount": 6,
   "readCount": 0,
   "tags": [
@@ -101,7 +101,7 @@
       "summary": "<ul><li>Customize the letters in the slicer</li><li>Prints wihtout support</li></ul>",
       "summaryTranslated": "",
       "createTime": "2025-12-04T15:56:53Z",
-      "updateTime": "2025-12-08T08:59:52Z",
+      "updateTime": "2025-12-08T09:00:21Z",
       "extention": {
         "modelInfo": {
           "auxiliaryPictures": [
@@ -121,13 +121,8 @@
           },
           "otherCompatibility": [
             {
-              "devModelName": "C11",
-              "devProductName": "P1P",
-              "nozzleDiameter": 0.4
-            },
-            {
-              "devModelName": "C13",
-              "devProductName": "X1E",
+              "devModelName": "O1S",
+              "devProductName": "H2S",
               "nozzleDiameter": 0.4
             },
             {
@@ -136,8 +131,8 @@
               "nozzleDiameter": 0.4
             },
             {
-              "devModelName": "O1D",
-              "devProductName": "H2D",
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
               "nozzleDiameter": 0.4
             },
             {
@@ -146,18 +141,8 @@
               "nozzleDiameter": 0.4
             },
             {
-              "devModelName": "O1S",
-              "devProductName": "H2S",
-              "nozzleDiameter": 0.4
-            },
-            {
-              "devModelName": "O1E",
-              "devProductName": "H2D Pro",
-              "nozzleDiameter": 0.4
-            },
-            {
-              "devModelName": "N7",
-              "devProductName": "P2S",
+              "devModelName": "C13",
+              "devProductName": "X1E",
               "nozzleDiameter": 0.4
             },
             {
@@ -166,13 +151,28 @@
               "nozzleDiameter": 0.4
             },
             {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            },
+            {
               "devModelName": "N1",
               "devProductName": "A1 mini",
               "nozzleDiameter": 0.4
             },
             {
-              "devModelName": "BL-P002",
-              "devProductName": "X1",
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
               "nozzleDiameter": 0.4
             }
           ],
@@ -197,7 +197,7 @@
               "objects": null,
               "skipped_objects": null,
               "label_object_enabled": false,
-              "prediction": 8520,
+              "prediction": 8524,
               "weight": 91,
               "filaments": [
                 {
@@ -223,7 +223,7 @@
           "makerLabVersion": ""
         }
       },
-      "prediction": 8520,
+      "prediction": 8524,
       "weight": 91,
       "instanceCreator": {
         "uid": 1582737843,
@@ -310,7 +310,7 @@
       "summary": "<ul><li>1 mm wider than the original T1 Sensor</li><li>Customize the letters in the slicer</li><li>Prints without support</li></ul>",
       "summaryTranslated": "",
       "createTime": "2025-12-05T17:19:14Z",
-      "updateTime": "2025-12-08T08:59:52Z",
+      "updateTime": "2025-12-08T13:37:47Z",
       "extention": {
         "modelInfo": {
           "auxiliaryPictures": [
@@ -330,23 +330,18 @@
           },
           "otherCompatibility": [
             {
+              "devModelName": "C12",
+              "devProductName": "P1S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            },
+            {
               "devModelName": "O1S",
               "devProductName": "H2S",
-              "nozzleDiameter": 0.4
-            },
-            {
-              "devModelName": "O1C2",
-              "devProductName": "H2C",
-              "nozzleDiameter": 0.4
-            },
-            {
-              "devModelName": "O1E",
-              "devProductName": "H2D Pro",
-              "nozzleDiameter": 0.4
-            },
-            {
-              "devModelName": "BL-P001",
-              "devProductName": "X1 Carbon",
               "nozzleDiameter": 0.4
             },
             {
@@ -355,13 +350,8 @@
               "nozzleDiameter": 0.4
             },
             {
-              "devModelName": "C13",
-              "devProductName": "X1E",
-              "nozzleDiameter": 0.4
-            },
-            {
-              "devModelName": "C12",
-              "devProductName": "P1S",
+              "devModelName": "O1D",
+              "devProductName": "H2D",
               "nozzleDiameter": 0.4
             },
             {
@@ -370,18 +360,28 @@
               "nozzleDiameter": 0.4
             },
             {
-              "devModelName": "O1D",
-              "devProductName": "H2D",
-              "nozzleDiameter": 0.4
-            },
-            {
               "devModelName": "N1",
               "devProductName": "A1 mini",
               "nozzleDiameter": 0.4
             },
             {
-              "devModelName": "C11",
-              "devProductName": "P1P",
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
               "nozzleDiameter": 0.4
             }
           ],
@@ -406,7 +406,7 @@
               "objects": null,
               "skipped_objects": null,
               "label_object_enabled": false,
-              "prediction": 7733,
+              "prediction": 7735,
               "weight": 91,
               "filaments": [
                 {
@@ -432,7 +432,7 @@
           "makerLabVersion": ""
         }
       },
-      "prediction": 7733,
+      "prediction": 7735,
       "weight": 91,
       "instanceCreator": {
         "uid": 1582737843,
@@ -472,7 +472,7 @@
       "ratingCount": 0,
       "score": 0,
       "publishTime": "2025-12-05T17:21:24Z",
-      "downloadCount": 5,
+      "downloadCount": 6,
       "printCount": 1,
       "isOfficial": false,
       "appCanPrint": true,
@@ -515,7 +515,7 @@
   "nsfw": false,
   "originals": [],
   "createTime": "2025-12-04T15:56:51Z",
-  "updateTime": "2025-12-08T09:00:12Z",
+  "updateTime": "2025-12-08T13:37:47Z",
   "modelSource": 1,
   "designExtension": {
     "design_setting": {

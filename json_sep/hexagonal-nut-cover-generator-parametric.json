@@ -7,8 +7,8 @@
   "coverUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/design/2025-12-03_211ccba565c7a.jpg",
   "summary": "<boostme><boosttitle>Boost Me</boosttitle><boostcontent>Generous people live longer! Share a boost and a pic of your print.</boostcontent></boostme><p>A customizable OpenSCAD model for creating protective covers that fit over hexagonal nuts. Perfect for covering exposed nuts on furniture, machinery, or any project where you need a clean, finished look.</p><ul><li>Fits any hex nut size (default 30mm across flats)</li><li>Choice of spherical dome or flat top</li><li>Adjustable height, wall thickness, and clearance</li><li>Optional fillet rounding on flat tops</li><li>Hexagonal cavity at bottom with chamfered entry for easy installation</li></ul><p>&nbsp;</p><p><strong>PARAMETERS:</strong></p><p>&nbsp;</p><p><strong>NUT SIZE SELECTION:</strong></p><ul><li><strong>nut_size</strong> - Select from M2, M2.5, M3, M4, M5, M6, M8, M10, M12, M14, M16, M20, M24, M30, M36, M42, M48, M56, M64, or CUSTOM<ul><li>Standard sizes automatically set the correct dimensions based on ISO 4032/4033</li></ul></li></ul><p><strong>CUSTOM NUT DIMENSIONS</strong> (only if CUSTOM nut_size selected):</p><ul><li><strong>custom_flat_to_flat</strong> - Your nut&#39;s size measured across the flats (mm)</li><li><strong>custom_nut_height</strong> - Thickness of your nut (mm)</li></ul><p><strong>COVER PARAMETERS:</strong></p><ul><li><strong>extra_height</strong> - Additional height above the nut (default: 3mm)</li><li><strong>top_style</strong> - Choose &#34;flat&#34; for flat top or &#34;sphere&#34; for spherical dome</li><li><strong>top_fillet</strong> - Rounded edge radius for flat tops (mm, default: 1mm)</li><li><strong>wall_thickness</strong> - Adjust strength vs material usage (default: 2mm)</li><li><strong>clearance</strong> - Fit tolerance around nut; increase for looser fit (default: 1mm)</li><li><strong>chamfer</strong> - Entry chamfer at bottom opening for easier installation (default: 1.5mm)</li></ul><p>&nbsp;</p><p>Originally made for toddler&#39;s safety and covering protruding parts of pipes.</p><figure class=\"image\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002072142/design/2025-12-03_625916919d1058.jpg\"></figure><p>&nbsp;</p><p>Here&#39;s a size guide for reference:</p><p><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002072142/design/2025-12-03_8b87f0ee6ecf08.png\"></p>",
   "summaryTranslated": "",
-  "likeCount": 16,
-  "collectionCount": 18,
+  "likeCount": 17,
+  "collectionCount": 20,
   "shareCount": 0,
   "printCount": 2,
   "commentCount": 0,
@@ -37,7 +37,7 @@
     "uid": 817101850,
     "name": "kalmaarikalmer",
     "avatar": "https://public-cdn.bblmw.com/avatar/817101850/2025-05-19_6e239c4087e46.jpg",
-    "fanCount": 9,
+    "fanCount": 10,
     "followCount": 2,
     "isFollowed": false,
     "isBlacklist": false,
@@ -322,7 +322,7 @@
         "uid": 817101850,
         "name": "kalmaarikalmer",
         "avatar": "https://public-cdn.bblmw.com/avatar/817101850/2025-05-19_6e239c4087e46.jpg",
-        "fanCount": 9,
+        "fanCount": 10,
         "followCount": 2,
         "isFollowed": false,
         "isBlacklist": false,
@@ -663,7 +663,7 @@
         "uid": 817101850,
         "name": "kalmaarikalmer",
         "avatar": "https://public-cdn.bblmw.com/avatar/817101850/2025-05-19_6e239c4087e46.jpg",
-        "fanCount": 9,
+        "fanCount": 10,
         "followCount": 2,
         "isFollowed": false,
         "isBlacklist": false,
@@ -740,7 +740,7 @@
   "nsfw": false,
   "originals": [],
   "createTime": "2025-12-03T13:57:26Z",
-  "updateTime": "2025-12-08T00:57:48Z",
+  "updateTime": "2025-12-08T17:12:14Z",
   "modelSource": 1,
   "designExtension": {
     "design_setting": {
@@ -800,7 +800,7 @@
           {
             "thumbnailName": "nut_cover_M64_flat.jpeg",
             "thumbnailSize": 14759,
-            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_ae1af4adce7648.stl.jpeg?at=1765189849&exp=1765193449&key=063b1bb43a3bc86b6bd0c50a6fdca4a1&uid=0",
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_ae1af4adce7648.stl.jpeg?at=1765218157&exp=1765221757&key=44c3fa116c07f121935e53feff27f357&uid=0",
             "modelName": "nut_cover_M64_flat.stl",
             "modelSize": 52884,
             "modelUrl": "",
@@ -827,7 +827,7 @@
           {
             "thumbnailName": "nut_cover_M56_flat.jpeg",
             "thumbnailSize": 14791,
-            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_6a612b53449d68.stl.jpeg?at=1765189849&exp=1765193449&key=063b1bb43a3bc86b6bd0c50a6fdca4a1&uid=0",
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_6a612b53449d68.stl.jpeg?at=1765218157&exp=1765221757&key=44c3fa116c07f121935e53feff27f357&uid=0",
             "modelName": "nut_cover_M56_flat.stl",
             "modelSize": 52884,
             "modelUrl": "",
@@ -854,7 +854,7 @@
           {
             "thumbnailName": "nut_cover_M48_flat.jpeg",
             "thumbnailSize": 14741,
-            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_eb9dcfcb4e16e8.stl.jpeg?at=1765189849&exp=1765193449&key=063b1bb43a3bc86b6bd0c50a6fdca4a1&uid=0",
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_eb9dcfcb4e16e8.stl.jpeg?at=1765218157&exp=1765221757&key=44c3fa116c07f121935e53feff27f357&uid=0",
             "modelName": "nut_cover_M48_flat.stl",
             "modelSize": 52884,
             "modelUrl": "",
@@ -881,7 +881,7 @@
           {
             "thumbnailName": "nut_cover_M42_flat.jpeg",
             "thumbnailSize": 14773,
-            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_533a29098215a.stl.jpeg?at=1765189849&exp=1765193449&key=063b1bb43a3bc86b6bd0c50a6fdca4a1&uid=0",
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_533a29098215a.stl.jpeg?at=1765218157&exp=1765221757&key=44c3fa116c07f121935e53feff27f357&uid=0",
             "modelName": "nut_cover_M42_flat.stl",
             "modelSize": 52884,
             "modelUrl": "",
@@ -908,7 +908,7 @@
           {
             "thumbnailName": "nut_cover_M36_flat.jpeg",
             "thumbnailSize": 14921,
-            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_0b4518091f4f68.stl.jpeg?at=1765189849&exp=1765193449&key=063b1bb43a3bc86b6bd0c50a6fdca4a1&uid=0",
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_0b4518091f4f68.stl.jpeg?at=1765218157&exp=1765221757&key=44c3fa116c07f121935e53feff27f357&uid=0",
             "modelName": "nut_cover_M36_flat.stl",
             "modelSize": 52884,
             "modelUrl": "",
@@ -935,7 +935,7 @@
           {
             "thumbnailName": "nut_cover_M30_flat.jpeg",
             "thumbnailSize": 14916,
-            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_71e87b07de91c8.stl.jpeg?at=1765189849&exp=1765193449&key=063b1bb43a3bc86b6bd0c50a6fdca4a1&uid=0",
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_71e87b07de91c8.stl.jpeg?at=1765218157&exp=1765221757&key=44c3fa116c07f121935e53feff27f357&uid=0",
             "modelName": "nut_cover_M30_flat.stl",
             "modelSize": 52884,
             "modelUrl": "",
@@ -962,7 +962,7 @@
           {
             "thumbnailName": "nut_cover_M24_flat.jpeg",
             "thumbnailSize": 14897,
-            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_7a0f2b0427c9b8.stl.jpeg?at=1765189849&exp=1765193449&key=063b1bb43a3bc86b6bd0c50a6fdca4a1&uid=0",
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_7a0f2b0427c9b8.stl.jpeg?at=1765218157&exp=1765221757&key=44c3fa116c07f121935e53feff27f357&uid=0",
             "modelName": "nut_cover_M24_flat.stl",
             "modelSize": 52884,
             "modelUrl": "",
@@ -989,7 +989,7 @@
           {
             "thumbnailName": "nut_cover_M20_flat.jpeg",
             "thumbnailSize": 15042,
-            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_e362ceb171062.stl.jpeg?at=1765189849&exp=1765193449&key=063b1bb43a3bc86b6bd0c50a6fdca4a1&uid=0",
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_e362ceb171062.stl.jpeg?at=1765218157&exp=1765221757&key=44c3fa116c07f121935e53feff27f357&uid=0",
             "modelName": "nut_cover_M20_flat.stl",
             "modelSize": 52884,
             "modelUrl": "",
@@ -1016,7 +1016,7 @@
           {
             "thumbnailName": "nut_cover_M16_flat.jpeg",
             "thumbnailSize": 15108,
-            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_3c66e4fcdef778.stl.jpeg?at=1765189849&exp=1765193449&key=063b1bb43a3bc86b6bd0c50a6fdca4a1&uid=0",
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_3c66e4fcdef778.stl.jpeg?at=1765218157&exp=1765221757&key=44c3fa116c07f121935e53feff27f357&uid=0",
             "modelName": "nut_cover_M16_flat.stl",
             "modelSize": 52884,
             "modelUrl": "",
@@ -1043,7 +1043,7 @@
           {
             "thumbnailName": "nut_cover_M14_flat.jpeg",
             "thumbnailSize": 15052,
-            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_4b40ff75cd2858.stl.jpeg?at=1765189849&exp=1765193449&key=063b1bb43a3bc86b6bd0c50a6fdca4a1&uid=0",
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_4b40ff75cd2858.stl.jpeg?at=1765218157&exp=1765221757&key=44c3fa116c07f121935e53feff27f357&uid=0",
             "modelName": "nut_cover_M14_flat.stl",
             "modelSize": 52884,
             "modelUrl": "",
@@ -1070,7 +1070,7 @@
           {
             "thumbnailName": "nut_cover_M12_flat.jpeg",
             "thumbnailSize": 15044,
-            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_40178b409c15f8.stl.jpeg?at=1765189849&exp=1765193449&key=063b1bb43a3bc86b6bd0c50a6fdca4a1&uid=0",
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_40178b409c15f8.stl.jpeg?at=1765218157&exp=1765221757&key=44c3fa116c07f121935e53feff27f357&uid=0",
             "modelName": "nut_cover_M12_flat.stl",
             "modelSize": 52884,
             "modelUrl": "",
@@ -1097,7 +1097,7 @@
           {
             "thumbnailName": "nut_cover_M10_flat.jpeg",
             "thumbnailSize": 14912,
-            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_69bf8cfd570be8.stl.jpeg?at=1765189849&exp=1765193449&key=063b1bb43a3bc86b6bd0c50a6fdca4a1&uid=0",
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_69bf8cfd570be8.stl.jpeg?at=1765218157&exp=1765221757&key=44c3fa116c07f121935e53feff27f357&uid=0",
             "modelName": "nut_cover_M10_flat.stl",
             "modelSize": 52884,
             "modelUrl": "",
@@ -1124,7 +1124,7 @@
           {
             "thumbnailName": "nut_cover_M8_flat.jpeg",
             "thumbnailSize": 14956,
-            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_6d90ed7bbb6728.stl.jpeg?at=1765189849&exp=1765193449&key=063b1bb43a3bc86b6bd0c50a6fdca4a1&uid=0",
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_6d90ed7bbb6728.stl.jpeg?at=1765218157&exp=1765221757&key=44c3fa116c07f121935e53feff27f357&uid=0",
             "modelName": "nut_cover_M8_flat.stl",
             "modelSize": 52884,
             "modelUrl": "",
@@ -1151,7 +1151,7 @@
           {
             "thumbnailName": "nut_cover_M6_flat.jpeg",
             "thumbnailSize": 14975,
-            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_262d72fe338a08.stl.jpeg?at=1765189849&exp=1765193449&key=063b1bb43a3bc86b6bd0c50a6fdca4a1&uid=0",
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_262d72fe338a08.stl.jpeg?at=1765218157&exp=1765221757&key=44c3fa116c07f121935e53feff27f357&uid=0",
             "modelName": "nut_cover_M6_flat.stl",
             "modelSize": 52884,
             "modelUrl": "",
@@ -1178,7 +1178,7 @@
           {
             "thumbnailName": "nut_cover_M5_flat.jpeg",
             "thumbnailSize": 15089,
-            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_bae9bace19a9e.stl.jpeg?at=1765189849&exp=1765193449&key=063b1bb43a3bc86b6bd0c50a6fdca4a1&uid=0",
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_bae9bace19a9e.stl.jpeg?at=1765218157&exp=1765221757&key=44c3fa116c07f121935e53feff27f357&uid=0",
             "modelName": "nut_cover_M5_flat.stl",
             "modelSize": 52884,
             "modelUrl": "",
@@ -1205,7 +1205,7 @@
           {
             "thumbnailName": "nut_cover_M4_flat.jpeg",
             "thumbnailSize": 14837,
-            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_4bf6dfb743813.stl.jpeg?at=1765189849&exp=1765193449&key=063b1bb43a3bc86b6bd0c50a6fdca4a1&uid=0",
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_4bf6dfb743813.stl.jpeg?at=1765218157&exp=1765221757&key=44c3fa116c07f121935e53feff27f357&uid=0",
             "modelName": "nut_cover_M4_flat.stl",
             "modelSize": 52884,
             "modelUrl": "",
@@ -1232,7 +1232,7 @@
           {
             "thumbnailName": "nut_cover_M3_flat.jpeg",
             "thumbnailSize": 14913,
-            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_57ad2e91d7ced.stl.jpeg?at=1765189849&exp=1765193449&key=063b1bb43a3bc86b6bd0c50a6fdca4a1&uid=0",
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_57ad2e91d7ced.stl.jpeg?at=1765218157&exp=1765221757&key=44c3fa116c07f121935e53feff27f357&uid=0",
             "modelName": "nut_cover_M3_flat.stl",
             "modelSize": 52884,
             "modelUrl": "",
@@ -1259,7 +1259,7 @@
           {
             "thumbnailName": "nut_cover_M2.5_flat.jpeg",
             "thumbnailSize": 14882,
-            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_6bafefa8d3a7c.stl.jpeg?at=1765189849&exp=1765193449&key=063b1bb43a3bc86b6bd0c50a6fdca4a1&uid=0",
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_6bafefa8d3a7c.stl.jpeg?at=1765218157&exp=1765221757&key=44c3fa116c07f121935e53feff27f357&uid=0",
             "modelName": "nut_cover_M2.5_flat.stl",
             "modelSize": 52884,
             "modelUrl": "",
@@ -1286,7 +1286,7 @@
           {
             "thumbnailName": "nut_cover_M2_flat.jpeg",
             "thumbnailSize": 14901,
-            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_56d522170ae21.stl.jpeg?at=1765189849&exp=1765193449&key=063b1bb43a3bc86b6bd0c50a6fdca4a1&uid=0",
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_56d522170ae21.stl.jpeg?at=1765218157&exp=1765221757&key=44c3fa116c07f121935e53feff27f357&uid=0",
             "modelName": "nut_cover_M2_flat.stl",
             "modelSize": 52884,
             "modelUrl": "",
@@ -1341,7 +1341,7 @@
           {
             "thumbnailName": "nut_cover_M64_sphere.jpeg",
             "thumbnailSize": 16153,
-            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_2b31ffac069b2.stl.jpeg?at=1765189849&exp=1765193449&key=063b1bb43a3bc86b6bd0c50a6fdca4a1&uid=0",
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_2b31ffac069b2.stl.jpeg?at=1765218157&exp=1765221757&key=44c3fa116c07f121935e53feff27f357&uid=0",
             "modelName": "nut_cover_M64_sphere.stl",
             "modelSize": 552284,
             "modelUrl": "",
@@ -1368,7 +1368,7 @@
           {
             "thumbnailName": "nut_cover_M56_sphere.jpeg",
             "thumbnailSize": 16189,
-            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_aa4d4045d45cc.stl.jpeg?at=1765189849&exp=1765193449&key=063b1bb43a3bc86b6bd0c50a6fdca4a1&uid=0",
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_aa4d4045d45cc.stl.jpeg?at=1765218157&exp=1765221757&key=44c3fa116c07f121935e53feff27f357&uid=0",
             "modelName": "nut_cover_M56_sphere.stl",
             "modelSize": 542284,
             "modelUrl": "",
@@ -1395,7 +1395,7 @@
           {
             "thumbnailName": "nut_cover_M48_sphere.jpeg",
             "thumbnailSize": 16040,
-            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_b857df32e00088.stl.jpeg?at=1765189849&exp=1765193449&key=063b1bb43a3bc86b6bd0c50a6fdca4a1&uid=0",
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_b857df32e00088.stl.jpeg?at=1765218157&exp=1765221757&key=44c3fa116c07f121935e53feff27f357&uid=0",
             "modelName": "nut_cover_M48_sphere.stl",
             "modelSize": 542284,
             "modelUrl": "",
@@ -1422,7 +1422,7 @@
           {
             "thumbnailName": "nut_cover_M42_sphere.jpeg",
             "thumbnailSize": 16114,
-            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_07387c32b767a8.stl.jpeg?at=1765189849&exp=1765193449&key=063b1bb43a3bc86b6bd0c50a6fdca4a1&uid=0",
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_07387c32b767a8.stl.jpeg?at=1765218157&exp=1765221757&key=44c3fa116c07f121935e53feff27f357&uid=0",
             "modelName": "nut_cover_M42_sphere.stl",
             "modelSize": 542284,
             "modelUrl": "",
@@ -1449,7 +1449,7 @@
           {
             "thumbnailName": "nut_cover_M36_sphere.jpeg",
             "thumbnailSize": 16132,
-            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_6101ce22b1d508.stl.jpeg?at=1765189849&exp=1765193449&key=063b1bb43a3bc86b6bd0c50a6fdca4a1&uid=0",
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_6101ce22b1d508.stl.jpeg?at=1765218157&exp=1765221757&key=44c3fa116c07f121935e53feff27f357&uid=0",
             "modelName": "nut_cover_M36_sphere.stl",
             "modelSize": 542284,
             "modelUrl": "",
@@ -1476,7 +1476,7 @@
           {
             "thumbnailName": "nut_cover_M30_sphere.jpeg",
             "thumbnailSize": 16225,
-            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_aee802e8d25e58.stl.jpeg?at=1765189849&exp=1765193449&key=063b1bb43a3bc86b6bd0c50a6fdca4a1&uid=0",
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_aee802e8d25e58.stl.jpeg?at=1765218157&exp=1765221757&key=44c3fa116c07f121935e53feff27f357&uid=0",
             "modelName": "nut_cover_M30_sphere.stl",
             "modelSize": 542284,
             "modelUrl": "",
@@ -1503,7 +1503,7 @@
           {
             "thumbnailName": "nut_cover_M24_sphere.jpeg",
             "thumbnailSize": 16219,
-            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_d72dbf87bb4698.stl.jpeg?at=1765189849&exp=1765193449&key=063b1bb43a3bc86b6bd0c50a6fdca4a1&uid=0",
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_d72dbf87bb4698.stl.jpeg?at=1765218157&exp=1765221757&key=44c3fa116c07f121935e53feff27f357&uid=0",
             "modelName": "nut_cover_M24_sphere.stl",
             "modelSize": 542284,
             "modelUrl": "",
@@ -1530,7 +1530,7 @@
           {
             "thumbnailName": "nut_cover_M20_sphere.jpeg",
             "thumbnailSize": 16211,
-            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_5c18c76db3b48.stl.jpeg?at=1765189849&exp=1765193449&key=063b1bb43a3bc86b6bd0c50a6fdca4a1&uid=0",
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_5c18c76db3b48.stl.jpeg?at=1765218157&exp=1765221757&key=44c3fa116c07f121935e53feff27f357&uid=0",
             "modelName": "nut_cover_M20_sphere.stl",
             "modelSize": 542284,
             "modelUrl": "",
@@ -1557,7 +1557,7 @@
           {
             "thumbnailName": "nut_cover_M16_sphere.jpeg",
             "thumbnailSize": 16197,
-            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_530357cb1f80d.stl.jpeg?at=1765189849&exp=1765193449&key=063b1bb43a3bc86b6bd0c50a6fdca4a1&uid=0",
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_530357cb1f80d.stl.jpeg?at=1765218157&exp=1765221757&key=44c3fa116c07f121935e53feff27f357&uid=0",
             "modelName": "nut_cover_M16_sphere.stl",
             "modelSize": 542284,
             "modelUrl": "",
@@ -1584,7 +1584,7 @@
           {
             "thumbnailName": "nut_cover_M14_sphere.jpeg",
             "thumbnailSize": 16217,
-            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_a748f12385d2d.stl.jpeg?at=1765189849&exp=1765193449&key=063b1bb43a3bc86b6bd0c50a6fdca4a1&uid=0",
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_a748f12385d2d.stl.jpeg?at=1765218157&exp=1765221757&key=44c3fa116c07f121935e53feff27f357&uid=0",
             "modelName": "nut_cover_M14_sphere.stl",
             "modelSize": 542284,
             "modelUrl": "",
@@ -1611,7 +1611,7 @@
           {
             "thumbnailName": "nut_cover_M12_sphere.jpeg",
             "thumbnailSize": 16079,
-            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_acbc13915065d.stl.jpeg?at=1765189849&exp=1765193449&key=063b1bb43a3bc86b6bd0c50a6fdca4a1&uid=0",
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_acbc13915065d.stl.jpeg?at=1765218157&exp=1765221757&key=44c3fa116c07f121935e53feff27f357&uid=0",
             "modelName": "nut_cover_M12_sphere.stl",
             "modelSize": 542284,
             "modelUrl": "",
@@ -1638,7 +1638,7 @@
           {
             "thumbnailName": "nut_cover_M10_sphere.jpeg",
             "thumbnailSize": 16097,
-            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_04fe66a7be33d.stl.jpeg?at=1765189849&exp=1765193449&key=063b1bb43a3bc86b6bd0c50a6fdca4a1&uid=0",
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_04fe66a7be33d.stl.jpeg?at=1765218157&exp=1765221757&key=44c3fa116c07f121935e53feff27f357&uid=0",
             "modelName": "nut_cover_M10_sphere.stl",
             "modelSize": 552284,
             "modelUrl": "",
@@ -1665,7 +1665,7 @@
           {
             "thumbnailName": "nut_cover_M8_sphere.jpeg",
             "thumbnailSize": 16032,
-            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_36ae879cc9e2c.stl.jpeg?at=1765189849&exp=1765193449&key=063b1bb43a3bc86b6bd0c50a6fdca4a1&uid=0",
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_36ae879cc9e2c.stl.jpeg?at=1765218157&exp=1765221757&key=44c3fa116c07f121935e53feff27f357&uid=0",
             "modelName": "nut_cover_M8_sphere.stl",
             "modelSize": 542284,
             "modelUrl": "",
@@ -1692,7 +1692,7 @@
           {
             "thumbnailName": "nut_cover_M6_sphere.jpeg",
             "thumbnailSize": 16083,
-            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_ba718d8b617528.stl.jpeg?at=1765189849&exp=1765193449&key=063b1bb43a3bc86b6bd0c50a6fdca4a1&uid=0",
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_ba718d8b617528.stl.jpeg?at=1765218157&exp=1765221757&key=44c3fa116c07f121935e53feff27f357&uid=0",
             "modelName": "nut_cover_M6_sphere.stl",
             "modelSize": 542284,
             "modelUrl": "",
@@ -1719,7 +1719,7 @@
           {
             "thumbnailName": "nut_cover_M5_sphere.jpeg",
             "thumbnailSize": 16024,
-            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_055b80068f86e8.stl.jpeg?at=1765189849&exp=1765193449&key=063b1bb43a3bc86b6bd0c50a6fdca4a1&uid=0",
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_055b80068f86e8.stl.jpeg?at=1765218157&exp=1765221757&key=44c3fa116c07f121935e53feff27f357&uid=0",
             "modelName": "nut_cover_M5_sphere.stl",
             "modelSize": 542284,
             "modelUrl": "",
@@ -1746,7 +1746,7 @@
           {
             "thumbnailName": "nut_cover_M4_sphere.jpeg",
             "thumbnailSize": 15994,
-            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_89ec75dfa36478.stl.jpeg?at=1765189849&exp=1765193449&key=063b1bb43a3bc86b6bd0c50a6fdca4a1&uid=0",
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_89ec75dfa36478.stl.jpeg?at=1765218157&exp=1765221757&key=44c3fa116c07f121935e53feff27f357&uid=0",
             "modelName": "nut_cover_M4_sphere.stl",
             "modelSize": 542284,
             "modelUrl": "",
@@ -1773,7 +1773,7 @@
           {
             "thumbnailName": "nut_cover_M3_sphere.jpeg",
             "thumbnailSize": 16061,
-            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_9e7924cf253948.stl.jpeg?at=1765189849&exp=1765193449&key=063b1bb43a3bc86b6bd0c50a6fdca4a1&uid=0",
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_9e7924cf253948.stl.jpeg?at=1765218157&exp=1765221757&key=44c3fa116c07f121935e53feff27f357&uid=0",
             "modelName": "nut_cover_M3_sphere.stl",
             "modelSize": 542284,
             "modelUrl": "",
@@ -1800,7 +1800,7 @@
           {
             "thumbnailName": "nut_cover_M2.5_sphere.jpeg",
             "thumbnailSize": 15896,
-            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_edc4c4054e1078.stl.jpeg?at=1765189849&exp=1765193449&key=063b1bb43a3bc86b6bd0c50a6fdca4a1&uid=0",
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_edc4c4054e1078.stl.jpeg?at=1765218157&exp=1765221757&key=44c3fa116c07f121935e53feff27f357&uid=0",
             "modelName": "nut_cover_M2.5_sphere.stl",
             "modelSize": 542284,
             "modelUrl": "",
@@ -1827,7 +1827,7 @@
           {
             "thumbnailName": "nut_cover_M2_sphere.jpeg",
             "thumbnailSize": 15837,
-            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_3ec688b6adb6f.stl.jpeg?at=1765189849&exp=1765193449&key=063b1bb43a3bc86b6bd0c50a6fdca4a1&uid=0",
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_3ec688b6adb6f.stl.jpeg?at=1765218157&exp=1765221757&key=44c3fa116c07f121935e53feff27f357&uid=0",
             "modelName": "nut_cover_M2_sphere.stl",
             "modelSize": 542284,
             "modelUrl": "",
@@ -1856,7 +1856,7 @@
       {
         "thumbnailName": "nut-cover-generator.jpeg",
         "thumbnailSize": 14686,
-        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_9e4501d62750c.scad.jpeg?at=1765189849&exp=1765193449&key=063b1bb43a3bc86b6bd0c50a6fdca4a1&uid=0",
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US18790e9201e481/msfile/2025-12-03_9e4501d62750c.scad.jpeg?at=1765218157&exp=1765221757&key=44c3fa116c07f121935e53feff27f357&uid=0",
         "modelName": "nut-cover-generator.scad",
         "modelSize": 4722,
         "modelUrl": "",
@@ -1925,7 +1925,7 @@
   },
   "isAlreadyRedeemed": false,
   "isExclusive": true,
-  "designCustomizeCount": 54,
+  "designCustomizeCount": 55,
   "customizedByMakerLab": true,
   "contest": {
     "contestId": 0,

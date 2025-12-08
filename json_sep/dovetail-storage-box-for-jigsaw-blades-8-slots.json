@@ -7,13 +7,13 @@
   "coverUrl": "https://makerworld.bblmw.com/makerworld/model/US51ae9669246d3/design/2025-12-06_a39e457bceb328.jpeg",
   "summary": "<p><strong>Motivation</strong>: Inspired by <a target=\"_blank\" rel=\"noopener noreferrer ugc\" href=\"https://makerworld.com/en/models/1022306-jigsaw-blade-box#profileId-1003949\">HandToolBrad&#39;s Jigsaw Blade Box</a>, but I wanted something lighter weight.</p><p>&nbsp;</p><p><strong>Features</strong>:</p><ul><li>Eight slots (technically parametric if you download the Fusion 360 file, but I don&#39;t expose to <i>Customize</i> feature because changing it breaks a bit of minor geometry for the dividers.</li><li>Notches around the shank / attachment point of each blade, to keep them from rattling around in the case.</li><li>Recessed portion along shanks to easily remove blades by pushing on end, which pops the other end out of the slot.</li></ul><p><strong>How to print</strong>:</p><ul><li>Consider tweaking <strong>box_height_inner</strong> depending on how many blades you plan to stack in the same slot. </li><li>If you plan to store a smaller number of blades (e.g. one) in <i>some</i> slots, print copies of the spacer (default ½ height) which fills up some of the empty space, which would otherwise cause the blade to rattle around.</li></ul>",
   "summaryTranslated": "",
-  "likeCount": 16,
-  "collectionCount": 77,
+  "likeCount": 18,
+  "collectionCount": 85,
   "shareCount": 0,
-  "printCount": 2,
+  "printCount": 5,
   "commentCount": 0,
-  "downloadCount": 5,
-  "rawModelFileDownloadCount": 2,
+  "downloadCount": 9,
+  "rawModelFileDownloadCount": 3,
   "readCount": 0,
   "tags": [
     "jigsaw",
@@ -87,7 +87,7 @@
       "summary": "",
       "summaryTranslated": "",
       "createTime": "2025-12-06T22:40:35Z",
-      "updateTime": "2025-12-07T16:23:39Z",
+      "updateTime": "2025-12-08T16:37:51Z",
       "extention": {
         "modelInfo": {
           "auxiliaryPictures": [
@@ -257,8 +257,8 @@
       "ratingCount": 0,
       "score": 0,
       "publishTime": "2025-12-06T22:40:34Z",
-      "downloadCount": 3,
-      "printCount": 2,
+      "downloadCount": 6,
+      "printCount": 5,
       "isOfficial": false,
       "appCanPrint": true,
       "hasZipStl": true,
@@ -300,7 +300,7 @@
   "nsfw": false,
   "originals": [],
   "createTime": "2025-12-06T22:40:34Z",
-  "updateTime": "2025-12-08T11:35:35Z",
+  "updateTime": "2025-12-08T17:55:51Z",
   "modelSource": 1,
   "designExtension": {
     "design_setting": {
@@ -339,7 +339,7 @@
       {
         "thumbnailName": "Jigsaw blade case.jpeg",
         "thumbnailSize": 28345,
-        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US51ae9669246d3/msfile/2025-12-06_814a369c588228.f3d.jpeg?at=1765194008&exp=1765197608&key=24e7c33a09ca2273be6641760ef1eb7a&uid=0",
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US51ae9669246d3/msfile/2025-12-06_814a369c588228.f3d.jpeg?at=1765217209&exp=1765220809&key=ae4ac352285f0341a48501d15d820568&uid=0",
         "modelName": "Jigsaw blade case.f3d",
         "modelSize": 304581,
         "modelUrl": "",
@@ -408,7 +408,7 @@
   },
   "isAlreadyRedeemed": false,
   "isExclusive": true,
-  "designCustomizeCount": 16,
+  "designCustomizeCount": 22,
   "customizedByMakerLab": true,
   "contest": {
     "contestId": 0,

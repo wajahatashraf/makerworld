@@ -8,11 +8,11 @@
   "summary": "<p>After popular demand on the <a target=\"_blank\" rel=\"noopener noreferrer ugc\" href=\"https://www.reddit.com/r/WLED/comments/1oz9ydi/dynamic_f1_logo/\">WLED subreddit</a>, these are the source files used for my dynamic WLED lightbox.</p><p>&nbsp;</p><p>The lightbox can be used as-is, with normal leds. Or you can setup a system like i did, that dynamically changes the lightbox colors based on the live F1 flags. <a target=\"_blank\" rel=\"noopener noreferrer ugc\" href=\"https://joppe.dev/2025/12/01/dynamic-f1-lightbox/\">You can read more about this on my blog.</a></p><p>&nbsp;</p><p>Please note the design is provided as-is, with no guarantees. This is in no way, shape or form supposed to be a perfect flawless end product.</p><p>&nbsp;</p><p><strong>Print details</strong></p><p>I used the default P2S print settings. The important part is, that the front diffuser was printed in matte white PLA, 2 layers thick (so 0.4mm thick).</p><p>&nbsp;</p><p>You can decide if you want the ESP Box or not. If you dont print it, you just have the lightbox with a small opening in the back for wires to come out.</p><p>&nbsp;</p><p>I used heated inserts and small bolts to bolt everything together. There is also a cutout for a USB-C port in the ESP box. But i guess you can also just route a cable through it or something. I shared the original files as well, so you can have your way with them :) </p>",
   "summaryTranslated": "",
   "likeCount": 37,
-  "collectionCount": 86,
+  "collectionCount": 91,
   "shareCount": 0,
   "printCount": 18,
   "commentCount": 8,
-  "downloadCount": 80,
+  "downloadCount": 82,
   "rawModelFileDownloadCount": 26,
   "readCount": 0,
   "tags": [
@@ -87,7 +87,7 @@
       "summary": "<p>0.2mm layer height. Matte white pla for the front diffuser</p>",
       "summaryTranslated": "",
       "createTime": "2025-12-02T14:58:48Z",
-      "updateTime": "2025-12-08T03:28:43Z",
+      "updateTime": "2025-12-08T16:06:28Z",
       "extention": {
         "modelInfo": {
           "auxiliaryPictures": [
@@ -291,7 +291,7 @@
       "ratingCount": 0,
       "score": 0,
       "publishTime": "2025-12-02T14:58:46Z",
-      "downloadCount": 55,
+      "downloadCount": 57,
       "printCount": 18,
       "isOfficial": false,
       "appCanPrint": true,
@@ -334,7 +334,7 @@
   "nsfw": false,
   "originals": [],
   "createTime": "2025-12-02T14:58:46Z",
-  "updateTime": "2025-12-08T06:42:00Z",
+  "updateTime": "2025-12-08T17:18:36Z",
   "modelSource": 1,
   "designExtension": {
     "design_setting": {

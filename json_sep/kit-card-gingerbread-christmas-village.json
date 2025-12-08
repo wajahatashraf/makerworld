@@ -7,12 +7,12 @@
   "coverUrl": "https://makerworld.bblmw.com/makerworld/model/USf75902674a33b2/design/2025-12-07_1026252695f36.jpg",
   "summary": "<p>a gingerbread christmas village kit card , </p><p>you can choose with or without frame</p><p>Can be print on A1 MINI</p>",
   "summaryTranslated": "",
-  "likeCount": 78,
-  "collectionCount": 220,
+  "likeCount": 99,
+  "collectionCount": 274,
   "shareCount": 0,
-  "printCount": 22,
-  "commentCount": 3,
-  "downloadCount": 66,
+  "printCount": 28,
+  "commentCount": 7,
+  "downloadCount": 93,
   "rawModelFileDownloadCount": 0,
   "readCount": 0,
   "tags": [
@@ -49,7 +49,7 @@
     "uid": 2044748376,
     "name": "Mimi home decoration",
     "avatar": "https://public-cdn.bblmw.com/avatar/2044748376/2023-09-27_8e6c849830faa.jpg",
-    "fanCount": 5801,
+    "fanCount": 5809,
     "followCount": 7,
     "isFollowed": false,
     "isBlacklist": false,
@@ -98,254 +98,6 @@
   "hasCollect": false,
   "instances": [
     {
-      "id": 2256025,
-      "profileId": 508043980,
-      "profile2dId": "",
-      "status": 1,
-      "title": "With frame ",
-      "titleTranslated": "",
-      "summary": "",
-      "summaryTranslated": "",
-      "createTime": "2025-12-07T13:05:29Z",
-      "updateTime": "2025-12-08T11:36:57Z",
-      "extention": {
-        "modelInfo": {
-          "auxiliaryPictures": [
-            {
-              "name": "2025-12-07_1026252695f36.jpg",
-              "url": "https://makerworld.bblmw.com/makerworld/model/USf75902674a33b2/508043980/instance/2025-12-07_1026252695f36.jpg",
-              "isRealLifePhoto": 1
-            }
-          ],
-          "auxiliaryBom": null,
-          "auxiliaryGuide": null,
-          "auxiliaryOther": null,
-          "compatibility": {
-            "devModelName": "N1",
-            "devProductName": "A1 mini",
-            "nozzleDiameter": 0.4
-          },
-          "otherCompatibility": [
-            {
-              "devModelName": "C13",
-              "devProductName": "X1E",
-              "nozzleDiameter": 0.4
-            },
-            {
-              "devModelName": "BL-P002",
-              "devProductName": "X1",
-              "nozzleDiameter": 0.4
-            },
-            {
-              "devModelName": "O1C2",
-              "devProductName": "H2C",
-              "nozzleDiameter": 0.4
-            },
-            {
-              "devModelName": "O1S",
-              "devProductName": "H2S",
-              "nozzleDiameter": 0.4
-            },
-            {
-              "devModelName": "O1E",
-              "devProductName": "H2D Pro",
-              "nozzleDiameter": 0.4
-            },
-            {
-              "devModelName": "N7",
-              "devProductName": "P2S",
-              "nozzleDiameter": 0.4
-            },
-            {
-              "devModelName": "C12",
-              "devProductName": "P1S",
-              "nozzleDiameter": 0.4
-            },
-            {
-              "devModelName": "BL-P001",
-              "devProductName": "X1 Carbon",
-              "nozzleDiameter": 0.4
-            },
-            {
-              "devModelName": "N2S",
-              "devProductName": "A1",
-              "nozzleDiameter": 0.4
-            },
-            {
-              "devModelName": "C11",
-              "devProductName": "P1P",
-              "nozzleDiameter": 0.4
-            },
-            {
-              "devModelName": "O1D",
-              "devProductName": "H2D",
-              "nozzleDiameter": 0.4
-            }
-          ],
-          "plates": [
-            {
-              "index": 1,
-              "name": "",
-              "thumbnail": {
-                "name": "plate_1.png",
-                "url": "https://makerworld.bblmw.com/makerworld/model/USf75902674a33b2/508043980/instance/plate_1.png"
-              },
-              "top_picture": {
-                "name": "",
-                "dir": "",
-                "url": ""
-              },
-              "pick_picture": {
-                "name": "",
-                "dir": "",
-                "url": ""
-              },
-              "objects": null,
-              "skipped_objects": null,
-              "label_object_enabled": false,
-              "prediction": 4417,
-              "weight": 26,
-              "filaments": [
-                {
-                  "id": "1",
-                  "type": "PLA",
-                  "color": "#FFFFFF",
-                  "usedM": "0.87",
-                  "usedG": "3"
-                },
-                {
-                  "id": "2",
-                  "type": "PLA",
-                  "color": "#3F8E43",
-                  "usedM": "0.88",
-                  "usedG": "3"
-                },
-                {
-                  "id": "3",
-                  "type": "PLA",
-                  "color": "#BB3D43",
-                  "usedM": "0.67",
-                  "usedG": "3"
-                },
-                {
-                  "id": "4",
-                  "type": "PLA",
-                  "color": "#E4BD68",
-                  "usedM": "5.31",
-                  "usedG": "17"
-                }
-              ],
-              "warning": null
-            }
-          ]
-        },
-        "instanceSetting": {
-          "submitAsPrivate": false,
-          "isPrinterPresetChanged": false,
-          "isPrinterTested": true,
-          "isDonateToAuthor": false,
-          "instanceCustomizedByMakerLab": false,
-          "authorsChoice": false,
-          "makerLab": "",
-          "makerLabVersion": ""
-        }
-      },
-      "prediction": 4417,
-      "weight": 26,
-      "instanceCreator": {
-        "uid": 2044748376,
-        "name": "Mimi home decoration",
-        "avatar": "https://public-cdn.bblmw.com/avatar/2044748376/2023-09-27_8e6c849830faa.jpg",
-        "fanCount": 5801,
-        "followCount": 7,
-        "isFollowed": false,
-        "isBlacklist": false,
-        "certificated": true,
-        "handle": "Mimihomedecorat",
-        "level": 30,
-        "gradeType": 4,
-        "canBeSubscribed": true,
-        "availableCreatorMembershipLevelCnt": 1,
-        "gotoPersonalHomepage": true,
-        "socialPreferenceMainSwitch": 1,
-        "blockUserChat": 1,
-        "blockUserCommentOrRatingOnModelOrProfile": 0,
-        "blockUserCommentOnPost": 0,
-        "blockUserMentionMe": 0
-      },
-      "cover": "https://makerworld.bblmw.com/makerworld/model/USf75902674a33b2/508043980/instance/2025-12-07_1026252695f36.jpg",
-      "materialCnt": 4,
-      "isDefault": false,
-      "materialColorCnt": 4,
-      "needAms": true,
-      "instanceFilaments": [
-        {
-          "type": "PLA",
-          "color": "#FFFFFF",
-          "usedM": "0.87",
-          "usedG": "3"
-        },
-        {
-          "type": "PLA",
-          "color": "#3F8E43",
-          "usedM": "0.88",
-          "usedG": "3"
-        },
-        {
-          "type": "PLA",
-          "color": "#BB3D43",
-          "usedM": "0.67",
-          "usedG": "3"
-        },
-        {
-          "type": "PLA",
-          "color": "#E4BD68",
-          "usedM": "5.31",
-          "usedG": "17"
-        }
-      ],
-      "ratingScoreTotal": 0,
-      "ratingCount": 0,
-      "score": 0,
-      "publishTime": "2025-12-07T13:05:24Z",
-      "downloadCount": 53,
-      "printCount": 13,
-      "isOfficial": false,
-      "appCanPrint": true,
-      "hasZipStl": true,
-      "pictures": [
-        {
-          "name": "2025-12-07_1026252695f36.jpg",
-          "url": "https://makerworld.bblmw.com/makerworld/model/USf75902674a33b2/508043980/instance/2025-12-07_1026252695f36.jpg",
-          "isRealLifePhoto": 1
-        }
-      ],
-      "lacInfo": {
-        "machineName": "",
-        "processTypes": [],
-        "materialIds": [],
-        "plates": null,
-        "customMaterials": []
-      },
-      "lacCustomInfo": {
-        "otherTools": "",
-        "compatibleDevicesSelected": null
-      },
-      "model2DInfo": {
-        "processGroup": [],
-        "deviceType": {
-          "id": "",
-          "image": "",
-          "display": ""
-        },
-        "compatibleDevices": [],
-        "laserModules": null,
-        "cuttingModules": null,
-        "materials": [],
-        "customMaterials": []
-      }
-    },
-    {
       "id": 2256034,
       "profileId": 508047083,
       "profile2dId": "",
@@ -355,7 +107,7 @@
       "summary": "",
       "summaryTranslated": "",
       "createTime": "2025-12-07T13:08:03Z",
-      "updateTime": "2025-12-08T10:28:29Z",
+      "updateTime": "2025-12-08T17:43:21Z",
       "extention": {
         "modelInfo": {
           "auxiliaryPictures": [
@@ -504,7 +256,7 @@
         "uid": 2044748376,
         "name": "Mimi home decoration",
         "avatar": "https://public-cdn.bblmw.com/avatar/2044748376/2023-09-27_8e6c849830faa.jpg",
-        "fanCount": 5801,
+        "fanCount": 5809,
         "followCount": 7,
         "isFollowed": false,
         "isBlacklist": false,
@@ -552,12 +304,12 @@
           "usedG": "14"
         }
       ],
-      "ratingScoreTotal": 0,
-      "ratingCount": 0,
-      "score": 0,
+      "ratingScoreTotal": 9,
+      "ratingCount": 2,
+      "score": 0.5272778402699663,
       "publishTime": "2025-12-07T13:08:04Z",
-      "downloadCount": 15,
-      "printCount": 9,
+      "downloadCount": 30,
+      "printCount": 10,
       "isOfficial": false,
       "appCanPrint": true,
       "hasZipStl": true,
@@ -592,6 +344,254 @@
         "materials": [],
         "customMaterials": []
       }
+    },
+    {
+      "id": 2256025,
+      "profileId": 508043980,
+      "profile2dId": "",
+      "status": 1,
+      "title": "With frame ",
+      "titleTranslated": "",
+      "summary": "",
+      "summaryTranslated": "",
+      "createTime": "2025-12-07T13:05:29Z",
+      "updateTime": "2025-12-08T17:53:30Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "2025-12-07_1026252695f36.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/USf75902674a33b2/508043980/instance/2025-12-07_1026252695f36.jpg",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "N1",
+            "devProductName": "A1 mini",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C12",
+              "devProductName": "P1S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N2S",
+              "devProductName": "A1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USf75902674a33b2/508043980/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 4417,
+              "weight": 26,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#FFFFFF",
+                  "usedM": "0.87",
+                  "usedG": "3"
+                },
+                {
+                  "id": "2",
+                  "type": "PLA",
+                  "color": "#3F8E43",
+                  "usedM": "0.88",
+                  "usedG": "3"
+                },
+                {
+                  "id": "3",
+                  "type": "PLA",
+                  "color": "#BB3D43",
+                  "usedM": "0.67",
+                  "usedG": "3"
+                },
+                {
+                  "id": "4",
+                  "type": "PLA",
+                  "color": "#E4BD68",
+                  "usedM": "5.31",
+                  "usedG": "17"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 4417,
+      "weight": 26,
+      "instanceCreator": {
+        "uid": 2044748376,
+        "name": "Mimi home decoration",
+        "avatar": "https://public-cdn.bblmw.com/avatar/2044748376/2023-09-27_8e6c849830faa.jpg",
+        "fanCount": 5809,
+        "followCount": 7,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": true,
+        "handle": "Mimihomedecorat",
+        "level": 30,
+        "gradeType": 4,
+        "canBeSubscribed": true,
+        "availableCreatorMembershipLevelCnt": 1,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/USf75902674a33b2/508043980/instance/2025-12-07_1026252695f36.jpg",
+      "materialCnt": 4,
+      "isDefault": false,
+      "materialColorCnt": 4,
+      "needAms": true,
+      "instanceFilaments": [
+        {
+          "type": "PLA",
+          "color": "#FFFFFF",
+          "usedM": "0.87",
+          "usedG": "3"
+        },
+        {
+          "type": "PLA",
+          "color": "#3F8E43",
+          "usedM": "0.88",
+          "usedG": "3"
+        },
+        {
+          "type": "PLA",
+          "color": "#BB3D43",
+          "usedM": "0.67",
+          "usedG": "3"
+        },
+        {
+          "type": "PLA",
+          "color": "#E4BD68",
+          "usedM": "5.31",
+          "usedG": "17"
+        }
+      ],
+      "ratingScoreTotal": 0,
+      "ratingCount": 0,
+      "score": 0,
+      "publishTime": "2025-12-07T13:05:24Z",
+      "downloadCount": 65,
+      "printCount": 18,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "2025-12-07_1026252695f36.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/USf75902674a33b2/508043980/instance/2025-12-07_1026252695f36.jpg",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
     }
   ],
   "license": "Standard Digital File License",
@@ -599,7 +599,7 @@
   "nsfw": false,
   "originals": [],
   "createTime": "2025-12-07T13:05:23Z",
-  "updateTime": "2025-12-08T11:36:57Z",
+  "updateTime": "2025-12-08T18:04:06Z",
   "modelSource": 1,
   "designExtension": {
     "design_setting": {

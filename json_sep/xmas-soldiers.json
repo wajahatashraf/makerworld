@@ -7,12 +7,12 @@
   "coverUrl": "https://makerworld.bblmw.com/makerworld/model/USae8f67c987813f/design/2025-12-02_824b64e4982f08.jpg",
   "summary": "<p>Thank you for downloads, likes…<br><br>Enjoy !<br><br> </p><boostme><boosttitle>Boost Me</boosttitle><boostcontent>Thank you for your support !<br>Have a nice day !</boostcontent></boostme>",
   "summaryTranslated": "",
-  "likeCount": 119,
-  "collectionCount": 281,
+  "likeCount": 121,
+  "collectionCount": 285,
   "shareCount": 0,
-  "printCount": 76,
-  "commentCount": 1,
-  "downloadCount": 156,
+  "printCount": 78,
+  "commentCount": 2,
+  "downloadCount": 160,
   "rawModelFileDownloadCount": 19,
   "readCount": 0,
   "tags": [
@@ -35,7 +35,7 @@
     "uid": 1056382468,
     "name": "Senki_86",
     "avatar": "https://public-cdn.bblmw.com/avatar/1056382468/2025-04-22_b78d216f0c47e.png",
-    "fanCount": 612,
+    "fanCount": 614,
     "followCount": 11,
     "isFollowed": false,
     "isBlacklist": false,
@@ -84,6 +84,215 @@
   "hasCollect": false,
   "instances": [
     {
+      "id": 2235000,
+      "profileId": 501119923,
+      "profile2dId": "",
+      "status": 1,
+      "title": "NORMAL   0.1mm layer, 2 walls, 15% infill",
+      "titleTranslated": "",
+      "summary": "",
+      "summaryTranslated": "",
+      "createTime": "2025-12-02T19:34:10Z",
+      "updateTime": "2025-12-08T16:44:33Z",
+      "extention": {
+        "modelInfo": {
+          "auxiliaryPictures": [
+            {
+              "name": "2025-12-02_824b64e4982f08.jpg",
+              "url": "https://makerworld.bblmw.com/makerworld/model/USae8f67c987813f/501119923/instance/2025-12-02_824b64e4982f08.jpg",
+              "isRealLifePhoto": 1
+            }
+          ],
+          "auxiliaryBom": null,
+          "auxiliaryGuide": null,
+          "auxiliaryOther": null,
+          "compatibility": {
+            "devModelName": "N1",
+            "devProductName": "A1 mini",
+            "nozzleDiameter": 0.4
+          },
+          "otherCompatibility": [
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C13",
+              "devProductName": "X1E",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C12",
+              "devProductName": "P1S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N2S",
+              "devProductName": "A1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
+              "nozzleDiameter": 0.4
+            }
+          ],
+          "plates": [
+            {
+              "index": 1,
+              "name": "",
+              "thumbnail": {
+                "name": "plate_1.png",
+                "url": "https://makerworld.bblmw.com/makerworld/model/USae8f67c987813f/501119923/instance/plate_1.png"
+              },
+              "top_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "pick_picture": {
+                "name": "",
+                "dir": "",
+                "url": ""
+              },
+              "objects": null,
+              "skipped_objects": null,
+              "label_object_enabled": false,
+              "prediction": 7089,
+              "weight": 13,
+              "filaments": [
+                {
+                  "id": "1",
+                  "type": "PLA",
+                  "color": "#FF0000",
+                  "usedM": "4.21",
+                  "usedG": "13"
+                }
+              ],
+              "warning": null
+            }
+          ]
+        },
+        "instanceSetting": {
+          "submitAsPrivate": false,
+          "isPrinterPresetChanged": false,
+          "isPrinterTested": true,
+          "isDonateToAuthor": false,
+          "instanceCustomizedByMakerLab": false,
+          "authorsChoice": false,
+          "makerLab": "",
+          "makerLabVersion": ""
+        }
+      },
+      "prediction": 7089,
+      "weight": 13,
+      "instanceCreator": {
+        "uid": 1056382468,
+        "name": "Senki_86",
+        "avatar": "https://public-cdn.bblmw.com/avatar/1056382468/2025-04-22_b78d216f0c47e.png",
+        "fanCount": 614,
+        "followCount": 11,
+        "isFollowed": false,
+        "isBlacklist": false,
+        "certificated": false,
+        "handle": "user_1056382468",
+        "level": 30,
+        "gradeType": 4,
+        "canBeSubscribed": false,
+        "availableCreatorMembershipLevelCnt": 0,
+        "gotoPersonalHomepage": true,
+        "socialPreferenceMainSwitch": 1,
+        "blockUserChat": 1,
+        "blockUserCommentOrRatingOnModelOrProfile": 0,
+        "blockUserCommentOnPost": 0,
+        "blockUserMentionMe": 0
+      },
+      "cover": "https://makerworld.bblmw.com/makerworld/model/USae8f67c987813f/501119923/instance/2025-12-02_824b64e4982f08.jpg",
+      "materialCnt": 1,
+      "isDefault": false,
+      "materialColorCnt": 1,
+      "needAms": false,
+      "instanceFilaments": [
+        {
+          "type": "PLA",
+          "color": "#FF0000",
+          "usedM": "4.21",
+          "usedG": "13"
+        }
+      ],
+      "ratingScoreTotal": 5,
+      "ratingCount": 1,
+      "score": 0.42647560559535996,
+      "publishTime": "2025-12-02T19:33:50Z",
+      "downloadCount": 102,
+      "printCount": 49,
+      "isOfficial": false,
+      "appCanPrint": true,
+      "hasZipStl": true,
+      "pictures": [
+        {
+          "name": "2025-12-02_824b64e4982f08.jpg",
+          "url": "https://makerworld.bblmw.com/makerworld/model/USae8f67c987813f/501119923/instance/2025-12-02_824b64e4982f08.jpg",
+          "isRealLifePhoto": 1
+        }
+      ],
+      "lacInfo": {
+        "machineName": "",
+        "processTypes": [],
+        "materialIds": [],
+        "plates": null,
+        "customMaterials": []
+      },
+      "lacCustomInfo": {
+        "otherTools": "",
+        "compatibleDevicesSelected": null
+      },
+      "model2DInfo": {
+        "processGroup": [],
+        "deviceType": {
+          "id": "",
+          "image": "",
+          "display": ""
+        },
+        "compatibleDevices": [],
+        "laserModules": null,
+        "cuttingModules": null,
+        "materials": [],
+        "customMaterials": []
+      }
+    },
+    {
       "id": 2235038,
       "profileId": 501129769,
       "profile2dId": "",
@@ -93,7 +302,7 @@
       "summary": "",
       "summaryTranslated": "",
       "createTime": "2025-12-02T19:41:38Z",
-      "updateTime": "2025-12-08T03:59:02Z",
+      "updateTime": "2025-12-08T17:28:08Z",
       "extention": {
         "modelInfo": {
           "auxiliaryPictures": [
@@ -226,7 +435,7 @@
         "uid": 1056382468,
         "name": "Senki_86",
         "avatar": "https://public-cdn.bblmw.com/avatar/1056382468/2025-04-22_b78d216f0c47e.png",
-        "fanCount": 612,
+        "fanCount": 614,
         "followCount": 11,
         "isFollowed": false,
         "isBlacklist": false,
@@ -260,8 +469,8 @@
       "ratingCount": 1,
       "score": 0.42647560559535996,
       "publishTime": "2025-12-02T19:41:38Z",
-      "downloadCount": 28,
-      "printCount": 20,
+      "downloadCount": 31,
+      "printCount": 21,
       "isOfficial": false,
       "appCanPrint": true,
       "hasZipStl": true,
@@ -275,215 +484,6 @@
           "name": "with spear.png",
           "url": "https://makerworld.bblmw.com/makerworld/model/USae8f67c987813f/501129769/instance/2025-12-02_ead1c1ccc99628.png",
           "isRealLifePhoto": -1
-        }
-      ],
-      "lacInfo": {
-        "machineName": "",
-        "processTypes": [],
-        "materialIds": [],
-        "plates": null,
-        "customMaterials": []
-      },
-      "lacCustomInfo": {
-        "otherTools": "",
-        "compatibleDevicesSelected": null
-      },
-      "model2DInfo": {
-        "processGroup": [],
-        "deviceType": {
-          "id": "",
-          "image": "",
-          "display": ""
-        },
-        "compatibleDevices": [],
-        "laserModules": null,
-        "cuttingModules": null,
-        "materials": [],
-        "customMaterials": []
-      }
-    },
-    {
-      "id": 2235000,
-      "profileId": 501119923,
-      "profile2dId": "",
-      "status": 1,
-      "title": "NORMAL   0.1mm layer, 2 walls, 15% infill",
-      "titleTranslated": "",
-      "summary": "",
-      "summaryTranslated": "",
-      "createTime": "2025-12-02T19:34:10Z",
-      "updateTime": "2025-12-08T03:11:35Z",
-      "extention": {
-        "modelInfo": {
-          "auxiliaryPictures": [
-            {
-              "name": "2025-12-02_824b64e4982f08.jpg",
-              "url": "https://makerworld.bblmw.com/makerworld/model/USae8f67c987813f/501119923/instance/2025-12-02_824b64e4982f08.jpg",
-              "isRealLifePhoto": 1
-            }
-          ],
-          "auxiliaryBom": null,
-          "auxiliaryGuide": null,
-          "auxiliaryOther": null,
-          "compatibility": {
-            "devModelName": "N1",
-            "devProductName": "A1 mini",
-            "nozzleDiameter": 0.4
-          },
-          "otherCompatibility": [
-            {
-              "devModelName": "C11",
-              "devProductName": "P1P",
-              "nozzleDiameter": 0.4
-            },
-            {
-              "devModelName": "C13",
-              "devProductName": "X1E",
-              "nozzleDiameter": 0.4
-            },
-            {
-              "devModelName": "BL-P001",
-              "devProductName": "X1 Carbon",
-              "nozzleDiameter": 0.4
-            },
-            {
-              "devModelName": "O1D",
-              "devProductName": "H2D",
-              "nozzleDiameter": 0.4
-            },
-            {
-              "devModelName": "O1C2",
-              "devProductName": "H2C",
-              "nozzleDiameter": 0.4
-            },
-            {
-              "devModelName": "O1S",
-              "devProductName": "H2S",
-              "nozzleDiameter": 0.4
-            },
-            {
-              "devModelName": "O1E",
-              "devProductName": "H2D Pro",
-              "nozzleDiameter": 0.4
-            },
-            {
-              "devModelName": "N7",
-              "devProductName": "P2S",
-              "nozzleDiameter": 0.4
-            },
-            {
-              "devModelName": "C12",
-              "devProductName": "P1S",
-              "nozzleDiameter": 0.4
-            },
-            {
-              "devModelName": "N2S",
-              "devProductName": "A1",
-              "nozzleDiameter": 0.4
-            },
-            {
-              "devModelName": "BL-P002",
-              "devProductName": "X1",
-              "nozzleDiameter": 0.4
-            }
-          ],
-          "plates": [
-            {
-              "index": 1,
-              "name": "",
-              "thumbnail": {
-                "name": "plate_1.png",
-                "url": "https://makerworld.bblmw.com/makerworld/model/USae8f67c987813f/501119923/instance/plate_1.png"
-              },
-              "top_picture": {
-                "name": "",
-                "dir": "",
-                "url": ""
-              },
-              "pick_picture": {
-                "name": "",
-                "dir": "",
-                "url": ""
-              },
-              "objects": null,
-              "skipped_objects": null,
-              "label_object_enabled": false,
-              "prediction": 7089,
-              "weight": 13,
-              "filaments": [
-                {
-                  "id": "1",
-                  "type": "PLA",
-                  "color": "#FF0000",
-                  "usedM": "4.21",
-                  "usedG": "13"
-                }
-              ],
-              "warning": null
-            }
-          ]
-        },
-        "instanceSetting": {
-          "submitAsPrivate": false,
-          "isPrinterPresetChanged": false,
-          "isPrinterTested": true,
-          "isDonateToAuthor": false,
-          "instanceCustomizedByMakerLab": false,
-          "authorsChoice": false,
-          "makerLab": "",
-          "makerLabVersion": ""
-        }
-      },
-      "prediction": 7089,
-      "weight": 13,
-      "instanceCreator": {
-        "uid": 1056382468,
-        "name": "Senki_86",
-        "avatar": "https://public-cdn.bblmw.com/avatar/1056382468/2025-04-22_b78d216f0c47e.png",
-        "fanCount": 612,
-        "followCount": 11,
-        "isFollowed": false,
-        "isBlacklist": false,
-        "certificated": false,
-        "handle": "user_1056382468",
-        "level": 30,
-        "gradeType": 4,
-        "canBeSubscribed": false,
-        "availableCreatorMembershipLevelCnt": 0,
-        "gotoPersonalHomepage": true,
-        "socialPreferenceMainSwitch": 1,
-        "blockUserChat": 1,
-        "blockUserCommentOrRatingOnModelOrProfile": 0,
-        "blockUserCommentOnPost": 0,
-        "blockUserMentionMe": 0
-      },
-      "cover": "https://makerworld.bblmw.com/makerworld/model/USae8f67c987813f/501119923/instance/2025-12-02_824b64e4982f08.jpg",
-      "materialCnt": 1,
-      "isDefault": false,
-      "materialColorCnt": 1,
-      "needAms": false,
-      "instanceFilaments": [
-        {
-          "type": "PLA",
-          "color": "#FF0000",
-          "usedM": "4.21",
-          "usedG": "13"
-        }
-      ],
-      "ratingScoreTotal": 0,
-      "ratingCount": 0,
-      "score": 0,
-      "publishTime": "2025-12-02T19:33:50Z",
-      "downloadCount": 101,
-      "printCount": 48,
-      "isOfficial": false,
-      "appCanPrint": true,
-      "hasZipStl": true,
-      "pictures": [
-        {
-          "name": "2025-12-02_824b64e4982f08.jpg",
-          "url": "https://makerworld.bblmw.com/makerworld/model/USae8f67c987813f/501119923/instance/2025-12-02_824b64e4982f08.jpg",
-          "isRealLifePhoto": 1
         }
       ],
       "lacInfo": {
@@ -654,7 +654,7 @@
         "uid": 1056382468,
         "name": "Senki_86",
         "avatar": "https://public-cdn.bblmw.com/avatar/1056382468/2025-04-22_b78d216f0c47e.png",
-        "fanCount": 612,
+        "fanCount": 614,
         "followCount": 11,
         "isFollowed": false,
         "isBlacklist": false,
@@ -736,7 +736,7 @@
   "nsfw": false,
   "originals": [],
   "createTime": "2025-12-02T19:33:49Z",
-  "updateTime": "2025-12-08T08:12:52Z",
+  "updateTime": "2025-12-08T17:54:07Z",
   "modelSource": 1,
   "designExtension": {
     "design_setting": {
@@ -775,7 +775,7 @@
       {
         "thumbnailName": "normal.jpeg",
         "thumbnailSize": 9288,
-        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USae8f67c987813f/msfile/2025-12-02_07f8e9c0ed52e.stl.jpeg?at=1765194009&exp=1765197609&key=755b4d4fc737f978794faa5b046c71b4&uid=0",
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USae8f67c987813f/msfile/2025-12-02_07f8e9c0ed52e.stl.jpeg?at=1765217246&exp=1765220846&key=d8e7a3ddbbbf9baa9d66cd6746ec8c4a&uid=0",
         "modelName": "normal.stl",
         "modelSize": 71937184,
         "modelUrl": "",
@@ -802,7 +802,7 @@
       {
         "thumbnailName": "with spear.jpeg",
         "thumbnailSize": 9669,
-        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USae8f67c987813f/msfile/2025-12-02_bb3c77bbabeb4.stl.jpeg?at=1765194009&exp=1765197609&key=755b4d4fc737f978794faa5b046c71b4&uid=0",
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USae8f67c987813f/msfile/2025-12-02_bb3c77bbabeb4.stl.jpeg?at=1765217246&exp=1765220846&key=d8e7a3ddbbbf9baa9d66cd6746ec8c4a&uid=0",
         "modelName": "with spear.stl",
         "modelSize": 72113584,
         "modelUrl": "",
@@ -829,7 +829,7 @@
       {
         "thumbnailName": "with trumpet.jpeg",
         "thumbnailSize": 8953,
-        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USae8f67c987813f/msfile/2025-12-02_bf40035c71c9d8.stl.jpeg?at=1765194009&exp=1765197609&key=755b4d4fc737f978794faa5b046c71b4&uid=0",
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USae8f67c987813f/msfile/2025-12-02_bf40035c71c9d8.stl.jpeg?at=1765217246&exp=1765220846&key=d8e7a3ddbbbf9baa9d66cd6746ec8c4a&uid=0",
         "modelName": "with trumpet.stl",
         "modelSize": 72159684,
         "modelUrl": "",

@@ -7,12 +7,12 @@
   "coverUrl": "https://makerworld.bblmw.com/makerworld/model/US8bf375156831d5/design/2025-12-07_33967c4951f9d.jpeg",
   "summary": "<h3>Print Parameters:</h3><ul><li>The profile includes three versions of the miniature: <strong>50mm</strong>, <strong>32mm</strong>, and <strong>25mm</strong>.</li><li><strong>Check the base dimensions before printing</strong>, as scaling sometimes doesn&#39;t work correctly upon import.</li><li><strong>Material:</strong> PLA / PLA+ (Grey or Silver filament recommended for easier painting).</li><li><strong>Layer height:</strong> 0.08 mm - 0.12 mm.</li><li><strong>Nozzle:</strong> 0.2 mm (Highly recommended to capture the gear details on the chest and the individual potions in the backpack). 0.4 mm will work but fine details on the face might be lost.</li><li><strong>Supports:</strong> Supports are generated in Bambu Studio but feature custom settings to reinforce them for better stability.</li></ul><p><strong>⚠️ Caution:</strong> Remove supports from the hammer carefully. Even though the handle appears thick, it can snap near the hand if forced.</p><p><strong>If you want to scale the miniature to a different size:</strong></p><ol><li>In Bambu Studio (or your slicer), select the model.</li><li>From the top toolbar, choose <strong>Scale</strong>.</li><li>Enable <strong>Uniform Scaling</strong>.</li><li>In the <strong>Z value</strong> (height) field, enter your desired height. The rest of the model will adjust automatically.<br><br><br><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002086984/design/2025-12-07_240a714a103be.jpeg\"><br><br><br> </li></ol><h3>Titan &#34;The Forgebound&#34;<br>A Warforged Artificer-Fighter carrying the weight of his laboratory into the heat of battle. Perfect as a Battle Smith Artificer, a Rune Knight Fighter, or an ancient Construct Guardian boss.</h3><h3>Lore Description</h3><p>    Titan was not born; he was forged in the fires of a long-forgotten war. Unlike simple golems built only to destroy, Titan is a walking foundry of innovation. His heavy plating is adorned with turning gears and humming pistons, powered by a glowing arcane core. On his back, he carries a heavy wooden crate filled with volatile alchemical mixtures—acids to melt armor and elixirs to knit steel back together. He wields a massive wrench-hammer, a tool of creation that serves equally well as an instrument of blunt-force trauma. His tower shield is not just for defense; it is a mobile barricade behind which he prepares his deadly inventions. He is the union of magic and machine, an unyielding wall of iron and intellect.</p><p>&nbsp;</p><figure class=\"image\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002086984/design/2025-12-07_895cc8a41cf628.jpeg\"></figure><h3><br><br><br>Statblock (CR 2, ready to use)</h3><ul><li><strong>Titan &#34;The Forgebound&#34; — Warforged Artificer (CR 2)</strong></li><li><strong>AC:</strong> 19 (Plate Armor + Shield + Integrated Protection)</li><li><strong>HP:</strong> 45 (6d8 + 18)</li><li><strong>Speed:</strong> 30 ft.</li><li><strong>STR</strong> 16 (+3) | <strong>DEX</strong> 10 (+0) | <strong>CON</strong> 16 (+3) | <strong>INT</strong> 14 (+2) | <strong>WIS</strong> 10 (+0) | <strong>CHA</strong> 8 (-1)</li><li><strong>Saving Throws:</strong> Con +5, Int +4</li><li><strong>Skills:</strong> Arcana +4, Athletics +5</li><li><strong>Damage Immunities:</strong> Poison</li><li><strong>Condition Immunities:</strong> Poisoned</li><li><strong>Languages:</strong> Common, any one language of creator&#39;s choice</li><li><strong>Abilities:</strong></li><li><strong>Arcane Jolt:</strong> Once per turn, when Titan hits a creature with a magic weapon attack, he can deal an extra 1d6 force damage to the target.</li><li><strong>Living Construct:</strong> Titan does not need to eat, drink, breathe, or sleep.</li><li><strong>Actions:</strong></li><li><strong>Multiattack:</strong> Titan makes two attacks with his Wrench-Hammer.</li><li><strong>Wrench-Hammer:</strong> Melee Weapon Attack: +5 to hit, reach 5 ft., one target. <i>Hit:</i> 7 (1d8 + 3) bludgeoning damage.</li><li><strong>Alchemical Acid (Recharge 5–6):</strong> Titan hurls a vial of acid at a point within 30 feet. Each creature within a 5-foot radius must make a DC 12 Dexterity saving throw, taking 10 (3d6) acid damage on a failed save, or half as much on a successful one.</li><li><figure class=\"image\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002086984/design/2025-12-07_16655e463d98.jpeg\"></figure></li></ul><h3><br><br><br><br>Ideal Uses for This Miniature</h3><p><strong>Warforged Artificer (Battle Smith / Armorer)</strong> player character.</p><p><strong>Eberron Campaign</strong> character or NPC.</p><p><strong>Clockwork Soul Sorcerer</strong> with heavy armor proficiency.</p><p><strong>Construct Guardian</strong> guarding an ancient gnome workshop.</p><p><strong>Steampunk / Magitech</strong> themed warrior.</p><p><strong>Diorama piece:</strong> The detailed backpack with potions offers a great challenge for painters who love object source lighting (OSL) effects.</p>",
   "summaryTranslated": "",
-  "likeCount": 7,
-  "collectionCount": 13,
+  "likeCount": 12,
+  "collectionCount": 23,
   "shareCount": 0,
   "printCount": 0,
   "commentCount": 0,
-  "downloadCount": 2,
+  "downloadCount": 5,
   "rawModelFileDownloadCount": 0,
   "readCount": 0,
   "tags": [
@@ -53,7 +53,7 @@
     "uid": 3507057835,
     "name": "Nirrar",
     "avatar": "https://public-cdn.bblmw.com/avatar/3507057835/2025-11-09_8533aa301102d8.png",
-    "fanCount": 22,
+    "fanCount": 23,
     "followCount": 0,
     "isFollowed": false,
     "isBlacklist": false,
@@ -111,7 +111,7 @@
       "summary": "",
       "summaryTranslated": "",
       "createTime": "2025-12-07T11:36:05Z",
-      "updateTime": "2025-12-08T02:45:06Z",
+      "updateTime": "2025-12-08T16:21:17Z",
       "extention": {
         "modelInfo": {
           "auxiliaryPictures": [
@@ -272,7 +272,7 @@
         "uid": 3507057835,
         "name": "Nirrar",
         "avatar": "https://public-cdn.bblmw.com/avatar/3507057835/2025-11-09_8533aa301102d8.png",
-        "fanCount": 22,
+        "fanCount": 23,
         "followCount": 0,
         "isFollowed": false,
         "isBlacklist": false,
@@ -306,7 +306,7 @@
       "ratingCount": 0,
       "score": 0,
       "publishTime": "2025-12-07T11:36:05Z",
-      "downloadCount": 2,
+      "downloadCount": 5,
       "printCount": 0,
       "isOfficial": false,
       "appCanPrint": true,
@@ -349,7 +349,7 @@
   "nsfw": false,
   "originals": [],
   "createTime": "2025-12-07T11:36:04Z",
-  "updateTime": "2025-12-08T10:19:46Z",
+  "updateTime": "2025-12-08T17:57:25Z",
   "modelSource": 1,
   "designExtension": {
     "design_setting": {

@@ -7,12 +7,12 @@
   "coverUrl": "https://makerworld.bblmw.com/makerworld/model/US26d0ef2d244ce1/design/2025-12-08_5d543fa95a883.jpg",
   "summary": "<p><strong>🦌 Ciervo Imperial en Reposo</strong>. Intrincado diseño de superficies, donde líneas orgánicas y fluidas envuelven la forma del animal. Fusión entre la naturaleza salvaje y el arte moderno.</p><h3>✨ Características del Diseño</h3><ul><li><strong>Estilo Artístico:</strong> El modelo presenta una textura de &#34;remolinos&#34; o flujo continuo que simula el pelaje y la musculatura de una manera estilizada y abstracta.</li><li><strong>Detalle:</strong> Cornamenta majestuosa y expresión serena, ideal para transmitir calma y sofisticación.</li><li><strong>Versatilidad:</strong> Aunque es perfecto como <strong>decoración navideña</strong> o centro de mesa festivo, por su diseño moderno sería apto para estanterías y escritorios durante todo el año.</li></ul><p>&nbsp;</p><p>Aquí puedes encontrar el que está de pie a su lado</p><p>&nbsp;</p><p><a target=\"_blank\" rel=\"noopener noreferrer ugc\" href=\"https://makerworld.com/es/models/2025215-wind-deer#profileId-2183408\">https://makerworld.com/es/models/2025215-wind-deer#profileId-2183408</a></p><p>&nbsp;</p><p>&nbsp;</p>",
   "summaryTranslated": "<p><strong>🦌 Imperial Deer at Rest</strong>. Intricate surface design, where organic and fluid lines envelop the animal's form. A fusion of wild nature and modern art.</p><h3>✨ Design Features</h3><ul><li><strong>Artistic Style:</strong> The model features a &#34;swirling&#34; or continuous flow texture that simulates fur and musculature in a stylized and abstract way.</li><li><strong>Detail:</strong> Majestic antlers and serene expression, ideal for conveying calm and sophistication.</li><li><strong>Versatility:</strong> Although perfect as <strong>Christmas decoration</strong> or a festive centerpiece, its modern design makes it suitable for shelves and desks all year round.</li></ul><p>&nbsp;</p><p>Here you can find the one standing next to it</p><p>&nbsp;</p><p><a target=\"_blank\" rel=\"noopener noreferrer ugc\" href=\"https://makerworld.com/es/models/2025215-wind-deer#profileId-2183408\">https://makerworld.com/es/models/2025215-wind-deer#profileId-2183408</a></p><p>&nbsp;</p><p>&nbsp;</p>",
-  "likeCount": 29,
-  "collectionCount": 59,
+  "likeCount": 43,
+  "collectionCount": 87,
   "shareCount": 0,
-  "printCount": 0,
-  "commentCount": 0,
-  "downloadCount": 15,
+  "printCount": 17,
+  "commentCount": 1,
+  "downloadCount": 29,
   "rawModelFileDownloadCount": 0,
   "readCount": 0,
   "tags": [
@@ -39,7 +39,7 @@
     "uid": 2635213168,
     "name": "BMaker",
     "avatar": "https://public-cdn.bblmw.com/avatar/2635213168/2024-08-21_96f45c8a547ba.jpg",
-    "fanCount": 944,
+    "fanCount": 947,
     "followCount": 62,
     "isFollowed": false,
     "isBlacklist": false,
@@ -97,7 +97,7 @@
       "summary": "<p>15 cm. de alto</p><p>Aplicada piel difusa en los cuernos.</p>",
       "summaryTranslated": "<p>15 cm high</p><p>Applied fuzzy skin on the antlers.</p>",
       "createTime": "2025-12-08T07:56:08Z",
-      "updateTime": "2025-12-08T11:15:31Z",
+      "updateTime": "2025-12-08T17:49:07Z",
       "extention": {
         "modelInfo": {
           "auxiliaryPictures": [
@@ -122,23 +122,13 @@
           },
           "otherCompatibility": [
             {
-              "devModelName": "C11",
-              "devProductName": "P1P",
+              "devModelName": "O1S",
+              "devProductName": "H2S",
               "nozzleDiameter": 0.4
             },
             {
-              "devModelName": "N7",
-              "devProductName": "P2S",
-              "nozzleDiameter": 0.4
-            },
-            {
-              "devModelName": "C13",
-              "devProductName": "X1E",
-              "nozzleDiameter": 0.4
-            },
-            {
-              "devModelName": "N1",
-              "devProductName": "A1 mini",
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
               "nozzleDiameter": 0.4
             },
             {
@@ -147,18 +137,13 @@
               "nozzleDiameter": 0.4
             },
             {
-              "devModelName": "BL-P002",
-              "devProductName": "X1",
+              "devModelName": "BL-P001",
+              "devProductName": "X1 Carbon",
               "nozzleDiameter": 0.4
             },
             {
-              "devModelName": "O1S",
-              "devProductName": "H2S",
-              "nozzleDiameter": 0.4
-            },
-            {
-              "devModelName": "O1D",
-              "devProductName": "H2D",
+              "devModelName": "C13",
+              "devProductName": "X1E",
               "nozzleDiameter": 0.4
             },
             {
@@ -167,13 +152,28 @@
               "nozzleDiameter": 0.4
             },
             {
-              "devModelName": "BL-P001",
-              "devProductName": "X1 Carbon",
+              "devModelName": "BL-P002",
+              "devProductName": "X1",
               "nozzleDiameter": 0.4
             },
             {
-              "devModelName": "O1C2",
-              "devProductName": "H2C",
+              "devModelName": "O1D",
+              "devProductName": "H2D",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N1",
+              "devProductName": "A1 mini",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N7",
+              "devProductName": "P2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "C11",
+              "devProductName": "P1P",
               "nozzleDiameter": 0.4
             }
           ],
@@ -198,14 +198,14 @@
               "objects": null,
               "skipped_objects": null,
               "label_object_enabled": false,
-              "prediction": 13790,
+              "prediction": 13796,
               "weight": 60,
               "filaments": [
                 {
                   "id": "1",
                   "type": "PLA",
                   "color": "#E4BD68",
-                  "usedM": "20.03",
+                  "usedM": "20.04",
                   "usedG": "60"
                 }
               ],
@@ -224,13 +224,13 @@
           "makerLabVersion": ""
         }
       },
-      "prediction": 13790,
+      "prediction": 13796,
       "weight": 60,
       "instanceCreator": {
         "uid": 2635213168,
         "name": "BMaker",
         "avatar": "https://public-cdn.bblmw.com/avatar/2635213168/2024-08-21_96f45c8a547ba.jpg",
-        "fanCount": 944,
+        "fanCount": 947,
         "followCount": 62,
         "isFollowed": false,
         "isBlacklist": false,
@@ -256,16 +256,16 @@
         {
           "type": "PLA",
           "color": "#E4BD68",
-          "usedM": "20.03",
+          "usedM": "20.04",
           "usedG": "60"
         }
       ],
-      "ratingScoreTotal": 0,
-      "ratingCount": 0,
-      "score": 0,
+      "ratingScoreTotal": 5,
+      "ratingCount": 1,
+      "score": 0.42647560559535996,
       "publishTime": "2025-12-08T07:59:46Z",
-      "downloadCount": 15,
-      "printCount": 0,
+      "downloadCount": 29,
+      "printCount": 17,
       "isOfficial": false,
       "appCanPrint": true,
       "hasZipStl": true,
@@ -312,7 +312,7 @@
   "nsfw": false,
   "originals": [],
   "createTime": "2025-12-08T07:56:01Z",
-  "updateTime": "2025-12-08T11:37:38Z",
+  "updateTime": "2025-12-08T18:03:45Z",
   "modelSource": 1,
   "designExtension": {
     "design_setting": {
@@ -344,8 +344,8 @@
         "isRealLifePhoto": 1
       },
       {
-        "name": "Photoroom-20251208_021005_11_(1).jpg",
-        "url": "https://makerworld.bblmw.com/makerworld/model/US26d0ef2d244ce1/design/2025-12-08_d8064c7b25bff8.jpg",
+        "name": "Photoroom-20251208_021005_10.jpg",
+        "url": "https://makerworld.bblmw.com/makerworld/model/US26d0ef2d244ce1/design/2025-12-08_4e393d2d8b849.jpg",
         "isRealLifePhoto": 1
       }
     ],
@@ -409,7 +409,7 @@
   },
   "categoryByMakerLab": "",
   "boostInfo": {
-    "total": 0,
+    "total": 1,
     "boostDesignCnt": 0,
     "boostDesignUserCnt": 0,
     "canBoost": false,

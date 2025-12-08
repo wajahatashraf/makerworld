@@ -8,11 +8,11 @@
   "summary": "<p><strong>What is this?</strong><br>This is a 3d printed Vinyl Record for decorative purposes. It features the cover of<strong> “IGOR” by Tyler, The Creator </strong>and comes in two sizes: Full Vinyl Size 250mm, and A1 mini size 170mm.<br><br><strong>What Colors are required?</strong><br>You need 3 filaments to print this: <strong>Black, White, and Pink</strong>. It is printed from the bottom up and switches filament 4 times. <strong>It is strongly recommended to use a <u>non-matte</u> White filament</strong>, as we need the semi-translucency to have color gradients. However users have printed with matte and were satisfied with the results, it&#39;s just that the result will be noticeably more bright in greyscale areas and lacking in color shade range.</p><p>Also note that I used a pastel pink which is kinda dull. Maybe use a nice, vibrant pink instead. Please share what you print, I wanna see :)<br><br><strong>How was this made?</strong></p><p>This was made using Hueforge, an ingenius software which utilizes the semi-translucency of most plastic filaments to blend colors between bottom and top layers. On this one specifically I had to <strong>“stack” two different hueforge projects on top of eachother</strong>, so as to have a full color dynamic range in both the portrait and the frame of the album. It&#39;s also really hard to achieve og picture accuracy in hueforge when using colors, or to have part model be black and white, and part colored, so that&#39;s why I split these tasks. <strong>You can see this “stacking” on the last pic I uploaded</strong>, first part starts black, ends white, and then second part adds black again, pink then white. Second part obviously is made transparent in the middle so as to not cover the first part.<br><br><strong>Is AMS required?</strong></p><p>AMS is not required. <strong>If you want to print without AMS</strong>, you must do so as follows: Open with Bambu Slicer and slice. Then, remove the auto-swaps on the sidebar. Add pauses on the following layers, and change filaments manually on the pause during print:</p><p>start with black</p><p>at #8 change to white<br>at #15 change to black<br>at #16 change to pink<br>at #19 change to white</p><p>&nbsp;</p><p><strong>Printing Tips?</strong><br>Clean your build plate! This will eliminate bottom surface imperfections but will also ensure your print sticks well during printing, as large surfaces tend to curve inward and warp. Also, if you want to slice it yourself, make sure to set layer height to 0.08mm, base layer 0.16mm, and infill at 100%<br><br><strong><u>Attribiutions</u></strong><br><u>All rights of the original album art belong to Columbia Records and Tyler, The Creator. Made using Hueforge on Personal License for non-Commercial purposes. Vinyl effect template found on Vecteezy. </u><a target=\"_blank\" rel=\"noopener noreferrer ugc\" href=\"https://makerworld.com/en/models/179493#profileId-396378\"><u>Hueforge profile</u></a><u> found on MakerWorld.</u></p><p><br> </p><p>&nbsp;</p><boostme><boosttitle>Boost Me</boosttitle><boostcontent>If you printed the model and you really like it, consider boosting! And, more importantly, please share what you print in the comments or rating, I love to see the prints!</boostcontent></boostme>",
   "summaryTranslated": "",
   "likeCount": 12,
-  "collectionCount": 18,
+  "collectionCount": 19,
   "shareCount": 0,
   "printCount": 2,
   "commentCount": 3,
-  "downloadCount": 6,
+  "downloadCount": 7,
   "rawModelFileDownloadCount": 0,
   "readCount": 0,
   "tags": [
@@ -62,7 +62,7 @@
     "isFollowed": false,
     "isBlacklist": false,
     "certificated": false,
-    "handle": "pakatsik",
+    "handle": "pakaprints",
     "level": 19,
     "gradeType": 3,
     "canBeSubscribed": false,
@@ -115,7 +115,7 @@
       "summary": "<p><span style=\"background-color: rgb(36,36,36); color: rgb(239,239,240); font-size: 16px\">Special hueforge profile by </span><a target=\"_blank\" rel=\"noopener noreferrer ugc\" href=\"https://makerworld.com/en/models/179493#profileId-396378\">SmashD</a><span style=\"background-color: rgb(36,36,36); color: rgb(239,239,240); font-size: 16px\">. </span><br><span style=\"background-color: rgb(36,36,36); color: rgb(239,239,240); font-size: 16px\">Prints 100% solid and slices fast.</span><br><span style=\"background-color: rgb(36,36,36); color: rgb(239,239,240); font-size: 16px\">0.08mm layer height as is necessary.</span><br><span style=\"background-color: rgb(36,36,36); color: rgb(239,239,240); font-size: 16px\">Make sure to match filaments (Black White and Pink)</span></p>",
       "summaryTranslated": "",
       "createTime": "2025-12-03T20:57:52Z",
-      "updateTime": "2025-12-07T06:00:30Z",
+      "updateTime": "2025-12-08T18:21:52Z",
       "extention": {
         "modelInfo": {
           "auxiliaryPictures": [
@@ -267,7 +267,7 @@
         "isFollowed": false,
         "isBlacklist": false,
         "certificated": false,
-        "handle": "pakatsik",
+        "handle": "pakaprints",
         "level": 19,
         "gradeType": 3,
         "canBeSubscribed": false,
@@ -308,7 +308,7 @@
       "ratingCount": 0,
       "score": 0,
       "publishTime": "2025-12-03T21:09:08Z",
-      "downloadCount": 4,
+      "downloadCount": 5,
       "printCount": 0,
       "isOfficial": false,
       "appCanPrint": true,
@@ -522,7 +522,7 @@
         "isFollowed": false,
         "isBlacklist": false,
         "certificated": false,
-        "handle": "pakatsik",
+        "handle": "pakaprints",
         "level": 19,
         "gradeType": 3,
         "canBeSubscribed": false,
@@ -616,7 +616,7 @@
   "nsfw": false,
   "originals": [],
   "createTime": "2025-12-03T20:57:50Z",
-  "updateTime": "2025-12-08T07:43:14Z",
+  "updateTime": "2025-12-08T18:21:52Z",
   "modelSource": 1,
   "designExtension": {
     "design_setting": {

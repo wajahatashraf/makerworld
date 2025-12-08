@@ -8,11 +8,11 @@
   "summary": "<p>Merry Christmas. These are 80mm diameter Christmas bauble lithophanes that you can either hang on the tree or display on the included bauble stand. They are lit by inexpensive balloon lights that press-fit into the hole in the bauble. I used these lights available from Amazon → <a target=\"_blank\" rel=\"noopener noreferrer ugc\" href=\"https://www.amazon.com/dp/B01FF00TIW?ref=ppx_yo2ov_dt_b_fed_asin_title&amp;th=1\">LINK</a>, but you can use any light up to 15mm in diameter. The hole in the bauble is adjustable on the slicer plate to match your light. These are actual photos of the printed bauble, not enhanced by AI in any way.</p><p>&nbsp;</p><p>See my other spherical lithos at this → <a target=\"_blank\" rel=\"noopener noreferrer ugc\" href=\"https://makerworld.com/en/collections/1204492-spherical-lithophanes\">LINK</a></p><p>&nbsp;</p><p><strong>Printing Instructions</strong></p><p>In order to determine the exact hole size you need for your light, please print the hole guides on plate 2. Printing the hole guide first will allow you to determine the exact size needed for a good press-fit depending on your printer/filament combination. My balloon lights measured 11.1mm with calipers, but I needed to make the hole 11.4mm on my X1C and 11.35mm on my H2D. You can adjust the size of the negative cylinders to the approximate size of your actual lights.</p><figure class=\"image image_resized\" style=\"width: 80.11%\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002077047/design/2025-12-04_cb9edf02f06d1.png\"></figure><p>Once you determine the correct hole size, simply adjust the negative cylinder diameter in the bauble to match.</p><figure class=\"image image_resized\" style=\"width: 80.73%\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002077047/design/2025-12-04_6a7a083c4a862.png\"></figure><p>I used a minimal amount of support to increase adhesion to minimize the chance that it comes off the plate. I lowered the layer height to .1mm for the first and last 6mm to improve quality at the maximum overhang areas of the sphere. Printed in white PLA at .2mm layer height, 100mm/s outer wall diameter, 10 wall loops, 15% rectilinear infill. Prints in about 3hr, ~50g. Print speed settings by object instead of global so you won&#39;t get nozzle warnings when switching to and from multi-nozzle printers (H2D and H2C). I have included all the raw stl&#39;s if you prefer to plate them yourself.</p><figure class=\"image image_resized\" style=\"width: 80.3%\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002077047/design/2025-12-04_8242cc7abe3b78.png\"></figure><p>Thanks for looking! I&#39;m happy to help if you have questions.</p><p>Madmax</p><p><i>Made with Lithophanemaker Desktop</i></p>",
   "summaryTranslated": "",
   "likeCount": 56,
-  "collectionCount": 102,
+  "collectionCount": 104,
   "shareCount": 0,
-  "printCount": 39,
+  "printCount": 44,
   "commentCount": 10,
-  "downloadCount": 86,
+  "downloadCount": 92,
   "rawModelFileDownloadCount": 12,
   "readCount": 0,
   "tags": [
@@ -31,7 +31,7 @@
     "uid": 2612385699,
     "name": "MadMax3D",
     "avatar": "https://public-cdn.bblmw.com/avatar/2612385699/2023-09-09_9e1e85f5d02ce.jpg",
-    "fanCount": 1900,
+    "fanCount": 1903,
     "followCount": 12,
     "isFollowed": false,
     "isBlacklist": false,
@@ -89,7 +89,7 @@
       "summary": "",
       "summaryTranslated": "",
       "createTime": "2025-12-04T19:41:56Z",
-      "updateTime": "2025-12-08T10:16:29Z",
+      "updateTime": "2025-12-08T17:48:39Z",
       "extention": {
         "modelInfo": {
           "auxiliaryPictures": [
@@ -283,7 +283,7 @@
         "uid": 2612385699,
         "name": "MadMax3D",
         "avatar": "https://public-cdn.bblmw.com/avatar/2612385699/2023-09-09_9e1e85f5d02ce.jpg",
-        "fanCount": 1900,
+        "fanCount": 1903,
         "followCount": 12,
         "isFollowed": false,
         "isBlacklist": false,
@@ -317,8 +317,8 @@
       "ratingCount": 1,
       "score": 0.42647560559535996,
       "publishTime": "2025-12-04T19:41:40Z",
-      "downloadCount": 50,
-      "printCount": 23,
+      "downloadCount": 55,
+      "printCount": 26,
       "isOfficial": false,
       "appCanPrint": true,
       "hasZipStl": true,
@@ -558,7 +558,7 @@
         "uid": 2612385699,
         "name": "MadMax3D",
         "avatar": "https://public-cdn.bblmw.com/avatar/2612385699/2023-09-09_9e1e85f5d02ce.jpg",
-        "fanCount": 1900,
+        "fanCount": 1903,
         "followCount": 12,
         "isFollowed": false,
         "isBlacklist": false,
@@ -639,7 +639,7 @@
       "summary": "",
       "summaryTranslated": "",
       "createTime": "2025-12-04T20:09:13Z",
-      "updateTime": "2025-12-08T07:05:00Z",
+      "updateTime": "2025-12-08T11:59:53Z",
       "extention": {
         "modelInfo": {
           "auxiliaryPictures": [
@@ -833,7 +833,7 @@
         "uid": 2612385699,
         "name": "MadMax3D",
         "avatar": "https://public-cdn.bblmw.com/avatar/2612385699/2023-09-09_9e1e85f5d02ce.jpg",
-        "fanCount": 1900,
+        "fanCount": 1903,
         "followCount": 12,
         "isFollowed": false,
         "isBlacklist": false,
@@ -867,8 +867,8 @@
       "ratingCount": 0,
       "score": 0,
       "publishTime": "2025-12-04T20:09:13Z",
-      "downloadCount": 12,
-      "printCount": 6,
+      "downloadCount": 13,
+      "printCount": 7,
       "isOfficial": false,
       "appCanPrint": true,
       "hasZipStl": true,
@@ -914,7 +914,7 @@
       "summary": "",
       "summaryTranslated": "",
       "createTime": "2025-12-04T20:12:29Z",
-      "updateTime": "2025-12-07T16:55:12Z",
+      "updateTime": "2025-12-08T12:31:59Z",
       "extention": {
         "modelInfo": {
           "auxiliaryPictures": [
@@ -1108,7 +1108,7 @@
         "uid": 2612385699,
         "name": "MadMax3D",
         "avatar": "https://public-cdn.bblmw.com/avatar/2612385699/2023-09-09_9e1e85f5d02ce.jpg",
-        "fanCount": 1900,
+        "fanCount": 1903,
         "followCount": 12,
         "isFollowed": false,
         "isBlacklist": false,
@@ -1143,7 +1143,7 @@
       "score": 0,
       "publishTime": "2025-12-04T20:12:29Z",
       "downloadCount": 7,
-      "printCount": 5,
+      "printCount": 6,
       "isOfficial": false,
       "appCanPrint": true,
       "hasZipStl": true,
@@ -1185,7 +1185,7 @@
   "nsfw": false,
   "originals": [],
   "createTime": "2025-12-04T19:41:40Z",
-  "updateTime": "2025-12-08T10:56:33Z",
+  "updateTime": "2025-12-08T17:48:39Z",
   "modelSource": 1,
   "designExtension": {
     "design_setting": {
@@ -1229,7 +1229,7 @@
       {
         "thumbnailName": "Grinch 1 (1).jpeg",
         "thumbnailSize": 27716,
-        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US243d10fd0cf9cc/msfile/2025-12-04_1d34cac19f973.stl.jpeg?at=1765194008&exp=1765197608&key=24e7c33a09ca2273be6641760ef1eb7a&uid=0",
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US243d10fd0cf9cc/msfile/2025-12-04_1d34cac19f973.stl.jpeg?at=1765217223&exp=1765220823&key=0a0395acca559fa638d628114d826456&uid=0",
         "modelName": "Grinch 1 (1).stl",
         "modelSize": 50590084,
         "modelUrl": "",
@@ -1256,7 +1256,7 @@
       {
         "thumbnailName": "Candy Cane 2 (1).jpeg",
         "thumbnailSize": 22410,
-        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US243d10fd0cf9cc/msfile/2025-12-04_ab72c0580758f8.stl.jpeg?at=1765194008&exp=1765197608&key=24e7c33a09ca2273be6641760ef1eb7a&uid=0",
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US243d10fd0cf9cc/msfile/2025-12-04_ab72c0580758f8.stl.jpeg?at=1765217223&exp=1765220823&key=0a0395acca559fa638d628114d826456&uid=0",
         "modelName": "Candy Cane 2 (1).stl",
         "modelSize": 50590084,
         "modelUrl": "",
@@ -1283,7 +1283,7 @@
       {
         "thumbnailName": "Santa 6.jpeg",
         "thumbnailSize": 24157,
-        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US243d10fd0cf9cc/msfile/2025-12-04_0314eb6095c348.stl.jpeg?at=1765194008&exp=1765197608&key=24e7c33a09ca2273be6641760ef1eb7a&uid=0",
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US243d10fd0cf9cc/msfile/2025-12-04_0314eb6095c348.stl.jpeg?at=1765217223&exp=1765220823&key=0a0395acca559fa638d628114d826456&uid=0",
         "modelName": "Santa 6.stl",
         "modelSize": 50590084,
         "modelUrl": "",
@@ -1310,7 +1310,7 @@
       {
         "thumbnailName": "Santa Face 4.jpeg",
         "thumbnailSize": 26317,
-        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US243d10fd0cf9cc/msfile/2025-12-04_20c3e6e00f0c28.stl.jpeg?at=1765194008&exp=1765197608&key=24e7c33a09ca2273be6641760ef1eb7a&uid=0",
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US243d10fd0cf9cc/msfile/2025-12-04_20c3e6e00f0c28.stl.jpeg?at=1765217223&exp=1765220823&key=0a0395acca559fa638d628114d826456&uid=0",
         "modelName": "Santa Face 4.stl",
         "modelSize": 50590084,
         "modelUrl": "",
@@ -1391,7 +1391,7 @@
   },
   "categoryByMakerLab": "",
   "boostInfo": {
-    "total": 3,
+    "total": 4,
     "boostDesignCnt": 0,
     "boostDesignUserCnt": 0,
     "canBoost": false,

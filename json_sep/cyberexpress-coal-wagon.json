@@ -7,13 +7,13 @@
   "coverUrl": "https://makerworld.bblmw.com/makerworld/model/US6519700fa3c970/design/2025-12-04_fbd30f9d9f5d3.png",
   "summary": "<h2>CyberExpress - Coal Wagon &amp; Utility Car (Modular Series)</h2><p>&nbsp;</p><h3>Important note:</h3><blockquote><p>Please note that the scenery depicted in the images is for illustrative purposes only, serving merely as inspiration for the construction possibilities around the wagon. This model exclusively includes the wagon itself, allowing you to focus on creating this central piece and later expanding your diorama or railway layout however your imagination dictates.</p></blockquote><h3>1. What is it?</h3><p>This is the first rolling stock release for the <strong>CyberExpress</strong> ecosystem: a Coal Wagon (Tender) designed to trail immediately behind the steam locomotive. However, thanks to its open-box design, it doubles as a utility wagon perfect for transporting 3D printer &#34;poops&#34; (purge waste), screws, or other small cargo.</p><p>This project is the direct follow-up to the <a target=\"_blank\" rel=\"noopener noreferrer ugc\" href=\"https://makerworld.com/en/models/2040212-cyberexpress-train#profileId-2201073\">CyberExpress Train - Locomotive</a> and is fully compatible with the <strong>Cyberbrick</strong> system.</p><figure class=\"image\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002076324/design/2025-12-04_bae53a49e18328.png\"><figcaption>Exemplo on a brick Christmas Village</figcaption></figure><h3>2. Advantages / Benefits</h3><ul><li><strong>True Modularity:</strong> This project introduces the <strong>Standard Wagon Chassis</strong>. The top body (the coal box) connects to the chassis via magnets, allowing you to swap wagon types in seconds without tools.</li><li><strong>Expandable System:</strong> You can print multiple wagons to increase the length of your train.</li><li><strong>Functional Design:</strong> Designed with a balance of 3D printed parts and essential hardware (screws/washers) to ensure smooth, low-friction rolling.</li><li><strong>Dual Purpose:</strong> Great for a realistic train setup or as a fun &#34;poop collector&#34; for your Bambu Lab printer.</li></ul><figure class=\"table\"><table><tbody><tr><td><figure class=\"image\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002076324/design/2025-12-04_0130a37faca6d.jpg\"></figure></td><td><figure class=\"image\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002076324/design/2025-12-04_c21523026929f.jpg\"></figure></td><td><figure class=\"image\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002076324/design/2025-12-04_c278c8b390a01.jpg\"></figure></td></tr></tbody></table></figure><h3>3. What&#39;s included on the print profile?</h3><ul><li><strong>The Modular Chassis:</strong> The universal base that will be used for future wagons (like the upcoming passenger car).</li><li><strong>The Coal/Utility Body:</strong> The open-top container structure.</li><li><strong>Free-Rolling Wheels:</strong> Specific geometry for non-traction wheels.</li><li><strong>Other accessories</strong></li></ul><h3>4. How to use it?</h3><p>Simply attach the wagon to the rear of your CyberExpress Locomotive using the magnetic coupling system.</p><ul><li><strong>Loading:</strong> Fill it with printed &#34;coal,&#34; candy, or filament waste.</li><li><strong>Chaining:</strong> You can daisy-chain multiple wagons. <i>Note: While this N20 motor in the locomotive has high torque, I recommend testing the limit of how many loaded wagons it can pull. If the train becomes too heavy, you may need to adjust the Cyberbrick code to increase motor power (currently limited to ~40% for a realistic speed).</i></li></ul><h3>5. Compatibility</h3><ul><li><strong>System:</strong> <a target=\"_blank\" rel=\"noopener noreferrer ugc\" href=\"https://makerworld.com/en/models/2040212-cyberexpress-train#profileId-2201073\">CyberExpress Train Ecosystem</a>.</li><li><strong>Tracks:</strong> Compatible with <strong>Gauge 1 (45mm)</strong> tracks (standard for this system).</li><li><strong>Future Proof:</strong> The chassis is compatible with the upcoming Passenger Wagon body, and many others.</li></ul><h3>6. Modularity / Expansion</h3><p>This project is the definition of the <strong>CyberExpress Modular Philosophy</strong>.</p><ul><li><strong>Magnetic Swap:</strong> The connection between the Chassis and the Body uses 2 magnets. This means you can print one chassis and multiple bodies (Coal, Flatbed, Passenger) and swap them instantly.</li><li><strong>Couplers:</strong> Uses magnetic couplers (1 magnet per side). <i>Note: If you plan to build a massive train, I have developed a stronger mechanical coupler. Let me know in the comments if you need it, and I will release it.</i></li></ul><h3>7. Materials used</h3><ul><li><p><strong>PLA Basic:</strong> Recommended for the wheels and body. Unlike the locomotive, these wheels do not require TPU traction tires, as they are free-rolling.</p><p>Alternative:</p><ul><li><strong>PETG or PLA-CF:</strong> Excellent choices for the Chassis for added rigidity.</li></ul></li></ul><blockquote><p><strong>Note on Wheels:</strong> Slight slipping on the rails is normal for these hard plastic wheels, especially when empty. Adding weight (cargo) improves tracking.</p><p><strong>Tip:</strong> For consistent dimensions on functional parts like the axle holes, check my guide on<a target=\"_blank\" rel=\"noopener noreferrer ugc\" href=\"https://designrepcom.com/understanding-dimensional-accuracy-in-3d-printing-8f8ce11cae59\"> Understanding Dimensional Accuracy</a> .</p><p>&nbsp;</p><p>&nbsp;</p></blockquote><h3>8. Print recommendations</h3><ul><li><strong>Nozzle:</strong> 0.4mm is standard, but 0.2mm yields better details for the rivets and siding, some parts, like the wheels the layer height will be 0,12mm.</li><li><p><strong>Flow Calibration:</strong> Essential for the wheels to spin freely on the axles. Guide: Filament Flow Calibration .</p><p>&nbsp;</p></li><li><strong>Filament:</strong> Ensure your filament is dry to prevent stringing on the aesthetic parts.</li></ul><h3>9. Assembly</h3><p>This project requires specific hardware. <strong>Why?</strong> I believe in balanced design. While 100% printed mechanisms are cool, metal hardware offers significantly lower friction and higher durability for moving parts.</p><ul><li><strong>Hardware Required:</strong> M2 Screws, Nuts, and <strong>Washers</strong>.</li><li><strong>Magnets:</strong><ul><li>2x for the Modular Body connection.</li><li>2x for the Couplers (front and back).</li></ul></li><li><strong>Assembly Tip:</strong> Do not forget the <strong>washer</strong> between the wheel and the chassis. This guides the movement and prevents eccentricity/wobbling.</li><li><strong>Lubrication:</strong> A single drop of lubricant oil on the axles will make the movement butter-smooth.</li></ul><figure class=\"image\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002076324/design/2025-12-07_4c2700310daf88.png\"><figcaption>Assembly drawing</figcaption></figure><p>I know the design might be a little intimidating, but it is actually quite simple. The most complex part, which is the installation of the wheels, is exactly similar to what you have already done on the locomotive. The rest is basic and straightforward. <strong>To simplify assembly, and given that there are no functional needs, some parts need to be glued. This allowed for a significant simplification of the printing process and substantially reduced the material spent on supports; it is a compromise that, when used intelligently, allows for better results.</strong><br><u>Reminder:</u> You will need 1 or 2 coupling assemblies; refer to the <a target=\"_blank\" rel=\"noopener noreferrer ugc\" href=\"https://makerworld.com/en/models/2040212-cyberexpress-train#profileId-2201073\">locomotive assembly</a> for more regarding this; it&#39;s the same.</p><h3>10. Design Philosophy &amp; Development</h3><p>This design was heavily influenced by a &#34;consultation&#34; with my son. He suggested we needed a way to transport the &#34;poops&#34; (purge waste) from the printer to &#34;feed the engine&#39;s fire.&#34; It was a brilliant practical application for the model! The project follows my philosophy of “Balanced Engineering”; using 3D printing where it shines (geometry, modularity) and metal hardware where physics dictates (axles, friction reduction).</p><h3>11. Future Vision &amp; Community Input</h3><p>The <strong>passenger wagon</strong> is already in the final stages and will be released very soon (just in time for the holidays!). I am testing the limits of the magnetic couplers. If you print a long train (3+ wagons), please let me know how the magnets hold up!</p><h3>12. Call to Action</h3><p>If you enjoy expanding your railway empire or just need a fun way to collect printer waste, please leave a like and share your makes! Your support keeps this train moving.</p>",
   "summaryTranslated": "",
-  "likeCount": 54,
-  "collectionCount": 85,
+  "likeCount": 55,
+  "collectionCount": 90,
   "shareCount": 0,
   "printCount": 2,
   "commentCount": 1,
-  "downloadCount": 19,
-  "rawModelFileDownloadCount": 1,
+  "downloadCount": 22,
+  "rawModelFileDownloadCount": 2,
   "readCount": 0,
   "tags": [
     "coal",
@@ -35,7 +35,7 @@
     "uid": 3059492201,
     "name": "Jorge Rui",
     "avatar": "https://public-cdn.bblmw.com/avatar/3059492201/2023-08-03_7a61542fe28e88.jpeg",
-    "fanCount": 29662,
+    "fanCount": 29679,
     "followCount": 5,
     "isFollowed": false,
     "isBlacklist": false,
@@ -93,7 +93,7 @@
       "summary": "",
       "summaryTranslated": "",
       "createTime": "2025-12-04T16:13:00Z",
-      "updateTime": "2025-12-08T03:21:03Z",
+      "updateTime": "2025-12-08T16:16:33Z",
       "extention": {
         "modelInfo": {
           "auxiliaryPictures": [
@@ -409,7 +409,7 @@
         "uid": 3059492201,
         "name": "Jorge Rui",
         "avatar": "https://public-cdn.bblmw.com/avatar/3059492201/2023-08-03_7a61542fe28e88.jpeg",
-        "fanCount": 29662,
+        "fanCount": 29679,
         "followCount": 5,
         "isFollowed": false,
         "isBlacklist": false,
@@ -455,7 +455,7 @@
       "ratingCount": 0,
       "score": 0,
       "publishTime": "2025-12-04T16:12:46Z",
-      "downloadCount": 18,
+      "downloadCount": 20,
       "printCount": 2,
       "isOfficial": false,
       "appCanPrint": true,
@@ -533,7 +533,7 @@
   "nsfw": false,
   "originals": [],
   "createTime": "2025-12-04T16:12:46Z",
-  "updateTime": "2025-12-08T10:08:10Z",
+  "updateTime": "2025-12-08T18:03:08Z",
   "modelSource": 1,
   "designExtension": {
     "design_setting": {

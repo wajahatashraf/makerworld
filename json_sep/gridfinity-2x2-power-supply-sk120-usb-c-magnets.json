@@ -7,12 +7,12 @@
   "coverUrl": "https://makerworld.bblmw.com/makerworld/model/US5ca510d869f0c8/design/2025-12-05_b7b0311e412bb.jpg",
   "summary": "<p>I have design a very compact and portable Adjustable Regulated Power Supply compatible with 2x2 gridfinity system and based on sk120 style DC DC Buck converters. </p><boostme><boosttitle>Boost Me</boosttitle><boostcontent>If you like the design and is useful to you please boost it!</boostcontent></boostme><p>Its valid for this DC DC converters you cand find in aliexpress or amazon, like SK120: </p><p>&nbsp;</p><figure class=\"image\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002070358/design/a1f6daa8-989f-4913-ad2e-73d5d1428943.jpg\"></figure><p>&nbsp;</p><p>The idea is to power up using an USB C trigger board or 5.5x2,1 DC connector like this one:</p><figure class=\"image image_resized\" style=\"width: 53.26%\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002070358/design/433be8ba-5267-4d45-983c-e526f53c5f2f.JPG\"></figure><p>&nbsp;</p><p>I designet to use with 6x2mm magnets:</p><figure class=\"image image_resized\" style=\"width: 39.31%\"><img src=\"https://ozfdm.com.au/cdn/shop/files/3_5556bdee-4943-4491-a22f-048e3d4d3df6.png?v=1760588501&amp;width=600\"></figure><p>&nbsp;</p><p>The 2 5.5x2.1 dc conectors allow to use one as an input and the second one as output if you need to conect more electronics with this kind of connector:</p><figure class=\"image\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002070358/design/2025-12-03_ac09e4a96b0ee8.jpeg\"></figure><p>&nbsp;</p><p>I use also 2 female banana style connectors for voltage output:</p><figure class=\"image\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002070358/design/0574d64c-7899-47d2-96c1-9d5deaee7b70.jpg\"></figure><p>&nbsp;</p><p>The PCB for the USB Trigger would pressure fit on the case. </p><p>&nbsp;</p><p>Depending on the tolerances of your printer and your used final parts you may adjust or touch up the holes for perfect fitting. </p><p>&nbsp;</p>",
   "summaryTranslated": "",
-  "likeCount": 37,
+  "likeCount": 38,
   "collectionCount": 83,
   "shareCount": 0,
   "printCount": 6,
   "commentCount": 3,
-  "downloadCount": 20,
+  "downloadCount": 21,
   "rawModelFileDownloadCount": 3,
   "readCount": 0,
   "tags": [
@@ -49,7 +49,7 @@
     "uid": 976210168,
     "name": "LSMORTEP",
     "avatar": "https://public-cdn.bblmw.com/avatar/b127aa70-3a31-11ef-b8df-bdbef6bd5128.jpg",
-    "fanCount": 100,
+    "fanCount": 101,
     "followCount": 91,
     "isFollowed": false,
     "isBlacklist": false,
@@ -107,7 +107,7 @@
       "summary": "",
       "summaryTranslated": "",
       "createTime": "2025-12-02T23:55:03Z",
-      "updateTime": "2025-12-07T09:15:34Z",
+      "updateTime": "2025-12-08T16:53:04Z",
       "extention": {
         "modelInfo": {
           "auxiliaryPictures": [
@@ -270,7 +270,7 @@
         "uid": 976210168,
         "name": "LSMORTEP",
         "avatar": "https://public-cdn.bblmw.com/avatar/b127aa70-3a31-11ef-b8df-bdbef6bd5128.jpg",
-        "fanCount": 100,
+        "fanCount": 101,
         "followCount": 91,
         "isFollowed": false,
         "isBlacklist": false,
@@ -304,7 +304,7 @@
       "ratingCount": 0,
       "score": 0,
       "publishTime": "2025-12-02T23:54:57Z",
-      "downloadCount": 17,
+      "downloadCount": 18,
       "printCount": 6,
       "isOfficial": false,
       "appCanPrint": true,
@@ -382,7 +382,7 @@
   "nsfw": false,
   "originals": [],
   "createTime": "2025-12-02T23:54:56Z",
-  "updateTime": "2025-12-08T06:18:15Z",
+  "updateTime": "2025-12-08T17:00:52Z",
   "modelSource": 1,
   "designExtension": {
     "design_setting": {

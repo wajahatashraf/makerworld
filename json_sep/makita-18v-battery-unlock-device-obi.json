@@ -7,13 +7,13 @@
   "coverUrl": "https://makerworld.bblmw.com/makerworld/model/USfd3613c34989eb/design/2025-12-03_5e361ba3a674b8.jpg",
   "summary": "<p>I designed a simple enclosure that fits an Arduino Nano along with the additional components required to build the OBI (Open Battery Information) device. This device lets you connect to original Makita 18V cordless tool batteries, read their data, and clear error codes.</p><p>&nbsp;</p><p>🛠️Used parts:</p><p>- Arduino Nano: <a target=\"_blank\" rel=\"noopener noreferrer ugc\" href=\"https://shorturl.at/CDrs5\">Link</a>;</p><p>- Makita charger connector: <a target=\"_blank\" rel=\"noopener noreferrer ugc\" href=\"https://shorturl.at/FXyoS\">Link</a>;</p><p>- Spade terminals: <a target=\"_blank\" rel=\"noopener noreferrer ugc\" href=\"https://shorturl.at/iqGX7\">Link</a>;</p><p>- 4,7k ohms 0.25W resistors: <a target=\"_blank\" rel=\"noopener noreferrer ugc\" href=\"https://shorturl.at/FKcI7\">Link</a>.</p><p>&nbsp;</p><p><span style=\"background-color: rgb(255,255,255); color: rgb(13,13,13)\">Here is full DIY build video: </span></p><figure class=\"media\"><oembed url=\"https://youtu.be/kUg9jWvf5FM\"></oembed></figure>",
   "summaryTranslated": "",
-  "likeCount": 7,
-  "collectionCount": 19,
+  "likeCount": 11,
+  "collectionCount": 29,
   "shareCount": 0,
-  "printCount": 1,
+  "printCount": 4,
   "commentCount": 1,
-  "downloadCount": 14,
-  "rawModelFileDownloadCount": 9,
+  "downloadCount": 17,
+  "rawModelFileDownloadCount": 10,
   "readCount": 0,
   "tags": [
     "arduino nano",
@@ -109,7 +109,7 @@
       "summary": "<p>0.2mm layer height, 2 perimeters, enable supports for enclosure. </p><p>Printed in PLA, but you can use other materials too.</p>",
       "summaryTranslated": "",
       "createTime": "2025-12-07T14:15:38Z",
-      "updateTime": "2025-12-08T09:59:25Z",
+      "updateTime": "2025-12-08T16:33:04Z",
       "extention": {
         "modelInfo": {
           "auxiliaryPictures": [
@@ -284,8 +284,8 @@
       "ratingCount": 0,
       "score": 0,
       "publishTime": "2025-12-07T14:15:36Z",
-      "downloadCount": 5,
-      "printCount": 1,
+      "downloadCount": 7,
+      "printCount": 4,
       "isOfficial": false,
       "appCanPrint": true,
       "hasZipStl": true,
@@ -327,7 +327,7 @@
   "nsfw": false,
   "originals": [],
   "createTime": "2025-12-07T14:15:36Z",
-  "updateTime": "2025-12-08T11:17:25Z",
+  "updateTime": "2025-12-08T17:47:01Z",
   "modelSource": 1,
   "designExtension": {
     "design_setting": {
@@ -386,7 +386,7 @@
       {
         "thumbnailName": "OBI ArduinoNano case.jpeg",
         "thumbnailSize": 11600,
-        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USfd3613c34989eb/msfile/2025-12-03_77dc13bd3795e8.stl.jpeg?at=1765192829&exp=1765196429&key=1ee8acfae6fa5dd3cbd2c8122820fd7a&uid=0",
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USfd3613c34989eb/msfile/2025-12-03_77dc13bd3795e8.stl.jpeg?at=1765217342&exp=1765220942&key=b250bc536a67a6281e6f85b8e0db8b89&uid=0",
         "modelName": "OBI ArduinoNano case.stl",
         "modelSize": 82884,
         "modelUrl": "",
@@ -413,7 +413,7 @@
       {
         "thumbnailName": "OBI ArduinoNano lid (multicolor).jpeg",
         "thumbnailSize": 15088,
-        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USfd3613c34989eb/msfile/2025-12-03_45da88b2f5c.stl.jpeg?at=1765192829&exp=1765196429&key=1ee8acfae6fa5dd3cbd2c8122820fd7a&uid=0",
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USfd3613c34989eb/msfile/2025-12-03_45da88b2f5c.stl.jpeg?at=1765217342&exp=1765220942&key=b250bc536a67a6281e6f85b8e0db8b89&uid=0",
         "modelName": "OBI ArduinoNano lid (multicolor).stl",
         "modelSize": 328684,
         "modelUrl": "",
@@ -440,7 +440,7 @@
       {
         "thumbnailName": "OBI ArduinoNano lid (No multicolor).jpeg",
         "thumbnailSize": 15061,
-        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USfd3613c34989eb/msfile/2025-12-03_12c226c71051d.stl.jpeg?at=1765192829&exp=1765196429&key=1ee8acfae6fa5dd3cbd2c8122820fd7a&uid=0",
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USfd3613c34989eb/msfile/2025-12-03_12c226c71051d.stl.jpeg?at=1765217342&exp=1765220942&key=b250bc536a67a6281e6f85b8e0db8b89&uid=0",
         "modelName": "OBI ArduinoNano lid (No multicolor).stl",
         "modelSize": 121884,
         "modelUrl": "",

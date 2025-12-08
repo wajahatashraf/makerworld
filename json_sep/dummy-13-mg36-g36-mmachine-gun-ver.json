@@ -8,11 +8,11 @@
   "summary": "<figure class=\"image\"></figure><p style=\"text-align: center\"><strong>This model represents the squad automatic weapon variant of the G36 series. The prefix “MG” stands for the German word </strong><i><strong>“Maschinengewehr,”</strong></i><strong> meaning “machine gun.” It comes with a heavier barrel, a bipod, and a 100-round drum magazine, while the optic remains the same as the standard version.</strong></p><p style=\"text-align: center\"> </p><p style=\"text-align: center\"> </p><p style=\"text-align: center\"><strong>Please be very careful when removing supports, as the stock section is quite thin and can be easily damaged. The overall print is somewhat challenging, and the bipod also requires extra caution during support removal.</strong><br><strong>Thank you!</strong></p>",
   "summaryTranslated": "",
   "likeCount": 57,
-  "collectionCount": 111,
+  "collectionCount": 114,
   "shareCount": 0,
   "printCount": 11,
   "commentCount": 0,
-  "downloadCount": 45,
+  "downloadCount": 48,
   "rawModelFileDownloadCount": 0,
   "readCount": 0,
   "tags": [
@@ -99,7 +99,7 @@
       "summary": "",
       "summaryTranslated": "",
       "createTime": "2025-12-05T06:47:05Z",
-      "updateTime": "2025-12-08T07:28:55Z",
+      "updateTime": "2025-12-08T17:03:13Z",
       "extention": {
         "modelInfo": {
           "auxiliaryPictures": [
@@ -119,23 +119,18 @@
           },
           "otherCompatibility": [
             {
-              "devModelName": "O1S",
-              "devProductName": "H2S",
+              "devModelName": "C11",
+              "devProductName": "P1P",
               "nozzleDiameter": 0.4
             },
             {
-              "devModelName": "O1C2",
-              "devProductName": "H2C",
+              "devModelName": "C12",
+              "devProductName": "P1S",
               "nozzleDiameter": 0.4
             },
             {
-              "devModelName": "O1E",
-              "devProductName": "H2D Pro",
-              "nozzleDiameter": 0.4
-            },
-            {
-              "devModelName": "N2S",
-              "devProductName": "A1",
+              "devModelName": "N1",
+              "devProductName": "A1 mini",
               "nozzleDiameter": 0.4
             },
             {
@@ -144,8 +139,8 @@
               "nozzleDiameter": 0.4
             },
             {
-              "devModelName": "C12",
-              "devProductName": "P1S",
+              "devModelName": "O1E",
+              "devProductName": "H2D Pro",
               "nozzleDiameter": 0.4
             },
             {
@@ -159,18 +154,23 @@
               "nozzleDiameter": 0.4
             },
             {
-              "devModelName": "N1",
-              "devProductName": "A1 mini",
+              "devModelName": "O1S",
+              "devProductName": "H2S",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "N2S",
+              "devProductName": "A1",
+              "nozzleDiameter": 0.4
+            },
+            {
+              "devModelName": "O1C2",
+              "devProductName": "H2C",
               "nozzleDiameter": 0.4
             },
             {
               "devModelName": "N7",
               "devProductName": "P2S",
-              "nozzleDiameter": 0.4
-            },
-            {
-              "devModelName": "C11",
-              "devProductName": "P1P",
               "nozzleDiameter": 0.4
             }
           ],
@@ -261,7 +261,7 @@
       "ratingCount": 0,
       "score": 0,
       "publishTime": "2025-12-05T06:47:04Z",
-      "downloadCount": 45,
+      "downloadCount": 48,
       "printCount": 11,
       "isOfficial": false,
       "appCanPrint": true,
@@ -304,7 +304,7 @@
   "nsfw": false,
   "originals": [],
   "createTime": "2025-12-05T06:47:04Z",
-  "updateTime": "2025-12-08T09:43:02Z",
+  "updateTime": "2025-12-08T18:02:52Z",
   "modelSource": 1,
   "designExtension": {
     "design_setting": {

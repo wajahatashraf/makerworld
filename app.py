@@ -3,13 +3,14 @@ import psycopg2
 import psycopg2.extras
 import math
 import json
-from datetime import datetime, timedelta
+from datetime import datetime, timezone, timedelta
+import pytz
 
 app = Flask(__name__)
 
 DB_CONFIG = {
     "host": "localhost",
-    "dbname": "freelancing",
+    "dbname": "scraper",
     "user": "postgres",
     "password": "admin123"
 }
@@ -59,9 +60,15 @@ def calculate_metrics(design, scraped_at):
 
     if create_time_str:
         try:
-            # Parse create time
+            # Parse create time and ensure it's offset-aware
             create_time_str = create_time_str.replace('Z', '+00:00')
             create_date = datetime.fromisoformat(create_time_str)
+
+            # Ensure create_date is timezone-aware (UTC)
+            if create_date.tzinfo is None:
+                create_date = create_date.replace(tzinfo=timezone.utc)
+            else:
+                create_date = create_date.astimezone(timezone.utc)
 
             # Use scraped_at if available, otherwise current time
             if scraped_at:
@@ -70,7 +77,13 @@ def calculate_metrics(design, scraped_at):
                 else:
                     current_date = scraped_at
             else:
-                current_date = datetime.utcnow()
+                current_date = datetime.now(timezone.utc)
+
+            # Ensure current_date is timezone-aware
+            if current_date.tzinfo is None:
+                current_date = current_date.replace(tzinfo=timezone.utc)
+            else:
+                current_date = current_date.astimezone(timezone.utc)
 
             # Calculate age in days
             age_days = (current_date - create_date).days
@@ -130,9 +143,15 @@ def analysis():
 
     # Get filter values with defaults
     min_downloads = request.args.get("min_downloads", "0")
-    max_age_days = request.args.get("max_age_days", "")
     min_likes = request.args.get("min_likes", "0")
-    released_last_months = request.args.get("released_last_months", "12")
+    min_comments = request.args.get("min_comments", "0")
+    min_collections = request.args.get("min_collections", "0")
+    max_age_days = request.args.get("max_age_days", "")
+
+    # Date range filters
+    start_date = request.args.get("start_date", "")
+    end_date = request.args.get("end_date", "")
+
     category_filter = request.args.get("category", "")
     tag_filter = request.args.get("tag", "")
 
@@ -153,6 +172,16 @@ def analysis():
         where_conditions.append("(detail_json->'pageProps'->'design'->>'likeCount')::int >= %s")
         params.append(int(min_likes))
 
+    # Minimum comments filter
+    if min_comments and min_comments != "0":
+        where_conditions.append("(detail_json->'pageProps'->'design'->>'commentCount')::int >= %s")
+        params.append(int(min_comments))
+
+    # Minimum collections filter
+    if min_collections and min_collections != "0":
+        where_conditions.append("(detail_json->'pageProps'->'design'->>'collectionCount')::int >= %s")
+        params.append(int(min_collections))
+
     # Category filter - using JSON containment operator
     if category_filter:
         where_conditions.append("detail_json->'pageProps'->'design'->'categories' @> %s::jsonb")
@@ -167,20 +196,25 @@ def analysis():
     # Calculate date for max_age_days filter
     if max_age_days and max_age_days != "":
         try:
-            max_age_date = (datetime.utcnow() - timedelta(days=int(max_age_days))).isoformat()
+            max_age_date = (datetime.now(timezone.utc) - timedelta(days=int(max_age_days))).isoformat()
             where_conditions.append("detail_json->'pageProps'->'design'->>'createTime' >= %s")
             params.append(max_age_date)
         except:
             pass
 
-    # Filter by releases in last X months
-    if released_last_months and released_last_months != "12":
+    # Date range filter (between two dates)
+    if start_date and end_date:
         try:
-            released_since = (datetime.utcnow() - timedelta(days=int(released_last_months) * 30)).isoformat()
+            # Convert dates to ISO format for comparison
+            start_iso = datetime.strptime(start_date, "%Y-%m-%d").isoformat() + "T00:00:00"
+            end_iso = datetime.strptime(end_date, "%Y-%m-%d").isoformat() + "T23:59:59"
+
             where_conditions.append("detail_json->'pageProps'->'design'->>'createTime' >= %s")
-            params.append(released_since)
-        except:
-            pass
+            params.append(start_iso)
+            where_conditions.append("detail_json->'pageProps'->'design'->>'createTime' <= %s")
+            params.append(end_iso)
+        except Exception as e:
+            print(f"Error processing date range: {e}")
 
     # Build the base query
     base_query = """
@@ -246,8 +280,6 @@ def analysis():
         # Calculate metrics
         metrics = calculate_metrics(design, scraped_at)
 
-
-
         # Get cover image
         cover_url = design.get("coverUrl", "")
         if not cover_url:
@@ -286,9 +318,12 @@ def analysis():
     # Pass filter values back to template
     filter_values = {
         "min_downloads": min_downloads,
-        "max_age_days": max_age_days,
         "min_likes": min_likes,
-        "released_last_months": released_last_months,
+        "min_comments": min_comments,
+        "min_collections": min_collections,
+        "max_age_days": max_age_days,
+        "start_date": start_date,
+        "end_date": end_date,
         "category": category_filter,
         "tag": tag_filter
     }

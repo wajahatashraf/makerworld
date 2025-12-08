@@ -7,8 +7,8 @@
   "coverUrl": "https://makerworld.bblmw.com/makerworld/model/US538931e0caa70f/design/2025-12-04_b9e915ac25cb2.gif",
   "summary": "<p>Turn <strong>any photo or logo into a clean 2-color wall plate</strong> directly in the MakerWorld customizer.<br>This OpenSCAD project takes an <strong>SVG file</strong> and turns it into a 3D-printable plate with a any colour base and a raised design on top.</p><h3>🔁 From image to SVG (Spiral / Lines)</h3><p>If you don’t already have an SVG, you can create one in a few seconds:</p><ol><li>Go to <a href=\"www.marjers.com\" rel=\"ugc\"><strong>www.marjers.com</strong></a></li><li>Click <strong>“SVG Spiral / Line Generator”</strong></li><li>Upload <strong>any image</strong> (portrait, logo, pet, text, etc.)</li><li>Choose <strong>Spiral</strong> or <strong>Lines</strong> mode and generate a <strong>SVG</strong></li><li>Download that SVG and upload it here in the MakerWorld customizer (SVG_File)</li></ol><p>You now have a unique, printable line/spiral art plate ready to go.</p><p>&nbsp;</p><figure class=\"image image_resized\" style=\"width: 41.53%\"><img src=\"https://makerworld.bblmw.com/makerworld/model/DSM00000002075641/design/2025-12-04_012c755fa40b6.gif\"></figure><h3>🧱 What this customizer does</h3><ul><li>Uses your <strong>SVG</strong> as the main artwork</li><li>Creates a <strong>base</strong> (disc, square, or SVG-shaped outline)</li><li>Adds a <strong>raised layer</strong> on top with your design</li><li>Lets you tweak:<ul><li>Overall size (never smaller than <strong>150 mm</strong>)</li><li><strong>Base shape:</strong> Disc / Square / SVG outline</li><li>Base thickness</li><li>Top (SVG) thickness</li><li>SVG scale &amp; X/Y offset</li><li>Line “fattening” (make thin lines more printable)</li><li>Extra margin around the SVG when using the <strong>SVG-shaped</strong> mode</li></ul></li></ul><p>Perfect for:</p><ul><li><strong>Personalized gifts</strong></li><li>Minimal wall art</li><li>Custom portraits</li><li>Logos and signage</li><li>Simple “flat lithophane-style” prints without needing real lithophanes</li></ul><h3>🎨 Printing tips</h3><ul><li>Print the base in <strong>white</strong> and the SVG layer in <strong>a darker colour</strong></li><li>For 2-color result on a single extruder:<ul><li>Slice with a <strong>pause at height</strong> just before the SVG layer starts,</li><li>Swap to a darker filament for the top.</li></ul></li><li>If very fine lines vanish in your slicer, increase <strong>SVG_Fatten</strong> a little.</li></ul><p>Have fun turning your favourite images into clean, bold 3D-printable SVG art!</p>",
   "summaryTranslated": "",
-  "likeCount": 192,
-  "collectionCount": 370,
+  "likeCount": 193,
+  "collectionCount": 372,
   "shareCount": 0,
   "printCount": 22,
   "commentCount": 26,
@@ -572,7 +572,7 @@
   "nsfw": false,
   "originals": [],
   "createTime": "2025-12-04T12:17:32Z",
-  "updateTime": "2025-12-08T11:17:14Z",
+  "updateTime": "2025-12-08T11:36:58Z",
   "modelSource": 1,
   "designExtension": {
     "design_setting": {
@@ -641,7 +641,7 @@
       {
         "thumbnailName": "spiralbetty.jpeg",
         "thumbnailSize": 6088,
-        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US538931e0caa70f/msfile/2025-12-04_7982a8a77f806.scad.jpeg?at=1765192666&exp=1765196266&key=958f2682d84051ce1205c92fa8c3829f&uid=0",
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/US538931e0caa70f/msfile/2025-12-04_7982a8a77f806.scad.jpeg?at=1765193936&exp=1765197536&key=4d848d09e2cb78e21fd8de16047b1f78&uid=0",
         "modelName": "generator.scad",
         "modelSize": 4341,
         "modelUrl": "",
@@ -4922,7 +4922,7 @@
   },
   "isAlreadyRedeemed": false,
   "isExclusive": true,
-  "designCustomizeCount": 1137,
+  "designCustomizeCount": 1139,
   "customizedByMakerLab": true,
   "contest": {
     "contestId": 0,
@@ -4934,7 +4934,7 @@
   },
   "categoryByMakerLab": "Parametric Model Maker",
   "boostInfo": {
-    "total": 2,
+    "total": 3,
     "boostDesignCnt": 0,
     "boostDesignUserCnt": 0,
     "canBoost": false,

@@ -7,8 +7,8 @@
   "coverUrl": "https://makerworld.bblmw.com/makerworld/model/USc85d8d50a8b310/design/2025-11-29_8cc0abdb38f03.jpeg",
   "summary": "<p><strong>Parametric 3-Way Connector (OpenSCAD + 4 geometry variants)</strong></p><p>&nbsp;</p><p>A fully customizable 3-way connector for rods/dowels — ideal for modular builds, STEM projects, prototyping, construction toys, fixtures, and quick experimental joining.</p><p>&nbsp;</p><p>The OpenSCAD source is included so you can tune dimensions to your use case:</p><ul><li><strong>Rod/dowel diameter (parametric)</strong></li><li><strong>Wall width / thickness</strong></li><li><strong>Overall scale</strong></li><li><strong>4 geometry variants included:</strong><br>▸ Flat bottom<br>▸ Flat bottom + ribs<br>▸ Rounded bottom<br>▸ Rounded bottom + ribs</li></ul><h3>Strength &amp; Printability</h3><p>The <strong>flat-bottom versions are structurally the strongest</strong> and also the easiest to print — great bed adhesion + no supports required.<br>Variants with <strong>ribs add additional stiffness and load capacity</strong>, especially useful for mechanical/structural applications and longer lever arms.</p><p>Rounded versions look visually cleaner, but may require supports depending on printer tuning.</p><h3>Printing Recommendations</h3><ul><li><strong>Orientation:</strong> flat face on the build plate for flat variants</li><li><strong>Supports:</strong> none for flat variants, normal snug support for rounded bottom variants, brim for smaller connectors for better bed adhesion</li><li><strong>Layer height:</strong> 0.16–0.24 mm</li><li><strong>Perimeters:</strong> 3–4+ for toughness</li><li><strong>Infill:</strong> 15–40% (gyroid or grid ideal)</li><li><strong>Material:</strong> PLA OK, PETG recommended for high stress</li></ul><h3>Share + Boost 🔥</h3><p>If you print or modify this connector — <strong>share your makes!</strong><br>I’d love to see your diameters, wall thickness experiments, multi-connector builds and real-world uses.</p><p>And if this model helps you — <strong>a Boost makes a huge difference 💛</strong><br>More feedback = more connector variants coming.</p><p>&nbsp;</p><boostme><boosttitle>Boost Me</boosttitle><boostcontent>Boost if this connector helped your build! 🔥</boostcontent></boostme>",
   "summaryTranslated": "",
-  "likeCount": 743,
-  "collectionCount": 1613,
+  "likeCount": 744,
+  "collectionCount": 1620,
   "shareCount": 0,
   "printCount": 41,
   "commentCount": 8,
@@ -2035,7 +2035,7 @@
   "nsfw": false,
   "originals": [],
   "createTime": "2025-12-01T12:25:18Z",
-  "updateTime": "2025-12-08T11:14:07Z",
+  "updateTime": "2025-12-08T11:35:21Z",
   "modelSource": 1,
   "designExtension": {
     "design_setting": {
@@ -2125,7 +2125,7 @@
           {
             "thumbnailName": "rod_diameter_6mm.jpeg",
             "thumbnailSize": 27995,
-            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USc85d8d50a8b310/msfile/2025-11-29_2a1c00a74b19d.stl.jpeg?at=1765192655&exp=1765196255&key=a97aaecaf3403a689e8b02c603e2420e&uid=0",
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USc85d8d50a8b310/msfile/2025-11-29_2a1c00a74b19d.stl.jpeg?at=1765193928&exp=1765197528&key=34d7f13eaa7c9aeb9bea65d72cb0fb50&uid=0",
             "modelName": "rod_diameter_6mm.stl",
             "modelSize": 225084,
             "modelUrl": "",
@@ -2152,7 +2152,7 @@
           {
             "thumbnailName": "rod_diameter_8mm.jpeg",
             "thumbnailSize": 28204,
-            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USc85d8d50a8b310/msfile/2025-11-29_6265a00109ad18.stl.jpeg?at=1765192655&exp=1765196255&key=a97aaecaf3403a689e8b02c603e2420e&uid=0",
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USc85d8d50a8b310/msfile/2025-11-29_6265a00109ad18.stl.jpeg?at=1765193928&exp=1765197528&key=34d7f13eaa7c9aeb9bea65d72cb0fb50&uid=0",
             "modelName": "rod_diameter_8mm.stl",
             "modelSize": 229284,
             "modelUrl": "",
@@ -2179,7 +2179,7 @@
           {
             "thumbnailName": "rod_diameter_10mm.jpeg",
             "thumbnailSize": 28037,
-            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USc85d8d50a8b310/msfile/2025-11-29_2ee21cdbaeb6b8.stl.jpeg?at=1765192655&exp=1765196255&key=a97aaecaf3403a689e8b02c603e2420e&uid=0",
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USc85d8d50a8b310/msfile/2025-11-29_2ee21cdbaeb6b8.stl.jpeg?at=1765193928&exp=1765197528&key=34d7f13eaa7c9aeb9bea65d72cb0fb50&uid=0",
             "modelName": "rod_diameter_10mm.stl",
             "modelSize": 236084,
             "modelUrl": "",
@@ -2206,7 +2206,7 @@
           {
             "thumbnailName": "rod_diameter_12mm.jpeg",
             "thumbnailSize": 28011,
-            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USc85d8d50a8b310/msfile/2025-11-29_20980c6a6c58.stl.jpeg?at=1765192655&exp=1765196255&key=a97aaecaf3403a689e8b02c603e2420e&uid=0",
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USc85d8d50a8b310/msfile/2025-11-29_20980c6a6c58.stl.jpeg?at=1765193928&exp=1765197528&key=34d7f13eaa7c9aeb9bea65d72cb0fb50&uid=0",
             "modelName": "rod_diameter_12mm.stl",
             "modelSize": 227884,
             "modelUrl": "",
@@ -2233,7 +2233,7 @@
           {
             "thumbnailName": "rod_diameter_15mm.jpeg",
             "thumbnailSize": 28162,
-            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USc85d8d50a8b310/msfile/2025-11-29_3985db7484bf48.stl.jpeg?at=1765192655&exp=1765196255&key=a97aaecaf3403a689e8b02c603e2420e&uid=0",
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USc85d8d50a8b310/msfile/2025-11-29_3985db7484bf48.stl.jpeg?at=1765193928&exp=1765197528&key=34d7f13eaa7c9aeb9bea65d72cb0fb50&uid=0",
             "modelName": "rod_diameter_15mm.stl",
             "modelSize": 229484,
             "modelUrl": "",
@@ -2260,7 +2260,7 @@
           {
             "thumbnailName": "rod_diameter_20mm.jpeg",
             "thumbnailSize": 28174,
-            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USc85d8d50a8b310/msfile/2025-11-29_41e6d54e0fc3e8.stl.jpeg?at=1765192655&exp=1765196255&key=a97aaecaf3403a689e8b02c603e2420e&uid=0",
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USc85d8d50a8b310/msfile/2025-11-29_41e6d54e0fc3e8.stl.jpeg?at=1765193928&exp=1765197528&key=34d7f13eaa7c9aeb9bea65d72cb0fb50&uid=0",
             "modelName": "rod_diameter_20mm.stl",
             "modelSize": 239184,
             "modelUrl": "",
@@ -2315,7 +2315,7 @@
           {
             "thumbnailName": "rod_diameter_10mm.jpeg",
             "thumbnailSize": 27138,
-            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USc85d8d50a8b310/msfile/2025-11-29_08865ebb5d354.stl.jpeg?at=1765192655&exp=1765196255&key=a97aaecaf3403a689e8b02c603e2420e&uid=0",
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USc85d8d50a8b310/msfile/2025-11-29_08865ebb5d354.stl.jpeg?at=1765193928&exp=1765197528&key=34d7f13eaa7c9aeb9bea65d72cb0fb50&uid=0",
             "modelName": "rod_diameter_10mm.stl",
             "modelSize": 178484,
             "modelUrl": "",
@@ -2342,7 +2342,7 @@
           {
             "thumbnailName": "rod_diameter_6mm.jpeg",
             "thumbnailSize": 27224,
-            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USc85d8d50a8b310/msfile/2025-11-29_49baea760f668.stl.jpeg?at=1765192655&exp=1765196255&key=a97aaecaf3403a689e8b02c603e2420e&uid=0",
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USc85d8d50a8b310/msfile/2025-11-29_49baea760f668.stl.jpeg?at=1765193928&exp=1765197528&key=34d7f13eaa7c9aeb9bea65d72cb0fb50&uid=0",
             "modelName": "rod_diameter_6mm.stl",
             "modelSize": 178884,
             "modelUrl": "",
@@ -2369,7 +2369,7 @@
           {
             "thumbnailName": "rod_diameter_8mm.jpeg",
             "thumbnailSize": 27428,
-            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USc85d8d50a8b310/msfile/2025-11-29_a9b3eb050ddca.stl.jpeg?at=1765192655&exp=1765196255&key=a97aaecaf3403a689e8b02c603e2420e&uid=0",
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USc85d8d50a8b310/msfile/2025-11-29_a9b3eb050ddca.stl.jpeg?at=1765193928&exp=1765197528&key=34d7f13eaa7c9aeb9bea65d72cb0fb50&uid=0",
             "modelName": "rod_diameter_8mm.stl",
             "modelSize": 178884,
             "modelUrl": "",
@@ -2396,7 +2396,7 @@
           {
             "thumbnailName": "rod_diameter_12mm.jpeg",
             "thumbnailSize": 27130,
-            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USc85d8d50a8b310/msfile/2025-11-29_dc2eb744c1eed.stl.jpeg?at=1765192655&exp=1765196255&key=a97aaecaf3403a689e8b02c603e2420e&uid=0",
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USc85d8d50a8b310/msfile/2025-11-29_dc2eb744c1eed.stl.jpeg?at=1765193928&exp=1765197528&key=34d7f13eaa7c9aeb9bea65d72cb0fb50&uid=0",
             "modelName": "rod_diameter_12mm.stl",
             "modelSize": 178684,
             "modelUrl": "",
@@ -2423,7 +2423,7 @@
           {
             "thumbnailName": "rod_diameter_15mm.jpeg",
             "thumbnailSize": 27210,
-            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USc85d8d50a8b310/msfile/2025-11-29_8b1ef74464b6a8.stl.jpeg?at=1765192655&exp=1765196255&key=a97aaecaf3403a689e8b02c603e2420e&uid=0",
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USc85d8d50a8b310/msfile/2025-11-29_8b1ef74464b6a8.stl.jpeg?at=1765193928&exp=1765197528&key=34d7f13eaa7c9aeb9bea65d72cb0fb50&uid=0",
             "modelName": "rod_diameter_15mm.stl",
             "modelSize": 179684,
             "modelUrl": "",
@@ -2450,7 +2450,7 @@
           {
             "thumbnailName": "rod_diameter_20mm.jpeg",
             "thumbnailSize": 27131,
-            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USc85d8d50a8b310/msfile/2025-11-29_7f3e95395a3b.stl.jpeg?at=1765192655&exp=1765196255&key=a97aaecaf3403a689e8b02c603e2420e&uid=0",
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USc85d8d50a8b310/msfile/2025-11-29_7f3e95395a3b.stl.jpeg?at=1765193928&exp=1765197528&key=34d7f13eaa7c9aeb9bea65d72cb0fb50&uid=0",
             "modelName": "rod_diameter_20mm.stl",
             "modelSize": 179484,
             "modelUrl": "",
@@ -2505,7 +2505,7 @@
           {
             "thumbnailName": "rod_diameter_6mm.jpeg",
             "thumbnailSize": 40010,
-            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USc85d8d50a8b310/msfile/2025-11-29_15c569a7ada87.stl.jpeg?at=1765192655&exp=1765196255&key=a97aaecaf3403a689e8b02c603e2420e&uid=0",
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USc85d8d50a8b310/msfile/2025-11-29_15c569a7ada87.stl.jpeg?at=1765193928&exp=1765197528&key=34d7f13eaa7c9aeb9bea65d72cb0fb50&uid=0",
             "modelName": "rod_diameter_6mm.stl",
             "modelSize": 330684,
             "modelUrl": "",
@@ -2532,7 +2532,7 @@
           {
             "thumbnailName": "rod_diameter_8mm.jpeg",
             "thumbnailSize": 39286,
-            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USc85d8d50a8b310/msfile/2025-11-29_82053a44dc5b3.stl.jpeg?at=1765192655&exp=1765196255&key=a97aaecaf3403a689e8b02c603e2420e&uid=0",
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USc85d8d50a8b310/msfile/2025-11-29_82053a44dc5b3.stl.jpeg?at=1765193928&exp=1765197528&key=34d7f13eaa7c9aeb9bea65d72cb0fb50&uid=0",
             "modelName": "rod_diameter_8mm.stl",
             "modelSize": 334084,
             "modelUrl": "",
@@ -2559,7 +2559,7 @@
           {
             "thumbnailName": "rod_diameter_10mm.jpeg",
             "thumbnailSize": 39094,
-            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USc85d8d50a8b310/msfile/2025-11-29_28476bf32807.stl.jpeg?at=1765192655&exp=1765196255&key=a97aaecaf3403a689e8b02c603e2420e&uid=0",
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USc85d8d50a8b310/msfile/2025-11-29_28476bf32807.stl.jpeg?at=1765193928&exp=1765197528&key=34d7f13eaa7c9aeb9bea65d72cb0fb50&uid=0",
             "modelName": "rod_diameter_10mm.stl",
             "modelSize": 341884,
             "modelUrl": "",
@@ -2586,7 +2586,7 @@
           {
             "thumbnailName": "rod_diameter_12mm.jpeg",
             "thumbnailSize": 38803,
-            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USc85d8d50a8b310/msfile/2025-11-29_edefb43c4c5eb8.stl.jpeg?at=1765192655&exp=1765196255&key=a97aaecaf3403a689e8b02c603e2420e&uid=0",
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USc85d8d50a8b310/msfile/2025-11-29_edefb43c4c5eb8.stl.jpeg?at=1765193928&exp=1765197528&key=34d7f13eaa7c9aeb9bea65d72cb0fb50&uid=0",
             "modelName": "rod_diameter_12mm.stl",
             "modelSize": 333084,
             "modelUrl": "",
@@ -2613,7 +2613,7 @@
           {
             "thumbnailName": "rod_diameter_15mm.jpeg",
             "thumbnailSize": 38062,
-            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USc85d8d50a8b310/msfile/2025-11-29_db9075f2c02ee8.stl.jpeg?at=1765192655&exp=1765196255&key=a97aaecaf3403a689e8b02c603e2420e&uid=0",
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USc85d8d50a8b310/msfile/2025-11-29_db9075f2c02ee8.stl.jpeg?at=1765193928&exp=1765197528&key=34d7f13eaa7c9aeb9bea65d72cb0fb50&uid=0",
             "modelName": "rod_diameter_15mm.stl",
             "modelSize": 333684,
             "modelUrl": "",
@@ -2640,7 +2640,7 @@
           {
             "thumbnailName": "rod_diameter_20mm.jpeg",
             "thumbnailSize": 37316,
-            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USc85d8d50a8b310/msfile/2025-11-29_0877fff21edd9.stl.jpeg?at=1765192655&exp=1765196255&key=a97aaecaf3403a689e8b02c603e2420e&uid=0",
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USc85d8d50a8b310/msfile/2025-11-29_0877fff21edd9.stl.jpeg?at=1765193928&exp=1765197528&key=34d7f13eaa7c9aeb9bea65d72cb0fb50&uid=0",
             "modelName": "rod_diameter_20mm.stl",
             "modelSize": 344384,
             "modelUrl": "",
@@ -2695,7 +2695,7 @@
           {
             "thumbnailName": "rod_diameter_6mm.jpeg",
             "thumbnailSize": 38568,
-            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USc85d8d50a8b310/msfile/2025-11-29_dc6924fd9d4e6.stl.jpeg?at=1765192655&exp=1765196255&key=a97aaecaf3403a689e8b02c603e2420e&uid=0",
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USc85d8d50a8b310/msfile/2025-11-29_dc6924fd9d4e6.stl.jpeg?at=1765193928&exp=1765197528&key=34d7f13eaa7c9aeb9bea65d72cb0fb50&uid=0",
             "modelName": "rod_diameter_6mm.stl",
             "modelSize": 284484,
             "modelUrl": "",
@@ -2722,7 +2722,7 @@
           {
             "thumbnailName": "rod_diameter_8mm.jpeg",
             "thumbnailSize": 37909,
-            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USc85d8d50a8b310/msfile/2025-11-29_73d744a3e92aa.stl.jpeg?at=1765192655&exp=1765196255&key=a97aaecaf3403a689e8b02c603e2420e&uid=0",
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USc85d8d50a8b310/msfile/2025-11-29_73d744a3e92aa.stl.jpeg?at=1765193928&exp=1765197528&key=34d7f13eaa7c9aeb9bea65d72cb0fb50&uid=0",
             "modelName": "rod_diameter_8mm.stl",
             "modelSize": 283684,
             "modelUrl": "",
@@ -2749,7 +2749,7 @@
           {
             "thumbnailName": "rod_diameter_10mm.jpeg",
             "thumbnailSize": 37576,
-            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USc85d8d50a8b310/msfile/2025-11-29_b124336fb652b8.stl.jpeg?at=1765192655&exp=1765196255&key=a97aaecaf3403a689e8b02c603e2420e&uid=0",
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USc85d8d50a8b310/msfile/2025-11-29_b124336fb652b8.stl.jpeg?at=1765193928&exp=1765197528&key=34d7f13eaa7c9aeb9bea65d72cb0fb50&uid=0",
             "modelName": "rod_diameter_10mm.stl",
             "modelSize": 284284,
             "modelUrl": "",
@@ -2776,7 +2776,7 @@
           {
             "thumbnailName": "rod_diameter_12mm.jpeg",
             "thumbnailSize": 37353,
-            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USc85d8d50a8b310/msfile/2025-11-29_7f090f14b3e78.stl.jpeg?at=1765192655&exp=1765196255&key=a97aaecaf3403a689e8b02c603e2420e&uid=0",
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USc85d8d50a8b310/msfile/2025-11-29_7f090f14b3e78.stl.jpeg?at=1765193928&exp=1765197528&key=34d7f13eaa7c9aeb9bea65d72cb0fb50&uid=0",
             "modelName": "rod_diameter_12mm.stl",
             "modelSize": 283884,
             "modelUrl": "",
@@ -2803,7 +2803,7 @@
           {
             "thumbnailName": "rod_diameter_15mm.jpeg",
             "thumbnailSize": 36502,
-            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USc85d8d50a8b310/msfile/2025-11-29_1627f9d154d1a8.stl.jpeg?at=1765192655&exp=1765196255&key=a97aaecaf3403a689e8b02c603e2420e&uid=0",
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USc85d8d50a8b310/msfile/2025-11-29_1627f9d154d1a8.stl.jpeg?at=1765193928&exp=1765197528&key=34d7f13eaa7c9aeb9bea65d72cb0fb50&uid=0",
             "modelName": "rod_diameter_15mm.stl",
             "modelSize": 283884,
             "modelUrl": "",
@@ -2830,7 +2830,7 @@
           {
             "thumbnailName": "rod_diameter_20mm.jpeg",
             "thumbnailSize": 35804,
-            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USc85d8d50a8b310/msfile/2025-11-29_87bf0c714068f.stl.jpeg?at=1765192655&exp=1765196255&key=a97aaecaf3403a689e8b02c603e2420e&uid=0",
+            "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USc85d8d50a8b310/msfile/2025-11-29_87bf0c714068f.stl.jpeg?at=1765193928&exp=1765197528&key=34d7f13eaa7c9aeb9bea65d72cb0fb50&uid=0",
             "modelName": "rod_diameter_20mm.stl",
             "modelSize": 284684,
             "modelUrl": "",
@@ -2859,7 +2859,7 @@
       {
         "thumbnailName": "3-way-connector.jpeg",
         "thumbnailSize": 28036,
-        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USc85d8d50a8b310/msfile/2025-11-29_a8a3b7b5bda858.scad.jpeg?at=1765192655&exp=1765196255&key=a97aaecaf3403a689e8b02c603e2420e&uid=0",
+        "thumbnailUrl": "https://makerworld.bblmw.com/makerworld/model/USc85d8d50a8b310/msfile/2025-11-29_a8a3b7b5bda858.scad.jpeg?at=1765193928&exp=1765197528&key=34d7f13eaa7c9aeb9bea65d72cb0fb50&uid=0",
         "modelName": "3-way-connector.scad",
         "modelSize": 3128,
         "modelUrl": "",
@@ -2928,7 +2928,7 @@
   },
   "isAlreadyRedeemed": false,
   "isExclusive": true,
-  "designCustomizeCount": 674,
+  "designCustomizeCount": 676,
   "customizedByMakerLab": true,
   "contest": {
     "contestId": 0,

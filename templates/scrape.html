@@ -3,16 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Scraper Dashboard | MakerWorld</title>
+    <title>Category Scraper | MakerWorld</title>
 
     <!-- Bootstrap 5 -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
 
     <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-
-    <!-- Google Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
     <style>
         :root {
@@ -30,18 +27,11 @@
             --info-color: #3b82f6;
         }
 
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
         body {
             font-family: 'Inter', sans-serif;
             background: var(--dark-bg);
             color: var(--text-primary);
             min-height: 100vh;
-            overflow-x: hidden;
         }
 
         .background-pattern {
@@ -104,10 +94,6 @@
         .btn-modern:hover {
             transform: translateY(-3px);
             box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
-        }
-
-        .btn-modern:active {
-            transform: translateY(-1px);
         }
 
         .btn-primary-modern {
@@ -255,22 +241,75 @@
             opacity: 0.8;
         }
 
+        .category-select-container {
+            max-height: 400px;
+            overflow-y: auto;
+            padding: 15px;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 10px;
+            margin-bottom: 20px;
+        }
+
+        .category-group {
+            margin-bottom: 20px;
+            padding-bottom: 15px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .category-group:last-child {
+            border-bottom: none;
+        }
+
+        .category-group-title {
+            font-weight: 600;
+            font-size: 1.1rem;
+            margin-bottom: 10px;
+            color: var(--text-primary);
+            padding: 8px 12px;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 8px;
+        }
+
+        .subcategory-option {
+            padding: 8px 15px;
+            margin: 3px 0;
+            background: rgba(255, 255, 255, 0.03);
+            border-radius: 6px;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .subcategory-option:hover {
+            background: rgba(255, 255, 255, 0.08);
+        }
+
+        .subcategory-option.selected {
+            background: rgba(59, 130, 246, 0.2);
+            border-left: 3px solid var(--info-color);
+        }
+
+        .select-all-btn {
+            margin-right: 10px;
+            padding: 5px 15px;
+            font-size: 0.85rem;
+        }
+
         /* Custom scrollbar */
-        .log-container::-webkit-scrollbar {
+        ::-webkit-scrollbar {
             width: 8px;
         }
 
-        .log-container::-webkit-scrollbar-track {
+        ::-webkit-scrollbar-track {
             background: rgba(255, 255, 255, 0.05);
             border-radius: 10px;
         }
 
-        .log-container::-webkit-scrollbar-thumb {
+        ::-webkit-scrollbar-thumb {
             background: rgba(255, 255, 255, 0.2);
             border-radius: 10px;
         }
 
-        .log-container::-webkit-scrollbar-thumb:hover {
+        ::-webkit-scrollbar-thumb:hover {
             background: rgba(255, 255, 255, 0.3);
         }
     </style>
@@ -305,8 +344,9 @@
             <div class="col-lg-10">
                 <!-- Header -->
                 <div class="text-center mb-5">
-                    <h1 class="display-5 fw-bold mb-3">Scraper Dashboard</h1>
-                    <p class="text-secondary fs-5">Monitor and control the MakerWorld data collection process</p>
+                    <h1 class="display-5 fw-bold mb-3">Category Scraper</h1>
+                    <p class="text-secondary fs-5">Select sub-categories to scrape. Files will be saved in: <code>json_parent/subcategory/</code></p>
+                    <p class="text-warning"><small>Example: <code>json_3d-printer/3d-printer-accessories/</code></small></p>
                 </div>
 
                 <!-- Stats Row -->
@@ -332,10 +372,10 @@
                     <div class="col-md-3">
                         <div class="glass-card stats-card">
                             <div class="icon-large">
-                                <i class="fas fa-file gradient-text"></i>
+                                <i class="fas fa-folder gradient-text"></i>
                             </div>
-                            <div class="stats-value" id="filesSaved">0</div>
-                            <div class="stats-label">Files Saved</div>
+                            <div class="stats-value" id="selectedCategories">0</div>
+                            <div class="stats-label">Selected</div>
                         </div>
                     </div>
                     <div class="col-md-3">
@@ -349,33 +389,49 @@
                     </div>
                 </div>
 
-                <!-- Control Panel -->
+                <!-- Category Selection -->
                 <div class="glass-card p-4 mb-5">
-                    <div class="row align-items-center">
-                        <div class="col-md-8">
-                            <h4 class="fw-bold mb-2">Scraper Control</h4>
-                            <p class="text-secondary mb-0">Start or stop the data collection process. The scraper will fetch models in batches of 20.</p>
-                        </div>
-                        <div class="col-md-4 text-end">
-                            <div class="d-flex justify-content-end align-items-center gap-3">
-                                <div class="status-indicator {% if running %}status-running{% else %}status-stopped{% endif %}">
-                                    <span class="pulse {% if running %}pulse-running{% else %}pulse-stopped{% endif %}"></span>
-                                    {% if running %}Running{% else %}Stopped{% endif %}
-                                </div>
-
-                                <form method="POST" class="d-inline">
-                                    <button type="submit" class="btn btn-modern btn-primary-modern" {% if running %}disabled{% endif %}>
-                                        <i class="fas fa-play"></i>
-                                        {% if running %}Running...{% else %}Start Scraping{% endif %}
-                                    </button>
-                                </form>
-
-                                <button id="stopBtn" class="btn btn-modern btn-danger-modern" {% if not running %}disabled{% endif %}>
-                                    <i class="fas fa-stop"></i> Stop
-                                </button>
-                            </div>
+                    <div class="d-flex justify-content-between align-items-center mb-4">
+                        <h4 class="fw-bold mb-0">Select Categories to Scrape</h4>
+                        <div>
+                            <button class="btn btn-sm btn-outline-light select-all-btn" id="selectAll">
+                                <i class="fas fa-check-double me-1"></i>Select All
+                            </button>
+                            <button class="btn btn-sm btn-outline-light select-all-btn" id="deselectAll">
+                                <i class="fas fa-times me-1"></i>Deselect All
+                            </button>
                         </div>
                     </div>
+
+                    <form id="categoryForm">
+                        <div class="category-select-container" id="categoryContainer">
+                            <!-- Categories will be loaded here by JavaScript -->
+                            <div class="text-center py-5">
+                                <div class="spinner-border text-primary" role="status">
+                                    <span class="visually-hidden">Loading categories...</span>
+                                </div>
+                                <p class="mt-3 text-secondary">Loading categories...</p>
+                            </div>
+                        </div>
+
+                        <div class="mt-4">
+                            <div class="d-flex justify-content-between align-items-center">
+                                <div class="status-indicator status-stopped" id="statusIndicator">
+                                    <span class="pulse pulse-stopped"></span>
+                                    Stopped
+                                </div>
+
+                                <div class="d-flex gap-3">
+                                    <button type="submit" class="btn btn-modern btn-primary-modern" id="startBtn">
+                                        <i class="fas fa-play"></i> Start Scraping
+                                    </button>
+                                    <button type="button" class="btn btn-modern btn-danger-modern" id="stopBtn" disabled>
+                                        <i class="fas fa-stop"></i> Stop
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </form>
 
                     <!-- Progress Bar -->
                     <div class="mt-4">
@@ -411,7 +467,6 @@
                     </div>
 
                     <div class="log-container" id="logContainer">
-                        <!-- Logs will be populated here via JavaScript -->
                         <div class="log-entry text-center text-secondary py-5" id="noLogsMessage">
                             <i class="fas fa-stream fa-3x mb-3"></i>
                             <p>Logs will appear here when scraper is running</p>
@@ -421,7 +476,7 @@
                     <div class="mt-3 d-flex justify-content-between">
                         <small class="text-secondary">
                             <i class="fas fa-info-circle me-1"></i>
-                            Logs update in real-time. Green = success, Red = error, Blue = info, Yellow = warning
+                            Files will be saved to: <code>json_parent-category/sub-category/</code>
                         </small>
                         <small class="text-secondary" id="logCount">0 entries</small>
                     </div>
@@ -433,11 +488,13 @@
     <!-- Footer -->
     <footer class="text-center py-4 text-secondary">
         <div class="container">
-            <p class="mb-2">MakerWorld Scraper Dashboard • Built with Flask & Bootstrap</p>
+            <p class="mb-2">MakerWorld Category Scraper • Files saved in organized folders</p>
             <small>Data is collected for analysis purposes only</small>
         </div>
     </footer>
 
+    <!-- JavaScript -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
     <script>
         // DOM Elements
         const logContainer = document.getElementById('logContainer');
@@ -446,12 +503,17 @@
         const progressText = document.getElementById('progressText');
         const totalModels = document.getElementById('totalModels');
         const modelsProcessed = document.getElementById('modelsProcessed');
-        const filesSaved = document.getElementById('filesSaved');
+        const selectedCategories = document.getElementById('selectedCategories');
         const completion = document.getElementById('completion');
         const processedCount = document.getElementById('processedCount');
         const totalCount = document.getElementById('totalCount');
         const remainingInfo = document.getElementById('remainingInfo');
         const logCount = document.getElementById('logCount');
+        const categoryContainer = document.getElementById('categoryContainer');
+        const categoryForm = document.getElementById('categoryForm');
+        const startBtn = document.getElementById('startBtn');
+        const stopBtn = document.getElementById('stopBtn');
+        const statusIndicator = document.getElementById('statusIndicator');
 
         // State
         let autoScroll = true;
@@ -461,35 +523,157 @@
             models_processed: 0,
             existing_files: 0,
             progress: 0,
-            running: false
+            running: false,
+            selected_count: 0
         };
 
         // Initialize
         document.addEventListener('DOMContentLoaded', function() {
+            // Load categories
+            loadCategories();
+
             // Load initial stats
             updateStats();
 
             // Update stats every 5 seconds
             setInterval(updateStats, 5000);
 
-            // Event Listeners for buttons
-            document.getElementById('stopBtn').addEventListener('click', function() {
+            // Connect to log stream
+            connectToLogStream();
+
+            // Setup event listeners
+            setupEventListeners();
+        });
+
+        // Load categories from server
+        function loadCategories() {
+            fetch('/get-categories')
+                .then(response => response.json())
+                .then(categories => {
+                    renderCategories(categories);
+                    updateSelectedCount();
+                })
+                .catch(error => {
+                    console.error('Failed to load categories:', error);
+                    categoryContainer.innerHTML = `
+                        <div class="text-center py-5">
+                            <i class="fas fa-exclamation-triangle fa-3x text-warning mb-3"></i>
+                            <p class="text-danger">Failed to load categories. Please refresh the page.</p>
+                        </div>
+                    `;
+                });
+        }
+
+        // Render categories in the UI
+        function renderCategories(categories) {
+            let html = '';
+
+            categories.forEach(category => {
+                html += `
+                    <div class="category-group">
+                        <div class="category-group-title">
+                            <i class="fas fa-folder me-2"></i>
+                            ${category.parent_name} (${category.subcategories.length} sub-categories)
+                        </div>
+                        <div class="row">
+                `;
+
+                category.subcategories.forEach(subcat => {
+                    html += `
+                        <div class="col-md-6 col-lg-4 mb-2">
+                            <div class="subcategory-option" data-id="${subcat.id}">
+                                <div class="form-check">
+                                    <input class="form-check-input category-checkbox" type="checkbox"
+                                           name="categories" value="${subcat.id}" id="cat_${subcat.id}">
+                                    <label class="form-check-label" for="cat_${subcat.id}" style="cursor: pointer;">
+                                        ${subcat.display}
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+                    `;
+                });
+
+                html += `
+                        </div>
+                    </div>
+                `;
+            });
+
+            categoryContainer.innerHTML = html;
+
+            // Add click handlers to subcategory options
+            document.querySelectorAll('.subcategory-option').forEach(option => {
+                option.addEventListener('click', function(e) {
+                    if (!e.target.classList.contains('form-check-input')) {
+                        const checkbox = this.querySelector('.category-checkbox');
+                        checkbox.checked = !checkbox.checked;
+                        updateOptionStyle(this, checkbox.checked);
+                        updateSelectedCount();
+                    }
+                });
+            });
+
+            // Add change handlers to checkboxes
+            document.querySelectorAll('.category-checkbox').forEach(checkbox => {
+                checkbox.addEventListener('change', function() {
+                    const option = this.closest('.subcategory-option');
+                    updateOptionStyle(option, this.checked);
+                    updateSelectedCount();
+                });
+            });
+        }
+
+        // Update the style of a subcategory option
+        function updateOptionStyle(option, isSelected) {
+            if (isSelected) {
+                option.classList.add('selected');
+            } else {
+                option.classList.remove('selected');
+            }
+        }
+
+        // Update the count of selected categories
+        function updateSelectedCount() {
+            const selected = document.querySelectorAll('.category-checkbox:checked').length;
+            selectedCategories.textContent = selected;
+        }
+
+        // Setup event listeners
+        function setupEventListeners() {
+            // Form submission
+            categoryForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                startScraping();
+            });
+
+            // Stop button
+            stopBtn.addEventListener('click', function() {
                 if (confirm('Are you sure you want to stop the scraper?')) {
-                    fetch('/stop', { method: 'POST' })
-                        .then(response => response.json())
-                        .then(data => {
-                            if (data.status === 'success') {
-                                addLogEntry('Scraper stop command sent', 'warning');
-                                this.disabled = true;
-                                updateStats();
-                            }
-                        })
-                        .catch(error => {
-                            addLogEntry('Failed to send stop command: ' + error, 'error');
-                        });
+                    stopScraping();
                 }
             });
 
+            // Select all / deselect all
+            document.getElementById('selectAll').addEventListener('click', function() {
+                document.querySelectorAll('.category-checkbox').forEach(cb => {
+                    cb.checked = true;
+                    const option = cb.closest('.subcategory-option');
+                    updateOptionStyle(option, true);
+                });
+                updateSelectedCount();
+            });
+
+            document.getElementById('deselectAll').addEventListener('click', function() {
+                document.querySelectorAll('.category-checkbox').forEach(cb => {
+                    cb.checked = false;
+                    const option = cb.closest('.subcategory-option');
+                    updateOptionStyle(option, false);
+                });
+                updateSelectedCount();
+            });
+
+            // Log controls
             document.getElementById('clearLogs').addEventListener('click', function() {
                 logContainer.innerHTML = '';
                 noLogsMessage.style.display = 'block';
@@ -521,10 +705,59 @@
                 URL.revokeObjectURL(url);
                 addLogEntry('Logs exported', 'success');
             });
+        }
 
-            // Connect to SSE for live logs
-            connectToLogStream();
-        });
+        // Start scraping
+        function startScraping() {
+            const selected = document.querySelectorAll('.category-checkbox:checked');
+            if (selected.length === 0) {
+                alert('Please select at least one category to scrape.');
+                return;
+            }
+
+            startBtn.disabled = true;
+            startBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Starting...';
+
+            const formData = new FormData(categoryForm);
+
+            fetch('/scrape', {
+                method: 'POST',
+                body: formData
+            })
+            .then(response => response.json())
+            .then(data => {
+                if (data.status === 'success') {
+                    addLogEntry(`Scraper started with ${selected.length} sub-categories`, 'success');
+                    updateStats();
+                } else {
+                    alert(data.message || 'Failed to start scraper');
+                    startBtn.disabled = false;
+                    startBtn.innerHTML = '<i class="fas fa-play"></i> Start Scraping';
+                }
+            })
+            .catch(error => {
+                console.error('Failed to start scraper:', error);
+                addLogEntry('Failed to start scraper: ' + error, 'error');
+                startBtn.disabled = false;
+                startBtn.innerHTML = '<i class="fas fa-play"></i> Start Scraping';
+            });
+        }
+
+        // Stop scraping
+        function stopScraping() {
+            fetch('/stop', { method: 'POST' })
+                .then(response => response.json())
+                .then(data => {
+                    if (data.status === 'success') {
+                        addLogEntry('Scraper stop command sent', 'warning');
+                        stopBtn.disabled = true;
+                        updateStats();
+                    }
+                })
+                .catch(error => {
+                    addLogEntry('Failed to send stop command: ' + error, 'error');
+                });
+        }
 
         // Update stats from server
         function updateStats() {
@@ -536,7 +769,7 @@
                     // Update UI
                     totalModels.textContent = data.total_models.toLocaleString();
                     modelsProcessed.textContent = data.models_processed.toLocaleString();
-                    filesSaved.textContent = data.existing_files.toLocaleString();
+                    selectedCategories.textContent = data.selected_count;
                     completion.textContent = `${data.progress.toFixed(1)}%`;
 
                     // Update progress bar
@@ -551,12 +784,18 @@
                     const remaining = data.total_models - data.models_processed;
                     remainingInfo.textContent = `${remaining.toLocaleString()} remaining`;
 
-                    // Update stop button state
-                    document.getElementById('stopBtn').disabled = !data.running;
+                    // Update button states
+                    startBtn.disabled = data.running;
+                    stopBtn.disabled = !data.running;
+
+                    if (data.running) {
+                        startBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Running...';
+                    } else {
+                        startBtn.innerHTML = '<i class="fas fa-play"></i> Start Scraping';
+                    }
 
                     // Update status indicator
-                    const statusIndicator = document.querySelector('.status-indicator');
-                    const pulse = document.querySelector('.pulse');
+                    const pulse = statusIndicator.querySelector('.pulse');
                     if (data.running) {
                         statusIndicator.className = 'status-indicator status-running';
                         pulse.className = 'pulse pulse-running';
@@ -590,25 +829,20 @@
 
         // Process incoming log messages
         function processLogMessage(message) {
-            // Hide "no logs" message
             noLogsMessage.style.display = 'none';
 
-            // Parse the log message
             const timestampMatch = message.match(/\[(\d{2}:\d{2}:\d{2})\]/);
-            const timestamp = timestampMatch ? timestampMatch[1] : new Date().toLocaleTimeString([], {hour: '2-digit', minute:'2-digit', second:'2-digit'});
+            const timestamp = timestampMatch ? timestampMatch[1] : new Date().toLocaleTimeString();
             const logText = timestampMatch ? message.replace(timestampMatch[0], '').trim() : message;
 
-            // Determine log type based on content
             let logType = 'info';
             if (logText.includes('❌') || logText.includes('Failed') || logText.includes('Error')) logType = 'error';
             else if (logText.includes('✅') || logText.includes('Saved') || logText.includes('Done')) logType = 'success';
             else if (logText.includes('⚠') || logText.includes('Warning') || logText.includes('Stop')) logType = 'warning';
 
-            // Add log entry
             addLogEntry(logText, logType, timestamp);
 
-            // Update stats if log contains progress info
-            if (logText.includes('Progress:') || logText.includes('Batch completed') || logText.includes('Scraping completed')) {
+            if (logText.includes('Progress:') || logText.includes('Batch') || logText.includes('Scraping')) {
                 updateStats();
             }
         }
@@ -637,7 +871,6 @@
             logEntries++;
             updateLogCount();
 
-            // Auto-scroll if enabled
             if (autoScroll) {
                 logContainer.scrollTop = logContainer.scrollHeight;
             }
@@ -649,7 +882,7 @@
         }
 
         // Initial log entry
-        addLogEntry('Scraper dashboard initialized. ' + ({% if running %}'Scraper is currently running.'{% else %}'Scraper is stopped.'{% endif %}), 'info');
+        addLogEntry('Category scraper dashboard initialized. Select categories and click Start to begin.', 'info');
     </script>
 </body>
 </html>

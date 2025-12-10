@@ -1,214 +1,158 @@
+import cloudscraper
 import json
-import time
-import psycopg2
-import undetected_chromedriver as uc
+import os
 import re
+import time
+from concurrent.futures import ThreadPoolExecutor, as_completed
+
+# ----------------------------------------
+# PARENT CATEGORY → FOLDER NAME
+# ----------------------------------------
+CATEGORY_MAP = {
+    900: "3d-printer",
+    100: "art",
+    500: "education",
+    200: "fashion",
+    300: "hobby-and-diy",
+    400: "household",
+    600: "miniatures",
+    1000: "props-and-cosplays",
+    700: "tools",
+    800: "toys-and-games",
+    2000: "generative-3d-model",
+}
+
+# ----------------------------------------
+# SUB-CATEGORIES
+# ----------------------------------------
+SUB_CATEGORIES = {
+    900: {901: "3d-printer-accessories", 902: "3d-printer-parts", 903: "test-models"},
+    100: {101: "2d-art", 103: "coin-and-badges", 102: "signs-and-logos", 104: "sculptures", 105: "other-art-models"},
+    500: {503: "biology", 505: "chemistry", 501: "engineering", 502: "mathematics",
+          504: "physics-and-astronomy", 507: "other-education-models", 506: "geography"},
+    200: {201: "bags", 206: "earrings",202: "clothes", 204: "footwear", 203: "glasses",
+          208: "jewelry", 207: "other-fashion-models", 205: "rings"},
+    300: {301: "electronics", 303: "music", 304: "rc", 305: "robotics", 306: "sport-and-outdoors",
+          302: "vehicles", 307: "other-hobby-and-diy"},
+    400: {401: "decor", 403: "festivities", 402: "garden", 404: "office", 405: "pets", 406: "other-house-models"},
+    600: {602: "architecture", 601: "animals", 603: "creatures", 604: "people", 605: "other-miniatures"},
+    1000: {1003: "costumes", 1001: "masks-and-helmets", 1002: "replica-weapon", 1004: "other-props-and-cosplays"},
+    700: {705: "gadgets", 703: "hand-tools", 704: "machine-tools", 702: "measure-tools",
+          707: "medical-tools", 701: "organizers", 706: "other-tools"},
+    800: {802: "board-games", 801: "characters", 803: "outdoor-toys", 804: "puzzles",
+          806: "construction-sets", 805: "other-toys-and-games"},
+    2000: {2001: "hueforge-lithophane", 2002: "make-my-sign", 2003: "make-my-vase",
+           2004: "pixel-puzzle-maker", 2005: "3d-to-relief-sculpture", 2006: "ai-scanner",
+           2007: "image-to-keychain", 2008: "make-my-desk-organizer", 2009: "printmon-maker",
+           2010: "statue-maker", 2011: "christmas-ornament-maker", 2012: "make-my-lantern"},
+}
 
 
 # ----------------------------------------
-#  DATABASE CONNECTION
+# GET _ssgManifest HASH
 # ----------------------------------------
-def db_connect():
-    return psycopg2.connect(
-        host="localhost",
-        user="postgres",
-        password="admin123",
-        database="freelancing",
-        port=5432
+def get_ssg_hash():
+    url = "https://makerworld.com/en/3d-models"
+    scraper = cloudscraper.create_scraper()
+    html = scraper.get(url).text
+    match = re.search(r'/static/([^/]+)/_ssgManifest\.js', html)
+    return match.group(1) if match else None
+
+
+def fetch_json(url, scraper):
+    try:
+        r = scraper.get(url)
+        return r.json()
+    except:
+        return None
+
+
+def fetch_model_detail(model, ssg_hash, scraper, folder):
+    model_id = model.get("id")
+    slug = model.get("slug")
+    if not model_id or not slug:
+        return
+
+    detail_url = (
+        f"https://makerworld.com/_next/data/{ssg_hash}/en/"
+        f"models/{model_id}-{slug}.json?designId={model_id}-{slug}"
     )
 
-def create_table():
-    conn = db_connect()
-    cur = conn.cursor()
-    cur.execute("""
-        CREATE TABLE IF NOT EXISTS makerworld_models (
-            id BIGINT PRIMARY KEY,
-            slug TEXT,
-            detail_json JSONB,
-            scraped_at TIMESTAMP DEFAULT NOW()
-        )
-    """)
-    conn.commit()
-    conn.close()
-
-
-def save_model_to_db(model_id, slug, json_data):
-    conn = db_connect()
-    cur = conn.cursor()
-
-    # Try to find existing row by id or slug
-    cur.execute("SELECT id FROM makerworld_models WHERE id = %s OR slug = %s", (model_id, slug))
-    result = cur.fetchone()
-
-    if result:
-        existing_id = result[0]
-        # Update row
-        cur.execute("""
-            UPDATE makerworld_models
-            SET id = %s,
-                slug = %s,
-                detail_json = %s,
-                scraped_at = NOW()
-            WHERE id = %s OR slug = %s
-        """, (model_id, slug, json.dumps(json_data), existing_id, slug))
-        print(f"   🔄 Updated existing model (id={existing_id}, slug={slug})")
-    else:
-        # Insert new row
-        cur.execute("""
-            INSERT INTO makerworld_models (id, slug, detail_json)
-            VALUES (%s, %s, %s)
-        """, (model_id, slug, json.dumps(json_data)))
-        print(f"   💾 Inserted new model (id={model_id}, slug={slug})")
-
-    conn.commit()
-    conn.close()
-
-
-# ----------------------------------------
-#  BROWSER OPTIONS
-# ----------------------------------------
-def make_options():
-    opts = uc.ChromeOptions()
-    user_agent = (
-        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
-        "AppleWebKit/537.36 (KHTML, like Gecko) "
-        "Chrome/120.0.0.0 Safari/537.36"
-    )
-    opts.add_argument(f"--user-agent={user_agent}")
-    opts.add_argument("--lang=en-US,en")
-    opts.add_argument("--start-maximized")
-    opts.add_argument("--disable-blink-features=AutomationControlled")
-    opts.add_argument("--disable-infobars")
-    opts.add_argument("--no-sandbox")
-    opts.add_argument("--disable-dev-shm-usage")
-    opts.add_argument("--use-fake-ui-for-media-stream")
-    opts.add_argument("--allow-file-access-from-files")
-    opts.add_argument("--autoplay-policy=no-user-gesture-required")
-    opts.add_argument("--enable-experimental-web-platform-features")
-    opts.add_argument("--headless=new")
-    prefs = {"profile.managed_default_content_settings.images": 2}  # disable images
-    opts.add_experimental_option("prefs", prefs)
-    return opts
-
-
-# ----------------------------------------
-#  GET DYNAMIC HASH
-# ----------------------------------------
-def get_ssg_hash(driver):
-    MAIN_URL = "https://makerworld.com/en/3d-models"
-    driver.get(MAIN_URL)
-    time.sleep(3)
-
-    scripts = driver.find_elements("tag name", "script")
-    for s in scripts:
-        src = s.get_attribute("src")
-        if src and "_ssgManifest.js" in src:
-            match = re.search(r'/static/([^/]+)/_ssgManifest\.js', src)
-            if match:
-                return match.group(1)
-
-    return None
-
-
-# ----------------------------------------
-#  SCRAPE 1 BATCH (20 MODELS)
-# ----------------------------------------
-def scrape_batch(offset):
-    print(f"\n🚀 Starting batch offset = {offset}")
-
-    # Launch new browser each batch
-    driver = uc.Chrome(options=make_options())
-    time.sleep(1)
-
-    # ---- 1. Get dynamic hash ----
-    print("🌐 Getting dynamic hash...")
-    ssg_hash = get_ssg_hash(driver)
-    if not ssg_hash:
-        print("❌ ERROR: Could not find hash, skipping batch.")
-        driver.quit()
-        return False
-
-    print(f"✅ Hash found: {ssg_hash}")
-
-    # ---- 2. Call API ----
-    API_URL = (
-        "https://makerworld.com/api/v1/search-service/select/design2"
-        f"?categories=&designCreateSince=7&orderBy=hotScore&limit=20&offset={offset}"
-    )
-
-    print("🌐 Opening API URL:")
-    print(API_URL)
-
-    driver.get(API_URL)
-    time.sleep(2)
-
-    body_text = driver.find_element("tag name", "body").text
+    detail_json = fetch_json(detail_url, scraper)
+    if not detail_json:
+        return
 
     try:
-        api_json = json.loads(body_text)
+        design = detail_json["pageProps"]["design"]
+        os.makedirs(folder, exist_ok=True)
+        with open(f"{folder}/{slug}.json", "w", encoding="utf-8") as f:
+            json.dump(design, f, indent=2, ensure_ascii=False)
     except:
-        print("❌ API failed (Cloudflare or no more data). Ending.")
-        driver.quit()
-        return False
+        pass
 
-    if "hits" not in api_json or len(api_json["hits"]) == 0:
-        print("🎉 No more data to scrape. Finished.")
-        driver.quit()
+
+def scrape_batch(category, offset, ssg_hash, scraper, folder, max_threads=2):
+    url = f"https://makerworld.com/api/v1/search-service/select/design2?categories={category}&limit=20&offset={offset}"
+
+    api_json = fetch_json(url, scraper)
+    if not api_json or "hits" not in api_json or len(api_json["hits"]) == 0:
         return False
 
     models = api_json["hits"]
-    print(f"📦 Got {len(models)} models in this batch.")
 
-    # ---- 3. Loop all 20 models ----
-    for m in models:
-        design_id = m.get("id")
-        slug = m.get("slug")
-
-        if not design_id or not slug:
-            print("⚠ Skipping model with invalid id/slug")
-            continue
-
-        detail_url = (
-            f"https://makerworld.com/_next/data/{ssg_hash}/en/"
-            f"models/{design_id}-{slug}.json?designId={design_id}-{slug}"
-        )
-
-        print(f"\n➡ Fetching detail JSON: {detail_url}")
-        driver.get(detail_url)
-        time.sleep(2)
-
-        detail_text = driver.find_element("tag name", "body").text
-
-        try:
-            detail_json = json.loads(detail_text)
-            print("   ✔ Detail JSON loaded")
-        except:
-            print("   ❌ Could not parse detail JSON")
-            continue
-
-        # Save to DB
-        save_model_to_db(design_id, slug, detail_json)
-        print(f"   💾 Saved model {design_id} to DB")
-
-    # Close browser for this batch
-    driver.quit()
-    print("🛑 Browser closed for this batch")
+    with ThreadPoolExecutor(max_workers=max_threads) as executor:
+        futures = [
+            executor.submit(fetch_model_detail, model, ssg_hash, scraper, folder)
+            for model in models
+        ]
+        for _ in as_completed(futures):
+            pass
 
     return True
 
+import random
+def scrape_category(parent_category, ssg_hash):
+    print(f"\n🚀 MAIN CATEGORY: {CATEGORY_MAP[parent_category]}")
 
-# ----------------------------------------
-#  MAIN SCRIPT
-# ----------------------------------------
+    scraper = cloudscraper.create_scraper()
+
+    subs = SUB_CATEGORIES.get(parent_category, {})
+
+    for sub_cat, sub_name in subs.items():
+        print(f"\n➡ Sub-category {sub_cat}: {sub_name}")
+
+        folder = f"json_{CATEGORY_MAP[parent_category]}/{sub_name}"
+        offset = 0
+
+        while True:
+            print(f"scraping Sub-category {sub_cat}: {sub_name} offset {offset}")
+
+            ok = scrape_batch(sub_cat, offset, ssg_hash, scraper, folder)
+            sleep_time = random.randint(5, 10)
+            print(f"😴 Sleeping {sleep_time} seconds after finishing offset {offset} ({sub_name})")
+            time.sleep(sleep_time)
+            if not ok:
+                break
+            offset += 20
+
+        # ----------------------------------------
+        # AFTER finishing entire sub-category
+        # sleep 5–10 seconds to slow down scraping
+        # ----------------------------------------
+        sleep_time = random.randint(5, 10)
+        print(f"😴 Sleeping {sleep_time} seconds after finishing {sub_cat} ({sub_name})")
+        time.sleep(sleep_time)
+
+
+
 if __name__ == "__main__":
-    create_table()   # Ensure table exists
+    ssg_hash = get_ssg_hash()
+    print(ssg_hash)
+    if not ssg_hash:
+        print("Failed to get hash")
+        exit()
 
-    offset = 0
-    while True:
-        success = scrape_batch(offset)
-        if not success:
-            break
+    for category in CATEGORY_MAP:
+        scrape_category(category, ssg_hash)
 
-        offset += 20  # next batch
-
-    print("\n🎉 ALL DONE. SCRAPING COMPLETED.")
+    print("\n🎉 ALL DONE!")
